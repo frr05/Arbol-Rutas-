@@ -14,10 +14,12 @@ from pathlib import Path
 from .config import RAIZ
 
 # Códigos cortos de cada concesión (palabra clave en el nombre de la carpeta → código).
+# Gana la primera clave que calce: las de una "Segunda Concesión" van antes que la clave general.
 CODIGOS = {
     "temuco": "TERB",
     "interportuaria": "RITP",
     "tepual": "ETPM",
+    "segunda concesion camino nogales": "PCNP-2",
     "nogales": "PCNP",
 }
 

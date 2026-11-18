@@ -37,7 +37,7 @@ MODELOS = [m.strip() for m in config.env(
     "LLM_MODELOS_CLASIFICAR", "qwen/qwen3.7-flash,deepseek/deepseek-chat-v3.1").split(",") if m.strip()]
 LOTE = 25
 MIN_LOTE = 13          # un lote rechazado se parte en dos una sola vez
-_RE_ID = re.compile(r"[A-Z][A-Z0-9]*\.D\d+\.F\d+")
+_RE_ID = re.compile(r"[A-Z][A-Z0-9-]*\.D\d+\.F\d+")  # el guion es para códigos como PCNP-2
 
 
 def _id(texto: str) -> str:

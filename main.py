@@ -20,6 +20,7 @@ Documento único (cada etapa lee la anterior; todo queda en la carpeta de la con
   python main.py embeddings  [--proyecto X]   # EMBEDDINGS_<ID>.npz (bge-m3 vía OpenRouter; reutiliza lo ya hecho)
   python main.py verificar   [--proyecto X]   # literalidad, chunks y tablas → revision/verificacion.md
   python main.py todo        [--proyecto X]   # todas las etapas en orden
+  python main.py metricas    [--proyecto X]   # revision/metricas.md + COMPARACION_CONCESIONES.md/.csv (sin LLM)
   (--reglas: sin LLM; las etapas con LLM solo usan respuestas ya guardadas)
 
 RAG sobre los chunks:
@@ -182,7 +183,7 @@ def _resumen_uso(p):
 
 def cmd_vlm(args):
     from mt import llm, meta
-    from mt.ocr import leer_paginas
+    from mt.ocr import paginas_documento
     from mt.vlm import ModeloMeta, ModeloOpenRouter, rescatar
 
     for p, docs in _objetivos(args):
@@ -192,7 +193,7 @@ def cmd_vlm(args):
         paginas = None
         if args.todas:                       # todas las páginas, no solo las marcadas por el OCR
             paginas = [{"documento": d.id, "pagina": pag["pagina"], "motivos": "todas"}
-                       for d in docs for pag in leer_paginas(p, d)]
+                       for d in docs for pag in paginas_documento(p, d)]     # sin OCR: páginas del PDF
         inicio, antes = time.time(), llm.foto_uso()
         rescatar(p, {d.id for d in docs}, modelo=args.modelo, forzar=args.forzar, limite=args.limite, vlm=vlm,
                  paginas=paginas)
@@ -268,6 +269,20 @@ def cmd_documento(args):
             _etapa(e, p, args)
 
 
+def cmd_metricas(args):
+    from mt import metricas
+
+    for p in indice.proyectos(args.proyecto):
+        if not p.dir_revision.exists():
+            continue                                       # concesión sin procesar
+        m = metricas.metricas(p)
+        print(f"{p.id}: {m['paginas']} págs. · {m['arbol'].get('nodos', 0)} nodos · verificación "
+              f"{m['verificacion']['estado']} · {m['segundos']['total'] / 60:.1f} min · US$ {m['costo_usd']:.4f} "
+              f"→ {p.dir_revision / 'metricas.md'}")
+    filas = metricas.comparar(indice.proyectos())
+    print(f"comparación ({len(filas)} concesiones) → COMPARACION_CONCESIONES.md / .csv")
+
+
 def cmd_consultar(args):
     from mt import vectores
 
@@ -333,6 +348,10 @@ def main(argv=None):
         s.add_argument("--proyecto")
         s.add_argument("--reglas", action="store_true", help="sin llamar al LLM")
         s.set_defaults(f=cmd_documento)
+
+    s = sub.add_parser("metricas", help="revision/metricas.md por concesión y COMPARACION_CONCESIONES.md/.csv")
+    s.add_argument("--proyecto")
+    s.set_defaults(f=cmd_metricas)
 
     s = sub.add_parser("consultar", help="RAG: busca en los chunks y responde citando")
     s.add_argument("pregunta")

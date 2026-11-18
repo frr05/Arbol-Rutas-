@@ -173,7 +173,7 @@ def transcribir_json(p: Proyecto, limite: int | None = None) -> int:
     from concurrent.futures import ThreadPoolExecutor
 
     from . import llm, meta
-    from .ocr import renderizar, ruta_pagina
+    from .ocr import SIN_OCR, pagina_ocr, renderizar
 
     paginas = [f for f in detectar(p) if f["incluir"] == "si" and f["json"] == "no"][:limite]
     if not paginas:
@@ -184,7 +184,7 @@ def transcribir_json(p: Proyecto, limite: int | None = None) -> int:
     trabajos = []                       # pdfium no es seguro entre hilos: se renderiza aquí
     for f in paginas:
         doc = p.doc(f["documento"])
-        ocr = json.loads(ruta_pagina(p, doc.id, f["pagina"]).read_text(encoding="utf-8"))
+        ocr = pagina_ocr(p, doc.id, f["pagina"]) or SIN_OCR
         imagen = renderizar(doc.ruta, f["pagina"], config.VLM_DPI)
         if ocr.get("rotacion"):
             imagen = imagen.rotate(-ocr["rotacion"], expand=True)

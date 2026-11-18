@@ -18,7 +18,7 @@ from . import config
 from .calidad import metricas
 from .indice import Proyecto
 from .marcar import leer_marcadas
-from .ocr import renderizar, ruta_pagina
+from .ocr import SIN_OCR, pagina_ocr, renderizar
 
 PROMPT = (
     "Transcribe literalmente todo el texto de esta página escaneada de un documento legal chileno "
@@ -161,7 +161,7 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
     for f in pendientes:
         doc = p.doc(f["documento"])
         n = f["pagina"]
-        ocr = json.loads(ruta_pagina(p, doc.id, n).read_text(encoding="utf-8"))
+        ocr = pagina_ocr(p, doc.id, n) or SIN_OCR          # sin OCR: solo visión (rotación 0)
         imagen = renderizar(doc.ruta, n, config.VLM_DPI)
         if ocr.get("rotacion"):
             imagen = imagen.rotate(-ocr["rotacion"], expand=True)
@@ -203,7 +203,7 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
                 "fecha": time.strftime("%Y-%m-%d %H:%M"),
                 "motivos": f["motivos"], "calidad_ocr": ocr["calidad"],
                 "n_palabras_vlm": cal_vlm["n_palabras"], "frac_rara_vlm": cal_vlm["frac_rara"],
-                "similitud": similitud(ocr["texto"], texto),
+                "similitud": similitud(ocr["texto"], texto) if ocr["calidad"] else None,
                 "truncado": truncado,
                 "texto_ocr": ocr["texto"],
                 "texto_vlm": texto,
@@ -212,7 +212,8 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
             ruta.parent.mkdir(parents=True, exist_ok=True)
             ruta.write_text(json.dumps(resultado, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"  [{i}/{len(pendientes)}] {doc.id} p{n:04d} · {tokens} tokens · {segundos}s · {usado} · "
-                  f"similitud con OCR {resultado['similitud']:.2f}{' · ⚠ truncado' if resultado['truncado'] else ''}",
+                  + (f"similitud con OCR {resultado['similitud']:.2f}" if resultado["similitud"] is not None else "sin OCR")
+                  + (" · ⚠ truncado" if resultado["truncado"] else ""),
                   flush=True)
     print(f"⏱ {(time.time() - inicio_total) / 60:.1f} min")
     comparar(p)
@@ -222,6 +223,7 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
 def comparar(p: Proyecto) -> Path:
     """Informe lado a lado de todas las páginas rescatadas: revision/comparacion_vlm.md y .csv."""
     resultados = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(p.dir_vlm.glob("*/p*.json"))]
+    resultados = [r for r in resultados if r.get("calidad_ocr")]      # las páginas sin OCR no tienen con qué comparar
     p.dir_revision.mkdir(parents=True, exist_ok=True)
     columnas = ["documento", "pagina", "motivos", "conf_ocr", "n_palabras_ocr", "n_palabras_vlm", "frac_rara_ocr",
                 "frac_rara_vlm", "similitud", "truncado", "modelo", "segundos"]

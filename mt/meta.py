@@ -6,6 +6,8 @@
   porque el razonamiento cuenta dentro de ese tope. Si aun así sale truncada, se reintenta una vez con el doble.
 - Caché propia en `cache/llm/vision_meta/` por hash de (modelo, esfuerzo, prompt, imagen): repetir no vuelve a pagar.
   Una respuesta que no pasa `validar` se guarda en `*.rechazada.json` y no se reintenta con otro modelo.
+- `pedir_texto`: respuestas de texto para la generación de nodos (`NODOS_PROVEEDOR=meta`, ver `llm.pedir_json`), con
+  `NODOS_SPARK_REASONING` (por defecto `SPARK_REASONING`). La caché la lleva `llm.pedir_json` (`cache/llm/meta/`).
 - El costo se calcula desde `usage` (US$ por 1M tokens: `SPARK_USD_1M_IN` / `SPARK_USD_1M_OUT`) y suma al mismo
   tope `LLM_TOPE_USD` y al registro de uso de `llm.py`.
 """
@@ -54,16 +56,18 @@ def _esperar_turno():
         time.sleep(espera)
 
 
-def _llamar(prompt: str, png: bytes, max_tokens: int) -> dict:
+def _contenido_imagen(prompt: str, png: bytes) -> list:
+    return [{"type": "text", "text": prompt},
+            {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}}]
+
+
+def _llamar(contenido: str | list, max_tokens: int, sistema: str = SISTEMA, esfuerzo: str = ESFUERZO) -> dict:
+    """Una llamada a la API de Meta. `contenido`: texto, o lista de partes (texto + imagen)."""
     clave = config.env("MODEL_API_KEY", "") or config.env("META_API_KEY", "")
     if not clave:
         raise llm.SinModelos("falta MODEL_API_KEY (Meta) en .env")
-    cuerpo = {"model": MODELO, "temperature": 0, "max_tokens": max_tokens, "reasoning_effort": ESFUERZO,
-              "messages": [{"role": "system", "content": SISTEMA},
-                           {"role": "user", "content": [
-                               {"type": "text", "text": prompt},
-                               {"type": "image_url",
-                                "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}}]}]}
+    cuerpo = {"model": MODELO, "temperature": 0, "max_tokens": max_tokens, "reasoning_effort": esfuerzo,
+              "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": contenido}]}
     error = ""
     for intento in range(6):
         _esperar_turno()
@@ -114,7 +118,7 @@ def pedir(dir_cache: Path, prompt: str, png: bytes, max_tokens: int = 4096,
     tope = max_tokens + MARGEN_RAZONAMIENTO
     resp = None
     for _ in range(2):                                  # una vez más con el doble si sale truncada
-        resp = _llamar(prompt, png, tope)
+        resp = _llamar(_contenido_imagen(prompt, png), tope)
         r.sumar(nombre(), resp["costo"])
         llm.registrar_uso(nombre(), resp["usage"], resp["costo"])
         if resp["finish_reason"] != "length":
@@ -139,3 +143,25 @@ def pedir_vision(dir_cache: Path, prompt: str, png: bytes, max_tokens: int = 409
     """Misma firma de retorno que `llm.pedir_vision`: (texto, modelo)."""
     r = pedir(dir_cache, prompt, png, max_tokens, validar)
     return r["texto"], r["modelo"]
+
+
+# --- texto (generación de nodos: NODOS_PROVEEDOR=meta en llm.pedir_json) --------------------------------------
+ESFUERZO_NODOS = config.env("NODOS_SPARK_REASONING", ESFUERZO)
+
+
+def pedir_texto(dir_cache: Path, sistema: str, prompt: str, max_tokens: int = 6000) -> dict:
+    """Una respuesta de texto de Spark, sin caché (la lleva `llm.pedir_json`). Suma al tope `LLM_TOPE_USD` y al
+    registro de uso. Devuelve {texto, finish_reason, usage, costo, segundos}."""
+    r = llm._router(dir_cache)
+    if r.estado["gasto_usd"] >= llm.TOPE_USD:
+        raise llm.SinModelos(f"tope de gasto alcanzado (US$ {llm.TOPE_USD})")
+    tope = max_tokens + MARGEN_RAZONAMIENTO
+    resp = None
+    for _ in range(2):                                  # una vez más con el doble si sale truncada
+        resp = _llamar(prompt, tope, sistema=sistema, esfuerzo=ESFUERZO_NODOS)
+        r.sumar(nombre(), resp["costo"])
+        llm.registrar_uso(nombre(), resp["usage"], resp["costo"])
+        if resp["finish_reason"] != "length":
+            break
+        tope *= 2
+    return resp

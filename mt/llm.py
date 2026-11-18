@@ -236,6 +236,92 @@ class _Falla(Exception):
         self.tipo, self.costo = tipo, costo
 
 
+# Generación de nodos con Muse Spark (API de Meta): con NODOS_PROVEEDOR=meta estas tareas se piden primero a Spark y
+# OpenRouter queda de respaldo. Las del RAG (rag, agente, evaluar…) no cambian.
+TAREAS_NODOS = {"actos_meta", "bases_encabezado", "relaciones", "vincular"}
+COLUMNAS_PROVEEDOR = ["tarea", "clave", "proveedor", "modelo", "estado", "error"]
+_PROVEEDOR_LOCK = threading.Lock()
+_proveedor: dict[Path, dict[tuple[str, str], dict]] = {}
+
+
+def spark_nodos(tarea: str) -> bool:
+    return config.env("NODOS_PROVEEDOR", "openrouter").lower() == "meta" and tarea in TAREAS_NODOS
+
+
+def _anotar(dir_cache: Path, tarea: str, clave: str, proveedor: str, modelo: str, estado: str, error: str = ""):
+    """Quién respondió cada consulta de nodos → revision/nodos_proveedor.csv (una fila por tarea y clave; la última
+    corrida manda). `estado`: spark | respaldo (Spark falló y respondió OpenRouter) | sin_respuesta."""
+    import csv
+
+    ruta = dir_cache.parent.parent / "revision" / "nodos_proveedor.csv"
+    fila = {"tarea": tarea, "clave": clave, "proveedor": proveedor, "modelo": modelo, "estado": estado,
+            "error": re.sub(r"\s+", " ", error)[:300]}
+    with _PROVEEDOR_LOCK:
+        if ruta not in _proveedor:
+            filas = {}
+            if ruta.exists():
+                with ruta.open(encoding="utf-8", newline="") as fh:
+                    filas = {(f["tarea"], f["clave"]): f for f in csv.DictReader(fh, delimiter=";")}
+            _proveedor[ruta] = filas
+        filas = _proveedor[ruta]
+        if filas.get((tarea, clave)) == fila:
+            return
+        filas[(tarea, clave)] = fila
+        ruta.parent.mkdir(parents=True, exist_ok=True)
+        with ruta.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=COLUMNAS_PROVEEDOR, delimiter=";", lineterminator="\n")
+            w.writeheader()
+            w.writerows(filas.values())
+
+
+def _pedir_spark(dir_cache: Path, tarea: str, prompt: str, esquema: type[T], validar, sistema: str,
+                 solo_cache: bool, alias: list[str] | None, firma: str) -> tuple[T | None, str, str]:
+    """Spark primero. Devuelve (obj o None, clave, error). La respuesta cruda se guarda aunque no sea válida: un
+    prompt ya respondido no se vuelve a pagar (temperatura 0) y, si se corrige el validador, la respuesta sirve."""
+    from . import meta
+
+    def ruta_de(texto: str) -> Path:
+        clave = hashlib.sha256("\x00".join([meta.MODELO, meta.ESFUERZO_NODOS, tarea, firma, sistema, texto])
+                               .encode("utf-8")).hexdigest()[:24]
+        return dir_cache / "meta" / tarea / f"{clave}.json"
+
+    def evaluar(guardado: dict) -> tuple[T | None, str]:
+        try:
+            obj = esquema.model_validate(_extraer_json(guardado["texto"]))
+        except (ValueError, ValidationError) as e:
+            return None, f"formato: {str(e)[:200]}"
+        if validar and (problema := validar(obj)):
+            return None, f"validación: {problema}"
+        return obj, ""
+
+    ruta = ruta_de(prompt)
+    if ruta.exists():                                         # ya respondido: no se vuelve a pagar
+        obj, error = evaluar(json.loads(ruta.read_text(encoding="utf-8")))
+        return obj, ruta.stem, error
+    for previa in (ruta_de(a) for a in alias or []):          # respuesta a una versión anterior del prompt
+        if previa.exists():
+            guardado = json.loads(previa.read_text(encoding="utf-8"))
+            obj, _ = evaluar(guardado)
+            if obj is not None:
+                ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
+                return obj, ruta.stem, ""
+    if solo_cache:
+        return None, ruta.stem, "no está en caché"
+    instruccion = (f"{prompt}\n\nResponde SOLO con un objeto JSON que cumpla este esquema JSON:\n"
+                   f"{json.dumps(esquema.model_json_schema(), ensure_ascii=False)}")
+    try:
+        resp = meta.pedir_texto(dir_cache, sistema, instruccion)
+    except SinModelos as e:
+        return None, ruta.stem, f"llamada: {str(e)[:200]}"
+    guardado = {"tarea": tarea, "modelo": meta.nombre(), "reasoning_effort": meta.ESFUERZO_NODOS,
+                "fecha": time.strftime("%Y-%m-%d %H:%M"), "costo": resp["costo"], "usage": resp["usage"],
+                "finish_reason": resp["finish_reason"], "segundos": resp["segundos"], "texto": resp["texto"]}
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
+    obj, error = evaluar(guardado)
+    return obj, ruta.stem, error
+
+
 def pedir_json(dir_cache: Path, tarea: str, prompt: str, esquema: type[T],
                validar: Callable[[T], str | None] | None = None, sistema: str = SISTEMA,
                solo_cache: bool = False, modelos: list[str] | None = None, razonar: bool = True,
@@ -243,8 +329,35 @@ def pedir_json(dir_cache: Path, tarea: str, prompt: str, esquema: type[T],
     """Pide al LLM un objeto JSON con la forma de `esquema`. `validar(obj)` devuelve un mensaje de error o None.
     Con `solo_cache` no llama a la red: si la respuesta no está guardada lanza SinModelos. `razonar=False` apaga
     el razonamiento de los modelos híbridos (tareas de clasificación). `alias`: versiones anteriores del prompt cuya
-    respuesta guardada sirve igual (se copia a la clave nueva)."""
+    respuesta guardada sirve igual (se copia a la clave nueva). Con NODOS_PROVEEDOR=meta, las tareas de nodos se
+    piden primero a Spark (caché propia en cache/llm/meta/<tarea>/) y OpenRouter queda de respaldo."""
     firma = json.dumps(esquema.model_json_schema(), sort_keys=True)
+    if not spark_nodos(tarea):
+        return _pedir_openrouter(dir_cache, tarea, prompt, esquema, validar, sistema, solo_cache, modelos, razonar,
+                                 alias, firma)[0]
+    from . import meta
+
+    obj, clave, error = _pedir_spark(dir_cache, tarea, prompt, esquema, validar, sistema, solo_cache, alias, firma)
+    if obj is not None:
+        _anotar(dir_cache, tarea, clave, "meta", meta.nombre(), "spark")
+        return obj
+    sin_spark = solo_cache and error == "no está en caché"     # con --reglas, que Spark no esté no es un fallo suyo
+    try:
+        obj, modelo = _pedir_openrouter(dir_cache, tarea, prompt, esquema, validar, sistema, solo_cache, modelos,
+                                        razonar, alias, firma)
+    except SinModelos as e:
+        if not sin_spark:
+            _anotar(dir_cache, tarea, clave, "-", "-", "sin_respuesta", f"Spark: {error} · respaldo: {e}")
+        raise
+    if not sin_spark:
+        _anotar(dir_cache, tarea, clave, "openrouter", modelo, "respaldo", f"Spark: {error}")
+    return obj
+
+
+def _pedir_openrouter(dir_cache: Path, tarea: str, prompt: str, esquema: type[T], validar, sistema: str,
+                      solo_cache: bool, modelos: list[str] | None, razonar: bool, alias: list[str] | None,
+                      firma: str) -> tuple[T, str]:
+    """Cadena de modelos de OpenRouter con caché por (tarea, esquema, sistema, prompt). Devuelve (obj, modelo)."""
 
     def ruta_de(texto: str) -> Path:
         clave = hashlib.sha256("\x00".join([tarea, firma, sistema, texto]).encode("utf-8")).hexdigest()[:24]
@@ -263,7 +376,7 @@ def pedir_json(dir_cache: Path, tarea: str, prompt: str, esquema: type[T],
             continue
         if previa != ruta:                                   # respuesta guardada con una versión anterior del prompt
             ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
-        return obj
+        return obj, guardado.get("modelo", "?")
 
     if solo_cache:
         raise SinModelos(f"{tarea}: la respuesta no está en caché")
@@ -309,7 +422,7 @@ def pedir_json(dir_cache: Path, tarea: str, prompt: str, esquema: type[T],
             ruta.write_text(json.dumps({"tarea": tarea, "modelo": modelo, "fecha": time.strftime("%Y-%m-%d %H:%M"),
                                         "respuesta": obj.model_dump()}, ensure_ascii=False, indent=1),
                             encoding="utf-8")
-            return obj
+            return obj, modelo
         if not any(" temporal " in e for e in errores):
             break
     raise SinModelos(f"{tarea}: ningún modelo respondió bien. Últimos errores: " + " | ".join(errores[-4:]))

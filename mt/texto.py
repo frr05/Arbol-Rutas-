@@ -20,7 +20,7 @@ from rapidfuzz import fuzz, process
 
 from . import config
 from .indice import Documento, Proyecto
-from .ocr import leer_paginas
+from .ocr import paginas_documento
 
 _NUMERAL_INICIAL = re.compile(r"^\s*(?:\d{1,2}|[IL]{1,3})(?:\s?[.,]\s?\d{1,2})+[.)]?\s+\S")
 _ANEXO = re.compile(r"^\s*(\S{1,2}\s*[.)]\s*)?(ANEXO|AP[EÉ]NDICE)\b", re.I)
@@ -74,13 +74,15 @@ def _lineas_pagina(pagina: dict, vlm: dict | None, fuente_manual: str | None) ->
     # el texto del modelo de visión reemplaza al OCR si no salió truncado y no perdió más de la mitad de las
     # palabras (salvo que el OCR fuera basura: confianza media < 0,5)
     # (y si no entró en bucle repitiendo lo mismo, como pasa con tablas giradas)
-    vlm_ok = vlm is not None and not vlm.get("truncado") and variedad(vlm["texto_vlm"]) >= 0.5 and (
-        vlm.get("n_palabras_vlm", 0) >= 0.5 * pagina["calidad"]["n_palabras"] or pagina["calidad"]["conf_media"] < 0.5)
-    usar_vlm = vlm is not None and (fuente_manual == "vlm" or (fuente_manual is None and vlm_ok))
-    if SOLO_VISION:                       # TEXTO_SOLO_VISION=si: el texto sale siempre del modelo de visión
+    if SOLO_VISION or pagina.get("calidad") is None:   # TEXTO_SOLO_VISION=si o sin OCR: siempre el modelo de visión
         if vlm is None:
             raise FaltaVision(pagina["pagina"])
         usar_vlm = True
+    else:
+        vlm_ok = vlm is not None and not vlm.get("truncado") and variedad(vlm["texto_vlm"]) >= 0.5 and (
+            vlm.get("n_palabras_vlm", 0) >= 0.5 * pagina["calidad"]["n_palabras"]
+            or pagina["calidad"]["conf_media"] < 0.5)
+        usar_vlm = vlm is not None and (fuente_manual == "vlm" or (fuente_manual is None and vlm_ok))
     if usar_vlm:
         fuente, texto, confs = "vlm", vlm["texto_vlm"], None
     else:
@@ -108,7 +110,7 @@ def construir(p: Proyecto, doc: Documento, manual: dict | None = None) -> dict:
     lineas: list[dict] = []
     parrafo = -1
     faltan = []
-    for pagina in leer_paginas(p, doc):
+    for pagina in paginas_documento(p, doc):
         n = pagina["pagina"]
         ruta_v = p.dir_vlm / doc.id / f"p{n:04d}.json"
         vlm = json.loads(ruta_v.read_text(encoding="utf-8")) if ruta_v.exists() else None

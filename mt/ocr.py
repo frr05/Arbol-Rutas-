@@ -55,6 +55,28 @@ def leer_paginas(p: Proyecto, doc: Documento) -> list[dict]:
     return [json.loads(f.read_text(encoding="utf-8")) for f in sorted((p.dir_ocr / doc.id).glob("p*.json"))]
 
 
+def pagina_ocr(p: Proyecto, doc_id: str, n: int) -> dict | None:
+    ruta = ruta_pagina(p, doc_id, n)
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
+
+
+SIN_OCR = {"rotacion": 0, "texto": "", "calidad": None, "fuente": "pdf"}
+
+
+def paginas_documento(p: Proyecto, doc: Documento) -> list[dict]:
+    """Páginas del documento: las del OCR si ya están en caché; si no (solo visión, sin Tesseract), una ficha por
+    página del PDF contada con pdfium: {pagina, rotacion: 0, texto: "", calidad: None}."""
+    paginas = leer_paginas(p, doc)
+    if paginas:
+        return paginas
+    pdf = pdfium.PdfDocument(doc.ruta)
+    try:
+        total = len(pdf)
+    finally:
+        pdf.close()
+    return [{"pagina": n, **SIN_OCR} for n in range(1, total + 1)]
+
+
 def ocr_completo(p: Proyecto, doc: Documento) -> bool:
     reg = leer_registro(p, doc)
     return bool(reg) and all(ruta_pagina(p, doc.id, n).exists() for n in range(1, reg["paginas"] + 1))

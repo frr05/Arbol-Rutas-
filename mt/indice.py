@@ -21,6 +21,9 @@ CODIGOS = {
     "tepual": "ETPM",
     "segunda concesion camino nogales": "PCNP-2",
     "nogales": "PCNP",
+    "americo vespucio oriente": "AVO",
+    "costanera norte": "CN",
+    "rutas del loa": "LOA",
 }
 
 ETAPAS = {

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:43",
+ "costo": 0.000539,
+ "usage": {
+  "completion_tokens": 491,
+  "prompt_tokens": 4410,
+  "total_tokens": 4901,
+  "completion_tokens_details": {
+   "reasoning_tokens": 81
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 31-a: Construcci\\u00f3n Acceso a Nivel para instalaciones FCAB.\", \"encabezados\": [\"Sector\", \"Ubicaci\\u00f3n Dm (*)\", \"Lado\", \"Tipo de Acceso Direccional\", \"Estaci\\u00f3n\"], \"filas\": [[\"A\", \"3.840\", \"Izquierdo\", \"Tipo 2\", \"Salinas\"], [\"A\", \"11.480\", \"Izquierdo\", \"Tipo 2\", \"-\"], [\"A\", \"19.110\", \"Izquierdo\", \"Tipo 2\", \"Pampa Uni\\u00f3n\"], [\"A\", \"26.480\", \"Izquierdo\", \"Tipo 2\", \"-\"], [\"A\", \"33.850\", \"Izquierdo\", \"Tipo 2\", \"Chela\"], [\"A\", \"40.130\", \"Izquierdo\", \"Tipo 2\", \"-\"], [\"A\", \"46.420\", \"Izquierdo\", \"Tipo 2\", \"Sierra Gorda\"], [\"A\", \"54.800\", \"Izquierdo\", \"Tipo 2\", \"Cochrane\"], [\"A\", \"63.540\", \"Izquierdo\", \"Tipo 2\", \"-\"], [\"A\", \"72.290\", \"Derecho\", \"Tipo 2\", \"-\"], [\"A\", \"81.030\", \"Derecho\", \"Tipo 2\", \"Cerros Bayos\"], [\"A\", \"89.530\", \"Derecho\", \"Tipo 2\", \"-\"], [\"A\", \"98.030\", \"Derecho\", \"Tipo 2\", \"-\"], [\"A\", \"106.530\", \"Derecho\", \"Tipo 2\", \"R\\u00edo Loa\"]], \"notas\": \"Nota: (*) Las ubicaciones son aproximadas.\"}]}"
+}

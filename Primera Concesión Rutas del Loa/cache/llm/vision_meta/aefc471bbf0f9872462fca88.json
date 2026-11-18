@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:19",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 910,
+  "prompt_tokens": 4196,
+  "total_tokens": 5106,
+  "completion_tokens_details": {
+   "reasoning_tokens": 313
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.9,
+ "truncado": false,
+ "texto": "14 | 438.485\n15 | 453.831\n16 | 469.716\n17 | 486.156\n18 | 503.171\n19 | 520.782\n20 | 539.009\n\nEl pago por Ingreso Mínimo Garantizado, que corresponde a: ( Yminst - Yt ), será efectuado\npor el MOP mediante el procedimiento establecido en el artículo 1.12.6 de las presentes Bases\nde Licitación, el último día hábil del mes de junio del año calendario siguiente, si se cumplen\ncopulativamente las siguientes condiciones:\n\ni) Los ingresos de la Sociedad Concesionaria en el año calendario “t” de explotación (Yt)\nsean inferiores al monto Ymin,t definido en este artículo;\n\nii) El Ingreso (Yt) de la Sociedad Concesionaria sea superior al 75% del Ingreso Potencial\nAnual (YPt), el cual corresponde al ingreso, en Unidades de Fomento, que hubiese\nobtenido la Sociedad Concesionaria al cobrar las tarifas máximas autorizadas en las\npresentes Bases de Licitación a los vehículos que efectivamente pasaron por la plaza de\npeaje de la concesión.\n\nSi se cumplen las condiciones anteriores en el año calendario “t” de explotación de la\nconcesión, el monto a pagar por el MOP a la Sociedad Concesionaria en dicho año, será la\ndiferencia entre el Ingreso Mínimo Garantizado indicado en la Tabla Nº 8, ajustado en el caso\ndel primer y último año de concesión, y los ingresos de la Sociedad Concesionaria calculados\nde acuerdo a la definición de Yt.\n\nEn el caso que la concesión se extinga antes del término del plazo de cobertura de los Ingresos\nMínimos Garantizados, por alguna de las causas señaladas en el artículo 1.11.2 de las\npresentes Bases de Licitación, la Sociedad Concesionaria, a contar de la fecha de extinción de\nla concesión, no tendrá derecho a percibir dichos Ingresos Mínimos.\n\n1.13 SISTEMA TARIFARIO\n\nLa Sociedad Concesionaria deberá cumplir las disposiciones que se señalan a continuación\npara establecer sus tarifas.\n\n1.13.1 CLASIFICACIÓN DE LOS TIPOS DE VEHÍCULOS\n\nLa Sociedad Concesionaria deberá clasificar los vehículos según la siguiente Tabla Nº 9.\n\nTabla Nº 9: Clasificación Según Tipo de Vehículo\nTipo | Clase de Vehículo\n1 | Motos, cuatrimotos y motonetas\n2 | Autos y camionetas, con o sin remolque\n3 | Van / Station Vagon, con capacidad superior a 9 pasajeros, buses de dos ejes que no superen las dimensiones máximas permitidas.\n\n169"
+}

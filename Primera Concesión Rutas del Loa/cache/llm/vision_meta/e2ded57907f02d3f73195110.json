@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000543,
+ "usage": {
+  "completion_tokens": 508,
+  "prompt_tokens": 4410,
+  "total_tokens": 4918,
+  "completion_tokens_details": {
+   "reasoning_tokens": 197
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 36: Alternativas de Reutilizaci\\u00f3n y Disposici\\u00f3n Final de Residuos\", \"encabezados\": [\"Tipo de residuo\", \"Reutilizaci\\u00f3n total o parcial en las obras y/o actividades de la concesi\\u00f3n\", \"Recuperaci\\u00f3n para reciclaje, reutilizaci\\u00f3n y/o disposici\\u00f3n final previo tratamiento\", \"Disposici\\u00f3n final en botaderos para materiales inertes\", \"Disposici\\u00f3n final en vertederos municipales o autorizados\", \"Disposici\\u00f3n final en vertederos para residuos peligrosos\"], \"filas\": [[\"Asfalto\", \"S\\u00ed\", \"S\\u00ed\", \"(*)\", \"No\", \"No\"], [\"Concreto\", \"S\\u00ed\", \"S\\u00ed\", \"S\\u00ed\", \"No\", \"No\"], [\"Tierra y material de descarte\", \"S\\u00ed\", \"S\\u00ed\", \"S\\u00ed\", \"S\\u00ed\", \"No\"], [\"Fierros y chatarras\", \"No\", \"S\\u00ed\", \"S\\u00ed\", \"No\", \"No\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:19",
+ "costo": 0.000663,
+ "usage": {
+  "completion_tokens": 1219,
+  "prompt_tokens": 4196,
+  "total_tokens": 5415,
+  "completion_tokens_details": {
+   "reasoning_tokens": 617
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.0,
+ "truncado": false,
+ "texto": "Tipo | Clase de Vehículo\n4 | Camiones de dos ejes, camionetas de doble rueda trasera, maquinarias agrícolas y maquinarias de construcción que no superen las dimensiones máximas permitidas.\n5 | Buses de más de dos ejes que no superen las dimensiones máximas permitidas.\n6 | Camiones de más de dos ejes que no superen las dimensiones máximas permitidas.\n7 | Vehículos que superan las dimensiones máximas permitidas, con ancho mayor a 2,6 metros y menor o igual a 4,5 metros y/o largo mayor a 23 metros y menor o igual a 30 metros independiente del número de ejes.\n8 | Vehículos que superan las dimensiones máximas permitidas, con ancho mayor a 4,5 metros y/o largo mayor a 30 metros independiente del número de ejes.\nNota:\nEn la vía concesionada regirán las normas de dimensiones máximas de los vehículos\nestablecidas para los caminos públicos y contenidas en la Resolución Nº 1 de 1995 del\nMTT, que establece dimensiones máximas a vehículos que indica.\nEn la eventualidad que el Ministerio de Obras Públicas modifique sus criterios de clasificación\nde vehículos para efectos del cobro de tarifas, la Sociedad Concesionaria deberá acogerse a la\nnueva clasificación, manteniendo las restantes condiciones establecidas en las presentes Bases\nde Licitación. Esto no dará derecho a la Sociedad Concesionaria a alegar indemnizaciones o\ncompensaciones de ningún tipo por este concepto.\n1.13.2 TARIFA BASE Y FÓRMULA DE REAJUSTE TARIFARIO\nLa Tarifa Base Máxima (T0) en pesos chilenos, a ser aplicada en un Sistema de Cobro por\nDerecho de Paso, será la que se define de acuerdo a lo indicado en la Tabla Nº 10 siguiente:\nTabla Nº 10: Tarifa Base Máxima\nSector | Descripción | T0 ($)\nA | Ruta 25, Carmen Alto - Calama | 2.405\nEl valor de la Tarifa Base Máxima presentada en la Tabla Nº 10 está expresado en pesos\nchilenos ($) al 31 de diciembre de 2010.\nEl valor de la Tarifa Base Máxima se reajustará a partir del 1º de enero de cada año de\nexplotación o cada vez que se compruebe una inflación acumulada desde la última revisión\ntarifaria igual o superior al 15%. En este último caso la Tarifa Base Máxima se reajustará en\nun valor igual a dicha inflación acumulada. Para el cálculo de la Tarifa Base Máxima, en\npesos, reajustada se usará la siguiente expresión:\nT_t = T_t-1 × (1 + IPC_t-1) × (1 + RR_t-1)\nDonde,\n170"
+}

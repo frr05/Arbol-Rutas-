@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 236,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 416,
+ "segundos": 9.4,
+ "fecha": "2026-11-18 15:22",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 302,
+ "frac_rara_vlm": 0.015,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "La información que debe entregar el sistema, en formato texto con el software y licencia\ncorrespondiente, es la siguiente:\n\n• Peso total del vehículo y su clasificación.\n• Pesos por conjuntos de ejes (ejes simples, dobles y triples) en Ton.\n• Sobrepesos por eje y por conjuntos de ejes.\n• Sobrepeso en el peso total del vehículo.\n• Estratigrafías de pesos.\n• Cálculo de ejes equivalentes, para diferentes periodos.\n• Cantidad de vehículos por rangos de velocidades.\n• Cantidad de vehículos por tipo o clasificación del vehículo.\n\nSensibilidad del Sistema:\n\n• Capacidad del sistema por pista : 20 Ton +/- 5 %\n• Error promedio en el registro de pesos : < 10 %\n• Precisión en la medición de velocidad : +/- 5 km/h (<120 km/h)\n\nComunicación y extracción de la Información:\n\nLa extracción de la información puede ser realizada en sitio mediante conexión a través de\npuerta serial de un computador tipo notebook o remotamente a través de un módem o línea de\ntransmisión de la red provista por la Sociedad Concesionaria.\n\nAlimentación del sistema:\n\nEl sistema debe ser alimentado con batería externa de 12 VDC y 100 AH del tipo ciclo\nprofundo. El equipo debe operar en forma ininterrumpida todos los días del año durante las 24\nhoras durante toda la Etapa de Explotación.\n\nEn caso de no existir red eléctrica para la conservación de la carga se debe utilizar un panel\nsolar de 100 watt.\n\nInstalación:\n\nLas conexiones eléctricas deben ser indicadas mediante plano en Autocad y todas bajo norma\nSEC.\n\nEl equipamiento debe tener una conexión a tierra mediante barra coperweld.\n\nDebe indicar el tiempo y programa de instalación.\n\nEl sistema debe entregarse calibrado con su correspondiente Certificado de Calibración\nemitido por una empresa especialista acreditada.\n\nIncluir manual de operación y mantención con su correspondiente capacitación.\n\n236"
+}

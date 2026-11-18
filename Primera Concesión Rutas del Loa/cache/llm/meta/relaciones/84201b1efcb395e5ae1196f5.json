@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:48",
+ "costo": 0.000716,
+ "usage": {
+  "completion_tokens": 1494,
+  "prompt_tokens": 4173,
+  "total_tokens": 5667,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1165
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 19.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.15\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"con un deducible m\\u00e1ximo del 2% del total del monto asegurado, pagada al contado\", \"debe_decir\": \"con un deducible m\\u00e1ximo del 2% por evento del total del monto asegurado, pagada al contado\"}, {\"articulo\": \"1.8.15\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P8\"], \"donde_dice\": \"con un deducible m\\u00e1ximo del 2% del total del monto asegurado, pagadas al contado\", \"debe_decir\": \"con un deducible m\\u00e1ximo del 2% por evento del total del monto asegurado, pagada al contado\"}, {\"articulo\": \"1.8.15\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P18\"], \"donde_dice\": \"No constituir o no mantener vigente la p\\u00f3liza de Seguro de Responsabilidad Civil por Da\\u00f1os a Terceros, har\\u00e1 incurrir a\", \"debe_decir\": \"No mantener vigente la p\\u00f3liza de Seguro de Responsabilidad Civil por Da\\u00f1os a Terceros, har\\u00e1 incurrir a\"}]}"
+}

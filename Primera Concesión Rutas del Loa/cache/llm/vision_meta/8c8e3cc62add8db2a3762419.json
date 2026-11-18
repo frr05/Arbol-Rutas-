@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:14",
+ "costo": 0.000664,
+ "usage": {
+  "completion_tokens": 1223,
+  "prompt_tokens": 4196,
+  "total_tokens": 5419,
+  "completion_tokens_details": {
+   "reasoning_tokens": 596
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.3,
+ "truncado": false,
+ "texto": "1.9.2.7 de las presentes Bases de Licitación (el mes donde se autoriza la Puesta\nen Servicio Provisoria de las obras es m=1), y actualizado al mes anterior al de\nla Puesta en Servicio Provisoria de las obras.\n\nITC : De acuerdo al tramo ofertado por el Licitante o Grupo Licitante en su Oferta\nEconómica según se señala en el artículo 3.2 de las presentes Bases de\nLicitación, el valor del ITC será el siguiente, según corresponda:\n\n• Si el Licitante o Grupo Licitante presenta su Oferta Económica en el\nTramo A – Ingresos Totales de la Concesión (ITC), definido en el artículo\n3.2.1 de las presentes Bases de Licitación, el valor del ITC será el monto\nsolicitado por el Licitante o Grupo Licitante Adjudicatario en su Oferta\nEconómica conforme al Formulario de Oferta Económica del Anexo Nº1\nde las presentes Bases de Licitación.\n\n• Si el Licitante o Grupo Licitante presenta su Oferta Económica en el\nTramo B – Factor de Subsidio (S), definido en el artículo 3.2.2 de las\npresentes Bases de Licitación, el valor de ITC será de UF 6.500.000 (seis\nmillones quinientas mil Unidades de Fomento).\n\nSi transcurrido el plazo máximo de la concesión señalado en 1.7.6.2, no se hubiere cumplido\nla ecuación (1), la concesión se extinguirá por cumplimiento de dicho plazo máximo, de\nacuerdo a lo señalado en 1.11.2.2, ambos artículos de las presentes Bases de Licitación. En\neste caso, la Sociedad Concesionaria no tendrá derecho a indemnización ni compensación\nalguna por la diferencia entre el VPIm, calculado en el último mes de concesión, y el monto\nITC solicitado en su Oferta Económica.\n\n1.7.6.1 CÁLCULO DE VPIm\n\nEl valor de VPIm se calculará mensualmente de acuerdo a la siguiente expresión:\n\nVPI_m = ∑_{i=1}^{m} IM_i / ∏_{j=1}^{i} (1+r_j)^{(1/12)} + ∑_{i=1}^{m} IMG_i / ∏_{j=1}^{i} (1+t_j)^{(1/12)} - ∑_{i=1}^{d} CS_i (2)\n\ndonde,\n\nr_j = r_p + θ_1 (3)\n\nt_j = r_p + θ_2 (4)\n\nIM_i : Ingresos mensuales por recaudación de peajes o tarifas (expresados en\nUF) en el mes “i” de la Etapa de Explotación, sobre la base de la\ninformación señalada en el artículo 1.8.6.2, letra e), de las presentes\nBases de Licitación."
+}

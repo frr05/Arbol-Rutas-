@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:06",
+ "costo": 0.000712,
+ "usage": {
+  "completion_tokens": 1429,
+  "prompt_tokens": 4266,
+  "total_tokens": 5695,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1026
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 21.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.3.1\", \"operacion\": \"reemplaza_texto\", \"donde_dice\": \"Se considerar\\u00e1 adem\\u00e1s de los sectores con singularidades indicados en la Tabla 5.408.303 B del Manual de Carreteras, Volumen 5, las zonas pr\\u00f3ximas a la plaza de peaje y sectores de pesaje. La medici\\u00f3n\", \"debe_decir\": \"Se considerar\\u00e1, adem\\u00e1s de los sectores con singularidades indicados en la Tabla 5.408.303 B del Manual de Carreteras, Volumen 5, las zonas pr\\u00f3ximas a la plaza de peaje, sectores de pesaje y aquellos ubicados a lo largo de todos los ramales y pistas de cambio de velocidad. La medici\\u00f3n\"}, {\"articulo\": \"2.4.3.1\", \"operacion\": \"reemplaza_texto\", \"donde_dice\": \"Se considerar\\u00e1 adem\\u00e1s de los sectores con singularidades indicados en la Tabla 5.408.303 B del Manual de Carreteras, Volumen 5, las zonas pr\\u00f3ximas a la plaza de peaje y sectores de pesaje. La medici\\u00f3n\", \"debe_decir\": \"Se considerar\\u00e1 adem\\u00e1s de los sectores con singularidades indicados en la Tabla 5.408.303 B del Manual de Carreteras, Volumen 5, las zonas pr\\u00f3ximas a la plaza de peaje, sectores de pesaje y aquellos ubicados a lo largo de todos los ramales y pistas de cambio de velocidad. La medici\\u00f3n\"}]}"
+}

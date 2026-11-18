@@ -1,0 +1,147 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 206,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 15: Perfil Transversal Tipo de Ruta 25 en sectores de Doble Calzada, Calzada Existente Rehabilitada y Ampliación a Segundas Calzadas.",
+   "encabezados": [
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "Número de Calzadas",
+     "2"
+    ],
+    [
+     "Ancho de Calzada",
+     "7,0 m"
+    ],
+    [
+     "Ancho de Mediana",
+     "6,0 m (1)"
+    ],
+    [
+     "Bombeo Único de la Calzada",
+     "2,0%"
+    ],
+    [
+     "Ancho Bermas Exteriores",
+     "2,5 m"
+    ],
+    [
+     "Ancho Bermas Interiores",
+     "1,0 a 1,2 m"
+    ],
+    [
+     "Pendiente Transversal Bermas Exteriores e Interiores",
+     "2,0%"
+    ],
+    [
+     "SAP Interior con o sin defensas camineras",
+     "0,5 m"
+    ],
+    [
+     "SAP Exterior sin defensas camineras",
+     "1,0 m"
+    ],
+    [
+     "SAP Exterior con defensas camineras",
+     "Según sistema de contensión a emplear"
+    ]
+   ],
+   "notas": "Nota: (1) Excepcionalmente, en los tramos comprendidos entre los Dm 18.230 al Dm 19.000; Dm 71.130 al Dm 72.700 y Dm 107.400 al Dm 108.540 y Dm 110.920 al Dm 111.847, donde se incluyen las transiciones de ancho de mediana, se aceptará un perfil restringido con una mediana de 2,6 m de ancho."
+  },
+  {
+   "titulo": "Tabla N° 16: Perfil Transversal Tipo de Ruta 25 en Sectores de Doble Calzada, Calzada Rehabilitada y Ampliación a Segundas Calzadas con Pistas de Viraje Central en Calzadas de Retorno",
+   "encabezados": [
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "Número de Calzadas",
+     "2"
+    ],
+    [
+     "Ancho de Calzada",
+     "10,5 m"
+    ],
+    [
+     "Ancho de Mediana",
+     "37,0 m"
+    ],
+    [
+     "Bombeo Único de la Calzada",
+     "2,0%"
+    ],
+    [
+     "Ancho Bermas Exteriores",
+     "2,5 m"
+    ],
+    [
+     "Ancho Bermas Interiores",
+     "1,0 a 1,2 m"
+    ],
+    [
+     "Pendiente Transversal Bermas Exteriores e Interiores",
+     "2,0%"
+    ],
+    [
+     "SAP Interior con o sin defensas camineras",
+     "0,5 m"
+    ],
+    [
+     "SAP Exterior sin defensas camineras",
+     "1,0 m"
+    ],
+    [
+     "SAP Exterior con defensas camineras",
+     "Según sistema de contensión a emplear"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 17: Perfil Transversal Tipo en Ruta 25 en Sectores de Doble Calzada, Calzada Rehabilitada y Ampliación a Segundas Calzadas con Pistas de Cambio de Velocidad",
+   "encabezados": [
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "Número de Calzadas",
+     "2"
+    ],
+    [
+     "Ancho de Calzada",
+     "10,5 m"
+    ],
+    [
+     "Ancho de Mediana",
+     "6,0 m (1)"
+    ],
+    [
+     "Bombeo Único de la Calzada",
+     "2,0%"
+    ],
+    [
+     "Ancho Bermas Exteriores",
+     "1,5 m"
+    ],
+    [
+     "Ancho Bermas Interiores",
+     "1,0 a 1,2 m"
+    ],
+    [
+     "Pendiente Transversal Bermas Exteriores e",
+     "2,0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

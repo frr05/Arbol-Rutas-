@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:38",
+ "costo": 0.000674,
+ "usage": {
+  "completion_tokens": 1270,
+  "prompt_tokens": 4196,
+  "total_tokens": 5466,
+  "completion_tokens_details": {
+   "reasoning_tokens": 664
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Elementos Principales de la Rasante en Alzado.\n• Sistema de Cobro de Peaje.\n\nb) Volumen 2: Ingeniería Básica\nEntre otros aspectos, deberá incluir:\n• Toda la información de terreno y gabinete de topografía, mecánica de suelos,\ngeotécnia, hidrología e hidráulica, etc.\n• Sistema de Referencia, orden de control y método de replanteo. En anexo relativo a\nAspectos Geodésicos y Topográficos, se incluirá: memoria de cálculo del método\nempleado para referir el sistema, cierre del replanteo contra el sistema de transporte\nutilizado, listado de coordenada finales, cotas, etc.\n• Desarrollo de los Estudios Geotécnicos, según el alcance especificado en 2.506.103 del\nManual de Carreteras, Volumen N° 2.\n• Información de tránsito recopilada de otros estudios.\n• Empréstito y botaderos.\n\nc) Volumen 3: Especificaciones Técnicas\nDeberán incluirse las especificaciones separadas por especialidad (viales, estructuras,\niluminación, edificación, servicios, etc.); los perfiles y obras tipo.\n\nd) Volumen 4: Planos de Proyecto\nEn este volumen deberán considerarse los proyectos viales, excluyendo los de\nespecialidades, que quedarán contenidos en el volumen de la respectiva especialidad.\n\nSin ser un listado taxativo, la Ingeniería de Detalle deberá contener, a lo menos, los siguientes\nplanos:\n• Plano General: 1:10.000.\n• Plano Horizontal o de Planta: 1:1.000.\n• Plano Longitudinal de Terreno y Rasante: H = 1:1.000 y V = 1:100.\n• Planos de Perfiles Transversales: 1:100 ó 1:200.\n• Planos de Perfiles Tipo.\n\ne) Volumen 5: Proyectos de Estructuras\nSe consideran dentro de este volumen, los proyectos de puentes, estructuras y pasarelas,\ntanto nuevas, como modificaciones de alguna de las estructuras preexistentes. Deberá\nvenir separado en tomos, por cada estructura, que entre otros aspectos deberá incluir\ncada uno:\n• Memoria.\n• Toda la información de terreno y gabinete (topografía, mecánica de suelos, geotecnia,\nhidrología e hidráulica) relativa a la estructura, aun cuando ésta ya se haya incluido\nen el volumen 2.\n• Cálculo Estructural.\n• Planos de la estructura: Plano General, de Formas, de Detalles y de Enfierradura.\n• Plano de Detalle de Obras Complementarias.\n\nCIRCULAR ACLARATORIA N°6. CONCESIÓN VIAL RUTAS DEL LOA.\n20"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000604,
+ "usage": {
+  "completion_tokens": 816,
+  "prompt_tokens": 4410,
+  "total_tokens": 5226,
+  "completion_tokens_details": {
+   "reasoning_tokens": 118
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"CONTINGENCIAS\", \"ACCIONES\"], \"filas\": [[\"\", \"- Dar aviso a la gerencia del proyecto y a los encargados de comunicaciones, quienes dar\\u00e1n la informaci\\u00f3n oficial a la prensa.\"], [\"Accidentes de trabajadores\", \"- Aislar y asegurar el lugar del accidente.\\n- Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar.\\n- Dar atenci\\u00f3n de primeros auxilios en el \\u00e1rea del accidente.\\n- Si el accidente es mayor, se trasladar\\u00e1 al herido hasta el centro asistencial m\\u00e1s cercano.\\n- Se dar\\u00e1 el aviso correspondiente a la mutual de seguridad.\\n- Se registrar\\u00e1 el accidente, para efectos de lo dispuesto en el art\\u00edculo 1.8.6.2 letra q) de las presentes Bases de Licitaci\\u00f3n.\\n- Los encargados de comunicaciones ser\\u00e1n quienes dar\\u00e1n informaci\\u00f3n oficial a la prensa.\"], [\"Corte de Puentes\", \"- Aislar el lugar del accidente (cortes de tr\\u00e1nsito, desv\\u00edos, se\\u00f1alizaci\\u00f3n, etc., coordinados con Carabineros).\\n- Dar aviso inmediato al Inspector Fiscal de lo ocurrido y las medidas a implementar.\\n- Asegurarse que Carabineros, Bomberos y/o el Servicio M\\u00e9dico de Urgencia que corresponda, haya(n) sido informado(s) del accidente.\\n- Asegurarse que los accidentados hayan sido rescatados y trasladados a centros de atenci\\u00f3n m\\u00e9dica.\\n- Entregar informaci\\u00f3n oportuna a los encargados de comunicaciones, quienes dar\\u00e1n las informaciones a la prensa en forma oficial.\"], [\"Eventos naturales\", \"- Dar aviso inmediato al Inspector Fiscal.\\n- Si hay personas heridas, se proceder\\u00e1 a darles atenci\\u00f3n de urgencia y enviarlas de inmediato al hospital, cl\\u00ednica o consultorio m\\u00e1s cercano.\\n- Se prohibir\\u00e1 el paso a personas no involucradas en las labores de salvamento al \\u00e1rea afectada.\\n- Si producto del evento ocurre un incendio o derrames, se proceder\\u00e1 a aplicar los planes de contingencia detallados espec\\u00edficamente para estos riesgos.\\n- Las oficinas deber\\u00e1 contar con un equipo de generaci\\u00f3n el\\u00e9ctrica y tel\\u00e9fono satelital o similar, debidamente instalados y operativos que permitan mantener el funcionamiento normal de las instalaciones del Inspector Fiscal en caso de suceder desastres naturales o similares.\\n- Dar aviso a la gerencia del proyecto y a los encargados de comunicaciones, quienes dar\\u00e1n la informaci\\u00f3n oficial a la prensa.\"]], \"notas\": null}]}"
+}

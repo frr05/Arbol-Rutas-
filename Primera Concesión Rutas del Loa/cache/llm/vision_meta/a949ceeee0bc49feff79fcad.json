@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:43",
+ "costo": 0.000738,
+ "usage": {
+  "completion_tokens": 1483,
+  "prompt_tokens": 4410,
+  "total_tokens": 5893,
+  "completion_tokens_details": {
+   "reasoning_tokens": 928
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla Nº 23: Ejes Equivalentes Mínimos a considerar en el diseño de Pavimentos de la Vía Expresa y de los Lazos, Ramales y Otras Pistas de Enlace\", \"encabezados\": [\"\", \"Sector / Dm Inicio (1)\", \"Sector / Dm Final (1)\", \"Ejes Equivalentes (EE) Mínimos Asfalto\", \"Ejes Equivalentes (EE) Mínimos Hormigón\"], \"filas\": [[\"Ruta 25\", \"0.000\", \"111.900\", \"20.000.000\", \"24.000.000\"], [\"Circunvalación Oriente a Calama\", \"0.000\", \"11.600\", \"11.800.000\", \"14.200.000\"], [\"Circunvalación Oriente a Calama\", \"11.600\", \"18.500\", \"14.500.000\", \"17.400.000\"], [\"Circunvalación Oriente a Calama\", \"18.500\", \"25.500\", \"10.500.000\", \"12.600.000\"], [\"Lazos, Ramales, y Ejes Secundarios de Enlaces, Pistas de Retorno, que incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento.\", \"Lazos, Ramales, y Ejes Secundarios de Enlaces, Pistas de Retorno, que incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento.\", \"Lazos, Ramales, y Ejes Secundarios de Enlaces, Pistas de Retorno, que incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento.\", \"10.000.000(2) 7.250.000(3)\", \"12.000.000(2) 8.700.000(3)\"], [\"Calles de Servicio\", \"Calles de Servicio\", \"Calles de Servicio\", \"3.400.000\", \"4.100.000\"]], \"notas\": \"Notas: (1) Los límites indicados en la Tabla Nº 23 son aproximados y netamente referenciales. (2) EE estimados para lazos, ramales y ejes secundarios de enlaces, pistas de retorno, incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento de la Ruta 25. (3) EE estimados para lazos, ramales y ejes secundarios de enlaces, incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento de la Circunvalación Oriente a Calama.\"}]}"
+}

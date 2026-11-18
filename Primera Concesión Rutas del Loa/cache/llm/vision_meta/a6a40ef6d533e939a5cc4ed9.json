@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000692,
+ "usage": {
+  "completion_tokens": 1257,
+  "prompt_tokens": 4410,
+  "total_tokens": 5667,
+  "completion_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"DESCRIPCIÓN\", \"UNIDAD\", \"(UF)\"], \"filas\": [[\"5.100\", \"PREPARACIÓN DEL AREA DE TRABAJO\", \"\", \"\"], [\"101-1\", \"Remoción de Estructuras\", \"m³\", \"1,2358\"], [\"101-1a\", \"Demolición de Construcciones\", \"m²\", \"0,1361\"], [\"101-1b\", \"Remoción de Bajadas de Agua\", \"Nº\", \"0,8248\"], [\"101-1c\", \"Remoción de Cámaras\", \"Nº\", \"3,1708\"], [\"101-2\", \"Remoción de Ductos\", \"m\", \"0,7308\"], [\"101-3\", \"Remoción de Pavimentos de Hormigón\", \"m²\", \"0,0935\"], [\"101-4\", \"Remoción de Pavimentos Asfálticos\", \"m²\", \"0,0403\"], [\"101-5\", \"Remoción de Obras de Drenaje Superficial\", \"m\", \"0,1118\"], [\"101-6\", \"Remoción de Defensas Camineras Simples\", \"m\", \"0,2256\"], [\"101-7\", \"Remoción de Defensas Camineras Dobles\", \"m\", \"0,3222\"], [\"101-8\", \"Remoción de Señalización Vertical Lateral\", \"Nº\", \"0,5303\"], [\"101-9\", \"Remoción de Señalización Vertical sobre la Calzada\", \"Nº\", \"32,2388\"], [\"101-10\", \"Remoción de Aceras\", \"m²\", \"0,1287\"], [\"101-11\", \"Remoción de Cercos\", \"m\", \"0,0560\"], [\"101-12\", \"Remoción de Portones\", \"Nº\", \"0,3625\"], [\"101-13\", \"Remoción de Casetas de Paraderos para la Locomoción Colectiva\", \"Nº\", \"9,1017\"], [\"101-14\", \"Traslado de Postación\", \"N°\", \"40,5000\"], [\"101-14a\", \"Traslado de Postes y Línea de Media Tensión\", \"N°\", \"70,0000\"], [\"101-14b\", \"Traslado de Postes y Línea de Alta Tensión\", \"N°\", \"250,0000\"], [\"101-14c\", \"Reemplazo de Postes de Mayor Altura\", \"N°\", \"100,0000\"], [\"101-16\", \"Traslado de Torres de Alta Tensión\", \"N°\", \"108,0000\"], [\"101-17\", \"Remoción de Luminarias\", \"Nº\", \"5,3009\"], [\"101-18\", \"Remoción de Tachas\", \"Nº\", \"0,0251\"], [\"101-19\", \"Traslado de Mobiliario Urbano\", \"Nº\", \"37,8000\"], [\"101-20\", \"Traslado de Contadores Vehiculares\", \"Nº\", \"31,5000\"], [\"101-21\", \"Remoción de Pasarelas\", \"Nº\", \"149,4000\"], [\"101-22\", \"Traslado de Animitas\", \"Nº\", \"3,6000\"], [\"101-23\", \"Remoción de Letreros Publicitarios\", \"Nº\", \"6,9231\"], [\"101-24\", \"Remoción de Postación con Placa Solar\", \"Nº\", \"24,0642\"], [\"101-25\", \"Reubicación de Grifos\", \"Nº\", \"21,9348\"], [\"101-26\", \"Remoción de Barandas de Puente\", \"m\", \"1,0080\"], [\"101-27\", \"Remoción de Muros TEM\", \"m²\", \"0,9950\"], [\"102-1\", \"Despeje y Limpieza de la Faja\", \"Km\", \"20,4335\"], [\"102-2\", \"Retiro Excedentes\", \"m³\", \"0,0900\"], [\"102-3\", \"Remoción de Árboles\", \"Há\", \"90,0000\"], [\"102-4\", \"Remoción de Árboles\", \"Nº\", \"0,4500\"], [\"106-1\", \"Instalación de Faenas y Campamento\", \"N°\", \"800,0000\"], [\"5200\", \"MOVIMIENTO DE TIERRAS\", \"\", \"\"], [\"201-1\", \"Excavación de Escarpe\", \"m³\", \"0,1387\"], [\"201-2\", \"Remoción de Material Inadecuado\", \"m³\", \"0,1180\"], [\"201-3\", \"Excavación de Corte en Terreno Cualquier Naturaleza\", \"m³\", \"0,1107\"], [\"201-3a\", \"Excavación de Corte en Terreno Cementados\", \"m³\", \"0,2215\"], [\"201-4\", \"Excavación de Corte en Roca\", \"m³\", \"0,4260\"]], \"notas\": null}]}"
+}

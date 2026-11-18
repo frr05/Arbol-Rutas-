@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:52",
+ "costo": 0.001523,
+ "usage": {
+  "completion_tokens": 578,
+  "prompt_tokens": 14074,
+  "total_tokens": 14652,
+  "completion_tokens_details": {
+   "reasoning_tokens": 440
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P12\"], \"texto_nuevo\": [1417, 1425]}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P13\"], \"donde_dice\": \"TECP ha sobrepasado los 4 (cuatro) minutos por circunstancias\", \"debe_decir\": \"TECP ha sobrepasado los 3 (tres) minutos por circunstancias\"}]}"
+}

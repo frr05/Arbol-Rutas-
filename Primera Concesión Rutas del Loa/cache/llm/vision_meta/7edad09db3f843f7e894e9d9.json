@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 900,
+  "prompt_tokens": 4410,
+  "total_tokens": 5310,
+  "completion_tokens_details": {
+   "reasoning_tokens": 122
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"Art\\u00edculo Bases de Licitaci\\u00f3n\", \"Rango Multa (UTM)\", \"Tipo de Infracci\\u00f3n\", \"Criterio de Aplicaci\\u00f3n\", \"Otros\"], \"filas\": [[\"C59\", \"2.4.3.6\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de la se\\u00f1alizaci\\u00f3n vertical, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda.\", \"\"], [\"C60\", \"2.4.3.6\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los marcos din\\u00e1micos o de mensajer\\u00eda variable una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C61\", \"2.4.3.6\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de la demarcaci\\u00f3n y tachas, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C62\", \"2.4.3.6\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los elementos de seguridad, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C63\", \"2.4.3.6\", \"12-20\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los elementos de segregaci\\u00f3n, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C64\", \"2.4.3.7\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de las obras de paisajismo, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C65\", \"2.4.3.8\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para la limpieza de la vegetaci\\u00f3n, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C66\", \"2.4.3.8\", \"12-20\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los cierros perimetrales de la faja fiscal, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda.\", \"\"], [\"C67\", \"2.4.3.8\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de cortes y terraplenes, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda, por cada 200 m de camino\", \"\"]], \"notas\": null}]}"
+}

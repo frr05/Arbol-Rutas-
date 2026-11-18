@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:34",
+ "costo": 0.000676,
+ "usage": {
+  "completion_tokens": 1284,
+  "prompt_tokens": 4196,
+  "total_tokens": 5480,
+  "completion_tokens_details": {
+   "reasoning_tokens": 648
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "truncado": false,
+ "texto": "■ Manual de Carreteras de la Dirección de Vialidad del MOP.\n■ Para el diseño de Puentes y Estructuras Afines, regirán los Estándares y Normas indicadas en el capítulo 3.1001.401 del Manual de Carreteras, Volumen 3.\n■ Los métodos contenidos en las guías AASHTO, versión del año 1993 para el caso de pavimento flexible y versión 1998 para pavimentos rígidos, con las precisiones y complementos del Manual de Carreteras.\n■ Manual de Vialidad Urbana: Recomendaciones para el diseño de elementos de infraestructura vial urbana, del MINVU.\n■ Normas Chilenas del Instituto Nacional de Normalización (INN).\n■ Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones.\n■ Normas de la Superintendencia de Electricidad y Combustibles (SEC).\n■ Especificaciones técnicas generales y particulares de las empresas sanitarias.\n■ Manual de Manejo de Áreas Verdes para Proyectos Concesionados, elaborado por el MOP.\n■ Manual de requerimientos mínimos para la elaboración de los antecedentes de Expropiaciones, del MOP.\n■ Manual de Planes de Manejo Ambiental para obras concesionadas, elaborado por el MOP.\n■ Instructivo de pesaje móvil en rutas concesionadas.\n■ Reglamento de Instalaciones Domiciliarias de Agua Potable y Alcantarillado, aprobado por DS N° 50 de 2002 del MOP.\n■ Instructivo de Diseño Áreas para Detención de Emergencia para Teléfonos S.O.S., del MOP.\n■ Esquema de Pista para Equipo Estadístico de Peso.\n■ Manual de Vallas Camineras del MOP.\n■ Ley y Ordenanza General de Urbanismo y Construcciones y los Instrumentos de Planificación Territorial vigentes (Planes Reguladores Comunales e Intercomunales) correspondientes al territorio de emplazamiento del proyecto.\n■ Nuevos Criterios Sísmicos Para el Diseño de Puentes en Chile, elaborado por el Departamento de Proyectos de Estructuras, División de Ingeniería, Dirección de Vialidad.\n■ Documentos Técnicos asociados al Sistema Electrónico de Cobro del MOP. Entre estos se encuentran:\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Especificación para la Interoperabilidad en la Transacción Antena-Transponder”.\n- Electronic Fee Collection and Other Applications: “Conformance Tests to the Specification for Interoperability in the Beacon–Transponder transaction”.\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Gestión de Claves de Seguridad”.\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Especificación para los parámetros mínimos de la transacción de interoperabilidad”.\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Especificaciones Registro Nacional de Usuarios de Telepeaje”.\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Generación de Claves Maestras. Interfaz de Exportación de Claves”.\n41"
+}

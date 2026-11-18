@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:01",
+ "costo": 0.000401,
+ "usage": {
+  "completion_tokens": 830,
+  "prompt_tokens": 2351,
+  "total_tokens": 3181,
+  "completion_tokens_details": {
+   "reasoning_tokens": 579
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"En el caso espec\\u00edfico de las estructuras de cruce con ferrocarriles, se deber\\u00e1 cumplir con las especificaciones t\\u00e9cnicas y normas vigentes de las Empresas de Ferrocarriles, FERRONOR o FCAB seg\\u00fan corresponda,\", \"debe_decir\": \"En el caso espec\\u00edfico de las estructuras de cruce con ferrocarriles y de las estructuras que se proyecten para proteger las aducciones que se emplazan paralelas a las v\\u00edas f\\u00e9rreas, se deber\\u00e1 cumplir con las especificaciones t\\u00e9cnicas y normas vigentes de las Empresas de Ferrocarriles, FERRONOR o FCAB seg\\u00fan corresponda,\"}, {\"articulo\": \"2.2.2.5\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [], \"texto_nuevo\": [60, 64]}]}"
+}

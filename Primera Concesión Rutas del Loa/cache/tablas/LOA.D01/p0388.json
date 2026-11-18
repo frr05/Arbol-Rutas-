@@ -1,0 +1,141 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 388,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "NOMBRE",
+     ""
+    ],
+    [
+     "DOMICILIO",
+     ""
+    ],
+    [
+     "FONO",
+     ""
+    ],
+    [
+     "FAX",
+     ""
+    ],
+    [
+     "CORREO ELECTRÓNICO",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "LICITANTE",
+     ""
+    ],
+    [
+     "GRUPO LICITANTE",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Nombre o Razón Social del Licitante o de cada Integrante del Grupo Licitante",
+    "RUT"
+   ],
+   "filas": [
+    [
+     "Privado 1",
+     ""
+    ],
+    [
+     "Privado 2",
+     ""
+    ],
+    [
+     "...",
+     ""
+    ],
+    [
+     "...",
+     ""
+    ],
+    [
+     "Privado n",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ],
+    [
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Firma del Representante ante el MOP (*)",
+     ""
+    ],
+    [
+     "Nombre",
+     ""
+    ],
+    [
+     "RUT",
+     ""
+    ]
+   ],
+   "notas": "(*) Representante Designado de Acuerdo al artículo 1.5.5 letra A) Documento Nº 3 de las Bases de Licitación."
+  }
+ ]
+}

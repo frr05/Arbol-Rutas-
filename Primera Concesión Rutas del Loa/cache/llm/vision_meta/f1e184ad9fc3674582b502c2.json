@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000545,
+ "usage": {
+  "completion_tokens": 522,
+  "prompt_tokens": 4410,
+  "total_tokens": 4932,
+  "completion_tokens_details": {
+   "reasoning_tokens": 254
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 6: Plazos M\\u00e1ximos y Porcentajes M\\u00ednimos de las Declaraciones de Avance de Obras\", \"encabezados\": [\"Sector (*)\", \"Descripci\\u00f3n\", \"Porcentajes M\\u00ednimos de Avance (meses) / 7 %\", \"Porcentajes M\\u00ednimos de Avance (meses) / 30 %\", \"Porcentajes M\\u00ednimos de Avance (meses) / 50 %\", \"Porcentajes M\\u00ednimos de Avance (meses) / 70 %\"], \"filas\": [[\"A\", \"Ruta 25: Carmen Alto - Calama\", \"21\", \"28\", \"32\", \"38\"], [\"B\", \"Circunvalaci\\u00f3n Oriente a Calama\", \"22\", \"30\", \"34\", \"40\"]], \"notas\": \"Nota:\\n(*) Sectores definidos en la Tabla N\\u00ba 1 del art\\u00edculo 1.3 de las presentes Bases de Licitaci\\u00f3n.\"}]}"
+}

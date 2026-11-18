@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.000474,
+ "usage": {
+  "completion_tokens": 273,
+  "prompt_tokens": 4196,
+  "total_tokens": 4469,
+  "completion_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "ANEXOS\n\nANEXO Nº 1:\n\nFORMULARIO DE OFERTA ECONÓMICA.\n\nANEXO Nº 2:\n\nFormulario Nº 1: Identificación del Licitante / Grupo Licitante.\n\nFormulario Nº 2: Declaración Jurada de Responsabilidad.\n\nFormulario Nº 3: Identificación de Aportes.\n\nFormulario Nº 4: Antecedentes Financieros del Licitante / Grupo Licitante.\n\nFormulario Nº 5: Aceptación de Antecedentes Referenciales.\n\nANEXO Nº 3:\n\nPRECIOS UNITARIOS OFICIALES.\n\n386"
+}

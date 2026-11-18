@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:36",
+ "costo": 0.000654,
+ "usage": {
+  "completion_tokens": 1173,
+  "prompt_tokens": 4196,
+  "total_tokens": 5369,
+  "completion_tokens_details": {
+   "reasoning_tokens": 594
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.3,
+ "truncado": false,
+ "texto": "123. En 2.7 “DE LA SUSTENTABILIDAD DEL PROYECTO”, modificado previamente por\nCircular Aclaratoria N°1, se rectifica el segundo párrafo del artículo, donde dice:\n\n“...Tanto el Inspector Fiscal como las autoridades correspondientes velarán por el\ncumplimiento de las medidas que resulten y de la legislación ambiental vigente.”\ndebe decir:\n\n“...Tanto el Inspector Fiscal como las autoridades correspondientes velarán por el\ncumplimiento de las medidas y de la legislación ambiental vigente.”\n\n124. En 2.7.1.1 “AIRE (EMISIONES ATMOSFÉRICAS)”, se rectifica el primer párrafo, del\nnumero i) “Medidas de mitigación” del artículo, donde dice:\n\n“...deberán captarse o eliminarse en forma tal que no cause daño al medio ambiente o\nmolestias a las personas. Para estos efectos, la Sociedad Concesionaria deberá implementar\ntodas las medidas necesarias tales como:...”\n\ndebe decir:\n\n“...deberán captarse o eliminarse en forma tal que no cause daño al medio ambiente o\nmolestias a las personas, incluidos los usuarios que transitan por las rutas aledañas. Para\nestos efectos, la Sociedad Concesionaria deberá implementar todas las medidas necesarias tales\ncomo:...”\n\n125. En 2.7.1.2 “RUIDO (EMISIONES ACÚSTICAS)”, se rectifica el segundo párrafo, del\nnumero i) “Medidas de mitigación” del artículo, donde dice:\n\n“...El diseño y ubicación específica deberán contar con la aprobación del Inspector Fiscal, para\nlo cual la Sociedad Concesionaria deberá presentarlas para su revisión hasta la obtención de la\nrespectiva aprobación de ser implementadas. Esta propuesta de pantallas acústicas\ntemporales...”\n\ndebe decir:\n\n“...El diseño y ubicación específica deberán contar previamente con la aprobación del\nInspector Fiscal, para lo cual la Sociedad Concesionaria deberá presentarlas para su revisión\nhasta la obtención de la respectiva aprobación. Esta propuesta de pantallas acústicas\ntemporales...”\n\n126. En 2.7.1.3 “RECURSO SUELO (EDAFOLOGÍA)”, modificado previamente por Circular\nAclaratoria N°1, se rectifica el artículo reemplazando su texto por el siguiente:\n\n“Medidas de prevención de riesgos:\n\nDurante la ejecución de faenas la Sociedad Concesionaria estará obligada a adoptar\noportunamente las medidas técnicas y prácticas que sean procedentes, a fin de evitar la\ncontaminación del suelo producida fundamentalmente por el derrame de productos tóxicos e\nhidrocarburos.\n\n68"
+}

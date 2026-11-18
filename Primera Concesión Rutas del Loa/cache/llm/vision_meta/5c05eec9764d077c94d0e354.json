@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:33",
+ "costo": 0.000655,
+ "usage": {
+  "completion_tokens": 1178,
+  "prompt_tokens": 4196,
+  "total_tokens": 5374,
+  "completion_tokens_details": {
+   "reasoning_tokens": 579
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.8,
+ "truncado": false,
+ "texto": "52. En 1.10.1 “AUTORIZACIÓN DE LA PUESTA EN SERVICIO PROVISORIA DE LAS\nOBRAS”, modificado previamente por Circular Aclaratoria N°1, se rectifica el artículo de la\nsiguiente manera:\n\n• Se adiciona como nuevo primer párrafo el siguiente:\n\n“La Puesta en Servicio Provisoria de las obras de la Concesión se otorgará por Sector,\nautorizándose la Puesta en Servicio Provisoria de las obras concernientes al Sector A de\nmanera independiente y previa a la Puesta en Servicio Provisoria de las obras del Sector\nB. En consecuencia, la Puesta en Servicio Provisoria de la totalidad de las obras se\nobtendrá una vez autorizada la Puesta en Servicio Provisoria Parcial del Sector B\nindicado en el artículo 1.3 de las presentes Bases de Licitación”.\n\n• Los actuales párrafos 1° y 2° pasan a ser respectivamente los párrafos 2° y 3°.\n\n• En el nuevo segundo párrafo, donde dice:\n\n“Para la autorización de Puesta en Servicio Provisoria de las obras se procederá conforme al\nsiguiente procedimiento:...”\ndebe decir:\n\n“Para la autorización de Puesta en Servicio Provisoria Parcial de las obras de un Sector, se\nprocederá conforme al siguiente procedimiento:...”\n\n• En la letra a) del nuevo segundo párrafo, donde dice:\n\n“...un informe que acredite la ejecución de la totalidad de las obras y la operatividad de los\nservicios definidos en el artículo 1.10.9 de...”\n\ndebe decir:\n\n“...un informe que acredite la ejecución de la totalidad de las obras del Sector\ncorrespondiente y la operatividad de los servicios definidos en el artículo 1.10.9 de...”\n\n• En el segundo párrafo de la letra c), del nuevo segundo párrafo, donde dice:\n\n“...al momento de la Puesta en Servicio Provisoria de las obras; además deberá comprobar que\nse hayan cumplido todas las exigencias administrativas...”\n\ndebe decir:\n\n“...al momento de la Puesta en Servicio Provisoria Parcial de las obras; además deberá\ncomprobar que se hayan cumplido todas las exigencias administrativas...”\n\n• Se reemplaza la letra d) del nuevo segundo párrafo, por la siguiente:\n\n“d) Una vez que se haya comprobado la correcta ejecución de las obras correspondientes, se\nhayan acompañado todos los documentos exigidos en las Bases de Licitación y el\nReglamento de Servicio de la Obra del respectivo Sector se encuentre aprobado de\nacuerdo a los requisitos exigidos en los artículos 1.10.4 y 2.4.7.1 de las presentes Bases\nde Licitación, la Sociedad Concesionaria podrá solicitar al DGOP la Puesta en Servicio\n29"
+}

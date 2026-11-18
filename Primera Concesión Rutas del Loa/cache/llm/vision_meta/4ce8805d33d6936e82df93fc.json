@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000615,
+ "usage": {
+  "completion_tokens": 869,
+  "prompt_tokens": 4410,
+  "total_tokens": 5279,
+  "completion_tokens_details": {
+   "reasoning_tokens": 585
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Nombre Integrante del Licitante/Grupo Licitante\", \"Participación (Porcentaje) (A)\", \"Patrimonio Ponderado (Millones de pesos) (B)\", \"Patrimonio Total Individual (Millones de pesos) (C)\"], \"filas\": [[\"Privado 1\", \"\", \"\", \"\"], [\"Privado 2\", \"\", \"\", \"\"], [\"...\", \"\", \"\", \"\"], [\"...\", \"\", \"\", \"\"], [\"Privado n\", \"\", \"\", \"\"], [\"\", \"\", \"\", \"\"], [\"\", \"\", \"\", \"\"], [\"\", \"\", \"\", \"\"], [\"\", \"\", \"\", \"\"], [\"\", \"\", \"\", \"\"], [\"Totales\", \"\", \"\", \"\"]], \"notas\": \"Notas: (A) Corresponde al porcentaje del patrimonio total que cada uno de los integrantes aporta al Licitante o Grupo Licitante. La suma de todos los asociados debe ser un 100%. (B) Corresponde a la multiplicación de (A) por $42.000.000.000 (cuarenta y dos mil millones de pesos). (C) Corresponde al patrimonio total individual de cada uno de los integrantes del Licitante o Grupo Licitante. Se deberá cumplir para cada asociado que (C) sea mayor o igual a (B).\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:26",
+ "costo": 0.000608,
+ "usage": {
+  "completion_tokens": 943,
+  "prompt_tokens": 4196,
+  "total_tokens": 5139,
+  "completion_tokens_details": {
+   "reasoning_tokens": 532
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.4,
+ "truncado": false,
+ "texto": "La elaboración de los presentes informes es sin perjuicio de aquellos que la Inspección Fiscal\npudiese exigir ante eventos excepcionales(incendios, sismos de gran intensidad u otros).\n\n2.7.3 PLAN DE GESTIÓN SUSTENTABLE Y EFICIENCIA ENERGÉTICA\nPARA LAS EDIFICACIONES DEL PROYECTO\n\nLa Sociedad Concesionaria deberá entregar, junto con el Programa de Gestión Sustentable\ndurante la Etapa de Construcción indicado en el artículo 1.8.10.2.1, un Programa de Gestión\nSustentable y Eficiencia Energética para las Edificaciones del proyecto, para la Etapa de\nConstrucción y de Explotación.\n\nEl Programa de Gestión Sustentable y Eficiencia Energética para la Etapa de Construcción\ndeberá contener una Memoria que indique el cumplimiento de los objetivos, metas y\nestándares específicos en cuanto a las siguientes categorías:\n\na. Consumo de recursos:\n\n- Bioclimatización (orientación, termicidad y minimización de la isla de calor).\n\n- Consumo de agua (eficiencia en el consumo de agua).\n\n- Materiales.\n\n- Emplazamiento (orientación, asolamiento).\n\nb. Calidad Ambiental Interior:\n\n- Aire interior y ventilación (sistema de aire; calidad del aire; limpieza del aire;\nrenovación de aire; configuración de flujos de aire y aspectos constructivos).\n\n- Confort térmico.\n\n- Iluminación.\n\nc. Impactos ambientales:\n\n- Ecología del sitio.\n\n- Impactos físicos en el sitio.\n\n- Gases efecto invernadero.\n\n- Sustancias agotadoras de ozono.\n\n- Residuos sólidos (Reducción, reciclado y reuso de los residuos sólidos y control\ny/o limitación de los contaminantes químicos).\n\nd. Funcionalidad:\n\n- Adaptabilidad y flexibilidad.\n\n- Control de Sistemas.\n\n- Operación y rendimientos.\n\ne. Gestión y Planificación\n\n381"
+}

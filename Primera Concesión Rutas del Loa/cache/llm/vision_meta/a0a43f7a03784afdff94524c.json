@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000622,
+ "usage": {
+  "completion_tokens": 903,
+  "prompt_tokens": 4410,
+  "total_tokens": 5313,
+  "completion_tokens_details": {
+   "reasoning_tokens": 153
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"Art\\u00edculo Bases de Licitaci\\u00f3n\", \"Rango Multa (UTM)\", \"Tipo de Infracci\\u00f3n\", \"Criterio de Aplicaci\\u00f3n\", \"Otros\"], \"filas\": [[\"C50\", \"2.4.3.2\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de la plaza de peaje, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C51\", \"2.4.3.2\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el estado del Equipamiento Estad\\u00edstico de Peso, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C52\", \"2.4.3.2\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el estado de cada poste S.O.S., una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda por cada poste\", \"\"], [\"C53\", \"2.4.3.2\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado del \\u00c1rea de Servicios Generales y Atenci\\u00f3n de Emergencia, una vez vencido el plazo de restauraci\\u00f3n, sin corresponde.\", \"Cada d\\u00eda\", \"\"], [\"C54\", \"2.4.3.2\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de las veredas, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C55\", \"2.4.3.3\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los puentes y estructuras, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C56\", \"2.4.3.4\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de la iluminaci\\u00f3n, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C57\", \"2.4.3.4\", \"20-30\", \"Incumplimiento en la obligaci\\u00f3n de pagar el consumo de electricidad establecido en el art\\u00edculo, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C58\", \"2.4.3.5\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado del SDS, una vez vencido el plazo de restauraci\\u00f3n.\", \"Cada d\\u00eda\", \"\"]], \"notas\": null}]}"
+}

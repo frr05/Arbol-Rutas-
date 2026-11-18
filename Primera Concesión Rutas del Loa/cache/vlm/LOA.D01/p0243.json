@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 243,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 549,
+ "segundos": 8.1,
+ "fecha": "2026-11-18 15:22",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 393,
+ "frac_rara_vlm": 0.019,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Barrera Manual de Entrada\n• Luces Antiniebla (espolón), semáforo color ámbar, 200 mm de diámetro como mínimo, con tecnología Led\n• Alarma Sonora de Violación\n• Alarma Visual de Violación\n• Lector de Tarjetas Magnéticas\n• CCTV o Capturador Imagen para discrepancias y/o incumplimiento al pago\n• Indicador tarifa\n• Extintores\n• Sistema Eléctrico de Emergencia\n• Pista especial para vehículos con sobredimensión.\n2.2.3.5.2 SERVIDOR DE PLAZA\n\nEl Servidor de Plaza deberá soportar y manejar fácilmente todas las funciones de comunicaciones y otras con las Pistas de Cobro. El Servidor de Plaza junto con su respaldo deberán soportar la escalabilidad futura que el sistema llegara a necesitar.\n\nEl Servidor de Plaza, unido al Software de Aplicación del servidor, deberán soportar todas las actividades de supervisión, incluyendo el monitoreo de la operación de las Pistas de Cobro y las pistas en tiempo real, la auditoría de ingresos, el monitoreo del tráfico y la mantención. El Servidor de Plaza deberá ser el depósito central para todas las transacciones de peaje. El sistema deberá ofrecer la capacidad de monitorear todos los eventos de transacciones y generar los reportes que se requieran, como por ejemplo: informe de tráfico y de ingresos.\n\ni) Configuración del Servidor de Plaza\n\nLa configuración del Servidor de Plaza deberá estar basada en hardware estándar, con respaldo, con la suficiente capacidad de procesamiento, interfaces de red, con suficiente capacidad de almacenamiento en memoria y en disco, para soportar todo el software de usuarios, de estaciones de trabajo, de dispositivos periféricos, de aplicaciones y de sistema. El sistema deberá operar eficientemente, dentro del rendimiento de velocidad que se requiere para la óptima operación de la plaza de peaje.\n\nEl Servidor de Plaza, se deberá comunicar con el Centro de Operaciones a través del Sistema de Comunicaciones. El Servidor de Plaza deberá ser capaz de soportar todas las Pistas de Cobro y considerar expansiones futuras.\n\nLa información manejada en los discos de trabajo del sistema deberá considerar una configuración que contemple facilidades de expansión, simpleza en las labores de mantención y un funcionamiento tolerante a fallas sin pérdida de información.\n\nEl sistema deberá ofrecer una amplia gama de mecanismos de archivo, respaldo y recuperación. También deberá incorporar procesos automáticos de recuperación rápida.\n\nEl Servidor de Plaza deberá proporcionar una arquitectura, así como su sistema operativo que soporte una utilización multi-usuarios, multi-tareas y multi-transacciones.\n\n243"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 258,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 547,
+ "segundos": 11.2,
+ "fecha": "2026-11-18 15:22",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 379,
+ "frac_rara_vlm": 0.004,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "El Concesionario deberá establecer todos aquellos sistemas o subsistemas con los que el\nCentro de Operaciones deberá interactuar.\n\nTodas las transferencias de datos deberán contar con la modalidad de protección para impedir\nque sean manipulados por terceros y personal no autorizado.\n\nvi)   Gestión de alarmas\nEl Centro de Operaciones deberá contar con las aplicaciones necesarias para la gestión de\nalarmas, el sistema deberá anunciar automáticamente los estados alarmados al operador,\nidentificando, a lo menos, lo siguiente:\n\n      •      Identificación de la alarma.\n      •      Fecha y hora de ocurrencia.\n      •      Hora de la detección de la falla.\n      •      Código(s) de identificación.\n\nLas alarmas deberán ser generadas frente a la ocurrencia o frente al despeje de la falla. El\nsistema, cuando el operador reconozca en pantalla la alarma, deberá automáticamente marcar\nen las bases de datos la identificación de quién la reconoció.\n\nSólo podrán ser borradas del sistema después de tres meses de la ocurrencia y frente a la\nsolicitud de un supervisor.\n\nvii)   Análisis de tráfico\nEl Centro de Operaciones deberá, de acuerdo a los datos que maneja en las Pistas de Cobro,\npoder:\n\n      •      Generar reportes desde la aplicación de estadísticas de tráfico, tales como:\n             –      Análisis de tráfico.\n             –      Análisis comparativo de ingresos y tráfico.\n             –      Conteo de vehículos, por tipo y total.\n      •      Generar reportes para un período de tiempo específico, es decir, por hora, diario,\n             mensual, anual y para una o más pistas.\n\nEl Concesionario deberá indicar qué otras facilidades entregará.\n\nviii)   Transferencia de datos a las Pistas de Cobro\nSe deberá considerar que todos los datos son cargados desde y hacia el Centro de Operaciones,\nel cual enviará o recibirá información desde el Servidor de Plaza. Para efectos de operación se\ndeberán considerar a lo menos tres formas de transmisión:\n\n      •      Por defecto. Para cada período de tiempo programado, las tablas son actualizadas.\n      •      A solicitud.\n      •      Automático, por cambios en las bases.\n\nSe deberá contar con las facilidades de cargar nuevo software en los controladores de Pista de\nCobro desde el Centro de Operaciones, esta modalidad deberá quedar bajo la forma a\nsolicitud.\n\nEl Concesionario deberá decidir bajo qué modalidades operan las transmisiones de su sistema\nde acuerdo a su propio diseño, en todo caso éstas tendrán que ser indicadas, y si ocupa otras\n\n\n                                                                                          258"
+}

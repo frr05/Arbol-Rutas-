@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:24",
+ "costo": 0.000549,
+ "usage": {
+  "completion_tokens": 648,
+  "prompt_tokens": 4196,
+  "total_tokens": 4844,
+  "completion_tokens_details": {
+   "reasoning_tokens": 94
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "comienza desde la hora registrada del evento mediante cualquier medio descrito en el párrafo\nprecedente.\n\n2.4.3.1 CONSERVACIÓN DE PAVIMENTOS\n\nDurante la Etapa de Explotación, la Sociedad Concesionaria deberá mantener los pavimentos\ndentro de los niveles de servicio establecidos en estas Bases de Licitación, para lo cual se\nutilizará, donde proceda, el \"Instructivo de Inspección Visual de Caminos Pavimentados\" de la\nDirección de Vialidad del MOP. Los niveles que serán fiscalizados por el Inspector Fiscal, en\nforma aleatoria durante todo el período de concesión, son los que se presentan a continuación:\n\ni) Pavimento Asfáltico:\n\n1. Indicador de servicio: Índice de Rugosidad Internacional (IRI)\n\nUmbral:\n\na) IRI promedio en cada pista menor a 3,5 m/km.\n\nEl IRI promedio, corresponde a la media aritmética de todos los valores de IRI\nindividuales de 5 tramos consecutivos de 200 m por pista y sectores homogéneos.\n\nb) El IRI individual en cada pista menor a 4,0 m/km.\n\nEl IRI individual se obtendrá de mediciones efectuadas para cada pista y por sectores\nhomogéneos de 200 m fijos.\n\nConsideraciones:\n\n• Para efectos del cálculo de los indicadores de servicio, se considerará el IRI individual\nde cada tramo de 200 m, y los promedios móviles de 5 tramos consecutivos de 200 m o\nfracción.\n\n• En ambos casos, los valores de IRI se informarán en m/km con un decimal.\n\n• Para efectos de la medición de IRI promedio e IRI individual, se excluyen sólo los\nsectores de puentes, estructuras y badenes.\n\nMétodo de Constatación:\n\n• La medición de IRI se medirá con equipos de alto rendimiento de clasificación clase I,\nsegún el Banco Mundial (perfilometría óptica, láser u otros). El procedimiento de\nmedición será el establecido en el capítulo 8.502.8 del Manual de Carreteras, Volumen\n8, version vigente.\n\n• El Inspector Fiscal, a través de la Dirección de Vialidad o una empresa externa, podrá\nefectuar revisiones al azar de los pavimentos, durante todo el período que dure la\nconcesión.\n\nPlazo de Restauración: Este indicador de servicio no tiene plazo de restauración. El\nincumplimiento del umbral hará incurrir a la Sociedad Concesionaria en la multa siguiente.\n\nMulta:\n\n305"
+}

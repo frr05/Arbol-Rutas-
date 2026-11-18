@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:29",
+ "costo": 0.000648,
+ "usage": {
+  "completion_tokens": 1140,
+  "prompt_tokens": 4196,
+  "total_tokens": 5336,
+  "completion_tokens_details": {
+   "reasoning_tokens": 436
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 17.8,
+ "truncado": false,
+ "texto": "Sector | Ubicación Dm | Lado | Tipo de Acceso Direccional | Sector\nA | 7.340 | Izquierdo | Tipo 1-A | Of. José Santos Ossa\nA | 16.800 | Derecho | Tipo 3 | -\nA | 17.516 | Izquierdo | Tipo 1-A | Of. Salitrera Aníbal Pinto\nA | 18.500 | Derecho | Tipo 1-A (pista deceleración) | Pampa Unión\nA | 18.900 | Derecho | Tipo 1-A (pista aceleración) | Pampa Unión\nA | 29.725 | Derecho | Tipo 3 | Of. Salitrera Santa Filomena\nA | 35.440 | Derecho | Tipo 3 | -\nA | 37.870 | Izquierdo | Tipo 1-A | Industria\nA | 43.660 | Derecho | Tipo 1-A | Industria\nA | 52.371 | Izquierdo | Tipo 1-A | Mina Spencer\nA | 72.300 | Izquierdo | Tipo 1-A (pista aceleración) | Restaurant\nA | 72.400 | Izquierdo | Tipo 1-A (pista deceleración) | Restaurant\nA | 73.150 | Derecho | Tipo 3 | Edificio Concesionario\nA | 82.140 | Derecho | Tipo 1-A | Cerritos Bayos\nA | 89.650 | Izquierdo | Tipo 1-A | Camino interior\nA | 107.450 | Izquierdo | Tipo 1-A | Enaex\nA | 109.000 | Izquierdo | Tipo 3 | Condominio Enaex\nA | 520 | Izquierdo | Tipo 1-A | Acceso Aeropuerto El Loa\nB | 2.510 | Derecho | Tipo 1-A | Acceso Atravieso Nº 1\nB | 2.720 | Izquierdo | Tipo 1-A | Acceso Atravieso Nº 1\nB | 15.290 | Izquierdo | Tipo 1-A | Acceso Mirador Yalquicha\nB | Ruta 21 | Izquierdo | Tipo 1-A | Acceso Radomiro Tomic\n\n72. En 2.3.1.15 “REHABILITACIÓN Y MEJORAMIENTO DE LA INFRAESTRUCTURA\nPREEXISTENTE”, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n“..., así como también, de las vías transversales que se ven afectadas por la construcción de\nintersecciones a desnivel, tanto en Ruta 25 como en la Circunvalación...”\n\ndebe decir:\n\n“..., así como también de las vías transversales, de acuerdo a lo señalado en los Proyectos de\nIngeniería de Detalle aprobados por el Inspector Fiscal, que se vean afectadas por la\nconstrucción de intersecciones a desnivel, tanto en Ruta 25 como en la Circunvalación...”.\n\n73. En 2.3.2 “DEPÓSITO DE BIENES FISCALES”, se enmienda el primer párrafo del artículo de la\nsiguiente manera:\n\n• Donde dice:\n\n444"
+}

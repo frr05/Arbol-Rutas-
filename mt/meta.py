@@ -61,19 +61,21 @@ def _contenido_imagen(prompt: str, png: bytes) -> list:
             {"type": "image_url", "image_url": {"url": "data:image/png;base64," + base64.b64encode(png).decode()}}]
 
 
-def _llamar(contenido: str | list, max_tokens: int, sistema: str = SISTEMA, esfuerzo: str = ESFUERZO) -> dict:
-    """Una llamada a la API de Meta. `contenido`: texto, o lista de partes (texto + imagen)."""
+def _llamar(contenido: str | list, max_tokens: int, sistema: str = SISTEMA, esfuerzo: str = ESFUERZO,
+            plazo: int = 600, intentos: int = 6) -> dict:
+    """Una llamada a la API de Meta. `contenido`: texto, o lista de partes (texto + imagen). `plazo`: segundos de
+    espera de lectura por intento (una respuesta colgada no debe frenar el pipeline)."""
     clave = config.env("MODEL_API_KEY", "") or config.env("META_API_KEY", "")
     if not clave:
         raise llm.SinModelos("falta MODEL_API_KEY (Meta) en .env")
     cuerpo = {"model": MODELO, "temperature": 0, "max_tokens": max_tokens, "reasoning_effort": esfuerzo,
               "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": contenido}]}
     error = ""
-    for intento in range(6):
+    for intento in range(intentos):
         _esperar_turno()
         inicio = time.time()
         try:
-            r = requests.post(URL, json=cuerpo, timeout=(15, 600), headers={"Authorization": f"Bearer {clave}"})
+            r = requests.post(URL, json=cuerpo, timeout=(15, plazo), headers={"Authorization": f"Bearer {clave}"})
         except requests.RequestException as e:
             error = str(e)[:200]
             time.sleep(5 * (intento + 1))
@@ -97,7 +99,7 @@ def _llamar(contenido: str | list, max_tokens: int, sistema: str = SISTEMA, esfu
         costo = (uso.get("prompt_tokens", 0) * PRECIO_IN + uso.get("completion_tokens", 0) * PRECIO_OUT) / 1e6
         return {"texto": contenido, "finish_reason": eleccion.get("finish_reason"), "usage": uso,
                 "costo": round(costo, 6), "segundos": round(time.time() - inicio, 1)}
-    raise llm.SinModelos(f"Meta: sin respuesta tras 6 intentos: {error}")
+    raise llm.SinModelos(f"Meta: sin respuesta tras {intentos} intentos: {error}")
 
 
 def pedir(dir_cache: Path, prompt: str, png: bytes, max_tokens: int = 4096,
@@ -147,21 +149,21 @@ def pedir_vision(dir_cache: Path, prompt: str, png: bytes, max_tokens: int = 409
 
 # --- texto (generación de nodos: NODOS_PROVEEDOR=meta en llm.pedir_json) --------------------------------------
 ESFUERZO_NODOS = config.env("NODOS_SPARK_REASONING", ESFUERZO)
+# Texto: si Spark no responde en PLAZO_TEXTO s (3 intentos), la consulta pasa al respaldo de OpenRouter
+PLAZO_TEXTO = config.env_int("META_PLAZO_TEXTO", 180)
+MARGEN_TEXTO = config.env_int("SPARK_MARGEN_TOKENS_TEXTO", 2048)
 
 
 def pedir_texto(dir_cache: Path, sistema: str, prompt: str, max_tokens: int = 6000) -> dict:
-    """Una respuesta de texto de Spark, sin caché (la lleva `llm.pedir_json`). Suma al tope `LLM_TOPE_USD` y al
-    registro de uso. Devuelve {texto, finish_reason, usage, costo, segundos}."""
+    """Una respuesta de texto de Spark, sin caché (la lleva `llm.pedir_json`); `max_tokens` + MARGEN_TEXTO de tope.
+    Suma al tope `LLM_TOPE_USD` y al registro de uso. Devuelve {texto, finish_reason, usage, costo, segundos}."""
     r = llm._router(dir_cache)
     if r.estado["gasto_usd"] >= llm.TOPE_USD:
         raise llm.SinModelos(f"tope de gasto alcanzado (US$ {llm.TOPE_USD})")
-    tope = max_tokens + MARGEN_RAZONAMIENTO
-    resp = None
-    for _ in range(2):                                  # una vez más con el doble si sale truncada
-        resp = _llamar(prompt, tope, sistema=sistema, esfuerzo=ESFUERZO_NODOS)
-        r.sumar(nombre(), resp["costo"])
-        llm.registrar_uso(nombre(), resp["usage"], resp["costo"])
-        if resp["finish_reason"] != "length":
-            break
-        tope *= 2
+    # Sin reintento con el doble: en RITP/LOA ninguna respuesta válida pasó de ~4 500 tokens (con razonamiento), así
+    # que una cortada por largo es un bucle; se guarda como inválida y la consulta pasa al respaldo.
+    resp = _llamar(prompt, max_tokens + MARGEN_TEXTO, sistema=sistema, esfuerzo=ESFUERZO_NODOS, plazo=PLAZO_TEXTO,
+                   intentos=3)
+    r.sumar(nombre(), resp["costo"])
+    llm.registrar_uso(nombre(), resp["usage"], resp["costo"])
     return resp

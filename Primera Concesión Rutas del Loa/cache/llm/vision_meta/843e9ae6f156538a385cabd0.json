@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:37",
+ "costo": 0.000551,
+ "usage": {
+  "completion_tokens": 655,
+  "prompt_tokens": 4196,
+  "total_tokens": 4851,
+  "completion_tokens_details": {
+   "reasoning_tokens": 51
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n“ $T_t$ : Es la Tarifa Base Máxima reajustada para el año “t” de explotación de la\nconcesión en pesos ($), redondeada a su entero superior más cercano para el\ncaso que la fracción sea igual o superior a cinco décimas, o a su entero\ninferior más cercano para el caso que la fracción sea menor a cinco décimas.\n\n$T_{t-1}$ : Es la Tarifa Base Máxima determinada para el período inmediatamente anterior,\nen pesos, redondeada a su entero superior más cercano para el caso de\nfracción igual o superior a cinco décimas y para el caso contrario, será\nredondeada al entero inferior cuando la fracción sea menor a cinco\ndécimas.”\n\n24. En 1.14.2.1 “REQUERIMIENTOS GENERALES”, modificado previamente por Circulares\nAclaratorias Nº1 y Nº5, se rectifica el artículo de la siguiente manera:\n\n• Se elimina el séptimo párrafo, cuyo texto es el siguiente:\n\n“Esta Tecnología de Cobro para los casos indicados en las letras A. ii. y B, deberá estar\nimplementada en el plazo de 19 (diecinueve) meses, contado desde la respectiva anotación en el\nLibro de Explotación.”\n\n• Los actuales párrafos 8º, 9º y 10º pasan a ser respectivamente los párrafos 7º, 8º y 9º.\n\nII. BASES TÉCNICAS\n\n25. En 2.1 “INTRODUCCIÓN”, modificado previamente por Circulares Aclaratorias Nº1 y Nº5, se\nrectifica el artículo de la siguiente manera:\n\n• En el quinto párrafo se reemplaza la letra m) por la siguiente:\n\n“m) Construcción de Miradores y una Plaza de Peaje;”\n\n26. En 2.2.1 “NORMAS DE DISEÑO”, modificado previamente por Circular Aclaratoria Nº5, se\nrectifica el artículo, reemplazando la primera viñeta del primer párrafo por la siguiente:\n\n“• Manual de Carreteras de la Dirección de Vialidad del MOP, Volúmenes 2 al 9, con las\nexcepciones de su uso que se indican en las presentes Bases de Licitación.”\n\n27. En 2.2.2.1.1 “TOPOGRAFÍA”, se rectifica el artículo de la siguiente manera:\n\n• En el segundo párrafo de la letra a) “Topografía General”, donde dice:\n\n“…terreno en todos aquellos sectores donde se proyecten obras. El Sistema de Coordenadas…”\n\ndebe decir:\n\nCIRCULAR ACLARATORIA Nº6. CONCESIÓN VIAL RUTAS DEL LOA.\n12"
+}

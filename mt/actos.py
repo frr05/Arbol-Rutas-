@@ -27,11 +27,12 @@ _MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, 
 _RE_FECHA = re.compile(r"(\d\s?\d?)\s*(?:de\s+|[.\-/ ,]\s*)?([A-Za-zÁÉÍÓÚáéíóú]{3,10})\.?,?\s*(?:de\s+|del\s+)?((?:19|20)\d{2})", re.I)
 _RE_FECHA_NUM = re.compile(r"(?<!\d)(\d{1,2})[-./](\d{1,2})[-./]((?:19|20)\d{2})")
 _RE_MEMBRETE = re.compile(r"REP[UÚ]BLICA DE CHILE|GOBIERNO DE CHILE|MINISTERIO DE OBRAS P", re.I)
-_TIPOS = [("circular aclaratoria", re.compile(r"CIRCULAR\s+(ACLARA|N\W{0,3}\s*\d)", re.I)),   # "Circular N°2" (Bases antiguas)
+_TIPOS = [("circular aclaratoria", re.compile(r"CIRCULAR\s+(ACLARA|N[\Wº]{0,3}\s*\d)", re.I)),   # "Circular N°2" (Bases antiguas)
           ("convenio complementario", re.compile(r"CONVENIO\s+(COMPLEMENTARIO|AD\s*REFER)", re.I)),
           ("resolucion", re.compile(r"\bRESOLUCI[OÓ]N\b|\bRES\.?\s*(DGOP|EX)", re.I)),
           ("decreto", re.compile(r"\bDECRETO\b|\bD\.?\s?S\.?\s+(MOP\s+)?N", re.I))]
-_RE_NUMERO = re.compile(r"\bN(?:[uú]m)?[\W_]{0,3}\s*(\d{1,2}(?:[.,]?\d{3})*|\d{1,5})\b", re.I)
+# "º" (ordinal, como lo escribe la visión: "Nº 3") es una letra para \W: va aparte
+_RE_NUMERO = re.compile(r"\bN(?:[uú]m)?[\W_º]{0,3}\s*(\d{1,2}(?:[.,]?\d{3})*|\d{1,5})\b", re.I)
 # número en el nombre del archivo o el título del INDICE: "Resol_N-1570", "DS-N-663", "DS-No136", "Res 2965"
 _RE_NUMERO_ARCHIVO = re.compile(r"(?<![A-Za-z])(?:N(?:[o°º]|[_\-])?|Res(?:ol)?[_\- ]|DS[_\- ])\s*(\d+)")
 # "N°900 de 1996": cita a otro cuerpo legal, no el número del acto
@@ -231,7 +232,7 @@ _RE_CITADO = re.compile(
 _RE_CLAUSULA = re.compile(r"\b(?:que|el cual|la cual|mediante el cual|por el cual|en virtud del cual)(?:\W+\w+){0,3}?\W+"
                           r"(?:aprob|modific|sancion|establec|fij[oó] las tarifas|acord)\w*.{0,150}", re.I)
 _RE_NORMATIVA = re.compile(r"texto refundido|Reglamento de la Ley|Ley de Concesiones|Ley Org[aá]nica", re.I)
-_RE_OTRA_CITA = re.compile(r"Decreto|Resoluci|Convenio|\bD\.\s?S\.|\bN\W{0,3}\d", re.I)
+_RE_OTRA_CITA = re.compile(r"Decreto|Resoluci|Convenio|\bD\.\s?S\.|\bN[\Wº]{0,3}\d", re.I)
 MAX_HASTA_CLAUSULA = 120     # la cláusula debe seguir de cerca al número (si no, es de otra cita)
 
 

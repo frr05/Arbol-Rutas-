@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:47",
+ "costo": 0.000542,
+ "usage": {
+  "completion_tokens": 695,
+  "prompt_tokens": 4032,
+  "total_tokens": 4727,
+  "completion_tokens_details": {
+   "reasoning_tokens": 374
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.16\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"con un deducible m\\u00e1ximo del 2% del total del monto asegurado. Las sumas percibidas\", \"debe_decir\": \"con un deducible m\\u00e1ximo del 2% por evento del total del monto asegurado. Las sumas percibidas\"}, {\"articulo\": \"1.8.16\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"con un deducible m\\u00e1ximo del 2% del total del monto asegurado. Las sumas percibidas\", \"debe_decir\": \"con un deducible m\\u00e1ximo del 2% por evento del total del monto asegurado. Las sumas percibidas\"}, {\"articulo\": \"1.8.16\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P19\"], \"donde_dice\": \"No constituir o no mantener vigente la p\\u00f3liza de Seguro por Cat\\u00e1strofe, har\\u00e1 incurrir a\", \"debe_decir\": \"No mantener vigente la p\\u00f3liza de Seguro por Cat\\u00e1strofe, har\\u00e1 incurrir a\"}]}"
+}

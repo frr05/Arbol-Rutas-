@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:35",
+ "costo": 0.000675,
+ "usage": {
+  "completion_tokens": 1277,
+  "prompt_tokens": 4196,
+  "total_tokens": 5473,
+  "completion_tokens_details": {
+   "reasoning_tokens": 630
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.4,
+ "truncado": false,
+ "texto": "• Líneas Longitudinales: Aquellas empleadas para delimitar pistas y calzadas;\npara indicar zonas con y sin prohibición de adelantar; zonas con\nprohibición de estacionar; y, para delimitar pistas de uso exclusivo de\ndeterminados tipos de vehículos.\n• Líneas Transversales: Aquellas empleadas fundamentalmente en cruces para\nindicar el lugar antes del cual los vehículos deben detenerse y para\ndemarcar sendas destinadas al cruce de peatones o de bicicletas.\n• Símbolos y Leyendas: Aquellas destinadas tanto a guiar y advertir al usuario\ncomo a regular la circulación. Se incluyen en este tipo de demarcación las\nflechas, triángulos CEDA EL PASO y leyendas tales como PARE y\nLENTO.\n• Otras Demarcaciones: Aquellas demarcaciones que no es posible clasificar\ndentro de las anteriores, ya que ninguno de sus componentes\n(longitudinales, transversales o simbólicos) predomina por sobre los otros.”\n\n85. En 2.2.2.9 “DESVÍOS DE TRÁNSITO”, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n“…éstos desvíos deberán estar respaldados por los antecedentes de tránsito necesarios que\npermitan asegurar la fluidez y seguridad en el flujo desviado o afectado por las obras.”\n\ndebe decir:\n\n“…estos desvíos deberán estar respaldados por estudios de tránsito que permitan asegurar la\nfluidez y seguridad en el flujo desviado o afectado por las obras.”\n\n• Se reemplaza el segundo párrafo por el siguiente:\n\n“Los desvíos que no ocupen calzadas ni pistas existentes deberán ser pavimentados y podrán\nconstruirse con un pavimento económico tipo doble tratamiento superficial (DTS), en ningún\ncaso en bischofita o ripio. En caso que el desvío presente problemas de deterioro (baches y/o\ngrietas) el Inspector Fiscal exigirá que el pavimento del desvío se restituya con un pavimento\nsuperior. Sin perjuicio de lo anterior, las calzadas de los desvíos deben cumplir con un\ndiseño de acuerdo con los flujos y con un diseño estructural acorde al volumen de tránsito y a\nla duración estimada de dichos desvíos.”\n\n• Se reemplaza el cuarto párrafo por el siguiente:\n\n“Los proyectos de desvíos vehiculares y peatonales serán completos y contarán con su\ncorrespondiente diseño vial y dispositivos de seguridad diurnos y nocturnos. En lo que respecta\na la Señalización Transitoria y Medidas de Seguridad para Trabajos en la Vía, el\nConcesionario deberá considerar lo indicado en el Capítulo 5 del Manual de Señalización de\nTránsito del MTT.”\n\n• En el quinto párrafo, donde dice:\n\n“…de acuerdo a lo establecido en el artículo 1.9.2.8 de las presentes Bases de Licitación,\ngarantizando una velocidad de 70 Km/h.”\n\n47"
+}

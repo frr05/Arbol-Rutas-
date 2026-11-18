@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.000708,
+ "usage": {
+  "completion_tokens": 1441,
+  "prompt_tokens": 4196,
+  "total_tokens": 5637,
+  "completion_tokens_details": {
+   "reasoning_tokens": 216
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.5,
+ "truncado": false,
+ "texto": "| DESCRIPCIÓN | UNIDAD | (UF)\n707-2f | Barreras Metálicas Simétrica, con Nivel de Contención H4b | m | 6,0840\n709-1 | Barreras de Contención de Hormigón Simétricas |  | \n709-1a | Barreras de Hormigón Tipo F - Prefabricada, H = 0,81 m | m | 3,6516\n709-1b | Barreras de Hormigón Tipo F - Prefabricada, H = 1,07 m | m | 4,3413\n709-1c | Barreras de Hormigón Tipo F - In Situ, H = 0,81 m | m | 3,2864\n709-1d | Barreras de Hormigón Tipo F - In Situ, H = 1,07 m | m | 3,9072\n709-2 | Barreras de Contención de Hormigón Laterales |  | \n709-2a | Barreras de Hormigón Tipo F - Prefabricada, H = 0,81 m | m | 3,1095\n709-2b | Barreras de Hormigón Tipo F - Prefabricada, H = 1,07 m | m | 3,3969\n709-2c | Barreras de Hormigón Tipo F - In Situ, H = 0,81 m | m | 2,7986\n709-2d | Barreras de Hormigón Tipo F - In Situ, H = 1,07 m | m | 3,0572\n710-1 | Suministro y Colocación de Barandas Metálica Peatonales | m | 3,6000\n710-2 | Suministro y Colocación de Barandas Metálica Galvanizada para Puentes | m | 4,6800\n710-3 | Suministro y Colocación de Barandas de Hormigón para Puentes | m | 4,9500\n710-4 | Suministro y Colocación de Barandas Mixtas | m | 2,6866\n711-1 | Valla Peatonal | m | 1,2457\n711-2 | Valla Peatonal en la Mediana | m | 1,5750\n711-3 | Valla Segregatoria | m | 1,8885\n711-4 | Valla Anti-vandalismo | m² | 0,3470\n711-5 | Barreras Antideslumbrante | m | 0,0596\n711-6a | Pantalla Anti-ruido de 1,5 m de altura | m | 1,9530\n711-6b | Pantalla Anti-ruido de 3,0 m de altura | m | 3,2400\n711-6c | Pantalla Anti-ruido (pantalla de OSB)- Etapa de Construcción | m | 1,3500\n711.6d | Pantalla Anti-ruido – Etapa de Explotación | m | 2,7000\n711.6e | Pantalla Anti-ruido New Jersey | m | 1,4130\n712-1B | Amortiguadores de Impacto | Nº | 263,3625\n712-1A | Terminal Extrusor | Nº | 65,1357\n712-2 | Elementos de Segregación Plástico | Nº | 1,6488\n720-1 | Postación S.O.S. | Nº | 277,5000\n5800 | OBRAS VARIAS |  | \n801-1.A | Pernos para Roca (con Lechada o Resina), D = 22 mm, L = 3,0 m | Nº | 2,4300\n801-1.B | Pernos para Roca (con Lechada o Resina), D = 22 mm, L = 4,0 m | Nº | 3,1500\n801-1.C | Pernos para Roca (con Lechada o Resina), D = 22 mm, L = 4,5 m | Nº | 3,4020\n801-1.D | Pernos para Roca (con Lechada o Resina), D = 22 mm, L = 6,0 m | Nº | 4,4235\n801-3.A | Mallas de Refuerzo ACMA A-386 | m² | 0,2606\n801-3.B | Mallas de Refuerzo 100 x 100 x 4,2 mm | m² | 0,2817\n801-3.C | Mallas de Refuerzo 150 x 150 x 6,0 mm | m² | 0,3213\n801-4 | Marcos Metálicos | Kg | 0,1242\n804-1 | Apertura, Uso y Abandono de Botaderos | Nº | 360,9630\n805-1 | Forestación y Reforestación de superficie equivalente a Nº Talada | Há | 180,0000\n806-1 | Sistemas de Mitigación Aluvional, Barreras Flexibles de Red de Acero, Tipo VX-4,0/1550 | Nº | 1.701,0000\n806-2 | Sistemas de Mitigación Aluvional, Barreras Flexibles de Red de Acero, Tipo VX-4,5/1720 | Nº | 1.368,0000\n806-3 | Sistemas de Mitigación Aluvional, Barreras Flexibles de | Nº | 1.539,0000\n401"
+}

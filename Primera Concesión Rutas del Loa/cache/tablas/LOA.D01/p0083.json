@@ -1,0 +1,127 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 83,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "Artículo Bases de Licitación",
+    "Rango Multa (UTM)",
+    "Tipo de Infracción",
+    "Criterio de Aplicación",
+    "Otros"
+   ],
+   "filas": [
+    [
+     "B89",
+     "1.8.8.1",
+     "80-100",
+     "Incumplimiento del plazo señalado para la entrega, al Inspector Fiscal, de los antecedentes que acrediten la inscripción a nombre del Fisco de las adquisiciones realizadas por la Sociedad Concesionaria.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B90",
+     "1.8.8.1",
+     "200-300",
+     "Incumplimiento del plazo establecido para el pago, por concepto de indemnización de perjuicios.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B91",
+     "1.8.8.1",
+     "150-200",
+     "Incumplimiento de la obligación de inscripción en el Conservador de Bienes Raíces a nombre del Fisco de las adquisiciones en un plazo de 2 años desde que la Sociedad Concesionaria haya manifestado su interés.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "B92",
+     "1.8.8.2",
+     "200-300",
+     "Incumplimiento del pago en el plazo señalado en el artículo por concepto de indemnizaciones de perjuicios.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B93",
+     "1.8.8.2.1 y 1.8.8.3",
+     "80-100",
+     "Incumplimientos de los plazos establecidos en el artículo.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B94",
+     "1.8.8.2.1 y 1.8.8.3",
+     "80-100",
+     "Incumplimiento de cualquiera de las obligaciones establecidas en el artículo.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "B95",
+     "1.8.9",
+     "200-300",
+     "El incumplimiento de cualquiera de los pagos en los plazos establecidos en el artículo.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B96",
+     "1.8.15",
+     "80-100",
+     "La no entrega de las pólizas de Seguros de Responsabilidad Civil por Daños a Terceros dentro de los plazos señalados en el artículo.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B97",
+     "1.8.15",
+     "200-300",
+     "La no denuncia y tramitación oportuna ante la Compañía de Seguros de los eventuales siniestros.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "B98",
+     "1.8.15 letras a) y b)",
+     "100-150",
+     "No dar a conocer al afectado su derecho a reclamación, mediante carta certificada y con copia al Inspector Fiscal.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "B99",
+     "1.8.15 letras a) y b)",
+     "200-300",
+     "No dar a conocer al afectado su derecho a reclamación en el plazo establecido.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B100",
+     "1.8.16 letra c)",
+     "200-300",
+     "La no entrega de la póliza de Seguro de Catástrofe, dentro de los plazos establecidos.",
+     "Cada día",
+     ""
+    ],
+    [
+     "B101",
+     "1.8.16 letra c)",
+     "200-300",
+     "No entrega de la Estimación de Pérdida Máxima elaborada por un tercero independiente.",
+     "Cada vez",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

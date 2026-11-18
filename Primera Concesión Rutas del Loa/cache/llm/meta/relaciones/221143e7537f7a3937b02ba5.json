@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:58",
+ "costo": 0.001547,
+ "usage": {
+  "completion_tokens": 831,
+  "prompt_tokens": 13811,
+  "total_tokens": 14642,
+  "completion_tokens_details": {
+   "reasoning_tokens": 451
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.8.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"pero que deben ser expropiados por carecer de significaci\\u00f3n econ\\u00f3mica por s\\u00ed mismos o porque se torne dif\\u00edcil o pr\\u00e1cticamente imposible su explotaci\\u00f3n a consecuencia de la expropiaci\\u00f3n parcial del predio de que aquellos forman parte, sea por decisi\\u00f3n del MOP o en cumplimiento de sentencia judicial que as\\u00ed lo ordene, aplic\\u00e1ndose las normas de los\", \"debe_decir\": \"pero que deben ser expropiados en cumplimiento de sentencia judicial que as\\u00ed lo ordene o por decisi\\u00f3n del MOP, por carecer de significaci\\u00f3n econ\\u00f3mica por s\\u00ed mismos o porque se torne dif\\u00edcil o pr\\u00e1cticamente imposible su explotaci\\u00f3n a consecuencia de la expropiaci\\u00f3n parcial del predio de que aquellos forman parte, aplic\\u00e1ndose las normas de los\"}, {\"articulo\": \"1.8.8.3\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P3\"], \"texto_nuevo\": [544, 547]}, {\"articulo\": \"1.8.8.3\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P3\"], \"texto_nuevo\": [550, 552]}]}"
+}

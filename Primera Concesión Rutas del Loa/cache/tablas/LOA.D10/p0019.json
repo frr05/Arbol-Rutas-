@@ -1,0 +1,51 @@
+{
+ "documento": "LOA.D10",
+ "pagina": 19,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:44",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Sector",
+    "Garantía de Construcción (UF) / 30%",
+    "Garantía de Construcción (UF) / 50%",
+    "Garantía de Construcción (UF) / 70%"
+   ],
+   "filas": [
+    [
+     "A",
+     "157.500",
+     "112.500",
+     "68.000"
+    ],
+    [
+     "B",
+     "70.000",
+     "50.000",
+     "30.000"
+    ]
+   ],
+   "notas": "* Conforme lo señalado en el número 1. del presente Decreto de Adjudicación."
+  },
+  {
+   "titulo": "Cuadro: Valor Total Garantía Explotación",
+   "encabezados": [
+    "Sector*",
+    "Valor Total Garantía (UF)"
+   ],
+   "filas": [
+    [
+     "A",
+     "120.000"
+    ],
+    [
+     "B",
+     "40.000"
+    ]
+   ],
+   "notas": "* Conforme lo señalado en el número 1. del presente Decreto de Adjudicación."
+  }
+ ]
+}

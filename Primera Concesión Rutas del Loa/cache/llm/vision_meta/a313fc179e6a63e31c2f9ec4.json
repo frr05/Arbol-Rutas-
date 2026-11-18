@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:28",
+ "costo": 0.000533,
+ "usage": {
+  "completion_tokens": 569,
+  "prompt_tokens": 4196,
+  "total_tokens": 4765,
+  "completion_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "truncado": false,
+ "texto": "• Se adiciona la multa B10-a, siguiente:\n\nB10-a | 1.8.9 | 200-300 | El incumplimiento de cualquiera de los pagos en los plazos establecidos en el artículo. | Cada día | \n\n• Se adiciona la multa B13-a, siguiente:\n\nB13-a | 1.8.19.1.2 | 60-80 | No entrega de la información dentro del plazo que el Inspector Fiscal determine. | Cada día | \n\n• Se reemplaza la multa B15 por la siguiente:\n\nB15 | 1.8.19.1.2 | 200-300 | La entrega de información con errores atribuibles a negligencia de la Sociedad Concesionaria. | Cada vez | Si se comprobare, posteriormente a la aplicación de esta multa, que los errores se debían a la entrega de información con datos o antecedentes notoriamente no fidedignos, se aplicará una multa adicional conforme a lo establecido en A5.\n\n• Se adiciona la multa B30-a, siguiente:\n\nB30-a | 1.10.12 | 80-100 | Incumplimiento del plazo establecido en el artículo para la entrega del Plan. | Cada día | \n\n• Se adiciona la multa B34-a, siguiente:\n\nB34-a | 2.4.3.3 | 80-100 | Incumplimiento en la entrega del Programa en el plazo establecido en el artículo. | Cada día | \n\n416"
+}

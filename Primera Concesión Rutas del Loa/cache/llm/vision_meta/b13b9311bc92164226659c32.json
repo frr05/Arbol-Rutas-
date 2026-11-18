@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:23",
+ "costo": 0.000699,
+ "usage": {
+  "completion_tokens": 1398,
+  "prompt_tokens": 4196,
+  "total_tokens": 5594,
+  "completion_tokens_details": {
+   "reasoning_tokens": 746
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.0,
+ "truncado": false,
+ "texto": "nivel de Pista de Cobro, y/o nivel de Servidor de Plaza o en su defecto en el Centro de\nOperaciones.\n\nviii) Procesamiento de avisos de cobranza\nEl Concesionario deberá considerar que los avisos de cobranza y/o facturación, así como los\nestados de cuenta se realizarán en forma programada. Sin embargo, el sistema deberá\nconsiderar la facilidad de emitir una factura o un estado para una o más cuentas a solicitud.\n\nLos procesos de avisos o facturación deberán generar archivos inalterables, para auditoría\ntanto por parte del MOP como del Concesionario. El Concesionario deberá considerar\nherramientas de auditoría que permitan conciliar dichos archivos con los datos de pago, así\ncomo todas las herramientas de seguimiento de las cobranzas.\n\nLos avisos de cobranza deberán respetar lo indicado en el artículo 1.14.2.2.2 de las presentes\nBases de Licitación.\n\nix) Procesamiento de avisos de evasión de peaje y de infracción a la Ley de Tránsito.\n\nCada vez que el Concesionario advierta que un usuario ha infringido el artículo 114 de la Ley\nde Tránsito, deberá informar al Inspector Fiscal de dicha circunstancia, remitiendo todos los\nantecedentes que permitan acreditarla, en formato digital y en papel, para efectos que sean\naportados al Director de la Unidad de Administración y Finanzas, o a quién haga sus veces, de\nla Municipalidad respectiva, conforme a lo establecido en el artículo 43 bis de la Ley Nº\n18.287.\n\nEn el caso de darse la situación descrita en el párrafo anterior, el Concesionario deberá\nsolicitar al Servicio de Registro Civil e Identificación el acceso a la base de datos del Registro\nNacional de Vehículos Motorizados y obtener la información necesaria para la identificación\ndel dueño del vehículo infractor.\n\nEl Concesionario deberá proporcionar para el procesamiento de avisos de evasión de peaje, a\nlo menos, lo siguiente:\n\n• Imágenes impresas de suficiente calidad para distinguir la placa patente del\nvehículo.\n• Suficiente capacidad de procesamiento y almacenamiento en el sistema.\n• Tener suficiente capacidad de almacenamiento en el sistema para almacenar y tener\nacceso, en línea, a toda la información (imagen y datos) relacionada con\nincumplimientos al pago.\n• Tener la capacidad de almacenar, recuperar y tener acceso al 100% de la\ninformación, imágenes y datos relacionados con la discrepancia o el\nincumplimiento al pago.\n\nx) Contabilidad, auditoría y reportes\nEl Concesionario deberá procurar que el sistema entregado produzca suficiente información\nresumida y detallada sobre ingresos, egresos y transacciones. Todos los movimientos producto\nde las transacciones, pagos, transferencias, etc., deberán estar sustentadas por recibos y\ndocumentación original. De acuerdo a lo anteriormente mencionado en estas Bases de\nLicitación, el Concesionario deberá preparar y entregar para cada cierre de mes al MOP un\n\n[ilegible] 265"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:43",
+ "costo": 0.000608,
+ "usage": {
+  "completion_tokens": 822,
+  "prompt_tokens": 4437,
+  "total_tokens": 5259,
+  "completion_tokens_details": {
+   "reasoning_tokens": 283
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"\", \"Sistema de Transporte de Coordenadas\", \"Gl\", \"\"], [\"\", \"Estacado de Eje Geom\\u00e9trico\", \"Km\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"5.100\", \"PREPARACI\\u00d3N DEL AREA DE TRABAJO\", \"\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"5100\", \"PREPARACI\\u00d3N DEL \\u00c1REA DE TRABAJO\", \"\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"613-4\", \"Excavaci\\u00f3n en Roca de Canales, Fosos y Contrafosos\", \"m3\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"613-4\", \"Excavaci\\u00f3n en Roca de Canales, Fosos y Contrafosos\", \"m3\", \"0,473\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"3\", \"Poste met\\u00e1lico de 10 m\", \"N\\u00b0\", \"18,9000\"], [\"4\", \"Poste met\\u00e1lico de 12 m\", \"N\\u00b0\", \"17,1000\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"3\", \"Poste met\\u00e1lico de 10 m\", \"N\\u00b0\", \"17,1000\"], [\"4\", \"Poste met\\u00e1lico de 12 m\", \"N\\u00b0\", \"18,9000\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"12a\", \"Tuber\\u00eda Galvanizada 50 mm\", \"Tira/3m\", \"1,7280\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,43 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 270,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "COMPONENTES",
+    "REQUERIMIENTO"
+   ],
+   "filas": [
+    [
+     "Sistema de Peaje",
+     "El Sistema de Cobro de tarifas deberá tener una confiabilidad a nivel de plaza de peaje superior al 99,5% medido mensualmente sobre el total de transacciones realizadas."
+    ],
+    [
+     "TAG",
+     "Los transponder deberán tener un MTBF de 340.000 horas y una vida útil mínima de 5 años."
+    ],
+    [
+     "Nivel de Pista",
+     "Todas las unidades que componen el nivel de pista deberán tener un MTTR de 30 (treinta) minutos en la Plaza de Peaje. Igual condición deberán satisfacer las unidades de almacenamiento."
+    ],
+    [
+     "Servidores de Plaza de Peaje",
+     "• Los servidores de plaza de peaje deberán proporcionar una confiabilidad concordante con el sistema de peaje. • El rendimiento de los servidores de plaza de peaje deberá exceder, a lo menos, en 25% las necesidades de diseño, durante el plazo de vigencia de la concesión."
+    ],
+    [
+     "Subsistema de Identificación Automática de Vehículos (AVI)",
+     "La precisión medida del subsistema deberá ser superior al 99.5%, independientemente de las condiciones de tráfico. Deberá estar diseñado para funcionar con alta densidad de tráfico, con tráfico lento de vehículos casi tocándose los parachoques y en escenarios en que los vehículos se encuentren circulando a una alta velocidad y muy próximos unos de otros."
+    ],
+    [
+     "Clasificación Automática de Vehículos",
+     "• La clasificación de vehículos, que realice el sistema en su conjunto, deberá tener una exactitud igual o superior al 95%, medido semestralmente, para situaciones independientes de las condiciones de tráfico. No obstante lo anterior, el cobro final de la tarifa, por tipo de vehículo, nunca podrá ser superior a la tarifa máxima autorizada en el Contrato de Concesión. • Deberán indicarse las condiciones de rendimiento especificadas bajo todas las condiciones ambientales que puedan existir en la pista de peaje, tales como nieve, lluvia, neblina, humo y pleno sol. Deberá estar diseñado para operación bajo las condiciones climáticas imperantes en"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

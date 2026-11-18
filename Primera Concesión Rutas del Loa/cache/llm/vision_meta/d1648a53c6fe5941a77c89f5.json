@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000576,
+ "usage": {
+  "completion_tokens": 780,
+  "prompt_tokens": 4196,
+  "total_tokens": 4976,
+  "completion_tokens_details": {
+   "reasoning_tokens": 101
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.0,
+ "truncado": false,
+ "texto": "• Identificación de las secciones del pavimento que son estructuralmente uniformes.\n• Identificación de las zonas débiles o que se encuentran deterioradas.\n• Cálculo de la capacidad estructural.\n• Predicción de la vida remanente.\n• Selección de la estrategia apropiada para la Recuperación del Estándar.\n• Diseño de recarpeteos.\n• Caracterización de la subrasante para el diseño de repavimentaciones.\n• Cálculo de módulos elásticos de los componentes de la estructura de pavimento.\n• Evaluación de la transferencia de carga en las juntas en pavimentos rígidos.\n• Determinación de la ubicación y extensión de vacíos existentes de las losas de hormigón.\n• Índice de Rugosidad Internacional (IRI) de la calzada existente.\n\nEspecial atención se deberá dar a los sectores donde se prevé la construcción de cortes y terraplenes de gran altura, donde será fundamental efectuar un detallado análisis de estabilidad de los mismos. Dichos aspectos, deberán regirse por lo indicado en la sección 2.505 y en la sección 3.602 del Manual de Carreteras, Volumen 2 y 3 respectivamente.\n\nPara el análisis de la estabilidad de los sectores de corte que superen los 10 m de altura, y para la determinación de los taludes y estabilidad de los cortes del proyecto, la Sociedad Concesionaria deberá realizar las actividades que se mencionan a continuación:\n\n• Detallado Levantamiento Geológico – Geotécnico, que permita definir zonas geoestructuralmente homogéneas. Escala 1:5.000 o de mayor detalle.\n• Con el resultado del mapeo geológico, la Sociedad Concesionaria propondrá al Inspector Fiscal la ubicación, tipo y profundidad de los sondajes geotécnicos que realizará en los sectores de corte que superen los 10 m de altura. El Inspector Fiscal tendrá la facultad de ordenar nuevas prospecciones o modificar las prospecciones propuestas.\n• El plan de muestreo, se efectuará en base a sondajes geotécnicos, los que deberán penetrar, al menos, 2/3 de la altura máxima del corte de la zona homogénea. La confección de sondajes geotécnicos, se deberá efectuar con una densidad de exploración de, al menos, 1 prospección cada 250 m de camino o 1 prospección por cada zona geoestructuralmente homogénea.\n• Efectuar perfiles geosísmicos por cada zona homogénea, los que deberán proyectarse en sentido longitudinal y transversal al eje del camino. La longitud de los perfiles geosísmicos proyectados deberá ser tal, que permita caracterizar el material del corte desde la base al coronamiento de éste.\n• Una vez efectuada la prospección de terreno en base a sondajes y perfiles geosísmicos e interpretada toda esta información por un especialista en Mecánica de Suelos y/o Mecánico de Rocas, se reanalizará la información de cada una de las zonas geoestructuralmente homogéneas definidas en etapas previas, verificando la necesidad de intensificar las prospecciones discretas (calicatas o sondajes), en sectores particulares que, por sus características, así lo ameriten.\n\n203"
+}

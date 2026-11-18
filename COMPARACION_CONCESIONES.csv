@@ -1,4 +1,5 @@
 codigo;nombre;tipo;reforma;estado;documentos;paginas;paginas_vision;paginas_truncadas;tablas;actos;articulos;fragmentos;relaciones_aplicadas;relaciones_pendientes;articulos_modificados;nodos;versiones;nodos_modificados;consultas_nodos;pct_spark;pct_respaldo;pct_sin_respuesta;verificacion;min_vision;min_nodos;min_arbol;min_total;min_por_100_pags;llamadas;tokens_entrada;tokens_salida;usd_total;usd_por_100_pags;fecha
-CM;Camino de la Madera;;;;12;354;29;4;71;14;157;267;17;14;14;1299;1190;12;0;;;;OK;0.0;0.0;0.0;0.0;0.0;0;0;0;0;0.0;2026-11-18 15:11
-TERB;Concesión Ruta 5 Tramo Temuco - Río Bueno;;;;26;929;105;9;21;28;288;1119;101;28;58;2919;2874;59;0;;;;CON PROBLEMAS;0.0;0.0;0.0;0.0;0.0;0;0;0;0;0.0;2026-11-18 15:11
-RITP;Concesión Ruta Interportuaria Talcahuano - Penco;;;;14;486;486;0;92;17;326;477;106;10;73;2536;2390;75;0;;;;CON PROBLEMAS;18.6;57.5;0.1;76.2;15.7;791;3211706;924863;0.5313;0.1093;2026-11-18 15:11
+CM;Camino de la Madera;;;;12;354;29;4;71;14;157;267;17;14;14;1299;1190;12;0;;;;OK;0.0;0.0;0.0;0.0;0.0;0;0;0;0;0.0;2026-11-18 16:50
+TERB;Concesión Ruta 5 Tramo Temuco - Río Bueno;;;;26;929;105;9;21;28;288;1119;101;28;58;2919;2874;59;0;;;;CON PROBLEMAS;0.0;0.0;0.0;0.0;0.0;0;0;0;0;0.0;2026-11-18 16:50
+RITP;Concesión Ruta Interportuaria Talcahuano - Penco;;;;14;486;486;0;92;17;326;477;106;10;73;2536;2390;75;0;;;;CON PROBLEMAS;18.6;57.5;0.1;76.2;15.7;791;3211706;924863;0.5313;0.1093;2026-11-18 16:50
+LOA;Primera Concesión Vial Rutas del Loa;;;término anticipado;10;686;686;0;182;12;386;549;483;45;193;4622;4882;221;500;98.6;1.4;0.0;OK;31.7;60.6;0.4;92.7;13.5;1299;5712558;1123604;0.807;0.1176;2026-11-18 16:50

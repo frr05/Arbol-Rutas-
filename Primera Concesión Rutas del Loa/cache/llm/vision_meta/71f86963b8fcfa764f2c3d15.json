@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:28",
+ "costo": 0.000639,
+ "usage": {
+  "completion_tokens": 1096,
+  "prompt_tokens": 4196,
+  "total_tokens": 5292,
+  "completion_tokens_details": {
+   "reasoning_tokens": 615
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.7,
+ "truncado": false,
+ "texto": "• Se reemplaza la multa C73, por la siguiente:\nC73 | 1.10.4 | 30-50 | Incumplimiento de los plazos señalados en el artículo. | Cada día | \n• Se adiciona la multa C76-a, siguiente:\nC76-a | 1.14.2.1 | 30-50 | Incumplimiento del plazo establecido por el Inspector Fiscal para efectuar los ajustes a la implementación de la Tecnología de Cobro. | Cada día | \n• Se eliminan las multas A21, A34, A42, B4, B80, B91, C6, C7, C14, C15, C23, C35, C37 y C47.\n20. En 1.8.12 “PESOS MÁXIMOS Y DIMENSIONES DE LOS VEHÍCULOS”, se rectifica el artículo de la siguiente manera:\n• En el segundo párrafo, donde dice:\n“...será responsable a su entero cargo y costo, de diseñar, construir, equipar y mantener un Equipo Estadístico de Peso, en forma...”\ndebe decir:\n“...será responsable a su entero cargo y costo, de diseñar, construir la infraestructura necesaria, equipar, instalar y mantener un Equipo Estadístico de Peso, en forma...”\n• Se adiciona a continuación del último párrafo el siguiente:\n“El incumplimiento de cualquiera de las obligaciones y/o los plazos establecidos en el presente artículo, hará incurrir a la Sociedad Concesionaria en la multa que para cada caso se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.”\n21. En 1.8.15 “SEGUROS DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS”, se rectifica el artículo de la siguiente manera:\n• En la letra a) “Durante la Etapa de Construcción”, primer párrafo, donde dice:\n“..., con un deducible máximo del 2% del total del monto asegurado, pagada al contado...”\ndebe decir:\n“..., con un deducible máximo del 2% por evento del total del monto asegurado, pagada al contado...”\n• En la letra b) “ Durante la Etapa de Explotación”, primer párrafo, donde dice:\n421"
+}

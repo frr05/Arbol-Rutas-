@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D10",
+ "pagina": 15,
+ "archivo": "2_adjudicacion/Decreto-de-Adjudicacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 771,
+ "segundos": 8.9,
+ "fecha": "2026-11-18 15:39",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 492,
+ "frac_rara_vlm": 0.035,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Biblioteca del Congreso Nacional de Chile Legislación chilena\n\n$T_t = T_{t-1} \\times (1 + IPC_{t-1}) \\times (1 + RR_{t-1})$\n\nDonde,\nt      : Año calendario de explotación contabilizado desde el 1° de enero del año\nde la Puesta en Servicio Provisoria Parcial de las obras correspondientes al Sector\nA.\nT0     : Tarifa Base Máxima expresada en pesos chilenos al 31 de diciembre de 2010.\nTt     : Es la Tarifa Base Máxima reajustada para el año \"t\" de explotación de la\nconcesión en pesos ($), redondeada a su entero superior más cercano para el caso\nque la fracción sea igual o superior a cinco décimas, o a su entero inferior más\ncercano para el caso que la fracción sea menor a cinco décimas.\nTt-1   : Es la Tarifa Base Máxima determinada para el período inmediatamente\nanterior, en pesos, redondeada a su entero superior más cercano para el caso de\nfracción igual o superior a cinco décimas y para el caso contrario, será\nredondeada al entero inferior cuando la fracción sea menor a cinco décimas.\nIPC0   : Corresponde a la variación del Índice de Precios al Consumidor cobertura\nnacional entre el 1° de enero del año 2011 y el 31 de diciembre del año anterior\nal comienzo de la explotación de la concesión, en fracción, publicado por el\nInstituto Nacional de Estadísticas (INE), con base nacional.\nIPCt-1 : Para valores de \"t\" mayores que 1, es la variación del Índice de Precios\nal Consumidor cobertura nacional entre la fecha del IPC considerada para el último\nreajuste y el 30 de noviembre del año t-1 de explotación de la concesión, con base\nnacional, en fracción, publicado por el Instituto Nacional de Estadísticas (INE).\nEn caso que dicho indicador deje de existir como índice relevante de reajustabilidad\nde costos, se aplicará el mecanismo que lo reemplace.\nRRt-1  : Es el Reajuste Máximo Real Anual de las tarifas, que podrá aplicar la\nSociedad Concesionaria, sólo a partir del 1° de enero de cada año, de acuerdo a lo\nsiguiente:\n\n$RR_0 = 0$ para t=1\n$RR_{t-1} = 0,01$ para $2 \\le t < 20$\n$RR_{t-1} = 0$ para $20 \\le t$\n\nPara estos efectos, la Sociedad Concesionaria deberá informar el reajuste anual\nal Inspector Fiscal con, a lo menos, 20 (veinte) días de anticipación al término\nde cada año calendario de operación, mediante carta indicando la tarifa que\naplicará en el próximo período.\nDe conformidad a lo indicado en el artículo 1.13.5 de las Bases de Licitación\nla tarifa máxima a cobrar al usuario por tipo de vehículo, será la resultante de\naplicar el factor que corresponda según lo señalado en 1.13.4, a la Tarifa Base\nMáxima reajustada de acuerdo a lo establecido en 1.13.2, ambos artículos de las\nBases de Licitación, y posteriormente aplicar el correspondiente fraccionamiento\ntarifario. Lo anterior de acuerdo a lo indicado en la siguiente fórmula:\n\n$T_C \\le FRAC (T_t * F)$\n\nBiblioteca del Congreso Nacional de Chile - www.leychile.cl - documento generado el 11-Jun-2020"
+}

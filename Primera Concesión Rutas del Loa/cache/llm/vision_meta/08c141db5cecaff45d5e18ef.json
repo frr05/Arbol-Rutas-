@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:23",
+ "costo": 0.000554,
+ "usage": {
+  "completion_tokens": 671,
+  "prompt_tokens": 4196,
+  "total_tokens": 4867,
+  "completion_tokens_details": {
+   "reasoning_tokens": 27
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "Todas las transacciones de pago u otras transacciones financieras se registrarán en la base de\ndatos junto con información sobre la identificación del empleado receptor y un timbre de fecha\ny hora.\n\nii) Cuentas de clientes\nEl Concesionario deberá poder generar reportes para mostrar la historia financiera de la cuenta\no el uso histórico de un Transponder específico o de todos los Transponders asignados a una\ncuenta. Todos los pagos y cargos sobre una cuenta deberán ser registrados y debidamente\nacreditados. El sistema deberá también permitir el manejo eficaz de reclamos o solicitudes de\nclientes a través del sistema de respuesta por voz, Internet o de un representante del sistema de\natención a clientes. Todas las consultas y reclamos de clientes deberán quedar documentadas,\npara fines de auditoría y seguimiento.\n\nEl Concesionario deberá conservar toda la correspondencia escrita, registros financieros y\nregistros de transacciones relevantes para cada cuenta establecida, durante un período de, a lo\nmenos, 6 (seis) años. El sistema deberá contar con controles internos para facilitar la correcta\nemisión de reportes y conservación de transacciones financieras, garantizándole así al MOP\nque todos los registros son adecuadamente manejados y mantenidos.\n\niii) Control del estado de las cuentas\nEl Concesionario deberá considerar que el sistema controle, a lo menos, los tipos de cuentas\ncon pago diferido o post pago, y cuentas que no generan ingresos por transacciones.\n\nEl Concesionario deberá considerar que, a lo menos, cada 3 (tres) meses se deberá realizar un\ninforme automático de cada cuenta. En dicho informe se detallará la historia cronológica\ncompleta de todas las transacciones relacionadas con esa cuenta para el período de\ninformación precedente. El informe mostrará el saldo inicial y final de la cuenta. También\nmostrará las transacciones, los pagos, etc., en el orden en que ocurrieron.\n\nEl Concesionario deberá permitir el acceso a los clientes que tengan acceso por medios\nautomáticos a sus cuentas, todas las veces que éstos lo requieran.\n\niv) Control de la morosidad\nEl Concesionario deberá garantizar que su gestión de recaudación llevará el control de todas\nlas cuentas activas con los cargos vigentes y los que se encuentran vencidos a 30, 60 y 90 días\ny el total adeudado.\n\nEl Concesionario deberá respetar lo indicado en el artículo 1.14.2.2.2, letra b) de las presentes\nBases de Licitación.\n\nEl Concesionario deberá permitir y facilitar al MOP, toda la documentación y los procesos\nnecesarios, para la comprobación de la información entregada como oficial a las autoridades.\n\nv) Contabilidad y auditoría\nEl Concesionario deberá considerar los ajustes manuales a una cuenta debido a un error\ncometido por un empleado o como consecuencia de la resolución de una controversia con el\ncliente, dejando siempre la huella de la modificación efectuada. Estos ajustes sólo podrán ser\nhechos con autorización del Inspector Fiscal, de acuerdo a los procedimientos que se definan.\n\n267"
+}

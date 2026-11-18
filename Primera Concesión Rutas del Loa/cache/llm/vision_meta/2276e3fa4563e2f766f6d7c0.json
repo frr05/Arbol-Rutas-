@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000606,
+ "usage": {
+  "completion_tokens": 825,
+  "prompt_tokens": 4410,
+  "total_tokens": 5235,
+  "completion_tokens_details": {
+   "reasoning_tokens": 393
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Ancho Bermas Exteriores\", \"1,5 m\"], [\"Ancho Bermas Interiores\", \"1,0 a 1,2 m\"], [\"Pendiente Transversal Bermas Exteriores e Interiores\", \"2,0%\"], [\"SAP Interior con o sin defensas camineras\", \"0,5 m\"], [\"SAP Exterior sin defensas camineras\", \"1,0 m\"], [\"SAP Exterior con defensas camineras\", \"Según sistema de contensión a emplear\"]], \"notas\": null}, {\"titulo\": \"Tabla N° 21: Perfil Transversal Tipo en Calles de Servicio Sector Enlace Parque Industrial en Acceso a Calama\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Número de Calzadas\", \"1\"], [\"Ancho de Calzada\", \"7,0 m\"], [\"Bombeo de Calzada\", \"±2,0%\"], [\"Ancho Berma Exterior\", \"0,5 m\"], [\"Acera Peatonal Interior\", \"1,5 m\"], [\"SAP Exterior sin defensas camineras\", \"0,5 m\"], [\"SAP Exterior con defensas camineras\", \"Según sistema de contensión a emplear\"]], \"notas\": null}, {\"titulo\": \"Tabla N° 22: Perfil Transversal Tipo en Calles de Servicio Sector Sierra Gorda\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Número de Calzadas\", \"1\"], [\"Ancho de Calzada\", \"7,0 m\"], [\"Bombeo de Calzada\", \"±2,0%\"], [\"Ancho Berma Exterior\", \"0,5 m\"], [\"SAP Exterior sin defensas camineras\", \"0,5 m\"], [\"SAP Exterior con defensas camineras\", \"Según sistema de contensión a emplear\"]], \"notas\": null}]}"
+}

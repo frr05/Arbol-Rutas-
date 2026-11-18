@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:14",
+ "costo": 0.000707,
+ "usage": {
+  "completion_tokens": 1436,
+  "prompt_tokens": 4196,
+  "total_tokens": 5632,
+  "completion_tokens_details": {
+   "reasoning_tokens": 707
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.1,
+ "truncado": false,
+ "texto": "1.7.4      SUSCRIPCIÓN Y PROTOCOLIZACIÓN\n\nDentro del plazo de 60 (sesenta) días contados desde la fecha de Publicación en el Diario\nOficial del Decreto Supremo de Adjudicación del Contrato de Concesión, el Adjudicatario\nprocederá a suscribir ante Notario cuatro (4) transcripciones del Decreto Supremo de\nAdjudicación de la Concesión, en señal de aceptación de su contenido, debiendo\nprotocolizarse ante el mismo Notario uno de sus ejemplares. En el plazo adicional de 15\n(quince) días contados desde la protocolización deberá entregar una transcripción en la Oficina\nde Partes de la Dirección General de Obras Públicas para su archivo, una en la Fiscalía del\nMinisterio de Obras Públicas y otra al Inspector Fiscal de la Obra, en cada caso con una copia\nautorizada de la protocolización. Las transcripciones suscritas en la forma señalada harán fe\nrespecto de toda persona y tendrán mérito ejecutivo sin necesidad de reconocimiento previo.\nTodo lo anterior de acuerdo a lo establecido en el artículo 31 del Reglamento de la Ley de\nConcesiones.\n\nEl Adjudicatario o la Sociedad Concesionaria, podrá solicitar al MOP, transcripciones\nadicionales del Decreto Supremo de Adjudicación de la concesión, señalando el fundamento\nde la solicitud y debiendo indicar los destinatarios de dichas transcripciones.\n\nEl Inspector Fiscal certificará el día en que se haya cumplido a cabalidad con lo exigido en el\nartículo 1.7.3 de estas Bases y en el presente artículo. El incumplimiento por parte de la\nSociedad Concesionaria de cualquiera de las obligaciones señaladas en el presente artículo y\nen el artículo 1.7.3 de las presentes Bases de Licitación, será declarado mediante Decreto\nSupremo del Ministerio de Obras Públicas, que deberá llevar la firma del Ministro de\nHacienda, en el cual se dejará sin efecto la adjudicación de la concesión de acuerdo al artículo\n9 de la Ley de Concesiones y el artículo 32 de su Reglamento. El MOP hará efectivas las\ngarantías del Adjudicatario que se encuentren vigentes y éste no tendrá derecho a\nindemnización alguna.\n\n1.7.5      INICIO DEL PLAZO DE LA CONCESIÓN Y DE LA ETAPA DE\nCONSTRUCCIÓN\n\nA efectos de lo previsto en el artículo 25 de la Ley de Concesiones, el inicio del plazo de la\nconcesión se contará a partir de la fecha de publicación en el Diario Oficial del Decreto\nSupremo de Adjudicación del Contrato de Concesión. Conjuntamente con el inicio del plazo\nde la concesión, comenzará la Etapa de Construcción.\n\n1.7.6      DURACIÓN DE LA CONCESIÓN\n\nSin perjuicio de lo dispuesto en el artículo 1.7.6.2 de las presentes Bases de Licitación, la\nconcesión se extinguirá el mes “m” en que se cumpla la siguiente relación:\n\nVPI_m ≥ ITC                          (1)\n\nDonde,\n\nVPI_m:   Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m” de concesión, contado desde la\nfecha de Puesta en Servicio Provisoria de las obras señalada en el artículo\n\n32"
+}

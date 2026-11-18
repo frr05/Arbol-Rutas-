@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D07",
+ "pagina": 21,
+ "archivo": "1_licitacion/Circular-Aclaratoria-N_5-parte-2-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 708,
+ "segundos": 11.0,
+ "fecha": "2026-11-18 15:37",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 426,
+ "frac_rara_vlm": 0.031,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "fórmulas previstas en  2.4.5.3.4, que serán imputados mensualmente al VPIₘ en la forma\nprevista en 1.7.6.1, todos artículos de las presentes Bases de Licitación.\n\nDichas sanciones se establecerán conforme a lo siguiente:\n\na)  Número de días en que ocurra algún evento de incumplimiento: en caso que se\nproduzca más de un evento de incumplimiento en un día, para los efectos del cargo\ndefinido en la fórmula (2) del artículo 2.4.5.3.4, en ese día sólo se contabilizará un (1)\nevento de incumplimiento.\n\nb)  Número de vehículos registrados fuera de la Longitud de Cola de Vehículos\npermitida: se contabiliza cada vez que se produce un (1) evento de incumplimiento,\ndurante cada ciclo de evento. El valor que se cargará por cada vehículo que\nsobrepase la longitud de ochenta y cinco (85) metros por pista de cobro, durante un\nciclo de evento, será el mismo monto de la tarifa vigente cobrada a los usuarios de los\nvehículos Tipo 2 de la Tabla N° 9 del artículo 1.13.1 de las presentes Bases de\nLicitación.”\n\n115. Se adiciona como nuevo artículo 2.4.5.3.1 “CONCEPTOS Y VARIABLES A\nCONSIDERAR” el siguiente:\n\n“2.4.5.3.1 CONCEPTOS Y VARIABLES A CONSIDERAR\n\nSe definen los siguientes conceptos y variables que permiten determinar el cumplimiento\ndel Indicador de Servicio establecido en el artículo 2.4.5.3 de las presentes Bases de\nLicitación:\n\na)  Variables:\n\n•  Longitud de Cola de Vehículos (LCV): corresponde a la cola de vehículos en\nmetros, medidos desde el eje de la plaza de peaje por cada pista de cobro.\n\n•  Número de Vehículos en Cola (NVC): corresponde al número de vehículos que se\nencuentran en cola, después de los ochenta y cinco (85) metros de longitud, en\ncada pista de cobro, durante cada ciclo de evento.\n\nb)  Conceptos:\n\n•  Evento de incumplimiento: corresponde al momento en que la LCV supera los\nochenta y cinco (85) metros en cualquier pista de cobro.\n\n•  Ciclo de evento: corresponde al proceso que comienza en el momento en  que se\ngenera un evento de incumplimiento y hasta que éste termina, restituyéndose al\nestado de Longitud de Cola de Vehículos permitida.”\n\n116. Se adiciona como nuevo artículo 2.4.5.3.2 “FORMA DE MEDICIÓN” el siguiente:\n\n“2.4.5.3.2      FORMA DE MEDICIÓN\n\nLas variables LCV y NVC, indicadas en el artículo anterior, deben ser monitorizadas\npermanentemente, a través del Sistema Tecnológico establecido en el artículo 2.4.5.3.3, y\nreportadas cada vez que se produzca un evento de incumplimiento,  durante el ciclo de\nevento.\n\nLa forma de medición para la estimación de las variables LCV y NVC será el día,\ncomenzando a las 00:00 horas de cada día.”\n\n63"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:33",
+ "costo": 0.000514,
+ "usage": {
+  "completion_tokens": 472,
+  "prompt_tokens": 4196,
+  "total_tokens": 4668,
+  "completion_tokens_details": {
+   "reasoning_tokens": 21
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.2,
+ "truncado": false,
+ "texto": "debe decir:\n\n“…El DGOP determinará la forma en que se incorporarán las obras postergadas a la Puesta en\nServicio Provisoria Parcial de las obras del Sector que corresponda.”\n\n• En el último párrafo, donde dice:\n\n“…al DGOP, para que ésta declare la…”\n\ndebe decir:\n\n“…al DGOP, para que éste declare la…”\n\n48. En 1.9.2.12 “PLANOS DE CONSTRUCCIÓN”, se rectifica el artículo de la siguiente\nmanera:\n\n• En el primer párrafo, donde dice:\n\n“…posteriores a la fecha de Puesta en Servicio Provisoria de las obras definida en el artículo\n1.9.2.7 de las presentes Bases de Licitación, el Concesionario presentará al Inspector Fiscal y\nal DGOP los planos As Built o de Construcción, los que corresponderán a los planos…”\n\ndebe decir:\n\n“…posteriores a la fecha de la respectiva Puesta en Servicio Provisoria Parcial de las obras,\ndefinida en el artículo 1.9.2.7 de las presentes Bases de Licitación, el Concesionario presentará\nal Inspector Fiscal y al DGOP los planos As Built o de Construcción del Sector, los que\ncorresponderán a los planos…”\n\n• En el segundo párrafo, donde dice:\n\n“Sin perjuicio de lo anterior, cuando se dé por finalizada la construcción de un sector o tramo\nde las obras, la Sociedad Concesionaria deberá efectuar un levantamiento…”\n\ndebe decir:\n\n“Sin perjuicio de lo anterior, cada vez que se dé por finalizada la construcción de un Sector de\nlas obras, la Sociedad Concesionaria deberá efectuar un levantamiento…”\n\n• Se reemplaza el tercer párrafo por el siguiente:\n\n“Todos los antecedentes descritos en el presente artículo, deberán ser entregados en 2 (dos)\ncopias en papel y 8 (ocho) copias en formato digital a través de medios y software compatibles\ncon los utilizados por el Inspector Fiscal, los cuales serán informados por éste a través del\nLibro de Obras.”\n\n27"
+}

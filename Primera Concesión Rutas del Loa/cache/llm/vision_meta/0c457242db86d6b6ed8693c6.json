@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:23",
+ "costo": 0.000682,
+ "usage": {
+  "completion_tokens": 1312,
+  "prompt_tokens": 4196,
+  "total_tokens": 5508,
+  "completion_tokens_details": {
+   "reasoning_tokens": 680
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.4,
+ "truncado": false,
+ "texto": "modalidades deberán ser descritas.\n\nix)   Procesos de auditoría\nEl Concesionario deberá proveer todas las aplicaciones necesarias para que los auditores\npuedan seguir la huella dejada por las conciliaciones, cambios y otros.\n\nAdicionalmente, deberá proveer de todos los procesos necesarios para validar la consistencia\nde las transacciones y de los cargos a clientes, de las bases de datos, etc.\n\nTambién deberá entregar informes de lo detectado y clasificado por el subsistema de\nclasificación v/s lo contabilizado por el sistema AVI.\n\nDe igual forma deberá proveer todas las herramientas para tener una clara muestra de los\nvehículos contabilizados, los detectados y los cobrados, por tipo de vehículo.\n\nEn todo caso el Concesionario deberá dotar al sistema de todas las herramientas y\nprocedimientos necesarios para realizar auditorías del sistema y su información en forma total\ny completa. El Centro de Operaciones deberá ser completamente auditable por el MOP.\n\nx)   Interrelación con los sistemas del MOP\nEl Concesionario deberá proveer una interfaz inteligente para entregar datos instantáneos y/o\nconsolidados a los sistemas del MOP, tanto para información de operación, estado y auditoría.\n\nEl formato y periodicidad de traspaso de información será definida por el documento ST-5:\nSistemas Electrónicos de Cobro y Otras Aplicaciones, “Especificaciones Registro Nacional de\nUsuarios de Telepeaje” de propiedad del MOP o, en su defecto, de acuerdo a lo establecido en\nel artículo 1.14.2.2.2, de las presentes Bases de Licitación.\n\n2.2.3.6.5   SISTEMA DE ATENCIÓN A CLIENTES\n\nEl Sistema de Atención a Clientes es el punto de interacción entre la Sociedad Concesionaria y\nel usuario. Dicho sistema se alimenta tanto de la información proveniente de los usuarios,\ncomo del Registro Nacional de Usuarios de Telepeaje y de la data proveniente del Centro de\nOperaciones. El Sistema de Atención a Clientes deberá ofrecer al MOP un diseño con\naplicaciones de software sólido, fácil de usar, eficiente y completamente auditable. El sistema\ndeberá tener incorporado un subsistema automatizado de control interno para los propósitos de\nauditoría y conciliación. El sistema deberá responder a un diseño flexible, para responder a\nposibles futuros cambios en las políticas, procedimientos y operaciones del sistema de peaje.\n\nEl Sistema de Atención a Clientes deberá ser capaz de:\n\n•   Establecer, mantener y administrar cuentas de clientes.\n•   Atender a los clientes ya sea en forma presencial, por correo y/o telefónicamente, de\nacuerdo a la opción que decida cada usuario.\n•   Distribuir Transponders y almacenar y gestionar la información de los dispositivos\ndistribuidos.\n•   Gestión de los Transponders perdidos y/o robados.\n•   Responder a consultas sobre cuentas.\n•   Mantener actualizadas y conciliadas las cuentas de clientes.\n\n259"
+}

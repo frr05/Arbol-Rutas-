@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D06",
+ "pagina": 34,
+ "archivo": "1_licitacion/Circular-Aclaratoria-N_5-parte-1-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 732,
+ "segundos": 12.5,
+ "fecha": "2026-11-18 15:33",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 445,
+ "frac_rara_vlm": 0.015,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "62. En 1.10.13 “PLAN DE OPERACIÓN PARA EL TRÁNSITO DE VEHÍCULOS CON\nSOBREDIMENSIÓN”, se rectifica el artículo, reemplazando el primer párrafo por el\nsiguiente:\n\n“A más tardar 110 (ciento diez) días antes de la fecha estimada para la solicitud de la primera\nPuesta en Servicio Provisoria Parcial de las obras, el Concesionario deberá someter a la\naprobación del Inspector Fiscal un Plan de Operación para el Tránsito de Vehículos con\nSobredimensión para cada Sector, basado en el Documento Nº8 indicado en 1.5.5 letra B).\nLos plazos y procedimientos de revisión, corrección y aprobación del plan indicado, se regirán\npor lo dispuesto en el décimo párrafo de 1.9.1.2, ambos artículos de las presentes Bases de\nLicitación.”\n\n63. En 1.11.2.5 “EXTINCIÓN ANTICIPADA DE LA CONCESIÓN”, modificado previamente\npor Circular Aclaratoria Nº1, se rectifica el cuarto párrafo del artículo, donde dice:\n\n“...\n\nVPI_{m-1} : Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m-1” de explotación, contado\ndesde la fecha de Puesta en Servicio Provisoria de las obras señalada en el\nartículo 1.10.1 de las presentes Bases de Licitación (el mes donde se autoriza\nla Puesta en Servicio Provisoria de las obras es m=1), y actualizado al mes\nanterior al de la Puesta en Servicio Provisoria de las obras.\n\nr_f : Tasa Fija, que para efectos del presente cálculo corresponde a 0,03 (3% real\nanual).\nθ_l : Premio por riesgo, que para efectos del presente cálculo corresponde a 0,04\n(4% real anual).\nu : Duración estimada de la concesión, en meses, contada desde la fecha de\nPuesta en Servicio Provisoria de las obras señalada en el artículo 1.10.1 de\nlas presentes Bases de Licitación, y que se calcula según lo señalado en el\nartículo 1.7.6 de las presentes Bases de Licitación.”\n\ndebe decir:\n\n“...\n\nVPI_{m-1} : Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m-1” de concesión, contado desde\nla fecha de autorización de la Puesta en Servicio Provisoria Parcial de las\nobras correspondiente al Sector A, señalada en el artículo 1.10.1 de las\npresentes Bases de Licitación, y actualizado al mes anterior al de ésta,\ndonde el mes m=1 corresponde al mes en que se autoriza la Puesta en\nServicio Provisoria Parcial de las obras del Sector A.\nr_F : Tasa Fija, que para efectos del presente cálculo corresponde a 0,03 (3% real\nanual).\nθ_l : Premio por riesgo, que para efectos del presente cálculo corresponde a 0,04\n(4% real anual).\nu : Duración estimada de la concesión, en meses, contada desde la fecha de\nautorización de la Puesta en Servicio Provisoria Parcial de las obras del\n\n34"
+}

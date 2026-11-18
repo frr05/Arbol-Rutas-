@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:43",
+ "costo": 0.000668,
+ "usage": {
+  "completion_tokens": 1121,
+  "prompt_tokens": 4437,
+  "total_tokens": 5558,
+  "completion_tokens_details": {
+   "reasoning_tokens": 581
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"\", \"2.4.5.4\", \"\", \"\", \"\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B66-a\", \"1.13.8.1 letras d) y f)\", \"80-100\", \"Incumplimiento de la obligaci\\u00f3n de publicar y difundir los nuevos valores de tarifas en los t\\u00e9rminos indicados en el art\\u00edculo.\", \"Cada vez\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B82\", \"1.7.7.4 y 1.12.6\", \"200-300\", \"La entrega de informaci\\u00f3n con errores atribuibles a negligencia de la Sociedad Concesionaria.\", \"Cada vez\", \"Si se comprobare, posteriormente a la aplicaci\\u00f3n de esta multa, que los errores se deb\\u00edan a la entrega de informaci\\u00f3n con datos o antecedentes notoriamente no fidedignos, se aplicar\\u00e1 una multa adicional conforme a lo establecido en A38.\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B82-a\", \"2.2.2.16\", \"200-300\", \"La entrega de informaci\\u00f3n con errores atribuibles a negligencia de la Sociedad Concesionaria.\", \"Cada vez\", \"Si se comprobare, posteriormente a la aplicaci\\u00f3n de esta multa, que los errores se deb\\u00edan a la entrega de informaci\\u00f3n con datos o antecedentes notoriamente no fidedignos, se aplicar\\u00e1 una multa adicional conforme a lo establecido en A47.\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B83-a\", \"1.7.7.4\", \"60-80\", \"Incumplimiento del plazo se\\u00f1alado en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"]], \"notas\": null}]}"
+}

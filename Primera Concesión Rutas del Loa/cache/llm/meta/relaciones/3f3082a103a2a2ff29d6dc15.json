@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:43",
+ "costo": 0.00055,
+ "usage": {
+  "completion_tokens": 705,
+  "prompt_tokens": 4093,
+  "total_tokens": 4798,
+  "completion_tokens_details": {
+   "reasoning_tokens": 488
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.13\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"proyecto de paisajismo para el \\u00c1rea de Servicios Generales y Atenci\\u00f3n de Emergencias se\\u00f1alada en 2.3.3.1, para los enlaces definidos en 2.3.1.3, ambos art\\u00edculos\", \"debe_decir\": \"proyecto de paisajismo para el \\u00c1rea de Servicios Generales y Atenci\\u00f3n de Emergencias se\\u00f1alada en 2.3.3.1, para los Miradores se\\u00f1alados en 2.3.1.8.4, para los enlaces definidos en 2.3.1.3, todos art\\u00edculos\"}]}"
+}

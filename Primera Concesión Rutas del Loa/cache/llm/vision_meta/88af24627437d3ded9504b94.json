@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:37",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 825,
+  "prompt_tokens": 4196,
+  "total_tokens": 5021,
+  "completion_tokens_details": {
+   "reasoning_tokens": 377
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Se reemplaza la multa A36 por la siguiente:\n\nA36 | 2.7.2 | 350-490 | La no implementación de las medidas del Plan de Manejo Ambiental y Territorial Mínimo. | Cada vez |\n\n• Se reemplaza la multa B34 por la siguiente:\n\nB34 | 2.3.5 | 80-100 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |\n\n• Se reemplaza la multa B72 por la siguiente:\n\nB72 | 2.4.3.1 | 80-100 | Incumplimiento de cualquiera de las obligaciones establecidas en el artículo, que no tenga asociada una multa específica. | Cada vez |\n\n• Se reemplaza la multa B105 por la siguiente:\n\nB105 | 1.8.17 | 250-300 | El incumplimiento de la obligación señalada en el artículo y/o del pago que corresponda. | Cada vez |\n\n• Se reemplaza la multa C51 por la siguiente:\n\nC51 | 2.4.3.2 | 6-10 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el estado del Equipo Estadístico de Peso, una vez vencido el plazo de restauración. | Cada día |\n\n• Se eliminan las multas B68 y B81.\n\n13. En 1.8.18 “NUEVOS ACCESOS A LA VÍA CONCESIONADA U OTRAS OBRAS REQUERIDAS POR TERCEROS DENTRO DEL ÁREA DE LA CONCESIÓN”, modificado previamente por Circulares Aclaratorias N°1 y N°5, se rectifica, adicionando como nuevo último párrafo del artículo el siguiente:\n\n“En todo caso, en el desarrollo de los Proyectos de Ingeniería de Detalle el Concesionario deberá siempre considerar que todo predio deberá contar con una solución de acceso\n\nCIRCULAR ACLARATORIA N°6. CONCESIÓN VIAL RUTAS DEL LOA.\n7"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:05",
+ "costo": 0.000532,
+ "usage": {
+  "completion_tokens": 558,
+  "prompt_tokens": 4201,
+  "total_tokens": 4759,
+  "completion_tokens_details": {
+   "reasoning_tokens": 446
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.3.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P13\"], \"donde_dice\": \"de las presentes Bases de Licitaci\\u00f3n, pudiendo \\u00e9ste ser presentado en forma\", \"debe_decir\": \"de las presentes Bases de Licitaci\\u00f3n, debiendo \\u00e9ste ser presentado en forma\"}]}"
+}

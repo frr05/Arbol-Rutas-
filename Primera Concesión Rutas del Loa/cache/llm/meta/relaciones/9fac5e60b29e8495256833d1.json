@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:46",
+ "costo": 0.000347,
+ "usage": {
+  "completion_tokens": 608,
+  "prompt_tokens": 2249,
+  "total_tokens": 2857,
+  "completion_tokens_details": {
+   "reasoning_tokens": 387
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 19.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.5.6\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"S\\u00f3lo se considerar\\u00e1n las Ofertas Econ\\u00f3micas que se presenten en dicho Formulario firmado por el DGOP, sin enmiendas, tachaduras, ni condicionamientos de ning\\u00fan tipo, que vengan en el Formulario firmado por el DGOP y no ser\\u00e1n considerados documentos adicionales que adjunte el Licitante o Grupo Licitante.\", \"debe_decir\": \"S\\u00f3lo se considerar\\u00e1n las Ofertas Econ\\u00f3micas que se presenten en dicho Formulario, sin enmiendas, tachaduras, ni condicionamientos de ning\\u00fan tipo, y no ser\\u00e1n considerados documentos adicionales que adjunte el Licitante o Grupo Licitante.\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:16",
+ "costo": 0.000578,
+ "usage": {
+  "completion_tokens": 794,
+  "prompt_tokens": 4196,
+  "total_tokens": 4990,
+  "completion_tokens_details": {
+   "reasoning_tokens": 213
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "|  | Artículo Bases de Licitación | Rango Multa (UTM) | Tipo de Infracción | Criterio de Aplicación | Otros |\n| B79 | 2.4.5.3 | 80-100 | La no instalación de señalización informativa relativa al tiempo máximo de espera en cola, por pista y por usuario, además de indicar la posibilidad de reclamar a los usuarios mediante el Sistema de Sugerencias, Consultas y Reclamos. | Cada vez |  |\n| B80 | 2.4.6.6 | 80-100 | El incumplimiento de cualquiera de los plazos establecidos en el artículo. | Cada día |  |\n| B81 | 2.7.2 | 80-100 | El incumplimiento de los plazos establecidos en el artículo. | Cada día |  |\n|  | c) Durante Ambas Etapas |  |  |  |  |\n| B82 | 1.7.7.4, 1.12.6 y 2.2.2.16 | 200-300 | La entrega de información con errores atribuibles a negligencia de la Sociedad Concesionaria, que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada día | Si se comprobare, posteriormente a la aplicación de esta multa, que los errores se debían a la entrega de antecedentes notoriamente no fidedignos que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión, se aplicará una multa adicional conforme a lo establecido en A38. |\n| B83 | 1.7.7.4, 1.12.6 y 2.2.2.16 | 80-100 | La reincidencia en la entrega de información incompleta. | Cada vez |  |\n| B84 | 1.8.1.2 | 100-150 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |  |\n| B85 | 1.8.1.2 | 250-300 | Incumplimiento de las obligaciones establecidas en el artículo. | Cada vez |  |\n| B86 | 1.8.6 | 200-300 | Incumplimiento de las obligaciones señaladas en el artículo. | Cada vez |  |\n| B87 | 1.8.6 | 80-100 | Incumplimiento de los plazos señalados en el artículo. | Cada día |  |\n| B88 | 1.8.8.1 | 80-100 | Desistimiento de la adquisición de terrenos sin causa justificada, o informado con posterioridad al plazo señalado en el artículo. | Cada vez |  |\n\n82"
+}

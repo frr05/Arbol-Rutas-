@@ -1,0 +1,31 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 182,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": "Tabla N°13: Afectación de la disponibilidad de la vía por Sentido de Circulación",
+   "encabezados": [
+    "Porcentaje de cobro de la tarifa vigente por Sentido de Circulación",
+    "Afectación por Sentido de Circulación"
+   ],
+   "filas": [
+    [
+     "50 %",
+     "Tránsito circula en una pista, dentro de las calzadas de la concesión."
+    ],
+    [
+     "40 %",
+     "En uno o más sectores, el tránsito es desviado fuera de las calzadas de la concesión, por dos pistas."
+    ],
+    [
+     "30 %",
+     "En uno o más sectores, el tránsito es desviado fuera de las calzadas de la concesión, por una pista."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

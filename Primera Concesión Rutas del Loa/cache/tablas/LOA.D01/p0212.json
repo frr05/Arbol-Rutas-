@@ -1,0 +1,64 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 212,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 23: Ejes Equivalentes Mínimos a considerar en el diseño de Pavimentos de la Via Expresa y de los Lazos, Ramales y Otras Pistas de Enlace",
+   "encabezados": [
+    "Sector",
+    "Dm Inicio (1)",
+    "Dm Final (1)",
+    "Ejes Equivalentes (EE) Mínimos Asfalto",
+    "Ejes Equivalentes (EE) Mínimos Hormigón"
+   ],
+   "filas": [
+    [
+     "Ruta 25",
+     "0.000",
+     "111.900",
+     "30.100.000",
+     "36.500.000"
+    ],
+    [
+     "Circunvalación Oriente a Calama",
+     "0.000",
+     "11.600",
+     "23.500.000",
+     "28.500.000"
+    ],
+    [
+     "Circunvalación Oriente a Calama",
+     "11.600",
+     "18.500",
+     "28.500.000",
+     "34.500.000"
+    ],
+    [
+     "Circunvalación Oriente a Calama",
+     "18.500",
+     "25.500",
+     "21.000.000",
+     "25.500.000"
+    ],
+    [
+     "Lazos, Ramales, y Ejes Secundarios de Enlaces, Pistas de Retorno, que incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento.",
+     "Lazos, Ramales, y Ejes Secundarios de Enlaces, Pistas de Retorno, que incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento.",
+     "Lazos, Ramales, y Ejes Secundarios de Enlaces, Pistas de Retorno, que incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento.",
+     "15.000.000(2) 12.000.000(3)",
+     "18.000.000(2) 15.000.000(3)"
+    ],
+    [
+     "Calles de Servicio",
+     "Calles de Servicio",
+     "Calles de Servicio",
+     "3.400.000",
+     "4.100.000"
+    ]
+   ],
+   "notas": "Notas: (1) Los límites indicados en la Tabla N° 23 son aproximados y netamente referenciales. (2) EE estimados para lazos, ramales y ejes secundarios de enlaces, pistas de retorno, incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento de la Ruta 25. (3) EE estimados para lazos, ramales y ejes secundarios de enlaces, incluye las pistas de cambio de velocidad y las pistas de entrecruzamiento de la Circunvalación Oriente a Calama."
+  }
+ ]
+}

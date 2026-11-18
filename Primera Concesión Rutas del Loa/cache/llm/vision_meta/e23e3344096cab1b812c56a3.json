@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.000686,
+ "usage": {
+  "completion_tokens": 1330,
+  "prompt_tokens": 4196,
+  "total_tokens": 5526,
+  "completion_tokens_details": {
+   "reasoning_tokens": 127
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.5,
+ "truncado": false,
+ "texto": "| DESCRIPCIÓN | UNIDAD | (UF)\n613-5 | Construcción de Foso Drenante | m | 5,3009\n613-6 | Encauzamiento | m³ | 0,1503\n614-1 | Revestimiento de Canales, Fosos y Contrafosos | m³ | 6,6578\n614-2a | Sumideros tipo R1 | Nº | 13,8524\n614-2b | Sumideros de Aguas Lluvias Mixto tipo LR | Nº | 9,6886\n614-2c | Sumidero en Mediana con Descarga a Obra de Arte | Nº | 7,7069\n615-1 | Barcabanas de Desagüe | Nº | 3,5370\n616-1 | Protección de Taludes con Hidrosiembra Controlada | m² | 0,0937\n5700 | ELEMENTOS DE CONTROL Y SEGURIDAD |  | \n701-1 | Cerco de Alambre de Púa | m | 0,1520\n701-2 | Cerco Especial | m | 0,9000\n701-3 | Portones de Una Hoja | Nº | 6,3041\n701-4 | Portones de Dos Hojas | Nº | 11,2476\n702-1A | Señalización Vertical Lateral Tipo 1 (donde 1,0 m²< Área) | Nº | 4,2130\n702-1B | Señalización Vertical Lateral Tipo 2 (donde 1,0 m² < Área < 2,0 m² | Nº | 9,2253\n702-1C | Señalización Vertical Lateral Tipo 3 (donde 2,0 m² < Área < 3,0 m² | Nº | 12,9916\n702-1D | Señalización Vertical Lateral Tipo 4 (donde 3,0 m² < Área < 10,0 m² | Nº | 18,8806\n702-1E | Señalización Vertical Lateral, de Gran Tamaño (donde Área > 10,0 m²) | Nº | 28,2357\n702-3 | Señalización Vertical sobre la Calzada | Nº | 23,5582\n702-5 | Señalización de Canalización y Balizamiento | Nº | 1,4560\n702-5A | Delineadores Verticales Simples | Nº | 2,1386\n702-5B | Baliza Indicadora de Ruta y Kilometradora | Nº | 1,8536\n702-5C | Baliza Kilometradora | Nº | 0,8708\n702-5e | Hito de Arista | Nº | 1,6246\n702-5F | Baliza Kilometradora - Hectométrica | Nº | 0,5000\n703-1 | Bandera Portaseñal | Nº | 143,9550\n703-2B | Marco Portaseñal en Tres Pistas | Nº | 353,7360\n704-1 | Demarcación del Pavimento, Línea Central Continua | Km | 18,1350\n704-2 | Demarcación del Pavimento, Línea Central Segmentada | Km | 15,0120\n704-4 | Demarcación del Pavimento, Línea Lateral Segmentada | Km | 11,3619\n704-5 | Demarcación del Pavimento, Línea Lateral Continua | Km | 16,9254\n704-6 | Demarcación del Pavimento, Líneas, Achurados, Símbolos y Leyendas | m² | 0,5108\n705-1 | Tachas Reflectantes | Nº | 0,1558\n706-1 | Casetas para Paraderos de la Locomoción Colectiva | Nº | 69,8507\n707-1 | Barreras de Contención Metálicas Laterales |  | \n707-1a | Barreras Metálicas Lateral, con Nivel de Contención N2 | m | 1,4507\n707-1b | Barreras Metálicas Lateral, con Nivel de Contención H1 | m | 1,6740\n707-1c | Barreras Metálicas Lateral, con Nivel de Contención H2 | m | 3,6036\n707-1d | Barreras Metálicas Lateral, con Nivel de Contención H3 | m | 3,9499\n707-1e | Barreras Metálicas Lateral, con Nivel de Contención H4a | m | 4,2962\n707-1f | Barreras Metálicas Lateral, con Nivel de Contención H4b | m | 4,7736\n707-2 | Barreras de Contención Metálicas Simétricas |  | \n707-2a | Barreras Metálicas Simétrica, con Nivel de Contención N2 | m | 2,1622\n707-2b | Barreras Metálicas Simétrica, con Nivel de Contención H1 | m | 2,4662\n707-2c | Barreras Metálicas Simétrica, con Nivel de Contención H2 | m | 3,4795\n707-2d | Barreras Metálicas Simétrica, con Nivel de Contención H3 | m | 4,4928\n707-2e | Barreras Metálicas Simétrica, con Nivel de Contención H4a | m | 5,2884\n400"
+}

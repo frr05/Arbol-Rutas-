@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:39",
+ "costo": 0.000533,
+ "usage": {
+  "completion_tokens": 564,
+  "prompt_tokens": 4199,
+  "total_tokens": 4763,
+  "completion_tokens_details": {
+   "reasoning_tokens": 102
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "Biblioteca del Congreso Nacional de Chile Legislación chilena\n\nAño Calendario Explotación | Ingresos Mínimos Garantizados (UF)\n1 | 280.369\n2 | 290.182\n3 | 300.338\n4 | 310.850\n5 | 321.730\n6 | 332.990\n7 | 344.645\n8 | 356.707\n9 | 369.192\n10 | 382.114\n11 | 395.488\n12 | 409.330\n13 | 423.657\n14 | 438.485\n15 | 453.831\n16 | 469.716\n17 | 486.156\n18 | 503.171\n19 | 520.782\n20 | 539.009\n\nPara efectos de este mecanismo de Ingresos Mínimos Garantizados, se establece como primer año calendario de explotación, aquel que comienza el 1º de enero del año en que se hubiere autorizado la Puesta en Servicio Provisoria Parcial de las obras correspondientes al Sector A.\nPara los efectos del cálculo del pago de parte del Estado, para el primer y último año calendario de explotación de la concesión, en el caso que considere menos de 12 meses de explotación dentro de dicho año calendario, contados desde la Puesta en Servicio Provisoria Parcial de las obras correspondiente al Sector A, los Ingresos Mínimos Garantizados será por la proporción (a razón de 1/12 veces el Ymin,t por mes) de los meses que efectivamente operó la concesión. Para estos efectos sólo se considerarán los meses calendarios completos en que se explotó la concesión.\nEn el caso que la concesión se extinga antes del término del plazo de cobertura de los Ingresos Mínimos Garantizados, por alguna de las causas señaladas en el artículo 1.11.2 de las Bases de Licitación, la Sociedad Concesionaria, a contar de la fecha de extinción de la concesión, no tendrá derecho a percibir dichos Ingresos Mínimos.\n\nBiblioteca del Congreso Nacional de Chile - www.leychile.cl - documento generado el 11-Jun-2020"
+}

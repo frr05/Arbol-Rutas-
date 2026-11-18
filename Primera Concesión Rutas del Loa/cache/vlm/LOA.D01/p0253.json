@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 253,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 567,
+ "segundos": 13.6,
+ "fecha": "2026-11-18 15:22",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 410,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Clasificación de vehículos\n• Velocidad del vehículo\n• Posición del vehículo dentro de la pista\n• Una señal de disparo a la Cámara del Subsistema Automático de detección de discrepancias o de Fiscalización para la captación de imagen\n• Adicionalmente deberá contener facilidades para el monitoreo del flujo de tráfico\nLa información recogida por el sistema deberá incluir, a lo menos, la altura, el largo y el ancho del vehículo, su posición en la pista y su velocidad.\n\nvi) Subsistema automático de detección de discrepancias o de fiscalización\nEl Concesionario deberá implementar y entregar un subsistema de fiscalización de discrepancias o de fiscalización de categoría, altamente automatizado y comprobado en terreno, el cual entregue información sobre diferencias entre la categoría registrada en el TAG o Transponder y la categoría obtenida a través de los sistemas de clasificación vehicular.\n\nEl subsistema deberá ser instalado en todas las Pistas de Cobro de manera que cubra toda la extensión de la pista, incluyendo todas las pistas y bermas, de manera que tenga la capacidad de captar las imágenes de las placas patentes de todos los vehículos para los que se registraron discrepancias. Estas imágenes deberán ser digitalizadas y asociadas con la información de la transacción, almacenadas localmente y en el sistema de captación de imágenes del servidor de Plaza.\n\nEl registro de la posible discrepancia contendrá imágenes codificadas digitalmente, junto con la siguiente información, a lo menos, de la transacción:\n\n• Número de la pista.\n• Número de la transacción.\n• Fecha y hora de la transacción.\n• Identificador del Transponder.\n• Categoría de vehículo registrada en el Transponder.\n• Categoría del vehículo detectada.\n\nEstas imágenes y datos de la transacción de la posible discrepancia deberán ser enviados al Centro de Operaciones, donde se pueda verificar y leer la información de la placa patente e ingresarla al sistema.\n\n2.2.3.6.3.1 TECNOLOGÍA DE COMUNICACIONES TRANSPONDER –\nANTENA\nLa transacción básica originada en la comunicación entre el TAG, instalado en el vehículo que utiliza las Pistas de Cobro con Telepeaje, y las antenas fijas del mismo, debe cumplir con lo establecido en el documento ST-1: Sistemas Electrónicos de Cobro y Otras Aplicaciones “Especificación para la Interoperabilidad en la Transacción Antena – Transponder”, en su versión vigente.\n\nLos dispositivos TAG o Transponder deberán estar homologados para ser distribuidos en el mercado chileno a través del Estándar Técnico del Ministerio de Obras Públicas “ST-2: Conformance Tests to the Specification for Interoperability in the Beacon - Transponder\n\n253"
+}

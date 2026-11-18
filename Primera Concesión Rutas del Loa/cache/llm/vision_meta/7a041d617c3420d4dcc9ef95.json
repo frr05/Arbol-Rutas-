@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:39",
+ "costo": 0.000478,
+ "usage": {
+  "completion_tokens": 288,
+  "prompt_tokens": 4199,
+  "total_tokens": 4487,
+  "completion_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "truncado": false,
+ "texto": "Biblioteca del Congreso Nacional de Chile Legislación chilena\n\nLo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Javier Osorio\nSepúlveda, Subsecretario de Obras Públicas Subrogante.\n\nBiblioteca del Congreso Nacional de Chile - www.leychile.cl - documento generado el 11-Jun-2020"
+}

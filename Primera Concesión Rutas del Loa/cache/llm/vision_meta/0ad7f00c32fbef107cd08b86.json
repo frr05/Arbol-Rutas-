@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 901,
+  "prompt_tokens": 4410,
+  "total_tokens": 5311,
+  "completion_tokens_details": {
+   "reasoning_tokens": 246
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B97\", \"1.8.15\\nletra c)\", \"200-300\", \"La no denuncia y tramitación\\noportuna ante la Compañía de\\nSeguros de los eventuales siniestros.\", \"Cada vez\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B97-a\", \"1.8.15\\nletra c)\", \"200-300\", \"No mantener vigente la póliza de\\nSeguro de Responsabilidad Civil\\npor Daños a Terceros.\", \"Cada día\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B104\", \"1.8.16\\nletra c)\", \"200-300\", \"No mantener vigente la póliza de\\nSeguro por Catástrofe.\", \"Cada día\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"B109-a\", \"1.14.2.1\", \"150-200\", \"Incumplimiento de la obligación\\nde efectuar los ajustes a la\\nimplementación de la Tecnología\\nde Cobro en la forma exigida por\\nel Inspector Fiscal.\", \"Cada vez\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"C1\", \"1.8.6.1\", \"40-60\", \"Incumplimiento de los plazos\\nseñalados en el artículo.\", \"Cada día\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"C8\", \"2.2.2.22\", \"30-50\", \"Incumplimiento del plazo\\nestablecido en el artículo.\", \"Cada día\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"C17\", \"1.13.8.1\\nletras d) y\\nf)\", \"30-50\", \"Incumplimiento del plazo para\\npublicar y difundir los nuevos\\nvalores de tarifas que entran a regir.\", \"Cada día\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"C69\", \"2.4.4.1\", \"3-5\", \"Incumplimiento por parte de la\\nSociedad Concesionaria del umbral\\nexigido para las obras de\\nreparaciones mayores, una vez\\nvencido el plazo de restauración.\", \"Cada hora\", \"\"]], \"notas\": null}]}"
+}

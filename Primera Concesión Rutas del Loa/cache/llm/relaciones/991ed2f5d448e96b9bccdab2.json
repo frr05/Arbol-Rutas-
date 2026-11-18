@@ -1,0 +1,42 @@
+{
+ "tarea": "relaciones",
+ "modelo": "deepseek/deepseek-v4-flash",
+ "fecha": "2026-11-18 15:51",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "1.12.4",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P6"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "el costo de construcción del período y la base imponible del IVA, acompañando fotocopia de los respectivos documentos",
+    "debe_decir": "el costo de construcción del período y la base imponible del IVA, acompañando copia simple de los respectivos documentos",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.12.4",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P6"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "Dichos documentos podrán ser revisados por el Inspector Fiscal o por los profesionales que él designe en su representación, en las oficinas del Concesionario",
+    "debe_decir": "Los originales de dichos documentos serán revisados por el Inspector Fiscal o por los profesionales que él designe en su representación, en las oficinas del Concesionario",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.12.4",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P9"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": ", debiendo acompañar un certificado emitido por auditores externos en que se acredite la totalidad de los ingresos devengados durante el período señalado. Junto con la factura respectiva, deberá entregarse además una relación escrita que de cuenta detalladamente de los documentos que acrediten el pago por parte del Concesionario de los bienes y/o derechos que adquiera durante el periodo informado con motivo de las labores de conservación, reparación y explotación. Dichos documentos podrán ser acompañados en copias simples. El Inspector Fiscal tendrá 30 (treinta)",
+    "debe_decir": ", debiendo acompañar un certificado original emitido por auditores externos en que se acredite la totalidad de los ingresos devengados durante el periodo señalado. Junto con la factura respectiva, deberá entregarse además una relación escrita que dé cuenta detalladamente de los documentos que acrediten el pago por parte del Concesionario de solo los bienes y/o derechos que adquiera durante el periodo informado con motivo de las labores de conservación, reparación y explotación. Dichos documentos podrán ser acompañados en copias simples, cuyos originales serán revisados por el Inspector Fiscal o por los profesionales que él designe en su representación, en las oficinas del Concesionario. El Inspector Fiscal tendrá 30 (treinta)",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

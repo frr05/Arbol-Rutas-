@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:47",
+ "costo": 0.000385,
+ "usage": {
+  "completion_tokens": 427,
+  "prompt_tokens": 2995,
+  "total_tokens": 3422,
+  "completion_tokens_details": {
+   "reasoning_tokens": 343
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.10.2.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P10\"], \"donde_dice\": \"como as\\u00ed mismo, el incumplimiento de las medidas\", \"debe_decir\": \"como asimismo, el incumplimiento de las medidas\"}]}"
+}

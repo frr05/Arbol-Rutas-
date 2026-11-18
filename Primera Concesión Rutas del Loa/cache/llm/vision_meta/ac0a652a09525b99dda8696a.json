@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:29",
+ "costo": 0.000681,
+ "usage": {
+  "completion_tokens": 1305,
+  "prompt_tokens": 4196,
+  "total_tokens": 5501,
+  "completion_tokens_details": {
+   "reasoning_tokens": 678
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.2,
+ "truncado": false,
+ "texto": "85. En 2.4.5.3 “OPERACIÓN DE PLAZA DE PEAJE”, se rectifica el artículo de la siguiente\nmanera:\n\n• Se reemplaza el séptimo párrafo por el siguiente:\n\n“Si la condición establecida en el párrafo anterior para los TECP, se cumple durante cuatro meses\nconsecutivos, la Sociedad Concesionaria deberá construir o instalar nuevas pistas con tecnología de\npeaje manual, o en caso de haberse cumplido el máximo permitido para casetas de peaje\nmanual, deberá implementar pistas con Telepeaje en la plaza de peaje y serán exigibles en el\nplazo de 6 (seis) meses o 19 (diecinueve) meses respectivamente, contado desde el requerimiento\ndel Inspector Fiscal a través del Libro de Explotación de la Obra. El incumplimiento de la\nconstrucción o instalación de nuevas pistas, tanto de tecnología Manual como de Telepeaje, en los\nplazos establecidos, dará origen al cobro de las multas que se establezcan según el artículo 1.8.11\nde las presentes Bases de Licitación.”\n\n• En el octavo párrafo, donde dice:\n\n“…TECP ha sobrepasado los 4 (cuatro) minutos por circunstancias…”\n\ndebe decir:\n\n“…TECP ha sobrepasado los 3 (tres) minutos por circunstancias…”\n\n86. En 2.4.8.5 “INFORMES TRIMESTRALES”, se reemplaza el artículo por el siguiente:\n\n“Dentro de los primeros 8 (ocho) días del trimestre siguiente al informado, el Concesionario\nentregará al Inspector Fiscal un informe sobre el inventario, estado de los equipos, reemplazo de\nequipos, software y hardware, suministrados bajo el contrato conforme a lo establecido en el\nartículo 2.2.3.6.5.3 ítem x) de las presentes Bases de Licitación.”\n\n87. En 2.6.1 “PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS\nDURANTE LA ETAPA DE CONSTRUCCIÓN”, se rectifica la Tabla N°34 “Medidas mínimas a\nconsiderar en el Plan de Medidas de Control de Accidentes o Contingencias durante la Etapa de\nConstrucción” del artículo, de la siguiente manera:\n\n• Donde dice:\n\nDerrame de sustancias peligrosas – Transporte | Se aplican las mismas acciones de contingencia que para accidentes en la ruta -punto anterior- y además: - El supervisor correspondiente deberá trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma rápida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice. ...\n\ndebe decir:\n\nDerrame de sustancias peligrosas – Transporte | Se aplican las mismas acciones de contingencia que para \"Accidentes en la ruta\" -punto anterior- y además:\n\n448"
+}

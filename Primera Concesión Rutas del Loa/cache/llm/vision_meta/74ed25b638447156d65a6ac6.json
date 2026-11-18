@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.00057,
+ "usage": {
+  "completion_tokens": 754,
+  "prompt_tokens": 4196,
+  "total_tokens": 4950,
+  "completion_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.5,
+ "truncado": false,
+ "texto": "Tabla Nº14: Sector permitido para ubicar la Plaza de Peaje\nDescripción | Dm aprox.\nRuta 25: Carmen Alto - Calama | 72.700 – 77.900\n\nLa Sociedad Concesionaria deberá dimensionar adecuadamente la cantidad de pistas por sentido que operarán en cada hora.\n\nLa plaza de peaje deberá contar con una pista especial a cada lado de la ruta, que permita el tránsito de vehículos del tipo 7 y 8 según de indica en la Tabla Nº 9. Si por condiciones topográficas o de otra naturaleza, no es posible la habilitación de estas pistas, la Sociedad Concesionaria deberá presentar un plan alternativo al Inspector Fiscal que permita el paso de los vehículos de sobre-dimensión.\n\nEl incumplimiento de las obligaciones señaladas en este artículo, hará incurrir a la Sociedad Concesionaria en las multas que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n1.14.1 PRECISIONES A LA TECNOLOGÍA DE PEAJE MANUAL PARA EL COBRO DE PEAJES\n\nLa implementación de la tecnología de peaje manual para el cobro de peajes deberá incluir el suministro de todos los equipos, los servicios y los procesos para realizar todas las operaciones necesarias; además, deberá proporcionar un sistema con capacidad suficiente para garantizar el más alto grado de rendición de cuentas y auditabilidad. Sin perjuicio de lo anterior, dicha tecnología deberá ser sometida a la aprobación del Inspector Fiscal, previo a su implementación.\n\nSerá obligatorio en este sistema, implementar, al menos, 3 (tres) pistas de cobro que operen en el sentido de mayor flujo, dejando, al menos, 2 (pistas) para el sentido de tránsito contrario. La cantidad de pistas a implemetar con tecnología de peaje manual para el cobro de peajes, será como máximo de 8 (ocho), durante todo el tiempo de duración de la concesión. Las especificaciones técnicas de esta tecnología de cobro, se encuentran detalladas en el artículo 2.2.3 de las presentes Bases de Licitación.\n\n1.14.2 PRECISIONES A LA TECNOLOGÍA DE COBRO ELECTRÓNICO O TELEPEAJE NON STOP PARA EL COBRO DE PEAJES\n\n1.14.2.1 REQUERIMIENTOS GENERALES\n\nEn caso de implementarse la tecnología de Telepeaje, ésta deberá incluir el suministro de todos los equipos, los servicios y los procesos para realizar todas las operaciones necesarias; además, deberá proporcionar un sistema con capacidad suficiente para garantizar el más alto grado de rendición de cuentas y auditabilidad. Sin perjuicio de lo anterior, dicha tecnología deberá ser sometida a la aprobación del Inspector Fiscal, previo a su implementación.\n\nEsta tecnología deberá ser implementada en los siguientes casos:\n\n183"
+}

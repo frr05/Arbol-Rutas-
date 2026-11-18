@@ -1,0 +1,60 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 172,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 11: Factor de Tarifas para cada Tipo de Vehículo",
+   "encabezados": [
+    "Tipo",
+    "Clase de Vehículo",
+    "Factor (F)"
+   ],
+   "filas": [
+    [
+     "1",
+     "Motos, cuatrimotos y motonetas",
+     "0,3"
+    ],
+    [
+     "2",
+     "Autos y camionetas, con o sin remolque",
+     "FVL"
+    ],
+    [
+     "3",
+     "Van / Station vagon, con capacidad superior a 9 pasajeros, buses de dos ejes que no superen las dimensiones máximas permitidas.",
+     "1,8"
+    ],
+    [
+     "4",
+     "Camiones de dos ejes, camionetas de doble rueda trasera, maquinarias agrícolas y maquinarias de construcción que no superen las dimensiones máximas permitidas.",
+     "3,2"
+    ],
+    [
+     "5",
+     "Buses de más de dos ejes que no superen las dimensiones máximas permitidas.",
+     "3,2"
+    ],
+    [
+     "6",
+     "Camiones de más de dos ejes que no superen las dimensiones máximas permitidas.",
+     "5,0"
+    ],
+    [
+     "7",
+     "Vehículos que superan las dimensiones máximas permitidas, con ancho mayor a 2,6 metros y menor o igual a 4,5 metros y/o largo mayor a 23 metros y menor o igual a 30 metros independiente del número de ejes.",
+     "10,0"
+    ],
+    [
+     "8",
+     "Vehículos que superan las dimensiones máximas permitidas, con ancho mayor a 4,5 metros y/o largo mayor a 30 metros independiente del número de ejes.",
+     "20,0"
+    ]
+   ],
+   "notas": "Nota: En la vía concesionada regirán las normas de dimensiones máximas de los vehículos establecidas para los caminos públicos y contenidas en la Resolución N° 1 de 1995 del MTT."
+  }
+ ]
+}

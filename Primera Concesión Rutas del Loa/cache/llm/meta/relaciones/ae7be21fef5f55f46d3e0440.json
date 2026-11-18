@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:06",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 728,
+  "prompt_tokens": 4756,
+  "total_tokens": 5484,
+  "completion_tokens_details": {
+   "reasoning_tokens": 540
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P1\"], \"texto_nuevo\": [552, 556]}, {\"articulo\": \"2.4.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"atenci\\u00f3n en caso de emergencias e incidentes en las rutas, cobro de peajes, postes S.O.S., mediciones de flujos, iluminaci\\u00f3n,\", \"debe_decir\": \"atenci\\u00f3n en caso de emergencias e incidentes en las rutas, cobro de peajes, Tel\\u00e9fonos S.O.S., mediciones de flujos, iluminaci\\u00f3n,\"}]}"
+}

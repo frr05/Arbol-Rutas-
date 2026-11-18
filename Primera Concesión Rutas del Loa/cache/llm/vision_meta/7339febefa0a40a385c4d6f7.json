@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:29",
+ "costo": 0.000669,
+ "usage": {
+  "completion_tokens": 1249,
+  "prompt_tokens": 4196,
+  "total_tokens": 5445,
+  "completion_tokens_details": {
+   "reasoning_tokens": 658
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.2,
+ "truncado": false,
+ "texto": "60. En 2.2.2.21 “PROYECTOS DE RECUPERACIÓN O CAMBIO DEL ESTÁNDAR PARA LAS\nOBRAS PREEXISTENTES”, se enmienda el primer párrafo del artículo de la siguiente manera:\n\n• Donde dice:\n\n“...deberán considerar las obras contenidas en la Tabla N°31 de las presentes Bases...”\n\ndebe decir:\n\n“...deberán considerar las obras contenidas en la Tabla N°32 de las presentes Bases...”\n\n61. En 2.2.3.4 “ADMINISTRACIÓN DE LAS TARIFAS DE PEAJE”, se rectifica el artículo de la\nsiguiente manera:\n\n• Se reemplazan el primer y segundo párrafos por los siguientes:\n\n“El sistema de peaje deberá tener la capacidad de implementar todos los métodos necesarios de\ntarificación autorizados por el MOP, tales como los basados en la hora del día y en la congestión\ndel tráfico.\n\nEl sistema de peaje deberá permitir, como mínimo, implementar estructuras tarifarias de peaje\npara cualquier período predefinido. Estas estructuras tarifarias deberán poder ser configuradas\npor operadores autorizados por la Sociedad Concesionaria, teniendo la libertad de crear\ndiversas tablas de estructura tarifaria. Una vez que se haya aplicado la tabla de estructura\ntarifaria, a ésta se le dará una identificación única y no podrá ser modificada. Cuando se\nrequiera hacer alguna modificación a la estructura tarifaria utilizada, se deberá generar una\nnueva tabla de estructura tarifaria en reemplazo de la anterior.”\n\n• Se elimina el siguiente cuarto párrafo.\n\n“El usuario de sistema deberá tener la libertad de crear todas las tablas de tarifas que él considere\nnecesarias, pero éstas no podrán ser modificadas y contendrá una identificación única, una vez que\néstas hayan sido aplicadas por primera vez.”\n\n62. En 2.2.3.5 “ESPECIFICACIONES A LA TECNOLOGÍA DE PEAJE MANUAL PARA EL\nCOBRO DE PEAJES”, se rectifica el artículo, adicionando el siguiente nuevo párrafo:\n\n“La tecnología de cobro deberá incluir el suministro de todos los equipos, los servicios y los\nprocesos para realizar todas las operaciones necesarias; además, deberá proporcionar un\nsistema con capacidades que garanticen el más alto grado de rendición de cuentas y\nauditabilidad.”\n\n63. En 2.2.3.5.2 “SERVIDOR DE PLAZA”, se rectifica el artículo de la siguiente manera:\n\n• En el número i) “Configuración del Servidor de Plaza”, se reemplaza el cuarto párrafo por el\nsiguiente:\n\n“El sistema deberá ofrecer una amplia gama de mecanismos de archivo, respaldo y recuperación.\nTambién deberá incorporar procesos automáticos de recuperación rápida. El sistema de\n\n440"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:15",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 827,
+  "prompt_tokens": 4196,
+  "total_tokens": 5023,
+  "completion_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.5,
+ "truncado": false,
+ "texto": "Tabla Nº 3: Infracciones y Multas\n | Artículo Bases de Licitación | Rango Multa (UTM) | Tipo de Infracción | Criterio de Aplicación | Otros\nA.- | GRAVES\n | a) Durante la Etapa de Construcción\nA1 | 1.7.7.4 | 350-490 | No invertir capital de la Sociedad Concesionaria en la Obra y/o en instrumentos con liquidez suficiente. | Cada vez |\nA2 | 1.7.7.4 | 350-490 | Reducir capital social de la Sociedad Concesionaria. | Cada vez |\nA3 | 1.8.6.1, letra n) | 2.500-3.000 | Entrega de información manifiestamente inexacta o no fidedigna. | Cada vez. |\nA4 | 1.8.6.1 | 4.000-5.000 | La entrega de información con datos o antecedentes notoriamente no fidedignos, que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada vez |\nA5 | 1.8.19.1.2 | 4.000-5.000 | La entrega de información con datos o antecedentes notoriamente no fidedignos, que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada vez |\nA6 | 1.9.2.4 | 350-490 | Incumplimiento en cualquiera de los plazos máximos de construcción de cada sector. | Cada día |\nA7 | 1.9.2.6 | 350-490 | Incumplimiento en los plazos máximos de los porcentajes mínimos de avance señalados en el artículo. | Cada vez |\nA8 | 1.9.2.6 | 350-490 | Incumplimiento en los plazos máximos de entrega de las Declaraciones de Avance señalados en el artículo. | Cada día |\nA9 | 1.9.2.7 | 350-490 | Incumplimiento del plazo máximo señalado. | Cada día |\nA10 | 1.9.2.9 | 350-490 | Incumplimiento de la obligación de que las empresas contratistas o subcontratistas estén inscritas en primera categoría o superior del Registro de Consultores o Contratistas del MOP, según sea el caso, en la especialidad que corresponda al tipo de obras o estudios a ejecutar. | Cada vez |\nA11 | 1.9.2.9 | 350-490 | Iniciar obras sin que los contratos con los contratistas o subcontratistas hayan sido formalizados en la forma que indica el artículo. | Cada vez |\n71"
+}

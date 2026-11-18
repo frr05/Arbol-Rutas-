@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:23",
+ "costo": 0.000595,
+ "usage": {
+  "completion_tokens": 876,
+  "prompt_tokens": 4196,
+  "total_tokens": 5072,
+  "completion_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.7,
+ "truncado": false,
+ "texto": "Se exceptúan las instalaciones correspondientes a accesos a predios, servicios eléctricos,\ntelefónicos, agua potable y alcantarillado, fibra óptica y atraviesos de oleoductos,\nmineroductos, agua potable u otros de propiedad particular, autorizados por la Dirección de\nVialidad, cuya mantención es de responsabilidad de sus propietarios. La Sociedad\nConcesionaria podrá solicitar a la Dirección de Vialidad los convenios que se hayan firmado\ncon empresas o particulares a este respecto.\n\nLa atribución de cerrar atraviesos o accesos, así como retirar tendidos correspondientes a\nservicios eléctricos, telefónicos, de agua potable, alcantarillados, fibra óptica, etc., es exclusiva\nresponsabilidad de la Dirección de Vialidad a través de informes proporcionados por el\nInspector Fiscal. La Sociedad Concesionaria podrá solicitar la intervención de la Dirección de\nVialidad en la medida que se afecten las operaciones de mantención y operación de la\nconcesión.\n\n2.3.1.15.1 CALZADA PREEXISTENTE\n\nLa Sociedad Concesionaria deberá realizar las obras necesarias en la Ruta 25 que permitan\nmaterializar las obras de rehabilitación y mejoramiento de la calzada preexistente establecidas\nen el Proyecto de Ingeniería de Detalle aprobado por el Inspector Fiscal, que contempla entre\notros aspectos: la construcción de pavimentos nuevos por rectificaciones del trazado en planta\ny/o alzado, así como también obras de recapado.\n\nEn la Tabla Nº 32 siguiente, se detallan las longitudes aproximadas de cada una de estas obras.\n\nTabla Nº 32: Rehabilitación y Mejoramiento de la Calzada Preexistente\n\nDetalle de Obras | Longitud Aproximada km\nConstrucción de Calzadas Nuevas por Ajustes Geométricos en la Calzada Preexistente | 48,9(1)\nMejoramiento Ruta 25, Pasada por Pampa Unión | 1,8\nMejoramiento Ruta 25, Pasada por Sierra Gorda | 3,9\nObras de Recapado Asfáltico | 17,9\n\nNota:\n(1) Además de la longitud indicada, hay otros 38,5 km de recticaciones mayores en planta y/o alzado\ndonde se abandona la faja existente, los cuales se encuentran incorporados como parte de las\nDobles Calzadas.\n\nEn los sectores donde se contemplen obras de recapado asfáltico, la Sociedad Concesionaria\npreviamente, deberá considerar la ejecución de obras tales como fresado, bacheos, sellos de\njunturas y grietas, así como también, la incorporación de una capa nivelante asfáltica para\nuniformar el bombeo a un agua de la calzada preexistente.\n\n2.3.1.15.2 BERMAS PREEXISTENTES\n\nLa Sociedad Concesionaria deberá realizar las obras de rehabilitación y ampliación de las\nbermas preexistentes, uniformando el ancho de las bermas de la calzada preexistente a un\nmínimo de 2,5 m para la berma exterior y entre 1,0 m y 1,2 m para la berma interior, a lo largo\nde todo el proyecto, de acuerdo a lo señalado en los Proyectos de Ingeniería de Detalle\naprobados por el Inspector Fiscal.\n\n286"
+}

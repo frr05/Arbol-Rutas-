@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:23",
+ "costo": 0.00062,
+ "usage": {
+  "completion_tokens": 1000,
+  "prompt_tokens": 4196,
+  "total_tokens": 5196,
+  "completion_tokens_details": {
+   "reasoning_tokens": 445
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.5,
+ "truncado": false,
+ "texto": "2.3.1.2 CONSTRUCCIÓN DE NUEVA CIRCUNVALACIÓN ORIENTE A\nCALAMA\n\nLa Sociedad Concesionaria deberá construir una nueva variante a la ciudad de Calama,\ndenominada Circunvalación Oriente a Calama. Esta se construirá en calzada simple uniendo\nlas Rutas 25, 23, 21, 24 Poniente y 24 Oriente, con excepción de los sectores en que se\ncontemplan los enlaces de la Ruta 23, Ruta 21 y Ruta 24 Oriente, en donde la variante deberá\nquedar construida en doble calzada en las longitudes que se señalan en los Proyectos de\nIngeniería de Detalle aprobados por el Inspector Fiscal. En la Tabla Nº 25, se detallan las\nlongitudes aproximadas a construir de esta variante.\n\nTabla Nº 25: Construcción de Circunvalación Oriente a Calama\n\nDetalle de Obras | Longitud Aproximada km\nConstrucción de Variante en Calzada Simple | 18,9\nConstrucción de Variante en Doble Calzada | 6,6\n\nEn los sectores de enlaces, se deberá ampliar a segunda calzada el eje de la Ruta 21 y realizar\nlos mejoramientos de la calzada preexistente que determine el estudio de pavimento, en la\nRuta 21, Ruta 23 y Ruta 24 Oriente y Poniente.\n\n2.3.1.3 INTERSECCIONES A DESNIVEL\n\nLa Sociedad Concesionaria deberá construir, como mínimo, las intersecciones a desnivel en\nlos emplazamientos que se señalan en la Tabla Nº 26, conforme a los Proyectos de Ingeniería\nde Detalle aprobados por el Inspector Fiscal.\n\nTabla Nº 26: Intersecciones a Desnivel\n\nSector | Ubicación Aproximada Dm | Nombre Enlace | Diseño Tipo\nA | 45.300 | Acceso Sur a Sierra Gorda | Trompeta\nA | 48.510 | Acceso Norte a Sierra Gorda | Trompeta\nA | 109.570 | Parque Industrial | Diamante\nA | 111.700 | Acceso Sur a Calama | Trompeta\nB | -400 | Ruta 25 (Dupond) | Trébol\nB | 11.640 | Ruta 23 | Trebol\nB | 18.560 | Ruta 21 | Trébol\nB | 24.540 | Ruta 24 Oriente | Semi Trébol\nB | 25.310 | Ruta 24 Poniente | Semi Trébol\n\n276"
+}

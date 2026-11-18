@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 255,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 651,
+ "segundos": 15.6,
+ "fecha": "2026-11-18 15:22",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 460,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "La Sociedad Concesionaria tendrá el derecho de inhabilitar a un usuario según lo establecido\nen el artículo 1.14.2.2.2 de las presentes Bases de Licitación.\n\n2.2.3.6.4 CENTRO DE OPERACIONES\n\ni) Introducción\nEl Centro de Operaciones será por definición el corazón del sistema de peaje, siendo el núcleo\ndel procesamiento de información las transacciones. Estas transacciones serán creadas por los\ncontroladores de las Pistas de Cobro y enviadas al Centro de Operaciones por vía del Servidor\nde Plaza. Para una mayor seguridad las transacciones deberán ser mantenidas tanto en los\ncontroladores de Pistas de Cobro como en el sistema de almacenamiento del computador\ncentral, esta duplicidad deberá ser mantenida por un mes.\n\nEl Centro de Operaciones deberá contar adicionalmente con las herramientas necesarias para\nlas labores de auditoría y operación del propio sistema de peaje electrónico bajo una\narquitectura cliente/servidor.\n\nEl Centro de Operaciones deberá generar informes definidos por los usuarios del sistema,\ncomo asimismo informes financieros diarios y mensuales, informes de auditoría, informes de\ntransacciones de peaje del sistema, etc. Todos los informes deberán ser generados desde un\nsistema de administración de bases de datos relacionales.\n\nEl Concesionario deberá proporcionar un centro de operaciones del sistema de peaje que\nincorpore los últimos adelantos de la técnica, para efectuar toda la recolección de datos, el\nprocesamiento de información, la generación de informes y todos los demás requerimientos\nespecificados para esta plataforma.\n\nSerá responsabilidad del Concesionario dimensionar la plataforma, software y demás\nelementos necesarios para la realización de todas las funcionalidades del Centro de\nOperaciones, actuales y a lo largo del periodo de concesión, además de su implementación, a\nsu entero cargo y costo.\n\nii) Configuración del centro de operaciones\nLa configuración que proponga el Concesionario deberá manejar completamente toda la\nfuncionalidad requerida para las Pistas de Cobro y Servidor de Plaza. El sistema deberá estar\nconfigurado para realizar respaldos diarios, semanales y mensuales para todos los datos del\ncomputador del Centro de Operaciones. Los procesos de respaldo rápido se deberán ejecutar\nautomáticamente, sin pérdida de ninguna función de usuario del sistema y de la vía\nconcesionada, ni interrupción de una sesión.\n\nEn la configuración que se entregue, el computador del Centro de Operaciones deberá ser el\nenlace central sobre el computador del Sistema de Atención a Clientes, Servidor de Plaza de\nCobro, utilizando una red comunicaciones. Como tal, el sistema deberá poder cargar módulos\nfuncionales de base de datos, registros y tablas, programas operativos y de usuario, e\ninformación en todos los equipos pertinentes del sistema. De manera similar, el computador\ndel Sistema de Atención a Clientes, el Servidor de Plaza y las estaciones de trabajo, podrán\ntransferir datos desde su base de datos relacional distribuida al computador del Centro de\nOperaciones. En éste, los datos deberán ser consolidados y almacenados.\n\n255"
+}

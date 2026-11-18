@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:43",
+ "costo": 0.000559,
+ "usage": {
+  "completion_tokens": 929,
+  "prompt_tokens": 3735,
+  "total_tokens": 4664,
+  "completion_tokens_details": {
+   "reasoning_tokens": 638
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"niveles de servicios y exigencias establecidos en 2.4.3.1, 2.4.3.2, 2.4.3.3, 2.4.3.4, 2.4.3.5, 2.4.3.6, 2.4.3.7, 2.4.3.8, 2.4.3.9.1 y 2.4.3.9.2, todos art\\u00edculos de las presentes Bases de Licitaci\\u00f3n,\", \"debe_decir\": \"Niveles de Servicio establecidos en 2.4.3.1, 2.4.3.2, 2.4.3.3, 2.4.3.4, 2.4.3.5, 2.4.3.6, 2.4.3.7, 2.4.3.8 y 2.4.3.9.1, todos art\\u00edculos de las presentes Bases de Licitaci\\u00f3n,\"}]}"
+}

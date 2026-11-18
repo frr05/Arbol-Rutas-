@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.000545,
+ "usage": {
+  "completion_tokens": 627,
+  "prompt_tokens": 4196,
+  "total_tokens": 4823,
+  "completion_tokens_details": {
+   "reasoning_tokens": 240
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 42.7,
+ "truncado": false,
+ "texto": "REPÚBLICA DE CHILE\nMINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nCONCESIÓN VIAL RUTAS DEL LOA\nANEXO Nº 2: FORMULARIO Nº3\nIDENTIFICACIÓN DE APORTES\n\nNOMBRE LICITANTE/GRUPO LICITANTE: (Completar)\n\n(Los montos serán expresados en pesos del 31 de diciembre de 2010)\n\nNombre Integrante del Licitante/Grupo Licitante | Participación (Porcentaje) (A) | Patrimonio Ponderado (Millones de pesos) (B) | Patrimonio Total Individual (Millones de pesos) (C)\nPrivado 1 |  |  | \nPrivado 2 |  |  | \n... |  |  | \n... |  |  | \nPrivado n |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nTotales |  |  | \n\nNotas:\n(A) Corresponde al porcentaje del patrimonio total que cada uno de los integrantes aporta al Licitante o Grupo Licitante. La suma de todos los asociados debe ser un 100%.\n(B) Corresponde a la multiplicación de (A) por $42.000.000.000 (cuarenta y dos mil millones de pesos).\n(C) Corresponde al patrimonio total individual de cada uno de los integrantes del Licitante o Grupo Licitante. Se deberá cumplir para cada asociado que (C) sea mayor o igual a (B).\n\nFirma del Representante ante el MOP (*)\n\n(*) Representante Designado de Acuerdo al artículo 1.5.5 letra A) Documento Nº 3 de las Bases de Licitación.\n\n391"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:25",
+ "costo": 0.000533,
+ "usage": {
+  "completion_tokens": 569,
+  "prompt_tokens": 4196,
+  "total_tokens": 4765,
+  "completion_tokens_details": {
+   "reasoning_tokens": 21
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "Umbral:\n\nDisponibilidad plena, de todo el ancho de la calzada, en condiciones expeditas, normales\ny de seguridad para los usuarios.\n\nConsideraciones:\n\nSe entenderá por reparaciones mayores aquellos trabajos o acciones, de carácter\npreventivo, que afecten el normal funcionamiento y/o capacidad vehicular de las calzadas\ny bermas, en la ruta afecta a la concesión, que deba ejecutar la Sociedad Concesionaria\npara restablecer los estándares técnicos o mantener los niveles de servicios definidos en\nlas presentes Bases de Licitación. En esta categoría, y sin ser taxativo, se entenderán por\ntrabajos o acciones de carácter preventivo, los siguientes: recapados, lechadas asfálticas,\ncepillados, fresados, pavimentaciones, reparaciones o reemplazos de defensas camineras,\ndemarcaciones, etc.\n\nCada vez que la Sociedad Concesionaria deba realizar trabajos o acciones de carácter\npreventivo, ésta deberá entregar al Inspector Fiscal, junto con la solicitud de autorización\na que se refiere el artículo 1.10.6 de las presentes Bases de Licitación, un informe\nindicando las obras a realizar, los elementos de seguridad a implementar y el plazo de\nduración de los trabajos. El Inspector Fiscal calificará las medidas propuestas por la\nSociedad Concesionaria y el plazo de duración de los trabajos.\n\nMétodo de Constatación: Inspección Visual.\n\nPlazo de Restauración: El plazo indicado en el informe aprobado por el Inspector Fiscal.\n\nMulta:\n\nEn el caso de incumplimiento por parte de la Sociedad Concesionaria del umbra exigido\npara las obras de reparaciones mayores, una vez vencido el plazo de restauración, hará\nincurrir a ésta en la multa que se establezca según el artículo 1.8.11 de las presentes Bases\nde Licitación.\n\n2. Indicador de servicio: Trabajos de Emergencia\n\nAnte la ocurrencia de situaciones de emergencia que entorpezcan la normal circulación del\nflujo vehicular, se deberá despejar las calzadas para el normal tránsito.\n\nUmbral:\n\nDisponibilidad plena, de todo el ancho de la calzada, en condiciones expeditas, normales\ny de seguridad para los usuarios.\n\nConsideraciones\n\nPara el caso de generarse algún trabajo de emergencia que afecte la disponibilidad plena de la\nruta, por causa de algún servicio público o privado, la Sociedad Concesionaria deberá\ncoordinarse con el Inspector Fiscal y el servicio correspondiente y deberá dar las facilidades\nnecesarias para una reparación rápida y oportuna.\n\n341"
+}

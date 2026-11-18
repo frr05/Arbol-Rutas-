@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000654,
+ "usage": {
+  "completion_tokens": 1065,
+  "prompt_tokens": 4410,
+  "total_tokens": 5475,
+  "completion_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"Art\\u00edculo Bases de Licitaci\\u00f3n\", \"Rango Multa (UTM)\", \"Tipo de Infracci\\u00f3n\", \"Criterio de Aplicaci\\u00f3n\", \"Otros\"], \"filas\": [[\"B66\", \"1.13.7\", \"150-200\", \"Incumplimiento de la obligaci\\u00f3n de permitir el paso expedito de Veh\\u00edculos de Emergencia, en las condiciones se\\u00f1aladas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B67\", \"1.14.2.2.2\", \"150-200\", \"Incumplimiento de lo dispuesto o cualquier acci\\u00f3n desarrollada por el Concesionario que sea contraria a lo establecido en este art\\u00edculo.\", \"Cada vez\", \"\"], [\"B68\", \"2.2.3.2\", \"80-100\", \"El incumplimiento de lo indicado en el art\\u00edculo.\", \"Cada Vez\", \"\"], [\"B69\", \"2.2.3.3.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B70\", \"2.2.3.8\", \"80-100\", \"Incumplimiento de cualquiera de los requerimientos establecidos en el art\\u00edculo.\", \"Cada Vez\", \"\"], [\"B71\", \"2.4.1\", \"80-100\", \"Incumplimiento de los plazos establecidos en el art\\u00edculo\", \"Cada d\\u00eda\", \"\"], [\"B72\", \"2.4.3.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B73\", \"2.4.4\", \"150-200\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B74\", \"2.4.4.2\", \"150-200\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B75\", \"2.4.4.2\", \"80-100\", \"Incumplimiento de cualquiera de los plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"B76\", \"2.4.5.1 y 2.4.6.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B77\", \"2.4.5.3\", \"150-200\", \"Incumplimiento de la implementaci\\u00f3n de las modificaciones en el plazo establecido en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"B78\", \"2.4.5.3\", \"150-200\", \"El incumplimiento de la habilitaci\\u00f3n de una nueva pista de telepeaje exclusiva o la adaptaci\\u00f3n de una pista de peaje manual, una vez que se detecte que la relaci\\u00f3n Demanda horaria m\\u00e1xima/Capacidad de Atenci\\u00f3n en las pistas de Telepeaje supere el 91% en una o m\\u00e1s de las pistas de telepeaje, como tambi\\u00e9n la generaci\\u00f3n de colas.\", \"Cada vez\", \"\"]], \"notas\": null}]}"
+}

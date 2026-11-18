@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:23",
+ "costo": 0.000569,
+ "usage": {
+  "completion_tokens": 749,
+  "prompt_tokens": 4196,
+  "total_tokens": 4945,
+  "completion_tokens_details": {
+   "reasoning_tokens": 104
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "Tabla N° 28: Puentes y Estructuras\nSector | Ubicación Aproximada Dm | Nombre Estructura\nA | 45.300 | Paso Superior Enlace Acceso Sur a Sierra Gorda\nA | 47.230 | Paso Superior Ruta B-229(2)\nA | 47.740 | Paso Superior Enlace El Tesoro(2)\nA | 48.350 | Paso Superior FFCC Sierra Gorda\nA | 48.510 | Paso Superior Enlace Acceso Norte a Sierra Gorda\nA | 53.100 | Paso Superior FFCC Los Arrieros (1)\nA | 66.850 | Paso Superior FFCC Cochrane (1)\nA | 109.570 | Paso Superior Enlace Parque Industrial\nA | 111.700 | Paso Superior Enlace Acceso Sur a Calama\nA | 111.700 | Paso Superior FF.CC Circunvalación\nB | -470 | Paso Superior Enlace Ruta 25 (Dupond)\nB | 20 | Paso Superior FFCC Ruta 25(1)\nB | 2.610 | Paso Superior Atravieso N°1 (1) - (2)\nB | 5.290 | Paso Superior Atravieso N°2 (1) - (2)\nB | 11.640 | Paso Superior Enlace Ruta 23\nB | 15.940 | Viaducto Yalquilcha (2)\nB | 18.560 | Paso Superior Enlace Ruta 21\nB | 19.800 | Paso Superior Atravieso N°3 (1) - (2)\nB | 20.570 | Paso Superior Atravieso N°4 (1) - (2)\nB | 21.650 | Paso Superior FFCC Chiu Chiu(1)\nB | 24.540 | Paso Superior Enlace Ruta 24 Oriente\nB | 25.310 | Paso Superior Enlace Ruta 24 Poniente\nNotas:\n(1) Estructuras en Calzada Simple.\n(2) Estructuras sin conexión a la Ruta 25 o Circunvalación Oriente a Calama.\n\nLos emplazamientos indicados son referenciales y deberán ser definidos en los Proyectos de Ingeniería de Detalle aprobados por el Inspector Fiscal.\n\n2.3.1.6 PASARELAS PEATONALES\n\nLa Sociedad Concesionaria deberá construir las pasarelas peatonales en los emplazamientos que se señalan en la Tabla N° 29, conforme a los Proyectos de Ingeniería de Detalle aprobados por el Inspector Fiscal.\n\nTabla N° 29: Pasarelas Peatonales\nSector | N° Pasarela | Ubicación Aproximada Dm | Observación\nA | 1 | 110.700 | Pasarela Las Industrias\nA | 2 | 300(1) | Pasarela Aeropuerto\nNota:\n(1) La ubicación está referida a la Avenida Circunvalación que inicia en la rotonda preexistente de acceso sur a Calama.\n\n278"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:26",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 1005,
+  "prompt_tokens": 4196,
+  "total_tokens": 5201,
+  "completion_tokens_details": {
+   "reasoning_tokens": 478
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.9,
+ "truncado": false,
+ "texto": "CONTINGENCIAS | ACCIONES\n | - Adoptar las medidas antes señaladas para derrames menores en cuanto procedan, verificando previamente que no haya personas afectadas por el derrame ni trabajadores que hayan estado laborando en el área del accidente. - Si hay personas afectadas o trabajadores en la zona, se procederá a utilizar los elementos apropiados para resguardar primero la vida y salud de dichas personas. - El supervisor de la obra determinará la necesidad de requerir servicios externos para contener el derrame (Bomberos, Carabineros, contratistas, etc.).\nIncendio en Áreas de Faenas | - Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar. - Se organizará el equipo previamente entrenado para estos efectos. - El supervisor de la obra deberá evaluar si es necesario requerir el auxilio de servicios externos (Bomberos). - Se registrará el accidente. - Dar aviso a la gerencia de la concesión y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\nExplosión | - Aislar y asegurar el lugar del accidente debiendo, al menos, disponer el corte de tráfico en ambos sentidos. - Asegurarse que Bomberos, Carabineros y el Inspector Fiscal hayan sido inmediatamente informados. - Si hay personas heridas, se procederá a darle atención de urgencia y enviarlas de inmediato al hospital, clínica o consultorio más cercano. - Se prohibirá el paso a personas no involucradas en las labores de salvamento al área afectada. - Si producto de la explosión ocurre un incendio o derrame, se procederá a aplicar los planes de contingencia detallados específicamente para estos riesgos. - Dar aviso a la gerencia de la concesión y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\nAccidentes de trabajadores | - Aislar y asegurar el lugar del accidente. - Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar. - Dar atención de primeros auxilios en el área del accidente. - Si el accidente es mayor, se trasladará al herido hasta el centro asistencial más cercano. - Se dará el aviso correspondiente a la mutual de seguridad. - Se registrará el accidente, para efectos de lo establecido en el artículo 1.8.6.1 letra i) de las presentes Bases de Licitación. - Dar aviso a la gerencia de la concesión y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\n360"
+}

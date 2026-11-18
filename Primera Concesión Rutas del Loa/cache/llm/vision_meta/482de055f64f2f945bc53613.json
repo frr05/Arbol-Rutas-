@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:19",
+ "costo": 0.0007,
+ "usage": {
+  "completion_tokens": 1404,
+  "prompt_tokens": 4196,
+  "total_tokens": 5600,
+  "completion_tokens_details": {
+   "reasoning_tokens": 770
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.7,
+ "truncado": false,
+ "texto": "T_C ≤ FRAC (T_t * F)\n\nDonde,\n\nT_C: Tarifa a cobrar al usuario.\n\nT_t: Tarifa determinada de acuerdo a lo señalado en el artículo 1.13,2 de las presentes Bases de\nLicitación.\n\nF: Factor por tipo de vehículo, de acuerdo a lo indicado en el artículo 1.13.4 de las\npresentes Bases de Licitación.\n\nFRAC: corresponde a la Función de Fraccionamiento, la cual se aplicará con el fin de facilitar\nel cobro de peajes a los usuarios. La función FRAC consiste en ajustar la tarifa cada $50, al\nalza o a la baja, por fraccionamiento. Esta función opera de la siguiente manera:\n\n■ Si el remanente por sobre las centenas de pesos, del resultado de la multiplicación de\nla tarifa “T_t” por el factor “F”, es menor a $50, el fraccionamiento se hará a la baja si\ndicho remanente se encuentra entre $1 y $24, y se hará al alza si dicho remanente se\nencuentra entre $25 y $49.\n\n■ Si el remanente por sobre las centenas de pesos, del resultado de la multiplicación de\nla tarifa “T_t” por el factor “F”, es mayor a $50, el fraccionamiento se hará a la baja si\ndicho remanente se encuentra entre $51 y $74, y se hará al alza si dicho remanente se\nencuentra entre $75 y $99.\n\nSi durante el período de la concesión la inflación u otras circunstancias hicieran aconsejable\nvariar la Función de Fraccionamiento, la Sociedad Concesionaria podrá proponer de manera\njustificada, una revisión de dicha Función, lo cual podrá ser aceptado o rechazado por el MOP,\ncon visto bueno del Ministerio de Hacienda.\n\nEl cobro de tarifas superiores a las máximas autorizadas, hará incurrir a la Sociedad\nConcesionaria en la multa que se establezca según 1.8.11, sin perjuicio del cobro de las\ngarantías establecidas en 1.8.1 y/o de la extinción del Contrato de Concesión por\nincumplimiento grave de las obligaciones de la Sociedad Concesionaria de acuerdo a lo\nseñalado en 1.11.2.3 letra d), todos artículos de las presentes Bases de Licitación.\n\n1.13.6 GESTIÓN TARIFARIA\n\nEl Concesionario tendrá derecho a realizar una gestión tarifaria de acuerdo a las siguientes\ncondiciones:\n\na) La Sociedad Concesionaria tiene la facultad de alterar la relación de tarifas entre los\ndistintos tipos de vehículos, siempre que todas las tarifas a aplicar a los distintos Tipos de\nVehículos, sean menores o iguales a las tarifas máximas calculadas según el\nprocedimiento que se establece en el artículo 1.13.5 de las presentes Bases de Licitación.\n\n173"
+}

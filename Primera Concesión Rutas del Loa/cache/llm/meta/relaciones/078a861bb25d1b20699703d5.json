@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:51",
+ "costo": 0.00046,
+ "usage": {
+  "completion_tokens": 659,
+  "prompt_tokens": 3281,
+  "total_tokens": 3940,
+  "completion_tokens_details": {
+   "reasoning_tokens": 529
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.3.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P8\"], \"donde_dice\": \"Los equipos en sus diferentes niveles, especialmente en la Pista de Cobro, deber\\u00e1n poder operar sin enlace con el sistema central,\", \"debe_decir\": \"Los equipos en sus diferentes niveles jer\\u00e1rquicos, especialmente en el Nivel de Plaza, deber\\u00e1n poder operar sin enlace con el sistema central,\"}]}"
+}

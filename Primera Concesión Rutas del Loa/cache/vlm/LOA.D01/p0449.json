@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 449,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 480,
+ "segundos": 19.4,
+ "fecha": "2026-11-18 15:29",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 336,
+ "frac_rara_vlm": 0.01,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "| - Determinar, dentro de lo posible la sustancia derramada. - El supervisor correspondiente deberá trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma rápida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice. ...\n• Donde dice:\nDerrame de sustancias peligrosas-Almacenamiento | Si el derrame es menor – menos de un tambor – se procederá a: - Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto. ...\ndebe decir:\nDerrame de sustancias peligrosas-Almacenamiento | Si el derrame es menor – menos de un tambor – se procederá a: - Aislar y asegurar el lugar del accidente. - Determinar, dentro de lo posible la sustancia derramada. - Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto. ....\n88. En 2.6.2 “PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE EXPLOTACIÓN”, se rectifica la Tabla N° 35 “Medidas a considerar en el Plan de Medidas de Control de Accidentes o Contingencias durante la Etapa de Explotación” del artículo de la siguiente manera:\n• Donde dice:\nDerrame de sustancias peligrosas – Transporte | Se aplican las mismas acciones de contingencia que para accidentes en la ruta y además: - El supervisor correspondiente deberá trasladar al lugar del accidente todos los equipos y maquinarias que permitan limpiar el derrame, en forma rápida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice. ...\ndebe decir:\nDerrame de sustancias peligrosas – Transporte | Se aplican las mismas acciones de contingencia que para \"Accidentes en la ruta” -punto anterior- y además: - Determinar, dentro de lo posible la sustancia derramada. - El supervisor correspondiente deberá trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma rápida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice. ...\n449"
+}

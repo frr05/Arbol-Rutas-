@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000727,
+ "usage": {
+  "completion_tokens": 1430,
+  "prompt_tokens": 4410,
+  "total_tokens": 5840,
+  "completion_tokens_details": {
+   "reasoning_tokens": 386
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"Art\\u00edculo Bases de Licitaci\\u00f3n\", \"Rango Multa (UTM)\", \"Tipo de Infracci\\u00f3n\", \"Criterio de Aplicaci\\u00f3n\", \"Otros\"], \"filas\": [[\"C5\", \"1.9.2.18\", \"12-20\", \"Incumplimiento de cualquiera de los plazos se\\u00f1alados en el art\\u00edculo\", \"Cada d\\u00eda\", \"\"], [\"C6\", \"1.10.4\", \"30-50\", \"Incumplimiento en los plazos se\\u00f1alados en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C7\", \"1.10.12\", \"12-20\", \"Incumplimiento del plazo establecido para la entrega del Plan de Autocontrol y Seguimiento de Gesti\\u00f3n de la Calidad.\", \"Cada d\\u00eda\", \"\"], [\"C8\", \"2.2.2.22\", \"30-50\", \"Incumplimiento del plazo establecido en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"b) Durante la Etapa de Explotaci\\u00f3n\", \"b) Durante la Etapa de Explotaci\\u00f3n\", \"b) Durante la Etapa de Explotaci\\u00f3n\", \"b) Durante la Etapa de Explotaci\\u00f3n\", \"b) Durante la Etapa de Explotaci\\u00f3n\", \"b) Durante la Etapa de Explotaci\\u00f3n\"], [\"C9\", \"1.8.6.2\", \"40-60\", \"Incumplimiento de los plazos se\\u00f1alados en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C10\", \"1.10.3\", \"12-20\", \"Incumplimiento del plazo se\\u00f1alado en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C11\", \"1.10.5\", \"30-50\", \"El incumplimiento de plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C12\", \"1.10.9.3\", \"12-20\", \"No proporcionar los Servicios Complementarios propuestos por el Concesionario y aprobados por el Inspector Fiscal.\", \"Cada vez\", \"\"], [\"C13\", \"1.10.11\", \"12-20\", \"Incumplimiento de los plazos se\\u00f1alados en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C14\", \"1.10.12\", \"25-40\", \"Retraso en el cumplimiento de la obligaci\\u00f3n de constituir la UAC en el plazo establecido en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C15\", \"1.10.12\", \"25-40\", \"Incumplimiento de los plazos se\\u00f1alados en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\"], [\"C16\", \"1.10.13\", \"25-40\", \"Incumplimiento del plazo establecido para la entrega del Plan de Operaci\\u00f3n para el Tr\\u00e1nsito de Veh\\u00edculos con Sobredimensi\\u00f3n.\", \"Cada d\\u00eda\", \"\"], [\"C17\", \"1.13.8.1\", \"30-50\", \"Incumplimiento del plazo para publicar y difundir los nuevos valores de tarifas que entran a regir.\", \"Cada d\\u00eda\", \"\"], [\"C18\", \"1.14.2.2.1, letra a)\", \"6-10\", \"Incumplimiento de las obligaciones se\\u00f1aladas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"C19\", \"1.14.2.2.1, letra b)\", \"6-10\", \"Incumplimiento de cualquiera de las obligaciones se\\u00f1aladas en el art\\u00edculo.\", \"Cada Vez\", \"\"], [\"C20\", \"1.14.2.2.1, letra e)\", \"6-10\", \"Incumplimiento de las obligaciones se\\u00f1aladas en el art\\u00edculo.\", \"Cada vez\", \"\"], [\"C21\", \"2.4.3.1\", \"20-30\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI\", \"Cada d\\u00eda; por cada Km-pista\", \"\"]], \"notas\": null}]}"
+}

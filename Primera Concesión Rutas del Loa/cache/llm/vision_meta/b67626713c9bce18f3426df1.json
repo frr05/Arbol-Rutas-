@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.000538,
+ "usage": {
+  "completion_tokens": 590,
+  "prompt_tokens": 4196,
+  "total_tokens": 4786,
+  "completion_tokens_details": {
+   "reasoning_tokens": 307
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "REPÚBLICA DE CHILE\nMINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nCONCESIÓN VIAL RUTAS DEL LOA\nANEXO Nº 2:      FORMULARIO Nº1\nIDENTIFICACIÓN DEL LICITANTE / GRUPO LICITANTE\n\nNOMBRE   : ________________________________________\nDOMICILIO   : ________________________________________\nFONO   : ________________\nFAX   : ________________\nCORREO ELECTRÓNICO: ________________________________________\n\n(En caso de tratarse de un Grupo Licitante, se deberá consignar un único domicilio, fono, Fax\ny correo electrónico).\n\nMarque con una cruz (X) donde corresponda:            LICITANTE\n\n                                                      GRUPO LICITANTE\n\nNombre o Razón Social del Licitante o de cada Integrante del Grupo Licitante | RUT\nPrivado 1 | \nPrivado 2 | \n... | \n... | \nPrivado n | \n | \n | \n | \n | \n | \n | \n | \n\n________________________________________\nFirma del Representante ante el MOP (*)\nNombre   : ________________________\nRUT   : ________________________\n\n(*) Representante Designado de Acuerdo al artículo 1.5.5 letra A) Documento Nº 3 de las Bases de\nLicitación.\n\n388"
+}

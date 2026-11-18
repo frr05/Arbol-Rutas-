@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:40",
+ "costo": 0.000345,
+ "usage": {
+  "completion_tokens": 451,
+  "prompt_tokens": 2551,
+  "total_tokens": 3002,
+  "completion_tokens_details": {
+   "reasoning_tokens": 330
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.4.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"\\u2022 Documento N\\u00ba 5 Circulares Aclaratorias emitidas por el Director General de Obras P\\u00fablicas.\", \"debe_decir\": \"\\u2022 Documento N\\u00ba 5 Circulares Aclaratorias emitidas por el Director General de Obras P\\u00fablicas, si las hubiere.\"}]}"
+}

@@ -1,0 +1,93 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 276,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 25: Construcción de Circunvalación Oriente a Calama",
+   "encabezados": [
+    "Detalle de Obras",
+    "Longitud Aproximada km"
+   ],
+   "filas": [
+    [
+     "Construcción de Variante en Calzada Simple",
+     "18,9"
+    ],
+    [
+     "Construcción de Variante en Doble Calzada",
+     "6,6"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 26: Intersecciones a Desnivel",
+   "encabezados": [
+    "Sector",
+    "Ubicación Aproximada Dm",
+    "Nombre Enlace",
+    "Diseño Tipo"
+   ],
+   "filas": [
+    [
+     "A",
+     "45.300",
+     "Acceso Sur a Sierra Gorda",
+     "Trompeta"
+    ],
+    [
+     "A",
+     "48.510",
+     "Acceso Norte a Sierra Gorda",
+     "Trompeta"
+    ],
+    [
+     "A",
+     "109.570",
+     "Parque Industrial",
+     "Diamante"
+    ],
+    [
+     "A",
+     "111.700",
+     "Acceso Sur a Calama",
+     "Trompeta"
+    ],
+    [
+     "B",
+     "-400",
+     "Ruta 25 (Dupond)",
+     "Trébol"
+    ],
+    [
+     "B",
+     "11.640",
+     "Ruta 23",
+     "Trebol"
+    ],
+    [
+     "B",
+     "18.560",
+     "Ruta 21",
+     "Trébol"
+    ],
+    [
+     "B",
+     "24.540",
+     "Ruta 24 Oriente",
+     "Semi Trébol"
+    ],
+    [
+     "B",
+     "25.310",
+     "Ruta 24 Poniente",
+     "Semi Trébol"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:36",
+ "costo": 0.00064,
+ "usage": {
+  "completion_tokens": 1104,
+  "prompt_tokens": 4196,
+  "total_tokens": 5300,
+  "completion_tokens_details": {
+   "reasoning_tokens": 551
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "truncado": false,
+ "texto": "130. En 2.7.1.11 “OBLIGACIONES AMBIENTALES PARA LA EJECUCIÓN DE\nFAENAS”, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n“...en un plazo no menor de 90 (noventa) días anteriores a la fecha estimada para el inicio de la\nconstrucción de las obras respectivas. Los plazos...”\n\ndebe decir:\n\n“...en un plazo no menor de 90 (noventa) días anteriores a la fecha estimada para el inicio de la\nconstrucción de las obras de cada Sector del proyecto. Los plazos...”\n\n• En el quinto párrafo, donde dice:\n\n“Antes de la autorización de Puesta en Servicio Provisoria de las obras, la Sociedad\nConcesionaria deberá dar cumplimiento...”\n\ndebe decir:\n\n“Antes de la autorización de la respectiva Puesta en Servicio Provisoria Parcial de las obras,\nla Sociedad Concesionaria deberá dar cumplimiento...”\n\nIII. BASES ECONÓMICAS\n\n131. En 3.2.1 “TRAMO DE LICITACIÓN A - INGRESOS TOTALES DE LA CONCESIÓN\n(ITC)”, se rectifica el artículo, reemplazando el texto por el siguiente:\n\n“El monto por concepto de Ingresos Totales de la Concesión (ITC) que postule el Licitante o\nGrupo Licitante en su Oferta Económica deberá ser mayor o igual a cero y menor o igual a UF.\n7.500.000 (siete millones quinientas mil Unidades de Fomento) (0 ≤ ITC ≤ 7.500.000). El\nvalor de S será igual a cero (S=0), es decir, en este caso, el Licitante o Grupo Licitante no\nsolicita subsidio del Estado.”\n\n132. En 3.2.2 “TRAMO DE LICITACIÓN B - FACTOR DE SUBSIDIO (S)”, se rectifica el\nartículo, reemplazando el texto por el siguiente:\n\n“El valor del Factor de Subsidio (S) que postule el Licitante o Grupo Licitante en su Oferta\nEconómica deberá ser mayor a cero y menor o igual a 1,000 (0,000 < S ≤ 1,000). El valor ITC\nserá igual a UF 7.500.000 (siete millones quinientas mil Unidades de Fomento).”\n\n133. En Anexo N°1 “FORMULARIO DE OFERTA ECONÓMICA”, se reemplaza el\nformulario por el siguiente:\n\n70"
+}

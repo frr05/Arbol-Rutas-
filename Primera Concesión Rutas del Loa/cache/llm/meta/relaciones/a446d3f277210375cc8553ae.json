@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:59",
+ "costo": 0.000382,
+ "usage": {
+  "completion_tokens": 578,
+  "prompt_tokens": 2659,
+  "total_tokens": 3237,
+  "completion_tokens_details": {
+   "reasoning_tokens": 456
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.19.1.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"las Declaraciones de Avance y Puesta en Servicio Provisoria. Asimismo, deber\\u00e1 adjuntar todos los antecedentes\", \"debe_decir\": \"las Declaraciones de Avance y Puesta en Servicio Provisoria Parcial del Sector que corresponda. Asimismo, deber\\u00e1 adjuntar todos los antecedentes\"}]}"
+}

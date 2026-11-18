@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:15",
+ "costo": 0.000574,
+ "usage": {
+  "completion_tokens": 771,
+  "prompt_tokens": 4196,
+  "total_tokens": 4967,
+  "completion_tokens_details": {
+   "reasoning_tokens": 208
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "| Artículo Bases de Licitación | Rango Multa (UTM) | Tipo de Infracción | Criterio de Aplicación | Otros |\nA12 | 1.9.2.18 | 350-490 | Cualquier modificación y/o adulteración de las sugerencias, consultas o reclamos estampadas por los usuarios en el Sistema. | Cada vez |  |\nA13 | 2.7.1 | 350-490 | Incumplimiento de las obligaciones señaladas en el artículo, así como no implementar el Plan de Manejo Ambiental y Territorial. | Cada vez |  |\nA14 | 2.7.1.11 | 350-490 | Incumplimiento de los Planes de Manejo señalados en el artículo, así como de la obligación de ingresar al SEIA el(los) proyecto(s) relativos a la explotación de empréstitos y plantas de producción de materiales, cuando proceda. | Cada vez |  |\n| b) Durante la Etapa de Explotación |  |  |  |  |\nA15 | 1.8.6.2 | 4.000-5.000 | Entregar la Información requerida, al Inspector Fiscal, con datos o antecedentes notoriamente no fidedignos, que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada vez |  |\nA16 | 1.8.6.2, letra m) | 2.500-3.000 | Entrega de información manifiestamente inexacta o no fidedigna. | Cada vez |  |\nA17 | 1.10.7 | 4.000-5.000 | Entregar la Información al Inspector Fiscal, con datos o antecedentes notoriamente no fidedignos, que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada vez |  |\nA18 | 1.10.8 | 350-490 | Incumplimiento de la obligación señalada en el artículo. | Cada vez |  |\nA19 | 1.10.11 | 350-490 | Cualquier modificación y/o adulteración de las sugerencias, consultas o reclamos registrados por los usuarios en el Sistema. | Cada vez |  |\nA20 | 1.11.3 | 350-490 | Incumplimiento en cualquiera de las obligaciones establecidas en el artículo | Cada vez |  |\nA21 | 1.12.2.1.2 | 350-490 | Incumplimiento de los pagos en los plazos señalados en el artículo. | Cada día |  |\n\n72"
+}

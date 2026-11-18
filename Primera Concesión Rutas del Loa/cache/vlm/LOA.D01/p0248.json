@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 248,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 679,
+ "segundos": 13.9,
+ "fecha": "2026-11-18 15:22",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 458,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "responsabilidad analizar su situación periódicamente y determinar posibles nuevos\nrequerimientos.\n\n2.2.3.6.2 CONFIGURACIÓN DEL SISTEMA DE PEAJE\n\nLa transacción básica originada en la comunicación entre el Transponder, instalado a bordo de\nun vehículo que circula por una Pista de Cobro, y las antenas fijas del mismo, debe cumplir\ncon lo establecido en el documento ST-1: Sistemas Eléctronicos de Cobro y Otras\nAplicaciones, \"Especificación para la Interoperabilidad en la Transacción Antena –\nTransponder\", en su versión vigente. Asimismo, las condiciones y manejo de las claves de\nseguridad deberán cumplir con lo establecido en los documentos ST-3: Sistemas Electrónicos\nde Cobro y Otras Aplicaciones, \"Gestión de Claves de Seguridad\" y ST-6: Sistemas\nElectrónicos de Cobro y Otras Aplicaciones, \"Generación de Claves Maestras – Interfaz de\nExportación de Claves\", ambas en su versión vigente. Por otro lado, tanto la transacción que\nse genere en una Pista de Cobro, producto de la circulación de un vehículo por ella, como el\nconjunto de parámetros mínimos de información, que debe necesariamente estar presente en\nlos registros transaccionales, en cada uno de los diferentes puntos y niveles del Sistema de\nCobro, deberán estar de acuerdo con lo establecido en el documento ST-4: Sistemas\nElectrónicos de Cobro y Otras Aplicaciones, \"Especificación de los Parámetros Mínimos de la\nTransacción de Interoperabilidad\", en su versión vigente.\n\nEl sistema de comunicaciones deberá asegurar la integridad de las transacciones, manteniendo\nun alto grado de confiabilidad y disponibilidad.\n\nEl método de trabajo de la Pista de Cobro deberá considerar lo siguiente:\n\n• El equipo de Identificación Automática de Vehículos (AVI) interroga al Transponder\ncuando éste pasa por la pista.\n• El detector/clasificador de vehículos determina la categoría.\n• La categoría es comparada con la categoría asociada con el Transponder, para verificar si\nel tipo de Transponder es el correcto para el vehículo en que está instalado.\n• Si la categoría es distinta, se capta y se guarda la imagen de la posible discrepancia, y el\nvehículo deberá pagar la tarifa de forma manual.\n• Adicionalmente la identificación del Transponder es cotejada para determinar si éste es\nválido.\n• Si la validación es correcta, no se guarda o no se capta la imagen de la placa patente del\nvehículo, según sea el diseño del Concesionario.\n• Si la validación es incorrecta, se capta y se guarda la imagen de la placa patente del\nvehículo, debiendo pagar la tarifa en forma manual.\n• Si hay una lectura incorrecta del Transponder, o simplemente no hay lectura, el vehículo\ndeberá pagar la tarifa de forma manual.\n\nPara las discrepancias al Sistema de Cobro y/o incumplimientos al pago, la imagen del\nvehículo captada deberá ser guardada para su procesamiento. Las imágenes correspondientes a\nestos casos deberán ser almacenadas hasta el período de consolidación, para las discrepancias\n\n248"
+}

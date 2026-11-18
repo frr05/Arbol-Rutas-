@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:52",
+ "costo": 0.00042,
+ "usage": {
+  "completion_tokens": 787,
+  "prompt_tokens": 2623,
+  "total_tokens": 3410,
+  "completion_tokens_details": {
+   "reasoning_tokens": 520
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.3.7\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"\\u2022 Malezas: No se debe observar malezas de ning\\u00fan tama\\u00f1o, dentro del \\u00e1rea del paisajismo.\", \"debe_decir\": \"\\u2022 Malezas: No se deben observar \\u00e1reas cubiertas por malezas, en un porcentaje superior al 5% con respecto al total del \\u00e1rea de paisajismo correspondiente a cada enlace, retorno o mirador.\"}, {\"articulo\": \"2.4.3.7\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"eliminaci\\u00f3n peri\\u00f3dica (2 veces al a\\u00f1o) de especies secundarias que crecen en\", \"debe_decir\": \"eliminaci\\u00f3n peri\\u00f3dica (4 veces al a\\u00f1o) de especies secundarias que crecen en\"}]}"
+}

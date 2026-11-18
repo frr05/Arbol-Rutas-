@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.00064,
+ "usage": {
+  "completion_tokens": 1100,
+  "prompt_tokens": 4196,
+  "total_tokens": 5296,
+  "completion_tokens_details": {
+   "reasoning_tokens": 556
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.3,
+ "truncado": false,
+ "texto": "3.2.2 TRAMO DE LICITACIÓN B - FACTOR DE SUBSIDIO (S)\n\nEl valor del Factor de Subsidio (S) que postule el Licitante o Grupo Licitante en su Oferta\nEconómica deberá ser mayor a cero y menor o igual a 1,000 (0,000 < S ≤ 1,000). El valor ITC\nserá igual a UF 6.500.000 (seis millones quinientas mil Unidades de Fomento).\n\n\n3.3 EVALUACIÓN DE LAS OFERTAS ECONÓMICAS\n\nPara efecto de la evaluación de las Ofertas Económicas, el Puntaje P (i) se calculará como\nsigue:\n\n• Si el Licitante o Grupo Licitante presenta su Oferta en el Tramo A indicado en el artículo\n3.2.1 de las presentes Bases de Licitación, entonces:\n\nP(i) = (14.300.000 - ITC) x α\n\n• Si el Licitante o Grupo Licitante presenta su Oferta en el Tramo B indicado en el artículo\n3.2.2 de las presentes Bases de Licitación, entonces:\n\nP(i) = (8.500.000 - 2.817.856 x S) x α\n\nDonde:\n\nP (i) : Es el puntaje obtenido por el Licitante o Grupo Licitante (i).\n\nITC (i) : Corresponde al monto de los Ingresos Totales de la Concesión (ITC) que postule\nobtener de la concesión el Licitante o Grupo Licitante (i), sin decimales.\n\nS (i) : Corresponde al Factor de Subsidio (S) que define el valor de las cuotas de Subsidio\na la construcción de las Obras que el Licitante o Grupo Licitante (i) postule obtener\nde la concesión, con tres decimales.\n\nEn caso que el Postulante de la iniciativa privada participe en la licitación, el puntaje final que\nhubiere obtenido, se incrementará en un tres por ciento (3%), todo ello de conformidad con lo\nestablecido en el artículo 2 de la Ley de Concesiones de Obras Públicas y en los artículos 10 y\n27 N° 2 de su Reglamento.\n\n\nα : Factor ponderador que refleja el premio del 3% antes señalado para el Postulante de\nla Iniciativa Privada. Según si el Licitante o Grupo Licitante es o no el Postulante de\nla Iniciativa Privada, este factor poderador tendrá uno de los siguientes valores:\n\n\n\n\n384"
+}

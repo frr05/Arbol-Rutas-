@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:18",
+ "costo": 0.000702,
+ "usage": {
+  "completion_tokens": 1410,
+  "prompt_tokens": 4196,
+  "total_tokens": 5606,
+  "completion_tokens_details": {
+   "reasoning_tokens": 767
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.6,
+ "truncado": false,
+ "texto": "• Cuando se haya cumplido que el valor del VPIₘ supere el 70% del monto del ITC,\nvalorizado según lo indicado en el artículo 1.7.6.1 de las presentes Bases de Licitación.\n\nEn cualquiera de estas condiciones, el DGOP, con el visto bueno del Ministro de Hacienda,\ncalificará la necesidad de extinguir anticipadamente la concesión por la causal invocada, lo\nque será comunicado mediante carta certificada a la Sociedad Concesionaria y a los acreedores\nprendarios.\n\nEl MOP pagará a la Sociedad Concesionaria una indemnización (IND), en UF, en el plazo de\n18 (dieciocho) meses contados desde la calificación de extinción anticipada de la concesión\npor parte del DGOP. Este monto de indemnización se entiende como avaluación anticipada de\nperjuicios, no teniendo derecho la Sociedad Concesionaria a indemnizaciones o\ncompensaciones adicionales.\n\nEl monto de indemnización por extinción anticipada de la concesión (IND), en el mes “m” de\nexplotación, se calculará de acuerdo a la siguiente fórmula:\n\nIND = Min{IND₁ ; IND₂} en UF (1)\n\ndonde:\n\nIND₁ = (ITC - VPIₘ₋₁) × (1+r)^(m/12) × 0,75 en UF (2)\n\nIND₂ = ( Σ i=m u Iᵢ / (1+r)^((i-m)/12) ) × 0,75 en UF (3)\n\nr = r_F + θ₁ (4)\n\nITC : Corresponde al monto por concepto de Ingresos Totales de la Concesión (ITC),\no si corresponde, el monto señalado en el artículo 1.7.6 de las presentes Bases\nde Licitación, según el tramo que oferte el Licitante o Grupo Licitante.\n\nVPIₘ₋₁ : Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m-1” de explotación, contado desde\nla fecha de Puesta en Servicio Provisoria de las obras señalada en el artículo\n1.10.1 de las presentes Bases de Licitación (el mes donde se autoriza la Puesta\nen Servicio Provisoria de las obras es m=1), y actualizado al mes anterior al de\nla Puesta en Servicio Provisoria de las obras.\n\nr_F : Tasa Fija, que para efectos del presente cálculo corresponde a 0,03 (3% real\nanual).\n\nθ₁ : Premio por riesgo, que para efectos del presente cálculo corresponde a 0,04\n(4% real anual).\n\nu : Duración estimada de la concesión, en meses, contada desde la fecha de Puesta\nen Servicio Provisoria de las obras señalada en el artículo 1.9.2.7 de las\npresentes Bases de Licitación, y que se calcula según lo señalado en el artículo\n\n[ilegible] 151"
+}

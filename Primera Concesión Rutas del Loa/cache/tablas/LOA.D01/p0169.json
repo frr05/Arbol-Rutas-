@@ -1,0 +1,69 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 169,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "14",
+     "438.485"
+    ],
+    [
+     "15",
+     "453.831"
+    ],
+    [
+     "16",
+     "469.716"
+    ],
+    [
+     "17",
+     "486.156"
+    ],
+    [
+     "18",
+     "503.171"
+    ],
+    [
+     "19",
+     "520.782"
+    ],
+    [
+     "20",
+     "539.009"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 9: Clasificación Según Tipo de Vehículo",
+   "encabezados": [
+    "Tipo",
+    "Clase de Vehículo"
+   ],
+   "filas": [
+    [
+     "1",
+     "Motos, cuatrimotos y motonetas"
+    ],
+    [
+     "2",
+     "Autos y camionetas, con o sin remolque"
+    ],
+    [
+     "3",
+     "Van / Station Vagon, con capacidad superior a 9 pasajeros, buses de dos ejes que no superen las dimensiones máximas permitidas."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

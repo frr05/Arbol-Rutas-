@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:21",
+ "costo": 0.000579,
+ "usage": {
+  "completion_tokens": 797,
+  "prompt_tokens": 4196,
+  "total_tokens": 4993,
+  "completion_tokens_details": {
+   "reasoning_tokens": 40
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.3,
+ "truncado": false,
+ "texto": "Todo lo relacionado con las transiciones de ancho de ramales o lazos, empalme de ramales,\npista de cambio de velocidad, terminales sucesivos, se deberán ajustar a lo señalado en los\npárrafos 3.504.205, 3.504.206 y 3.504.207 del Manual de Carreteras, Volumen 3.\n\nEn el caso de intersecciones y accesos a nivel de caminos públicos y accesos a predios,\ndependiendo de su importancia, flujo vehicular y emplazamiento, se deberán diseñar distintas\nsoluciones para regular la accesibilidad, entre las que se puede mencionar las siguientes:\n\na. Acceso Alternativa Tipo 1-A:\n\nEste tipo de acceso se proyectará en intersecciones de caminos públicos, en ingresos y/o\nsalidas de calles de servicio, en ingresos y/o salidas de estaciones de servicio o locales\ncomerciales e instalaciones industriales. Su diseño contempla un cuello pavimentado y\npistas de cambio de velocidad (aceleración y deceleración) de acuerdo a lo establecido en\nel párrafo 3.404.307 del Manual de Carreteras, Volumen 3. Para regular el ingreso y salida\na la ruta, se contemplarán islas con Soleras Tipo “A” que permitan encauzar el tránsito y\nSoleras Rebajadas Tipo “C”, cuando el empalme corresponda a un camino de tierra o de\ngrava. Estos accesos consideran señalización y demarcación de acuerdo a lo indicado en el\nManual de Carreteras, Volumen 6.\n\nb. Acceso Alternativa Tipo 1-B:\n\nEste tipo de acceso se proyectará en intersecciones de caminos secundarios, en ingresos\ny/o salidas de locales comerciales e instalaciones industriales, cuya declaración y tipología\nde tránsito indican la presencia de camiones con remolques o superior de más de 20 m de\nlargo con bajo nivel de tránsito. Su diseño contempla un cuello pavimentado y cuñas de 40\nm a cada lado. Para regular el ingreso y salida a la ruta, se contemplarán islas con Soleras\nTipo “A” que permitan encauzar el tránsito y Soleras Rebajadas Tipo “C”, cuando el\nempalme corresponda a un camino de tierra o de grava. Estos accesos contemplan como\nseñalización un disco “PARE” y demarcación de acuerdo a lo indicado en Manual de\nCarreteras, Volumen 6.\n\nc. Acceso Alternativa Tipo 2:\n\nEste tipo de acceso se proyectará en intersecciones de caminos públicos secundarios, en\ningresos y/o salidas de locales comerciales e instalaciones industriales, cuya declaración y\ntipología de tránsito indican la presencia de camiones con semi-remolques o inferiores a\n20 m de largo con bajo nivel de tránsito. Su diseño contempla un cuello pavimentado y\ncuñas de 20 m a cada lado. Para regular el ingreso y salida a la ruta, se contemplarán islas\ncon Soleras Tipo “A” que permitan encauzar el tránsito y Soleras Rebajadas Tipo “C”,\ncuando el empalme corresponda a un camino de tierra o de grava. Estos accesos\ncontemplan como señalización un disco “PARE” y demarcación de acuerdo a lo indicado\nen el Manual de Carreteras, Volumen 6.\n\nd. Acceso Alternativa Tipo 3:\n\nEste tipo corresponde al acceso a predio o calle de servicio del tipo residencial con tránsito\nliviano. Su diseño contempla la construcción de un cuello simple además de Soleras\n\n209"
+}

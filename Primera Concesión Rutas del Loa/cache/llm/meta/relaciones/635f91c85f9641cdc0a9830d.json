@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:46",
+ "costo": 0.000402,
+ "usage": {
+  "completion_tokens": 752,
+  "prompt_tokens": 2518,
+  "total_tokens": 3270,
+  "completion_tokens_details": {
+   "reasoning_tokens": 529
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"por la Comisi\\u00f3n de Apertura en acto p\\u00fablico el d\\u00eda 15 de junio de 2012 a las 12:00 horas\", \"debe_decir\": \"por la Comisi\\u00f3n de Apertura en acto p\\u00fablico el d\\u00eda 24 de julio de 2012 a las 12:00 horas\"}, {\"articulo\": \"1.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"el Sr. Intendente de Regi\\u00f3n de Antofagasta o su representante,\", \"debe_decir\": \"el Sr. Intendente de la Regi\\u00f3n de Antofagasta o su representante,\"}]}"
+}

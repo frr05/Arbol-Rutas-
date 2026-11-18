@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000542,
+ "usage": {
+  "completion_tokens": 506,
+  "prompt_tokens": 4410,
+  "total_tokens": 4916,
+  "completion_tokens_details": {
+   "reasoning_tokens": 123
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Tipo de residuo\", \"Reutilizaci\\u00f3n total o parcial en las obras y/o actividades de la concesi\\u00f3n\", \"Recuperaci\\u00f3n para reciclaje, reutilizaci\\u00f3n y/o disposici\\u00f3n final previo tratamiento\", \"Disposici\\u00f3n final en botaderos para materiales inertes\", \"Disposici\\u00f3n final en vertederos municipales o autorizados\", \"Disposici\\u00f3n final en vertederos para residuos peligrosos\"], \"filas\": [[\"Org\\u00e1nicos vegetales\", \"S\\u00ed\", \"S\\u00ed\", \"S\\u00ed\", \"S\\u00ed\", \"No\"], [\"Lodos de piscinas de decantaci\\u00f3n\", \"No\", \"S\\u00ed\", \"S\\u00ed\", \"No\", \"No\"], [\"Grasas, aceites y lubricantes\", \"No\", \"S\\u00ed\", \"No\", \"No\", \"S\\u00ed\"], [\"Restos de pinturas y solventes\", \"No\", \"S\\u00ed\", \"No\", \"No\", \"S\\u00ed\"], [\"Org\\u00e1nicos dom\\u00e9sticos\", \"No\", \"No\", \"No\", \"S\\u00ed\", \"No\"]], \"notas\": \"Nota: (*) Se deber\\u00e1 dar cumplimiento a la normativa vigente, en especial a lo dispuesto en DS N\\u00ba 148 de 2003 del MINSAL, Reglamento Sanitario sobre Manejo de Residuos Peligrosos.\"}]}"
+}

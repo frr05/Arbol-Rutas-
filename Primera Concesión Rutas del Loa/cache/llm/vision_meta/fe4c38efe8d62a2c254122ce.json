@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:19",
+ "costo": 0.000695,
+ "usage": {
+  "completion_tokens": 1378,
+  "prompt_tokens": 4196,
+  "total_tokens": 5574,
+  "completion_tokens_details": {
+   "reasoning_tokens": 734
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.6,
+ "truncado": false,
+ "texto": "b) Si existe una Interrupción Parcial, que altere parcialmente la conectividad y\ntransitabilidad la ruta, de manera que se ponga en riesgo la seguridad de los\nusuarios, el Inspector Fiscal propondrá un porcentaje entre un 25% y un 50% de\nla Tarifa vigente al momento de ocurrir la Catástrofe, conforme a la gradualidad\nde las mismas.\n\nc) Si existe una Interrupción Menor, que altere de forma menor la conectividad y\ntransitabilidad de la ruta, de manera que se ponga en riesgo la seguridad de los\nusuarios, el Inspector Fiscal propondrá un porcentaje entre un 50% y un 75% de\nla tarifa vigente al momento de ocurrir la Catástrofe, conforme a la gradualidad\nde las mismas.\n\nd) Si existen Daños Puntuales que afecten levemente la conectividad y\ntransitabilidad de la ruta, de manera que se ponga en riesgo la seguridad de los\nusuarios, el Inspector Fiscal propondrá un porcentaje entre un 75% y un 100% de\nla tarifa vigente al momento de ocurrir la falla en las obras, conforme a la\ngradualidad de las mismas.\n\n1.13.8.1.3 INFORME DETALLADO\n\nEl Informe Detallado deberá contener una descripción pormenorizada del estado de puentes,\nestructuras, pavimentos y otras obras que forman parte de la concesión, que den cuenta de la\nmagnitud de los daños sufridos producto de la Catástrofe, de tal forma de cuantificar la\ndisminución de conectividad y transitabilidad que sufrió la ruta, además de aquellas\nsituaciones que puedan afectar la seguridad de los usuarios.\n\n1.13.8.1.4 INFORME DE CONSIDERACIÓN TARIFARIA\n\nEl Informe de Consideración Tarifaria deberá contener los resultados de las mediciones de\nvelocidad de circulación de los vehículos, rugosidad de las pistas de las calzadas y la mayor\ndistancia del recorrido en las obras o trabajos provisorios que se hayan realizado, para\nrecuperar la conectividad y transitabilidad de la ruta, las que serán comparadas con las\ncondiciones de la ruta concesionada previa a la ocurrencia de la Catástrofe.\n\nPara la emisión de este Informe se deberán considerar los porcentajes de cobro a aplicar a la\ntarifa vigente al momento de ocurrir la Catástrofe, que propondrá el Inspector Fiscal al DGOP\nsegún el porcentaje de la disminución de la velocidad de circulación de los vehículos o la\nrugosidad de las pistas de las calzadas o la mayor distancia del recorrido que se produzcan\ndebido a los trabajos y obras provisorias, en relación con las condiciones que existían en la\nruta concesionada al momento de la ocurrencia de la Catástrofe. Los valores asociados a cada\nvariable y su influencia en el porcentaje de la tarifa, se definen en la Tabla Nº 12 siguiente:\n\n179"
+}

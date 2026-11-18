@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:16",
+ "costo": 0.000583,
+ "usage": {
+  "completion_tokens": 815,
+  "prompt_tokens": 4196,
+  "total_tokens": 5011,
+  "completion_tokens_details": {
+   "reasoning_tokens": 131
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.9,
+ "truncado": false,
+ "texto": "| Artículo Bases de Licitación | Rango Multa (UTM) | Tipo de Infracción | Criterio de Aplicación | Otros\n|  |  | pavimentos de asfalto. |  | \nC31 | 2.4.3.1 | 10-15 | Incumplimiento por parte de la Sociedad Concesionaria, del umbral exigido para el coeficiente de fricción en los sectores con singularidades en pavimentos de asfalto. | Cada día; por cada 200 m-pista | \nC32 | 2.4.3.1 | 6-10 | Incumplimiento por parte de la Sociedad Concesionaria, del umbral exigido para la macrotextura en pavimentos de asfalto. | Cada día; por cada 200 m-pista | \nC33 | 2.4.3.1 | 20-30 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI promedio en pavimentos de hormigón. | Cada día; por cada km-pista, | \nC34 | 2.4.3.1 | 20-25 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI individual en pavimentos de hormigón. | Cada día; por cada 200 m-pista | \nC35 | 2.4.3.1 | 30-40 | Incumplimiento por parte de la Sociedad Concesionaria tanto del umbral exigido para el IRI promedio como para el IRI individual dentro del mismo kilómetro en pavimentos de hormigón. | Cada; por cada Km-pista | \nC36 | 2.4.3.1 | 20-30 | Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el agrietamiento, en pavimentos de hormigón. | Cada día; por cada km-pista. | \nC37 | 2.4.3.1 | 20-35 | Incumplimiento por parte de la Sociedad Concesionaria de más de un umbral exigido para el agrietamiento dentro de las mismas 40 losas por kilometro, en pavimentos de hormigón. | Cada día; por cada km-pista | \nC38 | 2.4.3.1 | 20-35 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para los baches abiertos en pavimentos de hormigón. | Cada día; por cada bache | \nC39 | 2.4.3.1 | 6-10 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para los baches cerrados, en pavimentos de hormigón. | Cada día; por losa parchada | \nC40 | 2.4.3.1 | 10-15 | Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de las bermas, de | Cada día; cada 250 m-berma o por bache | \n87"
+}

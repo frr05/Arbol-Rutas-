@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:29",
+ "costo": 0.000489,
+ "usage": {
+  "completion_tokens": 345,
+  "prompt_tokens": 4196,
+  "total_tokens": 4541,
+  "completion_tokens_details": {
+   "reasoning_tokens": 26
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "debe decir:\n\n“(Los montos serán expresados en pesos del 31 de diciembre de 2011)”\n\n98. En Anexo Nº3 “PRECIOS UNITARIOS OFICIALES”, se rectifica el Anexo de la siguiente manera:\n\n• En A) ESTUDIOS DE INGENIERÍA DE DETALLE, se eliminan las siguientes partidas:\n\n | Sistema de Transporte de Coordenadas | Gl | \n | Estacado de Eje Geométrico | Km | \n\n• En B) PARTIDAS DE OBRA, donde dice:\n\n5.100 | PREPARACIÓN DEL AREA DE TRABAJO |  | \n\ndebe decir:\n\n5100 | PREPARACIÓN DEL ÁREA DE TRABAJO |  | \n\n• En B) PARTIDAS DE OBRA, donde dice:\n\n613-4 | Excavación en Roca de Canales, Fosos y Contrafosos | m3 | \n\ndebe decir:\n\n613-4 | Excavación en Roca de Canales, Fosos y Contrafosos | m3 | 0,473\n\n• En B) PARTIDAS DE OBRA donde dice:\n\n3 | Poste metálico de 10 m | Nº | 18,9000\n4 | Poste metálico de 12 m | Nº | 17,1000\n\ndebe decir:\n\n3 | Poste metálico de 10 m | Nº | 17,1000\n4 | Poste metálico de 12 m | Nº | 18,9000\n\n454"
+}

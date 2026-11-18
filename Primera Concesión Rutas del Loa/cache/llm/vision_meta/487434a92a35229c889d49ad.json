@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:37",
+ "costo": 0.000599,
+ "usage": {
+  "completion_tokens": 895,
+  "prompt_tokens": 4196,
+  "total_tokens": 5091,
+  "completion_tokens_details": {
+   "reasoning_tokens": 188
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n22. Se adiciona el artículo 1.12.8 \"COBERTURA POR SOBRECOSTOS POR MEDIDAS\nADICIONALES PRODUCTO DE LAS RESOLUCIONES DE CALIFICACIÓN\nAMBIENTAL DEL PROYECTO\", cuyo texto es el siguiente:\n\n\"El Concesionario deberá cumplir con la aplicación y/o implementación, a su entero y\nexclusivo cargo, costo y responsabilidad, de todas las medidas ambientales establecidas en las\npresentes Bases de Licitación, en los Documentos Nº8 y 9 indicados en el artículo 1.4.1 de las\npresentes Bases de Licitación, y en los EIA(s) y/o DIA(s) desarrollados por el Concesionario,\nen sus Adendas así como en la(s) respectiva(s) RCA(s).\n\nSin perjuicio de lo anterior, en la presente concesión se establece un mecanismo de cobertura\npara los sobrecostos producto de las medidas ambientales que disponga la Resolución de\nCalificación Ambiental para el Sector B y que sean adicionales a las identificadas en las\npresentes Bases de Licitación y/o en el Estudio de Impacto Ambiental correspondiente al\nDocumento Nº9 indicado en el artículo 1.4.1 de las presentes Bases de Licitación. En tal caso,\nse procederá de la siguiente forma:\n\n• El Concesionario asumirá a su entero cargo y costo hasta UF 30.000 (treinta mil\nUnidades de Fomento) por concepto de dichos sobrecostos. En el caso que los\nsobrecostos producto de medidas adicionales, sean inferiores al monto señalado, el\ndiferencial entre los costos asumidos por la Sociedad Concesionaria y dichas UF 30.000\n(treinta mil Unidades de Fomento) serán reinvertidos íntegramente en la obra de\nacuerdo a las instrucciones que formule el Inspector Fiscal mediante el Libro de Obra.\n\n• Los sobrecostos adicionales a las UF 30.000 (treinta mil Unidades de Fomento)\nanteriormente señaladas, serán descontadas en el cálculo del VPIₘ según lo establecido\nen el artículo 1.7.6.1 de las presentes Bases de Licitación.\n\n• Se deberá considerar en la valorización, si corresponde, el descuento de las medidas que\nsurjan de la Resolución de Calificación Ambiental para el Sector B, en reemplazo de las\ncontenidas en el Estudio de Impacto Ambiental correspondiente al Documento Nº9\nantes referido y en las presentes Bases de Licitación.\"\n\n23. En 1.13.2 \"TARIFA BASE Y FÓRMULA DE REAJUSTE TARIFARIO\", modificado\npreviamente por Circular Aclaratoria Nº5, se rectifica el artículo de la siguiente manera:\n\n• En el cuarto párrafo, donde dice:\n\n\" Tₜ : Es la Tarifa Base Máxima reajustada para el año \"t\" de explotación de la\nconcesión en pesos ($).\n\nTₜ₋₁ : Es la Tarifa Base Máxima determinada para el período inmediatamente anterior,\nen pesos, calculada con sólo dos decimales y sin aplicar el fraccionamiento.\"\n\ndebe decir:\n\nCIRCULAR ACLARATORIA Nº6. CONCESIÓN VIAL RUTAS DEL LOA. 11"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:37",
+ "costo": 0.00067,
+ "usage": {
+  "completion_tokens": 1254,
+  "prompt_tokens": 4196,
+  "total_tokens": 5450,
+  "completion_tokens_details": {
+   "reasoning_tokens": 628
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 64.2,
+ "truncado": false,
+ "texto": "Es el cargo mensual que se imputará al VPI_m al cierre del mes \"i\", por\nC_i: no cumplir con la obligación de mantener la longitud de cola de\nvehículos (LCV) en los límites permitidos. El cargo se expresa en\nUnidades de Fomento.\n\nCf_i: Variable asociada al mes \"i\", relacionada con el número de días en\nque se produce, al menos, un evento de incumplimiento.\n\nCv_i: Variable asociada al mes \"i\", relacionada con el número de vehículos\nen cola (NVC) durante los ciclos de eventos del mes \"i\".\n\nEs el número del mes calendario en que corresponde realizar la\ni : imputabilidad al VPI_m, contabilizado desde la autorización de la\nPuesta en Servicio Provisoria Parcial de las obras del Sector A. El mes\nen que se autoriza la Puesta en Servicio Provisoria Parcial de las\nobras del Sector A es el mes 1.\nm: Es un ponderador asociado a los días en que se producen los eventos\nde incumplimiento durante el mes \"i\".\n\nNVC_i: Corresponde al número de vehículos en cola durante el mes \"i\".\n\nCorresponde a la tarifa vigente cobrada a los usuarios de los vehículos\ntipo 2, de acuerdo a lo definido en el Tabla Nº9 del artículo 1.13.1. La\nT_2: tarifa se debe expresar en unidades de fomento y para su conversión\nse debe utilizar el valor de la unidad de fomento del último día hábil\ndel mes en que se está calculando el cargo. La tarifa de vehículo tipo 2\nse deberá expresar con tres (3) decimales.\n\nN_i: Corresponde al número de días en que se producen eventos de\nincumplimiento durante el mes \"i\".\n\nCorresponde a una variable binaria que adopta el valor uno (1)\nβ: cuando en un (1) día se produce al menos un (1) evento de\nincumplimiento y cero (0) en caso que dicho evento no se produzca.\n\na: Es el sub índice que representa el contador de días transcurridos en el\nmes \"i\".\n\nb: Es el número total de días del mes \"i\".\n\nCorresponde al número de días en que se producen eventos de\nL_i: incumplimiento, contados desde el día siguiente a la autorización de la\npuesta de servicio provisoria de la obra hasta el día en que finaliza el\nmes \"i\".\n\nEs el sub índice que representa el contador de días transcurridos,\nc: desde el día siguiente a la autorización de la Puesta de Servicio\nProvisoria de las obras del sector A hasta el día en que finaliza el mes\n\"i\".\n\nEs el número total de días transcurridos, desde el día siguiente a la\nd: autorización de la Puesta de Servicio Provisoria de las obras del\nSector A hasta el día en que finaliza el mes \"i\".\n\n\n66"
+}

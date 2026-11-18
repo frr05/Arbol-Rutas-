@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:33",
+ "costo": 0.000628,
+ "usage": {
+  "completion_tokens": 1041,
+  "prompt_tokens": 4196,
+  "total_tokens": 5237,
+  "completion_tokens_details": {
+   "reasoning_tokens": 478
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.2,
+ "truncado": false,
+ "texto": "Sector A, señalada en el artículo 1.10.1 de las presentes Bases de Licitación,\ny que se calcula según lo señalado en el artículo 1.7.6 de las presentes Bases\nde Licitación.”\n\n64. En 1.11.2.5.1 “EXTINCIÓN ANTICIPADA DURANTE LA CONSTRUCCIÓN POR\nINTERÉS PÚBLICO”, se rectifica el tercer párrafo del artículo de la siguiente manera:\n\n• En la segunda viñeta, donde dice:\n\n“$i_D$: Corresponde a la tasa de interés mensual de la deuda contraída por la Sociedad\nConcesionaria en UF, que equivale a los intereses pagados sobre la deuda en\nporcentaje. En caso que el Concesionario cuente con más de un tipo de\nfinanciamiento, corresponderá al total de los intereses pagados sobre el total de la\ndeuda, en porcentaje.”\n\ndebe decir:\n\n“$i_D$: Corresponde a la tasa de interés mensual de la deuda contraída por la Sociedad\nConcesionaria en UF, que equivale a los intereses pagados y/o devengados sobre la\ndeuda en porcentaje. En caso que el Concesionario cuente con más de un tipo de\nfinanciamiento, corresponderá al total de los intereses pagados y/o devengados sobre\nel total de la deuda, en porcentaje.”\n\n• En la tercera viñeta, donde dice:\n\n“\n$$VP_{Bn} = \\frac{AV \\times ITC \\times (0,21 - 0,16 \\times (1 - S))}{(1 + Td)^m}$$\n”\n\ndebe decir:\n\n“\n$$VP_{Bn} = \\frac{AV \\times ITC \\times (\\mathbf{0,23 - 0,13} \\times (1 - S))}{(1 + Td)^m}$$\n”\n\n• En la tercera viñeta, donde dice:\n\n“$m$: Diferencia en número de meses entre el plazo máximo para la Puesta en Servicio\nProvisoria de las obras y la fecha de declaración de extinción de la concesión por interés\npúblico.”\n\ndebe decir:\n\n“$m$: Diferencia en número de meses entre el plazo máximo para la Puesta en Servicio\nProvisoria de la totalidad de las obras y la fecha de declaración de extinción de la\nconcesión por interés público.”\n\n65. En 1.12.1.1 “SUBSIDIO A LA CONSTRUCCIÓN”, se rectifica el artículo, reemplazando la\nTabla N°7 “Cuotas de Subsidio a la Construcción”, por la siguiente:\n\n35"
+}

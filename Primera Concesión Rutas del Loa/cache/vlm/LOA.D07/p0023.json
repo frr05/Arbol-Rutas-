@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D07",
+ "pagina": 23,
+ "archivo": "1_licitacion/Circular-Aclaratoria-N_5-parte-2-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 320,
+ "segundos": 7.5,
+ "fecha": "2026-11-18 15:37",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 160,
+ "frac_rara_vlm": 0.116,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "El Inspector Fiscal podrá solicitar al Concesionario la actualización del Sistema\nTecnológico cada cinco (5) años. Solicitado lo anterior, la Sociedad Concesionaria deberá\nimplementar dicha actualización a su entero cargo, costo y responsabilidad. El\nincumplimiento de esta obligación dará lugar a la aplicación al Concesionario de la multa\nque se establezca de conformidad con lo dispuesto en el artículo 1.8.11.\"\n\n118. Se adiciona como nuevo artículo 2.4.5.3.4 \"CÁLCULO DEL CARGO\" el siguiente:\n\n\"2.4.5.3.4      CÁLCULO DEL CARGO\n\nLos cargos que se imputarán al VPIm, por incumplimiento de la obligación definida en el\nartículo 2.4.5.3, asociados a un mes \"i\", se establecen de acuerdo a las siguientes\nfórmulas:\n\nC_i = Cf_i + Cv_i\n(1)\n\nCf_i = {\n500* ∑_{m=L-N+1}^{L} m\nsi en el mes \"i\"\nexistió al menos\nun evento de\nincumplimiento\n\n0\nsi en el mes \"i\"\nno existió\nevento de\nincumplimiento\n(2)\n\n(3)\n\nCv_i = NVC_i * T_2\n\n(4)\n\nN_i = ∑_{a=1}^{b} β_a\n\n(5)\n\nL_i = ∑_{c=1}^{d} β_c\n\nDonde:\n\n65"
+}

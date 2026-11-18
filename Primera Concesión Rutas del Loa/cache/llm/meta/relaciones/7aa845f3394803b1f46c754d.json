@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:59",
+ "costo": 0.002197,
+ "usage": {
+  "completion_tokens": 3151,
+  "prompt_tokens": 15673,
+  "total_tokens": 18824,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2624
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 43.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P4\"], \"texto_nuevo\": [609, 609]}, {\"articulo\": \"1.8.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P7\"], \"texto_nuevo\": [611, 611]}, {\"articulo\": \"1.8.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P11\"], \"texto_nuevo\": [613, 613]}, {\"articulo\": \"1.8.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P17\"], \"texto_nuevo\": [615, 615]}, {\"articulo\": \"1.8.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P18\"], \"texto_nuevo\": [618, 618]}, {\"articulo\": \"1.8.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P26\"], \"texto_nuevo\": [620, 620]}, {\"articulo\": \"1.8.11\", \"operacion\": \"elimina_texto\", \"parrafos\": [\"P18\"], \"donde_dice\": \"B79 | 2.4.5.3 | 80-100 | La no instalaci\\u00f3n de se\\u00f1alizaci\\u00f3n informativa relativa al tiempo m\\u00e1ximo de espera en cola, por pista y por usuario, adem\\u00e1s de indicar la posibilidad de reclamar a los usuarios mediante el Sistema de Sugerencias, Consultas y Reclamos. | Cada vez |\"}, {\"articulo\": \"1.8.11\", \"operacion\": \"elimina_texto\", \"parrafos\": [\"P28\"], \"donde_dice\": \"C72 | 2.4.5.3 | 6-10 | Incumplimiento de los plazos establecidos para informar al Inspector Fiscal la acumulaci\\u00f3n de per\\u00edodos en que los TECP mayores a 3 minutos, sean superior a 2 horas dentro de un mismo mes y para el plazo de entrega de la propuesta del Plan de Atenci\\u00f3n en la Plaza de Peaje. | Cada d\\u00eda |\"}]}"
+}

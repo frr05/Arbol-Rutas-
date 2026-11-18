@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:25",
+ "costo": 0.000568,
+ "usage": {
+  "completion_tokens": 742,
+  "prompt_tokens": 4196,
+  "total_tokens": 4938,
+  "completion_tokens_details": {
+   "reasoning_tokens": 37
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "El Sistema de Sugerencias, Consultas y Reclamos deberá estar compuesto, al menos, por los\nsiguientes mecanismos de atención:\n\n1. Libro de Sugerencias, Consultas y Reclamos: Deberá ser de libre acceso en las\nubicaciones que apruebe el Inspector Fiscal, durante la Etapa de Explotación.\n\n2. Página WEB: El Concesionario deberá habilitar una página WEB que permita a los\nusuarios realizar sugerencias, consultas y reclamos.\n\n3. Call Center: El Concesionario deberá habilitar un sistema (propio o externo) de\nAtención de Consultas, Sugerencias y Reclamos vía telefónica, que permita a los\nusuarios realizar sugerencias, consultas y reclamos.\n\nLos sistemas de atención deberán ser públicos, auditables y controlables en cualquier\nmomento por parte del Inspector Fiscal, así como los reportes generados por las empresas\nexternas en caso que la Sociedad Concesionaria hubiese optado por externalizar el servicio. Su\ndiseño deberá ser previamente aprobado por el Inspector Fiscal. Asimismo, la ubicación o\nexistencia de cada uno de los mecanismos descritos anteriormente, deberán ser difundidos y\npublicitados por el Concesionario, a su entero cargo y costo en las casetas de la plaza de peaje,\na lo largo de la ruta mediante señaletica informativa, al reverso de las boletas de pago de\npeaje, y en el Área de Servicios Generales y Atención de Emergencias indicadas en 1.14 y\n2.3.3.1, de acuerdo al Programa de Información a los Usuarios para la Etapa de Explotación,\nsegún lo establecido en 1.9.2.1, todos artículos de las presentes Bases de Licitación.\n\nEn cualquiera de los mecanismos de atención, se deberá registrar todas las sugerencias,\nconsultas y reclamos recibidos, generándose un registro de la fecha, hora, tipo de\nrequerimiento y su detalle (sugerencia, consulta o reclamo), identificación del usuario del\nsistema y datos de contacto. En el caso de atención telefónica, se deberán grabar las llamadas.\nSu diseño deberá ser previamente aprobado por el Inspector Fiscal.\n\nLos reclamos efectuados por los usuarios a través de cualquiera de los mecanismos de\natención, constarán como elementos de autodetección por parte de la Sociedad Concesionaria\nrespecto de la calidad de la prestación de los Servicios Básicos y Especiales Obligatorios, así\ncomo de los niveles de servicio y estándares técnicos exigidos en el Área de Concesión.\n\nEl incumplimiento de las obligaciones y plazos establecidos en el presente artículo, hará\nincurrir a la Sociedad Concesionaria en la multa que se establezca según el artículo 1.8.11 de\nlas presentes Bases de Licitación.\n\n2.4.6 ADMINISTRACIÓN\n\n2.4.6.1 PERSONAL\n\nLa dotación de personal para la mantención, conservación y operación de todas las obras,\nequipos e instalaciones deberá ser la necesaria para mantener un servicio correcto, eficiente y\noportuno. La Sociedad Concesionaria deberá disponer del personal entrenado de reemplazo\npara cubrir fallas, permisos y vacaciones, durante las veinticuatro horas del día, los 365 días\ndel año, mientras dure la explotación de la concesión.\n\n348"
+}

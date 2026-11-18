@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:53",
+ "costo": 0.000724,
+ "usage": {
+  "completion_tokens": 1471,
+  "prompt_tokens": 4301,
+  "total_tokens": 5772,
+  "completion_tokens_details": {
+   "reasoning_tokens": 943
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 17.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P12\", \"P13\"], \"donde_dice\": \"Derrame de sustancias peligrosas \\u2013 Transporte | Se aplican las mismas acciones de contingencia que para accidentes en la ruta -punto anterior- y adem\\u00e1s: - El supervisor correspondiente deber\\u00e1 trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma r\\u00e1pida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice.\", \"debe_decir\": \"Derrame de sustancias peligrosas \\u2013 Transporte | Se aplican las mismas acciones de contingencia que para \\\"Accidentes en la ruta\\\" -punto anterior- y adem\\u00e1s: - Determinar, dentro de lo posible la sustancia derramada. - El supervisor correspondiente deber\\u00e1 trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma r\\u00e1pida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice.\", \"texto_nuevo\": [1444, 1446]}, {\"articulo\": \"2.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P16\", \"P17\"], \"donde_dice\": \"Derrame de sustancias peligrosas- Almacenamiento | Si el derrame es menor \\u2013 menos de un tambor \\u2013 se proceder\\u00e1 a: - Utilizar los elementos de contenci\\u00f3n de derrames peque\\u00f1os \\u2013 tapones - a fin de detener el vertimiento del producto.\", \"debe_decir\": \"Derrame de sustancias peligrosas-Almacenamiento | Si el derrame es menor \\u2013 menos de un tambor \\u2013 se proceder\\u00e1 a: - Aislar y asegurar el lugar del accidente. - Determinar, dentro de lo posible la sustancia derramada. - Utilizar los elementos de contenci\\u00f3n de derrames peque\\u00f1os \\u2013tapones - a fin de detener el vertimiento del producto.\", \"texto_nuevo\": [1457, 1460]}]}"
+}

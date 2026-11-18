@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:00",
+ "costo": 0.00062,
+ "usage": {
+  "completion_tokens": 991,
+  "prompt_tokens": 4219,
+  "total_tokens": 5210,
+  "completion_tokens_details": {
+   "reasoning_tokens": 406
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.11.2.5.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P20\"], \"donde_dice\": \"iD: Corresponde a la tasa de inter\\u00e9s mensual de la deuda contra\\u00edda por la Sociedad Concesionaria en UF, que equivale a los intereses pagados sobre la deuda en porcentaje. En caso que el Concesionario cuente con m\\u00e1s de un tipo de financiamiento, corresponder\\u00e1 al total de los intereses pagados sobre el total de la deuda, en porcentaje.\", \"debe_decir\": \"$i_D$: Corresponde a la tasa de inter\\u00e9s mensual de la deuda contra\\u00edda por la Sociedad Concesionaria en UF, que equivale a los intereses pagados y/o devengados sobre la deuda en porcentaje. En caso que el Concesionario cuente con m\\u00e1s de un tipo de financiamiento, corresponder\\u00e1 al total de los intereses pagados y/o devengados sobre el total de la deuda, en porcentaje.\"}, {\"articulo\": \"1.11.2.5.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P24\"], \"donde_dice\": \"VPBn = AV \\u00d7 ITC \\u00d7 (0,21 - 0,16 \\u00d7 (1 - S)) / (1 + Td)m\", \"debe_decir\": \"$$VP_{Bn} = \\\\frac{AV \\\\times ITC \\\\times (\\\\mathbf{0,23 - 0,13} \\\\times (1 - S))}{(1 + Td)^m}$$\"}, {\"articulo\": \"1.11.2.5.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P31\"], \"donde_dice\": \"m: Diferencia en n\\u00famero de meses entre el plazo m\\u00e1ximo para la Puesta en Servicio Provisoria de las obras y la fecha de declaraci\\u00f3n de extinci\\u00f3n de la concesi\\u00f3n por inter\\u00e9s p\\u00fablico.\", \"debe_decir\": \"$m$: Diferencia en n\\u00famero de meses entre el plazo m\\u00e1ximo para la Puesta en Servicio Provisoria de la totalidad de las obras y la fecha de declaraci\\u00f3n de extinci\\u00f3n de la concesi\\u00f3n por inter\\u00e9s p\\u00fablico.\"}]}"
+}

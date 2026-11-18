@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:21",
+ "costo": 0.000576,
+ "usage": {
+  "completion_tokens": 782,
+  "prompt_tokens": 4196,
+  "total_tokens": 4978,
+  "completion_tokens_details": {
+   "reasoning_tokens": 29
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.3,
+ "truncado": false,
+ "texto": "En el diseño de las pasarelas peatonales, se deberá tener especial consideración la accesibilidad universal para personas discapacitadas y de la tercera edad. Para estos efectos en particular, se considerará lo siguiente:\n\n• Seccionar las rampas en tramos de longitud máxima de 9 m, con detención de 1,5 m, con el fin de permitir el descanso o cambio de dirección de una silla de ruedas o persona con movilidad reducida.\n\n• Las pendientes de las rampas deben estar entre 8% a 10%.\n\n• Contemplar pasamanos de doble altura (0,75 que es la utiliza por una persona usuaria en sillas de ruedas y de 0,95 m), que contemple pintura o materialidad que impida temperaturas al momento de usarlos.\n\n• Contemplar protecciones laterales de una altura entre 0,10 y 0,15 m, que impida la caída de las ruedas de una silla de ruedas.\n\n• En el caso de zonas urbanas, se deberá asegurar la conexión de la pasarela peatonal con el entorno urbano.\n\nLas pasarelas deberán contemplar elementos de seguridad del tipo valla antivandalismo que impidan la caída de personas y/o de objetos a la ruta; deberán contar además con iluminación propia, pavimento antideslizante y deberán permitir el tránsito de sillas de rueda, coches de bebé, bicicletas, en especial en las rampas de acceso y la visión completa del pasillo peatonal, tanto de sus propios usuarios como de los usuarios que transitan por las calzadas de la vía. Para protección de los usuarios, los accesos a las pasarelas deberán estar orientados, hacia el lado contrario de la calzada de la ruta y en la medida que sea posible, hacia el lado desde el cual con mayor frecuencia acceden los peatones.\n\nLas pasarelas se complementarán con paraderos de buses y sus correspondientes refugios peatonales, a ambos lados de la vía. Estos paraderos deberán quedar debidamente conectados con los accesos a las pasarelas mediante veredas peatonales pavimentadas con una longitud igual o superior a 100 m por cada acceso, sin dejar interrupciones hasta las veredas existentes o las veredas nuevas que se generen. En lo que respecta al diseño de los refugios peatonales, la Sociedad Concesionaria deberá realizar su proyecto conforme al diseño contemplado en los Antecedentes Referenciales señalados en el artículo 1.4.3 de las presentes Bases de Licitación o, en su defecto, al señalado en la lámina 4.703.201 del Manual de Carreteras, Volumen 4.\n\nEn cada sector en donde se ubique una pasarela peatonal, el Concesionario deberá proyectar y construir vallas peatonales metálicas de acuerdo a lo indicado en el artículo 2.3.1.9.2 de las presentes Bases de Licitación, con una extensión mínima de 300 metros, con el objeto de encauzar a los peatones y evitar que crucen por las calzadas.\n\nTodas las pasarelas peatonales proyectadas por sobre Ruta 25 y la Circunvalación Oriente a Calama, cualquiera sea su gálibo, deberán contar con un camino lateral a cada lado de la ruta, que permita el tránsito de vehículos de sobre-dimensión. Si por condiciones topográficas o de otra naturaleza, no es posible la habilitación de una o ambas vías alternativas, la Sociedad Concesionaria deberá presentar un plan alternativo al Inspector Fiscal que permita el paso de los vehículos de sobredimensión.\n\n218"
+}

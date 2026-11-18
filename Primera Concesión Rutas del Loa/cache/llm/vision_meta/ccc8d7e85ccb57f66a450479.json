@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:38",
+ "costo": 0.000586,
+ "usage": {
+  "completion_tokens": 831,
+  "prompt_tokens": 4199,
+  "total_tokens": 5030,
+  "completion_tokens_details": {
+   "reasoning_tokens": 139
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "Biblioteca del Congreso Nacional de Chile Legislación chilena\n\n. Documento N° 1: Llamado a Licitación por Concesión.\n. Documento N° 2: Bases Administrativas.\n. Documento N° 3: Bases Técnicas.\n. Documento N° 4: Bases Económicas.\n. Documento N° 5: Circulares Aclaratorias emitidas por el Director General\nde Obras Públicas.\n. Documento N° 6: Manual de Planes de Manejo Ambiental para Obras\nConcesionadas, elaborado por el Ministerio de Obras\nPúblicas, versión vigente.\n. Documento N° 7: Manual de Manejo de Areas Verdes para Proyectos\nConcesionados, elaborado por el Ministerio de Obras\nPúblicas, versión vigente.\n. Documento N° 8: Estudio de Impacto Ambiental, Tramo Ruta 25 Sector Carmen\nAlto-Calama.\n. Documento N° 9: Estudio de Impacto Ambiental, Tramo Circunvalación Oriente\na Calama.\n\n. Antecedentes Referenciales denominados \"Estudio de Ingeniería a nivel de\nAnteproyecto Concesión Vial Rutas del Loa, II Región\" y \"Estudio de Ingeniería a\nnivel conceptual Circunvalación Oriente a Calama\", aceptados totalmente por el Grupo\nLicitante Adjudicatario en su Oferta Económica.\n\n6.- El inicio del plazo de la concesión se contará a partir de la fecha de\npublicación en el Diario Oficial del presente decreto supremo de Adjudicación, de\nacuerdo a lo establecido en el artículo 1.7.5 de las Bases de Licitación.\n\n7.- La concesión, de acuerdo a lo establecido en los artículos 1.7.6, 1.7.6.1\ny 1.11.2.1 de las Bases de Licitación, se extinguirá el mes \"m\" en que se cumpla la\nsiguiente relación:\n\nVPI_m ≥ ITC (1)\n\nDonde el término ITC corresponde al valor de los Ingresos Totales de la\nConcesión solicitados por el Grupo Licitante Adjudicatario en su Oferta Económica,\nesto es, UF 6.677.878 (seis millones seiscientas setenta y siete mil ochocientas\nsetenta y ocho Unidades de Fomento), de acuerdo a lo señalado en los artículos\n3.1.1 y 3.2.1 de las Bases de Licitación y, VPIm corresponde al Valor Presente de\nlos Ingresos de la Sociedad Concesionaria (expresados en UF), calculado en el mes \"m\"\nde concesión, contado desde la fecha de autorización de la Puesta en Servicio\nProvisoria Parcial de las obras correspondiente al Sector A, señalada en el\nartículo 1.10.1 de las Bases de Licitación (el mes donde se autoriza la Puesta en\nServicio Provisoria de las obras es m=1), y actualizado al mes anterior al de dicha\nautorización de Puesta en Servicio Provisoria de las Obras.\n\nEl valor de VPIm, se calculará mensualmente de acuerdo a la siguiente\nexpresión:\n\n.\n\nBiblioteca del Congreso Nacional de Chile - www.leychile.cl - documento generado el 11-Jun-2020"
+}

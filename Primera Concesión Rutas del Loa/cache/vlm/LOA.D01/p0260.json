@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 260,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 596,
+ "segundos": 12.0,
+ "fecha": "2026-11-18 15:23",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 425,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Realizar auditorías internas alsistema y facilitar las auditorías a ejecutar por parte del\nMOP.\n• Realizar promoción y marketing a los usuarios sobre la operación del telepeaje.\n• Realizar el procesamiento de incumplimientos al pago.\n• Mantener el estado de las cuentas.\n• Generar estadísticas de flujo vehicular.\n• Generar estadísticas de recaudación.\n• Emitir y enviar la facturación.\n• Realizar la recaudación de los documentos de cobro a los usuarios.\n• Mantener una contabilidad conciliada.\n• Realizar el cobro a morosos e infractores.\nEl Concesionario podrá subcontratar actividades propias del Sistema de Atención a Clientes,\nen cualquiera de sus componentes, en la medida que éstas no comprometan la identificación y\ntrazabilidad de las transacciones facturables.\nEl Concesionario será el único responsable de la administración, gestión y mantención diarias\nde todas las actividades de la gestión de cuentas de Clientes y de garantizar la completa\nintegridad de la información, es decir, no debe existir la pérdida de datos.\nEl sistema deberá poseer los elementos necesarios para los propósitos de auditoría.\nEl Sistema de Atención a Clientes deberá ser capaz de:\n• Procesar todas las transacciones dentro de las 24 horas.\n• Procesar todas las solicitudes en régimen normal dentro de 48 horas.\n• Actualizar y conciliar las cuentas con los pagos dentro de las 24 horas.\nEste sistema deberá ser completamente auditable por el MOP y el Concesionario deberá contar\ncon los elementos para la realización de éstas.\nSerá responsabilidad del Concesionario dimensionar la plataforma, software y demás\nelementos necesarios para la realización de todas las funcionalidades del Sistema de Atención\nal Cliente, actuales y a lo largo del periodo de concesión, además de su implementación, a su\nentero cargo y costo.\n2.2.3.6.5.1 CONFIGURACIÓN\nEl Sistema de Atención a Clientes deberá tener la capacidad de gestionar las cuentas de pago\nelectrónico. Deberá considerar medios de pago moderno para los clientes, automatizando al\nmáximo sus funciones. Adicionalmente, este sistema deberá considerar que manejará toda la\nemisión de los documentos para pago de sus clientes, como así también, todo lo relacionado a\nmorosos e inhabilitaciones.\nEl Sistema de Atención a Clientes deberá contener todo el equipamiento necesario para poder\nproporcionar la funcionalidad requerida. El Sistema deberá considerar el manejo de su planta\ntelefónica de atención a clientes, incluyendo los sistemas de respaldo de información y otros.\nEl sistema computacional deberá contar en su ambiente computacional, a lo menos, de dos\nunidades que cumplan con los fines de redundancia. Este sistema sustentará toda la\ninformación relativa a cuentas, antecedentes y económica del sistema electrónico de cobro.\n260"
+}

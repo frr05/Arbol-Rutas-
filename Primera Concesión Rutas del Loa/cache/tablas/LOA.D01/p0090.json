@@ -1,0 +1,95 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 90,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "Artículo Bases de Licitación",
+    "Rango Multa (UTM)",
+    "Tipo de Infracción",
+    "Criterio de Aplicación",
+    "Otros"
+   ],
+   "filas": [
+    [
+     "C59",
+     "2.4.3.6",
+     "10-15",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de la señalización vertical, una vez vencido el plazo de restauración.",
+     "Cada día.",
+     ""
+    ],
+    [
+     "C60",
+     "2.4.3.6",
+     "10-15",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los marcos dinámicos o de mensajería variable una vez vencido el plazo de restauración.",
+     "Cada día",
+     ""
+    ],
+    [
+     "C61",
+     "2.4.3.6",
+     "10-15",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de la demarcación y tachas, una vez vencido el plazo de restauración.",
+     "Cada día",
+     ""
+    ],
+    [
+     "C62",
+     "2.4.3.6",
+     "10-15",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los elementos de seguridad, una vez vencido el plazo de restauración.",
+     "Cada día",
+     ""
+    ],
+    [
+     "C63",
+     "2.4.3.6",
+     "12-20",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los elementos de segregación, una vez vencido el plazo de restauración.",
+     "Cada día",
+     ""
+    ],
+    [
+     "C64",
+     "2.4.3.7",
+     "6-10",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de las obras de paisajismo, una vez vencido el plazo de restauración.",
+     "Cada día",
+     ""
+    ],
+    [
+     "C65",
+     "2.4.3.8",
+     "6-10",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para la limpieza de la vegetación, una vez vencido el plazo de restauración.",
+     "Cada día",
+     ""
+    ],
+    [
+     "C66",
+     "2.4.3.8",
+     "12-20",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de los cierros perimetrales de la faja fiscal, una vez vencido el plazo de restauración.",
+     "Cada día.",
+     ""
+    ],
+    [
+     "C67",
+     "2.4.3.8",
+     "6-10",
+     "Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de cortes y terraplenes, una vez vencido el plazo de restauración.",
+     "Cada día, por cada 200 m de camino",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

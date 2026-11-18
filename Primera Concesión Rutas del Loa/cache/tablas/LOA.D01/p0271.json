@@ -1,0 +1,35 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 271,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "COMPONENTES",
+    "REQUERIMIENTO"
+   ],
+   "filas": [
+    [
+     "",
+     "la ubicación específica de cada plaza de peaje."
+    ],
+    [
+     "Centro de Operaciones",
+     "El computador del Centro de Operaciones, así como el sistema operativo y el software de aplicación que suministre el Concesionario deberán estar integrados como sistema, garantizando un nivel de confiabilidad concordante con el sistema de peaje."
+    ],
+    [
+     "Sistema de Atención a Clientes",
+     "El rendimiento del Sistema de Atención a Clientes deberá exceder, a lo menos, en 25% las necesidades de diseño, durante el plazo de vigencia de la concesión. Considerando que deberá tener almacenamiento en línea de todas las transacciones asociadas con cuentas privadas para los últimos seis meses, y las transacciones asociadas con cuentas comerciales para los últimos doce meses."
+    ],
+    [
+     "Sistema de Comunicaciones",
+     "El Sistema de Comunicaciones deberá tener una confiabilidad y disponibilidad superior al 99,5%, medido semestralmente, con un MTTR de 30 minutos."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

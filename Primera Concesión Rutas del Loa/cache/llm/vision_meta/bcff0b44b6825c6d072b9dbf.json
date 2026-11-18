@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:33",
+ "costo": 0.00065,
+ "usage": {
+  "completion_tokens": 1150,
+  "prompt_tokens": 4196,
+  "total_tokens": 5346,
+  "completion_tokens_details": {
+   "reasoning_tokens": 580
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.3,
+ "truncado": false,
+ "texto": "• En la letra a) “Durante la Etapa de Construcción”, primer párrafo, donde dice:\n\n“..., la Sociedad Concesionaria deberá hacer entrega al Inspector Fiscal un original de la póliza\nde seguro por responsabilidad civil por daños a terceros cuyos asegurados sean el MOP y el\nConcesionario, por un monto mínimo de UF 20.000 (veinte mil Unidades de Fomento) para...”\n\ndebe decir:\n\n“..., la Sociedad Concesionaria deberá contratar un seguro de responsabilidad civil por\ndaños a terceros, entregando al Inspector Fiscal un original de la respectiva póliza, cuyos\nasegurados sean el MOP y el Concesionario, por un monto de UF 25.000 (veinticinco mil\nUnidades de Fomento) para...”\n\n• En la letra a) “Durante la Etapa de Construcción”, primer párrafo, donde dice:\n\n“...deberá estar vigente desde su entrega hasta el plazo máximo de Puesta en Servicio\nProvisoria de la obra, establecido en el artículo 1.9.2.7 de las presentes Bases de Licitación.”\n\ndebe decir:\n\n“...deberá estar vigente desde su entrega hasta el plazo máximo de Puesta en Servicio\nProvisoria de la totalidad de las obras, establecido en el artículo 1.9.2.7 de las presentes\nBases de Licitación.”\n\n• En la letra a) “Durante la Etapa de Construcción”, tercer párrafo, donde dice:\n\n“...durante toda la Etapa de Construcción hasta la Puesta en Servicio Provisoria de la obra y\ncubrirá las eventuales indemnizaciones...”\n\ndebe decir:\n\n“...durante toda la construcción de las obras, incluyendo las Puestas en Servicio\nProvisorias Parciales, hasta la Puesta en Servicio Provisoria de la totalidad de las obras y\ncubrirá las eventuales indemnizaciones...”\n\n• En la letra b) “Durante la Etapa de Explotación”, primer párrafo, donde dice:\n\n“...solicitud de autorización de la Puesta en Servicio Provisoria de la obra, la Sociedad\nConcesionaria deberá entregar al Inspector Fiscal un original de la póliza de seguro, a favor del\nMOP y el Concesionario, independiente de la anterior, por un monto mínimo de...”.\n\ndebe decir:\n\n“...solicitud de autorización de la primera Puesta en Servicio Provisoria Parcial de las obras,\nla Sociedad Concesionaria deberá contratar un seguro, a favor del MOP y el Concesionario,\nindependiente del anterior, entregando al Inspector Fiscal un original de la respectiva\npóliza, por un monto mínimo de...”.\n\n20"
+}

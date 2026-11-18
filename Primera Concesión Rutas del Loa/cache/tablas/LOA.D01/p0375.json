@@ -1,0 +1,63 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 375,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Tipo de residuo",
+    "Reutilización total o parcial en las obras y/o actividades de la concesión",
+    "Recuperación para reciclaje, reutilización y/o disposición final previo tratamiento",
+    "Disposición final en botaderos para materiales inertes",
+    "Disposición final en vertederos municipales o autorizados",
+    "Disposición final en vertederos para residuos peligrosos"
+   ],
+   "filas": [
+    [
+     "Orgánicos vegetales",
+     "Sí",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "Lodos de piscinas de decantación",
+     "No",
+     "Sí",
+     "Sí",
+     "No",
+     "No"
+    ],
+    [
+     "Grasas, aceites y lubricantes",
+     "No",
+     "Sí",
+     "No",
+     "No",
+     "Sí"
+    ],
+    [
+     "Restos de pinturas y solventes",
+     "No",
+     "Sí",
+     "No",
+     "No",
+     "Sí"
+    ],
+    [
+     "Orgánicos domésticos",
+     "No",
+     "No",
+     "No",
+     "Sí",
+     "No"
+    ]
+   ],
+   "notas": "Nota: (*) Se deberá dar cumplimiento a la normativa vigente, en especial a lo dispuesto en DS Nº 148 de 2003 del MINSAL, Reglamento Sanitario sobre Manejo de Residuos Peligrosos."
+  }
+ ]
+}

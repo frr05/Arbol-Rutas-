@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000713,
+ "usage": {
+  "completion_tokens": 1465,
+  "prompt_tokens": 4196,
+  "total_tokens": 5661,
+  "completion_tokens_details": {
+   "reasoning_tokens": 790
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 19.9,
+ "truncado": false,
+ "texto": "■ Obligación de velar para que no se produzca mal funcionamiento del TAG o\nTransponder derivado de:\n- Una instalación inadecuada.\n- Una falla propia del TAG o Transponder.\n- El agotamiento de las baterías del TAG o Transponder.\n■ Obligación del Concesionario de no efectuar cargos al usuario o dueño del\nvehículo por concepto de cobro de tarifa en caso de deficiencias de los\nequipos, a menos que él cuente con un sistema de respaldo capaz de\ndemostrar que el usuario efectivamente circuló por la Pista de Cobro. Las\nocasiones en que se haga uso de dicho sistema deberá quedar indicado en el\nLibro de Explotación de la Obra.\n■ Obligación del Concesionario de emitir, poner a disposición de todos los\nusuarios y enviar sin costo para aquellos que se lo soliciten, a lo menos, cada\n3 (tres) meses, un informe automático de cada cuenta. En dicho informe se\ndetallará la historia cronológica completa de todas las transacciones\nrelacionadas con esa cuenta para el período de información precedente. El\ninforme mostrará el saldo inicial y final de la cuenta. También mostrará las\ntransacciones y los pagos, en el orden en que ocurrieron.\n■ El Concesionario se obliga a permitir a los usuarios el acceso a sus cuentas\ntodas las veces que deseen. El usuario podrá solicitar, sin costo en las oficinas\ndel Concesionario, el detalle de cada factura recibida. En caso de solicitarlo\nnuevamente o solicitar el envío por correspondencia, el Concesionario podrá\ncargar una comisión de procesamiento y/o envío. Esta comisión deberá ser\ndefinida con el MOP y sólo servirá para cubrir las actividades de\nprocesamiento y todos los costos relacionados. En todo caso sólo se podrá\nconsiderar un cargo de hasta 0,05 UTM.\n■ Obligación de entregar un instructivo de uso y cuidados del TAG o\nTransponder a cada usuario.\n■ Obligación de establecer los costos máximos por gastos de cobranza en el\ncaso de morosidad dentro del marco de la legislación vigente, en el momento\nde producirse dicha morosidad.\n\nEn el convenio al cual se refiere este artículo, se deberá señalar la forma y condiciones\nen que procederá el cobro y el pago de las tarifas. En todo caso, estas condiciones\ndeberán ajustarse a lo señalado en letra b) del presente artículo.\n\nSin perjuicio de lo anterior, las partes podrán libremente convenir modificaciones de las\ncondiciones de pago previamente acordadas, siempre que en ellas no se establezcan\ncondiciones menos beneficiosas para el usuario que las dispuestas en la letra b) del\npresente artículo.\n\nLas cláusulas y estructura del convenio a que se ha hecho referencia, así como el detalle\nde la cuenta de cobro de tarifas que en virtud de él se deba enviar a los usuarios de TAG,\nserán sometidos a la aprobación del Inspector Fiscal por el Concesionario, dentro de los\n6 (seis) meses previos a la implementación de la tecnología de cobro de Telepeaje.\n\nb) Las condiciones de pago de las correspondientes tarifas que trata este párrafo tendrán el\n\n189"
+}

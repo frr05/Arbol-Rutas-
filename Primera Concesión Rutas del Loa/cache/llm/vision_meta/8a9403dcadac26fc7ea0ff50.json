@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:22",
+ "costo": 0.000707,
+ "usage": {
+  "completion_tokens": 1439,
+  "prompt_tokens": 4196,
+  "total_tokens": 5635,
+  "completion_tokens_details": {
+   "reasoning_tokens": 737
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.9,
+ "truncado": false,
+ "texto": "Transaction”, en su versión vigente, con el fin de asegurar a los usuarios la posibilidad de usar\nel mismo TAG o Transponder en instalaciones de cobro electrónico de tarifas de las otras\nconcesiones que utilicen la misma tecnología.\n\nTal como indican los documentos indicados en el párrafo anterior, para la identificación\nautomática de vehículos el Concesionario deberá ofrecer una tecnología de comunicaciones de\ncorto alcance o DSRC (“Dedicated Short Range Communication”), caracterizada por un\nlimitado rango de acción, circunscrito al lugar en que se encuentra la Pista de Cobro y que\ngarantice la compatibilidad con otras instalaciones con igual tecnología electrónica de cobro\nde tarifas, es decir, que con el mismo TAG o Transponder se pueda efectuar el cobro de tarifas\nen dichas instalaciones. El protocolo de esta comunicación deberá ser abierto, entendiéndose\npor tal, aquél en que el acceso y uso de la comunicación completa vehículo – Pista de Cobro\nes de dominio público, incluyendo los comandos y mensajes definidos, sin pago de licencias,\nderechos o alguna otra clase de contribución, para los TAG o Transponders, antenas e\ninterrogadores.\n\nSólo serán aceptables las tecnologías abiertas que cumplan con lo indicado a continuación:\n\n• Al momento de implementarse la tecnología, deberán existir, a lo menos, dos fabricantes\nno relacionados entre sí, que sean capaces de suministrar equipos compatibles.\nAdicionalmente deberán demostrar tener dichos equipos en servicio y/o con\ncompromisos bajo contrato irrevocable.\n• Completa y absoluta interoperabilidad y compatibilidad con los Sistemas de Autopistas\nViales Urbanas, así como también con el resto de los Sistemas Viales Interurbanos.\n\nEl Concesionario deberá poner a disposición del MOP información detallada y completa sobre\nla forma en que se realizan las transacciones entre un interrogador y los TAG o Transponders.\nBasándose en la propuesta del Concesionario, el MOP definirá en conjunto con éste, los\nelementos de las transacciones entre el interrogador y el TAG o Transponder que no se\nencuentren estandarizados en la tecnología ofrecida y que sean necesarios para lograr\ncompatibilidad entre los sistemas electrónicos de cobro de tarifas de las diferentes concesiones\nque utilicen este sistema.\n\n2.2.3.6.3.2 USUARIOS SIN TAG O CON TAG INHABILITADO\n\nLos usuarios que no se apeguen a la tecnología de Telepeaje, podrán utilizar el sistema de\nPeaje Manual convencional. Con este fin, el Concesionario podrá instalar un sistema de\nbarreras que verifiquen si el usuario es poseedor de un TAG o Transponder y que, a su vez, no\nse encuentre inhabilitado. En caso de no verificarse la transacción por los motivos antes\nseñalados, al usuario debera realizar su pago en forma Manual.\n\nEl Concesionario deberá entregar al Inspector Fiscal el diseño de la Plaza de Peaje que\nimplementará, quedando claramente identificadas las pistas de peaje manual, pistas mixtas (si\naplica) y pistas dedicadas con sistema electrónico de cobro, especificando los procedimientos\nque deberá realizar un usuario sin TAG o con TAG inhabilitado, en caso de circular por pistas\nmixtas y dedicadas de Telepeaje.\n\n254"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:27",
+ "costo": 0.000725,
+ "usage": {
+  "completion_tokens": 1525,
+  "prompt_tokens": 4196,
+  "total_tokens": 5721,
+  "completion_tokens_details": {
+   "reasoning_tokens": 204
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.4,
+ "truncado": false,
+ "texto": "| DESCRIPCIÓN | UNIDAD | (UF)\n508-1 | Revestimiento de Mampostería de Piedra | m² | 0,6741\n509-1 | Pilotes Preexcavados (in situ) | m³ | 17,6400\n510-4 | Muros de Tierra Estabilizada Mecánicamente | m² | 4,8000\n511-1 | Pintura de Vigas Metálicas y Arriostramientos | m² | 0,5373\n512-1 | Suministro y Colocación de Juntas Elastoméricas en Tableros de Puentes | m | 5,3824\n512-2 | Suministro y Colocación de Juntas Metálicas en Tableros de Puentes | m | 7,2000\n512-3 | Suministro y Colocación de Juntas de Dilatación en Tableros de Pasarelas Peatonales | m | 1,6650\n513-1 | Suministro y Colocación de Anclajes Antisísmicos. Tableros de Ancho < 10,0 m | Nº | 2,9745\n513-2 | Suministro y Colocación de Anclajes Antisísmicos. Tableros de ancho > 10,0 m | Nº | 3,1622\n513-3 | Suministro y Colocación de Elementos de Apoyo, Anclajes y Barbacanas. Tableros de Ancho < 10,0 m | Tr | 76,1118\n513-4 | Suministro y Colocación de Elementos de Apoyo, Anclajes y Barbacanas. Tableros de ancho > 10,0 m | Tr | 86,1314\n514-1 | Suministro y Colocación de Placas de Neopreno en Puentes | Nº | 2,5000\n514-2 | Suministro y Colocación de Placas de Neopreno en Pasarelas Peatonales | Nº | 1,7577\n515-1 | Losa de Acceso | m³ | 6,9851\n5600 | DRENAJE Y PROTECCIÓN DE LA PLATAFORMA |  | \n601-1a | Tubos Circulares de Hormigón Simple, D = 0,25 m | m | 0,5119\n601-1b | Tubos Circulares de Hormigón Simple, D = 0,30 m | m | 0,6797\n601-1c | Tubos Circulares de Hormigón Simple, D = 0,40 m | m | 0,9887\n601-1d | Tubos Circulares de Hormigón Simple, D = 0,60 m | m | 1,4382\n601-1e | Tubos Circulares de Hormigón Simple, D = 0,80 m | m | 2,6073\n601-1f | Tubos Circulares de Hormigón Simple, D = 1,00 m | m | 3,7764\n601-1g | Tubos Circulares de Hormigón Simple, D = 1,50 m | m | 5,4758\n601-2a | Tubos de Hormigón Base Plana de Hormigón Simple, D =0,60 m | m | 2,9129\n601-2b | Tubos de Hormigón Base Plana de Hormigón Simple, D =0,80 m | m | 4,5671\n601-2c | Tubos de Hormigón Base Plana de Hormigón Simple, D =1,00 m | m | 6,0687\n601-2d | Tubos de Hormigón Base Plana de Hormigón Simple, D =1,20 m | m | 6,7006\n601-2e | Tubos de Hormigón Base Plana de Hormigón Simple, D =1,45 m | m | 8,0876\n601-3a | Tubos Circulares de Hormigón Armado, D = 1,00 m | m | 7,2824\n601-3b | Tubos Circulares de Hormigón Armado, D = 1,20 m | m | 8,0407\n602-1a | Tubos Circulares de Metal Corrugado, D =0,60 m | m | 3,3173\n602-1B | Tubos Circulares de Metal Corrugado, D =0,80 m | m | 4,7154\n602-1C | Tubos Circulares de Metal Corrugado, D =1,00 m | m | 5,3441\n602-1d | Tubos Circulares de Metal Corrugado, D =1,20 m | m | 6,5819\n602-1e | Tubos Circulares de Metal Corrugado, D =1,50 m | m | 8,2669\n602-1f | Tubos Circulares de Metal Corrugado, D =1,80 m | m | 12,6373\n602-1g | Tubos Circulares de Metal Corrugado, D =2,00 m | m | 15,0593\n602-1h | Tubos Circulares de Metal Corrugado, D =2,12 m | m | 16,6390\n602-1i | Tubos Circulares de Metal Corrugado, D =2,50 m | m | 19,6193\n603-1a | Tubos de Metal Corrugado, en Túnel, D =1,80 m | m | 25,3780\n603-1b | Tubos de Metal Corrugado, en Túnel, D =2,00 m | m | 27,4255\n604-1 | Drenes Longitudinales al Borde del Pavimento | m | 2,0435\n398"
+}

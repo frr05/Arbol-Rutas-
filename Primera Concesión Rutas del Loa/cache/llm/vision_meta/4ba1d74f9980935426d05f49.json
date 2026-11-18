@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000679,
+ "usage": {
+  "completion_tokens": 1295,
+  "prompt_tokens": 4196,
+  "total_tokens": 5491,
+  "completion_tokens_details": {
+   "reasoning_tokens": 656
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.2,
+ "truncado": false,
+ "texto": "Los trabajos de topografía deben cumplir con las normas establecidas en el capítulo 2.300:\n“Aspectos Geodésicos y Topográficos”, del Manual de Carreteras, Volumen 2, de acuerdo a la\nsiguiente descripción:\n\na) Topografía General\n\nEn todos los trabajos topográficos se aplicará el Sistema Internacional de Unidades (SI),\nsegún lo expuesto en la sección 2.004 “Sistema de Unidades” del Manual de Carreteras,\nVolumen 2.\n\nEl Concesionario deberá efectuar el levantamiento del terreno en todos aquellos sectores\ndonde se proyecten obras. El Sistema de Coordenadas a utilizar será el definido por el\nInstituto Geográfico Militar (IGM) y que se encuentra señalado en el tópico 2.301.3 del\nManual de Carreteras, Volumen 2, así como también las cotas de los puntos de referencia\n(P.R.) a utilizar en el levantamiento.\n\nSe deberá monumentar los P.R. con monolitos de acuerdo a lo dispuesto en tópico 2.307.3\ndel Manual de Carreteras, Volumen 2. De existir, el Concesionario podrá hacer uso de la\nred de P.R. construidos para el desarrollo de los Antecedentes Referenciales,\ncomplementando dicha red durante la Etapa de Construcción, según sean los\nrequerimientos del proyecto. De lo contrario, éste deberá construir completamente la red\nde P.R. requerida para la materialización del proyecto, ligando en coordenadas y cotas\ntodas las obras preexistentes y por construir.\n\nb) Topografía de Puentes\n\nSe exige como mínimo lo siguiente:\n\n– Plano de planta, escala 1:500, con curvas de nivel a 0,5 m de equidistancia.\n– Perfil longitudinal por el eje del puente proyectado, escala 1:500.\n– Perfiles transversales cada 10 m, escala 1:500 (al menos 5 perfiles aguas arriba y 5\nperfiles aguas abajo).\n– Cotas de rasante, fondo de lecho, aguas máximas y mínimas.\n– Definición de pendientes y gradientes y accesos a puentes.\n\nc) Topografía para Drenaje\n\nSe deben ejecutar los trabajos de topografía para el diseño de las obras de drenaje que se\nrequiera proyectar, verificando los caudales que son capaces de evacuar las obras\nexistentes, por lo que se hace necesario disponer de los datos de terreno para la\ndeterminación de pendientes, velocidades, gastos, etc. Se deberán tener presente los\nproblemas de saneamiento tanto longitudinal como transversal de los ejes principales, de\nlas intersecciones desniveladas y cumplir con todos los requisitos exigidos por\nparticulares para el uso de canales como elemento de evacuación.\n\nd) Topografía de sectores especiales\n\nSe considerarán zonas especiales, aquellas en donde se materializan obras de arte de cierta\nimportancia (obras de arte mayores, defensas fluviales, abovedamiento, muros, sifones,\n\n200"
+}

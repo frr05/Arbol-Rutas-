@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:57",
+ "costo": 0.000923,
+ "usage": {
+  "completion_tokens": 1081,
+  "prompt_tokens": 7064,
+  "total_tokens": 8145,
+  "completion_tokens_details": {
+   "reasoning_tokens": 861
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.1,
+ "texto": "{\"operaciones\": [{\"operacion\": \"aclara\", \"articulo\": \"1.9.2.6\"}, {\"operacion\": \"aclara\", \"articulo\": \"1.9.2.7\"}, {\"operacion\": \"aclara\", \"articulo\": \"2.2.1\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.2.2.4\", \"parrafos\": [\"P7\"], \"donde_dice\": \"deber\\u00e1n ser calculados para un tren de carga HS20-44 + 20% definido en la Norma AASHTO y verificado con el tren de carga HL 93 de la norma AASHTO LRFD de acuerdo a lo establecido en el Manual de Carreteras, Volumen 3.\", \"debe_decir\": \"deber\\u00e1 considerarse como tren de carga de dise\\u00f1o, al tren HL 93 de la norma AASHTO LRFD.\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:37",
+ "costo": 0.000565,
+ "usage": {
+  "completion_tokens": 727,
+  "prompt_tokens": 4196,
+  "total_tokens": 4923,
+  "completion_tokens_details": {
+   "reasoning_tokens": 70
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n3. En 1.6.1 “RECEPCIÓN DE LAS OFERTAS Y APERTURA DE LAS OFERTAS TÉCNICAS”, modificado previamente por Circulares Aclaratorias N°1, N°2, N°3 y N°5, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n“... por la Comisión de Apertura en acto público el día 23 de noviembre de 2012 a las 12:00 horas...”\n\ndebe decir:\n\n“... por la Comisión de Apertura en acto público el día 6 de diciembre de 2012 a las 12:00 horas...”\n\n4. En 1.6.3 “APERTURA DE LAS OFERTAS ECONÓMICAS”, modificado previamente por Circulares Aclaratorias N°1, N°2, N°3 y N°5, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n“La apertura de las Ofertas Económicas se realizará el día 13 de diciembre de 2012 a las 12:00 horas,...”\n\ndebe decir:\n\n“La apertura de las Ofertas Económicas se realizará el día 21 de diciembre de 2012 a las 12:00 horas,...”\n\n5. En 1.7.6.1 “CÁLCULO DE VPIm”, modificado previamente por Circular Aclaratoria N°5, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n“\n\n$VPI_m = \\sum_{i=1}^{m} \\frac{IM_i}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}} + \\sum_{i=1}^{m} \\frac{IMG_i}{\\prod_{j=1}^{i} (1+t_j)^{(\\frac{1}{12})}} - \\sum_{l=1}^{d+m} CS_l + \\sum_{i=1}^{m} \\frac{C_i}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}}$ (2)”\n\ndebe decir:\n“\n\n$VPI_m = \\sum_{i=1}^{m} \\frac{IM_i}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}} + \\sum_{i=1}^{m} \\frac{IMG_i}{\\prod_{j=1}^{i} (1+t_j)^{(\\frac{1}{12})}} - \\sum_{l=1}^{d+m} CS_l - \\sum_{l=1}^{d+m} CA_l + \\sum_{i=1}^{m} \\frac{C_i}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}}$ (2)”\n\nCIRCULAR ACLARATORIA N°6. CONCESIÓN VIAL RUTAS DEL LOA.\n2"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:19",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 641,
+  "prompt_tokens": 4196,
+  "total_tokens": 4837,
+  "completion_tokens_details": {
+   "reasoning_tokens": 62
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "Tabla N°13: Afectación de la disponibilidad de la vía por Sentido de Circulación\n\nPorcentaje de cobro de la tarifa vigente por Sentido de Circulación | Afectación por Sentido de Circulación\n50 % | Tránsito circula en una pista, dentro de las calzadas de la concesión.\n40 % | En uno o más sectores, el tránsito es desviado fuera de las calzadas de la concesión, por dos pistas.\n30 % | En uno o más sectores, el tránsito es desviado fuera de las calzadas de la concesión, por una pista.\n\nEl incumplimiento de la aplicación de la rebaja tarifaria por parte de la Sociedad Concesionaria, será causal de extinción de la concesión por incumplimiento grave de las obligaciones impuestas a la Sociedad Concesionaria de conformidad con el artículo 1.11.2.3 letra q) de las presentes Bases de Licitación.\n\nLa Sociedad Concesionaria podrá solicitar la restitución de la tarifa en su totalidad, una vez que se haya cumplido con el umbral exigido para los trabajos de emergencia mayores, de acuerdo a lo señalado en el artículo 2.4.4.1 número 3) de las presentes Bases de Licitación. Una vez constatado por parte del Inspector Fiscal el cumplimiento de dicho umbral, procederá a través de una Resolución del DGOP a restablecer la tarifa en su totalidad.\n\nPara efectos del cálculo del VPIm definido en el artículo 1.7.6.1 de las presentes Bases de Licitación, para el período en que se aplique la reducción de tarifa anterior, se procederá de acuerdo a lo establecido en el primer párrafo del artículo 1.13.8.1.6 de las presentes Bases de Licitación.\n\n1.14 SISTEMA Y TECNOLOGÍAS DE COBRO Y LOCALIZACIÓN DE LA PLAZA DE PEAJE\n\nLa Sociedad Concesionaria deberá adoptar un Sistema de Cobro por Derecho de Paso, mediante el cual se cobra al usuario de la vía concesionada por el paso en un lugar determinado de la calzada, sin considerar la distancia recorrida por el vehículo dentro del Área de Concesión.\n\nLa tecnología para el cobro del peaje de dicho Sistema de Cobro, debe considerar peaje Manual. Complementariamente, se podrán aplicar las siguientes tecnologías de cobro de peaje:\n\n• Automática (con tarjeta, monedas, fichas, etc).\n\n• Cobro Electrónico o Telepeaje del tipo Non Stop, o bien\n\n• Una combinación de las anteriores.\n\nLa Sociedad Concesionaria deberá ubicar la plaza de peaje bidireccional, a lo ancho de la vía, en el sector que se detalla en la siguiente Tabla N°14 :\n\n182"
+}

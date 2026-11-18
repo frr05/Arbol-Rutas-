@@ -1,0 +1,103 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 88,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:41",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "Artículo Bases de Licitación",
+    "Rango Multa (UTM)",
+    "Tipo de Infracción",
+    "Criterio de Aplicación",
+    "Otros"
+   ],
+   "filas": [
+    [
+     "",
+     "",
+     "",
+     "cualquier tipo (baches abiertos, descensos, desniveles, separación o rompimiento de borde) en pavimentos de hormigón.",
+     "abierto",
+     ""
+    ],
+    [
+     "C41",
+     "2.4.3.1",
+     "10-15",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el escalonamiento en pavimentos de hormigón.",
+     "Cada día; por cada km-pista",
+     ""
+    ],
+    [
+     "C42",
+     "2.4.3.1",
+     "6-10",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido en sectores sin singularidades para el coeficiente de fricción, en pavimentos de hormigón.",
+     "Cada día; por cada 200 m-pista",
+     ""
+    ],
+    [
+     "C43",
+     "2.4.3.1",
+     "10-15",
+     "Incumplimiento del umbral exigido por parte de la Sociedad Concesionaria, para el coeficiente de fricción en los sectores con singularidades, en pavimentos de hormigón.",
+     "Cada día; por cada 200 m-pista",
+     ""
+    ],
+    [
+     "C44",
+     "2.4.3.1",
+     "6-10",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para la macrotextura, en pavimentos de hormigón.",
+     "Cada día; por cada 200 m-pista",
+     ""
+    ],
+    [
+     "C45",
+     "2.4.3.1",
+     "20-30",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI promedio en pavimentos de Doble Tratamiento Superficial.",
+     "Cada día; por cada Km-pista",
+     ""
+    ],
+    [
+     "C46",
+     "2.4.3.1",
+     "15-25",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI individual en pavimentos de Doble Tratamiento Superficial.",
+     "Cada día; por cada 200 m-pista",
+     ""
+    ],
+    [
+     "C47",
+     "2.4.3.1",
+     "20-30",
+     "Incumplimiento por parte de la Sociedad Concesionaria tanto del umbral exigido para el IRI promedio como para el IRI individual dentro del mismo kilómetro en pavimentos de Doble Tratamiento Superficial.",
+     "Cada día; por cada Km-pista",
+     ""
+    ],
+    [
+     "C48",
+     "2.4.3.1",
+     "20-35",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para los baches abiertos, en pavimentos de Doble Tratamiento Superficial.",
+     "Cada día; por cada bache",
+     ""
+    ],
+    [
+     "C49",
+     "2.4.3.1",
+     "15-20",
+     "Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para la exudación de asfalto, en pavimentos de Doble Tratamiento Superficial.",
+     "Cada día por cada 250m-pista",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

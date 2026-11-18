@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:24",
+ "costo": 0.000687,
+ "usage": {
+  "completion_tokens": 1339,
+  "prompt_tokens": 4196,
+  "total_tokens": 5535,
+  "completion_tokens_details": {
+   "reasoning_tokens": 707
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.9,
+ "truncado": false,
+ "texto": "elementos afectos a la conservación. En consecuencia, la Sociedad Concesionaria deberá\najustar su Programa Anual de Conservación señalado en el artículo 2.4.3 de las presentes\nBases de Licitación, a las estipulaciones detalladas en la versión vigente del instructivo\nmencionado, sin que esto implique el pago de compensaciones a la Sociedad Concesionaria.\n\nEste Plan deberá desagregarse en subsectores (I, II, III, IV, etc), y por tipo de obras (vías\nexpresas, calles de servicios, puentes y estructuras a desnivel, pasarelas, pasos inferiores o\nsuperiores, paraderos de buses, cercos, etc).\n\nSin perjuicio de lo anterior, el Plan de Conservación de la Obra deberá incluir lo siguiente:\n\n1. Definir actividades y políticas de conservación, umbrales de servicio, cumpliendo lo\nseñalado en las presentes Bases de Licitación y/o los propuestos por la Sociedad\nConcesionaria en caso de no estar definidos.\n\n2. Implementación de un Sistema de Autocontrol con estándares explícitos de cumplimientos\nmínimos, propuestos por la Sociedad Concesionaria, para la conservación de las obras y\noperación de la concesión en relación al servicio a los usuarios, atención en caso de\nemergencias e incidentes en las rutas, cobro de peajes, postes S.O.S., mediciones de flujos,\niluminación, vigilancia, labores administrativas, etc. Todo lo anterior para el seguimiento\ndel estado de las obras y servicios de la concesión.\n\n3. Plan de Aseguramiento de la Calidad.\n\n4. Inventario de explotación.\n\n5. Implementar la tecnología necesaria que incluya, como mínimo, lo siguiente:\n\n■ Protocolos de comunicación adecuados para el desarrollo de cada actividad.\n\n■ Arquitectura Tecnológica.\n\n■ Plataforma Tecnológica.\n\n■ Niveles de seguridad y vulnerabilidad de los sistemas.\n\n■ Características funcionales y no funcionales que permitan el seguimiento y\nauditabilidad.\n\n■ Sistemas que faciliten su adecuación en el tiempo a los requerimientos de la concesión\no por actualizaciones producto de la obsolescencia de los equipos.\n\n2.4.3 PROGRAMA ANUAL DE CONSERVACIÓN\n\nJunto con el Plan de Conservación, la Sociedad Concesionaria deberá someter a la aprobación\ndel Inspector Fiscal un Programa Anual de Conservación, conforme a lo señalado en el\nartículo 1.10.5 de las presentes Bases de Licitación, con un desglose de actividades mensuales\ny con una estimación de los precios unitarios para cada actividad incluida en dicho Programa,\ninformación que será sólo de carácter referencial. Este Programa deberá contemplar todas las\nactividades que corresponda realizar de acuerdo a lo estipulado en las Bases de Licitación y en\nconcordancia con lo establecido en el Plan de Conservación. Cualquier modificación a este\nPrograma se comunicará por escrito al Inspector Fiscal con la debida anticipación.\n\n303"
+}

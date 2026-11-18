@@ -1,0 +1,35 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 286,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 32: Rehabilitación y Mejoramiento de la Calzada Preexistente",
+   "encabezados": [
+    "Detalle de Obras",
+    "Longitud Aproximada km"
+   ],
+   "filas": [
+    [
+     "Construcción de Calzadas Nuevas por Ajustes Geométricos en la Calzada Preexistente",
+     "48,9(1)"
+    ],
+    [
+     "Mejoramiento Ruta 25, Pasada por Pampa Unión",
+     "1,8"
+    ],
+    [
+     "Mejoramiento Ruta 25, Pasada por Sierra Gorda",
+     "3,9"
+    ],
+    [
+     "Obras de Recapado Asfáltico",
+     "17,9"
+    ]
+   ],
+   "notas": "Nota: (1) Además de la longitud indicada, hay otros 38,5 km de recticaciones mayores en planta y/o alzado donde se abandona la faja existente, los cuales se encuentran incorporados como parte de las Dobles Calzadas."
+  }
+ ]
+}

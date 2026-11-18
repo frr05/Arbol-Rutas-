@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:35",
+ "costo": 0.000669,
+ "usage": {
+  "completion_tokens": 1249,
+  "prompt_tokens": 4196,
+  "total_tokens": 5445,
+  "completion_tokens_details": {
+   "reasoning_tokens": 439
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.0,
+ "truncado": false,
+ "texto": "Tabla Nº 31-a: Construcción Acceso a Nivel para instalaciones FCAB.\n\nSector | Ubicación Dm (*) | Lado | Tipo de Acceso Direccional | Estación\nA | 3.840 | Izquierdo | Tipo 2 | Salinas\n | 11.480 | Izquierdo | Tipo 2 | -\n | 19.110 | Izquierdo | Tipo 2 | Pampa Unión\n | 26.480 | Izquierdo | Tipo 2 | -\n | 33.850 | Izquierdo | Tipo 2 | Chela\n | 40.130 | Izquierdo | Tipo 2 | -\n | 46.420 | Izquierdo | Tipo 2 | Sierra Gorda\n | 54.800 | Izquierdo | Tipo 2 | Cochrane\n | 63.540 | Izquierdo | Tipo 2 | -\n | 72.290 | Derecho | Tipo 2 | -\n | 81.030 | Derecho | Tipo 2 | Cerros Bayos\n | 89.530 | Derecho | Tipo 2 | -\n | 98.030 | Derecho | Tipo 2 | -\n | 106.530 | Derecho | Tipo 2 | Río Loa\nNota: (*) Las ubicaciones son aproximadas.\"\n\n• Los actuales párrafos 2° y 3° pasan a ser respectivamente los párrafos 3° y 4°.\n\n95. En 2.3.1.9 \"DELIMITACIÓN DEL ÁREA DE CONCESIÓN\", se rectifica el artículo,\nreemplazando el segundo párrafo por el siguiente:\n\n\"Sin perjuicio del plazo para la delimitación de la faja fiscal y de las áreas expropiadas\nestablecido en el artículo 1.8.8.2.1 de las presentes Bases de Licitación, será responsabilidad de\nla Sociedad Concesionaria tener delimitada la totalidad del Área de Concesión del o los\nSectores del Proyecto, previo a la solicitud de la respectiva Puesta en Servicio Provisoria\nParcial de las obras.\"\n\n96. En 2.3.1.9.2 \"CIERROS DE PROTECCIÓN\", se rectifica el artículo, reemplazando el\nsegundo párrafo de la letra b), por el siguiente:\n\n\"En particular, este tipo de valla peatonal en la mediana deberá implementarse en los sectores\ndonde se proyectan todas las pasarelas señaladas en los Proyectos de Ingeniería de Detalle\naprobados por el Inspector Fiscal y en aquellas que defina el Inspector Fiscal de acuerdo a lo\nseñalado en el artículo 2.3.1.6 de las presentes Bases de Licitación. La longitud mínima a\nconsiderar será de 150 m antes y 150 m después de cada pasarela. Una vez implementadas las\nvallas, el Concesionario, a solicitud del Inspector Fiscal, deberá extenderlas, a su entero\ncargo y costo, en caso de comprobarse atraviesos de peatones por la mediana.\"\n\n97. En 2.3.1.11 \"OBRAS DE ILUMINACIÓN\", se reemplaza el texto del artículo de la siguiente\nmanera:\n\n\"La Sociedad Concesionaria deberá construir a su entero cargo, costo y responsabilidad, como\nmínimo, las obras de iluminación en los sectores de la Ruta 25 y de la Circunvalación Oriente a\nCalama, conforme a los Proyectos de Ingeniería de Detalle aprobados por el Inspector Fiscal,\nen las intersecciones a desnivel (enlaces y/o atraviesos), en las zonas de pasarelas peatonales,\nen el Área de Servicios Generales y Atención de Emergencias, plaza de peajes, en los\nparaderos, puntos de retornos, Teléfonos S.O.S., entre otros, para garantizar la visibilidad y\n\n54"
+}

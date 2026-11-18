@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:51",
+ "costo": 0.000684,
+ "usage": {
+  "completion_tokens": 1651,
+  "prompt_tokens": 3537,
+  "total_tokens": 5188,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1248
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 25.5,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.1\", \"parrafos\": [\"P7\"], \"donde_dice\": \"x) Construcci\\u00f3n de un equipo estad\\u00edstico de peso...\", \"debe_decir\": \"x) Construcci\\u00f3n de la infraestructura necesaria e instalaci\\u00f3n de un equipo estad\\u00edstico de peso...\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.1\", \"parrafos\": [\"P13\"], \"donde_dice\": \"con exclusi\\u00f3n de la mentenci\\u00f3n o conservaci\\u00f3n\", \"debe_decir\": \"con exclusi\\u00f3n de la mantenci\\u00f3n o conservaci\\u00f3n\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.1\", \"parrafos\": [\"P14\"], \"donde_dice\": \"Las presentes Bases T\\u00e9cnicas regir\\u00e1n los aspectos t\\u00e9cnicos de las Etapas de Construcci\\u00f3n, incluida la elaboraci\\u00f3n del Proyecto de Ingenier\\u00eda de Detalle de las obras, y de explotaci\\u00f3n, indicando las...\", \"debe_decir\": \"Las presentes Bases T\\u00e9cnicas regir\\u00e1n los aspectos t\\u00e9cnicos de la Etapa de Construcci\\u00f3n, incluida la elaboraci\\u00f3n del Proyecto de Ingenier\\u00eda de Detalle de las obras, y de la Etapa de Explotaci\\u00f3n, indicando las...\"}]}"
+}

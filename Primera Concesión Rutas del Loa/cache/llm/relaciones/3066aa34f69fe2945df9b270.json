@@ -1,0 +1,20 @@
+{
+ "tarea": "relaciones",
+ "modelo": "deepseek/deepseek-v4-flash",
+ "fecha": "2026-11-18 16:05",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "2.2.2.3",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P7"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "destinados a los paraderos de buses o postes S.O.S. que formen parte de la calzada expresa",
+    "debe_decir": "destinados a los paraderos de buses o postes S.O.S. que formen parte de la calzada expresa",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

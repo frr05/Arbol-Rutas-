@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000574,
+ "usage": {
+  "completion_tokens": 771,
+  "prompt_tokens": 4196,
+  "total_tokens": 4967,
+  "completion_tokens_details": {
+   "reasoning_tokens": 69
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.3,
+ "truncado": false,
+ "texto": "• Manual de Carreteras de la Dirección de Vialidad del MOP, versión 2010, incluidas todas\nsus actualizaciones al momento de realizar el proyecto de ingeniería de detalle.\nVolúmenes 2 al 9.\n• Para el diseño de Puentes y Estructuras Afines, regirán los Estándares y Normas indicadas\nen el capítulo 3.1001.401 del Manual de Carreteras, Volumen 3, en su edición vigente al\nmomento de desarrollar los Proyectos de Ingeniería de Detalle y las disposiciones de\nAASHTO LRFD Bridges Design Specifications.\n• Los métodos contenidos en las guías AASHTO, versión del año 1993 para el caso de\npavimento flexible y versión 1998 para pavimentos rígidos, con las precisiones y\ncomplementos de la versión vigente del Manual de Carreteras.\n• Manual de Vialidad Urbana: Recomendaciones para el diseño de elementos de\ninfraestructura vial urbana (Edición 2009), del MINVU, y las actualizaciones del mismo\nque se hayan hecho hasta el momento de desarrollar el proyecto de Ingeniería de Detalle.\n• Normas Chilenas del Instituto Nacional de Normalización (INN).\n• Manual de Señalización de Tránsito del Ministerio de Transporte y Telecomunicaciones,\nen su edición vigente al momento de desarrollar los Proyectos de Ingeniería de Detalle.\n• Normas de la Superintendencia de Electricidad y Combustibles (SEC).\n• Especificaciones técnicas generales y particulares de las empresas sanitarias.\n• Manual de Manejo de Áreas Verdes para Proyectos Concesionados, versión vigente,\nelaborado por el Ministerio de Obras Públicas.\n• Manual de requerimientos mínimos para la elaboración de los antecedentes de\nExpropiaciones, del MOP, versión vigente.\n• Manual de Planes de Manejo Ambiental para obras concesionadas, versión vigente.\n• Instructivo de pesaje móvil en rutas concesionadas, versión 2004.\n• Reglamento de Instalaciones Domiciliarias de Agua Potable y Alcantarillado, aprobado\npor DS N° 50 de 2002 del MOP,\n• Esquema Operacional de Postes S.O.S. del MOP, versión 2011.\n• Esquema de Pista para Equipo Estadístico de Peso.\n• Manual de Vallas Camineras MOP, versión 2011.\n• Ley y Ordenanza General de Urbanismo y Construcciones y los Instrumentos de\nPlanificación Territorial vigentes (Planes Reguladores Comunales e Intercomunales)\ncorrespondientes al territorio de emplazamiento del proyecto.\n• Nuevos Criterios Sísmicos Para el Diseño de Puentes en Chile, elaborado por el\nDepartamento de Proyectos de Estructuras, División de Ingeniería, Dirección de Vialidad,\nversión vigente.\n• Documentos Técnicos asociados al Sistema Electrónico de Cobro del MOP, en su\nversión vigente. Entre estos se encuentran:\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Especificación para la\nInteroperabilidad en la Transacción Antena-Transponder”.\n- Electronic Fee Collection and Other Applications: “Conformance Tests to the\nSpecification for Interoperability in the Beacon–Transponder transaction”.\n- Sistemas Electrónicos de Cobro y Otras Aplicaciones: “Gestión de Claves de\nSeguridad”.\n\n198"
+}

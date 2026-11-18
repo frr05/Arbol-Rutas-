@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:16",
+ "costo": 0.000584,
+ "usage": {
+  "completion_tokens": 822,
+  "prompt_tokens": 4196,
+  "total_tokens": 5018,
+  "completion_tokens_details": {
+   "reasoning_tokens": 228
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.7,
+ "truncado": false,
+ "texto": "| Artículo Bases de Licitación | Rango Multa (UTM) | Tipo de Infracción | Criterio de Aplicación | Otros\n|  |  |  |  |  | multa adicional conforme a lo establecido en A38.\nB54 | 1.10.7 | 80-100 | La reincidencia en la entrega de información incompleta. | Cada vez | \nB55 | 1.10.11 | 90-120 | Incumplimiento de las obligaciones señaladas en el artículo. | Cada vez | \nB56 | 1.10.12 | 80-100 | El incumplimiento de la obligación de mantener vigente la certificación ISO 9001:2008 de su Plan de Autocontrol y Seguimiento de Gestión de la Calidad. | Cada día | \nB57 | 1.10.12 | 80-100 | El incumplimiento de la obligación de tener la Unidad de Aseguramiento de la Calidad o de la obligación de que quien encabece esta unidad sea independiente de de los profesionales que tienen a cargo la explotación. | Cada vez | \nB58 | 1.10.12 | 80-100 | El incumplimiento de las obligaciones relativas al perfil técnico y responsabilidades asignadas al encargado de la UAC. | Cada vez | \nB59 | 1.10.12 | 80-100 | El incumplimiento en la obligación de nombrar, remover o reemplazar al encargado de la UAC previa aprobación del Inspector Fiscal. | Cada vez | \nB60 | 1.10.12 | 80-100 | Incumplimiento de las obligaciones establecidas en el artículo. | Cada vez | \nB61 | 1.10.13 | 200-300 | La no implementación del Plan de Operación para el Tránsito de Vehículos con Sobredimensión. | Cada vez | \nB62 | 1.12.2.3, 2.4.5.2, 2.4.5.4 y 2.4.10.2 | 80-100 | Incumplimiento de las obligaciones establecidas en el artículo. | Cada día | \nB63 | 1.12.2.3 y 2.4.5.4 | 80-100 | Incumplimiento de los plazos señalados en el artículo. | Cada día | \nB64 | 1.13.2 y 2.4.6.2 | 80-100 | Incumplimiento de la obligación establecida en el artículo. | Cada vez | \nB65 | 1.13.7 | 80-100 | Incumplimiento de las obligaciones de instruir a los cobradores de peaje y mantener el extracto correspondiente en un lugar visible de la caseta de peaje. | Cada vez | \n\n80"
+}

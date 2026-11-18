@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:22",
+ "costo": 0.000553,
+ "usage": {
+  "completion_tokens": 665,
+  "prompt_tokens": 4196,
+  "total_tokens": 4861,
+  "completion_tokens_details": {
+   "reasoning_tokens": 45
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "Las unidades de Transponder deberán estar contenidas en cajas selladas que sean adecuadas\npara uso interior. El sistema AVI deberá comunicarse independiente de las condiciones\nambientales o circunstanciales que se interpongan entre la unidad lectora y/o interrogadora y\nel transponder. El diseño del Transponder y la comunicación deberán contemplar las formas\nde protección de fraude y libre de interpretaciones erróneas. La detección y lectura exacta de\ncada transponder deberán ser garantizadas, para lo cual deberá regirse a lo indicado en el\nEstándar Técnico ST-1: Sistemas Electrónicos de Cobro y Otras Aplicaciones, “Especificación\npara la Interoperabilidad en la Transacción Antena – Transponder”, en su versión vigente.\n\nEl Concesionario deberá indicar claramente la forma de instalación del Transponder en el\nvehículo y deberá considerar e indicar que en caso de ser removido de su lugar de instalación\noriginal, se podría inutilizar o generar un comportamiento anómalo del dispositivo. Serán\naceptables métodos en los cuales el Transponder avisa al sistema que ha sido movido del lugar\noriginal.\n\nLa Pista de Cobro deberá tener la capacidad de guardar datos independientes del suministro de\nenergía eléctrica.\n\nEl Transponder deberá contar con facilidades de aviso audibles, las que no deberán inducir a\ndistracción del conductor ni atentar contra la seguridad del mismo.\n\nv) Subsistema automático de clasificación de vehículos\n\nEl Concesionario deberá especificar el sistema con el cual detectará y clasificará los vehículos.\nPara esto deberá especificar claramente la forma en que lo realizará, ya sea por perfil\nvehicular, volumen u otro. De cualquier forma deberá responder a las necesidades de\nclasificación indicadas en estas Bases de Licitación.\n\nEl sistema propuesto deberá contar con capacidades de autocalibración de modo de eliminar\nnecesidades de ajustes en terreno, cada vez que sean encendidos.\n\nEn caso de fallas de uno o más sensores que se utilicen para la clasificación, el subsistema\ndeberá ser capaz de seguir operando en forma degradada con los sensores remanentes.\n\nEl subsistema automático de clasificación deberá contener facilidades en su software que\npermitan variar las especificaciones de clasificación en forma fácil y ejecutiva.\nAdicionalmente deberá tener la capacidad de recordar, a lo menos, los parámetros de dos\nconfiguraciones.\n\nEl software deberá contener todas las tareas necesarias para que guarde en forma\nindependiente y para efectos de auditoría todos los datos, por lo menos, de los últimos 6 (seis)\nmeses. Los datos deberán incluir, a lo menos, posición del vehículo, velocidad del vehículo y\nclasificación del vehículo.\n\nEl sistema propuesto deberá efectuar, como mínimo, las siguientes funciones:\n• Detección de presencia de vehículo\n• Detección de barras de remolque\n• Detección de vehículos muy poco espaciados (separación de vehículos)\n\n252"
+}

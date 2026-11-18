@@ -1,0 +1,315 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 396,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "DESCRIPCIÓN",
+    "UNIDAD",
+    "(UF)"
+   ],
+   "filas": [
+    [
+     "201-5",
+     "Excavación de Corte en Roca Meteorizada",
+     "m³",
+     "0,2385"
+    ],
+    [
+     "202-1",
+     "Excavación en TCN para Drenajes y Estructuras",
+     "m³",
+     "0,1987"
+    ],
+    [
+     "202-2",
+     "Excavación con Agotamiento en TCN para Drenajes y Estructuras",
+     "m³",
+     "0,2366"
+    ],
+    [
+     "202-3",
+     "Excavación en Roca para Drenajes y Estructuras",
+     "m³",
+     "0,4392"
+    ],
+    [
+     "202-4",
+     "Excavación con Agotamiento en Roca para Drenajes y Estructuras",
+     "m³",
+     "0,4680"
+    ],
+    [
+     "202-5",
+     "Excavación a Maquina en Puentes y Estructuras",
+     "m³",
+     "0,1800"
+    ],
+    [
+     "202-6",
+     "Excavación a Mano en Seco en Puentes y Estructuras",
+     "m³",
+     "0,2418"
+    ],
+    [
+     "202-7",
+     "Excavación Directa con Agotamiento en Puentes y Estructuras",
+     "m³",
+     "0,2511"
+    ],
+    [
+     "202-8",
+     "Excavación Bolones y/o Roca en Puentes y Estructuras",
+     "m3",
+     "0,4860"
+    ],
+    [
+     "202-9",
+     "Retiro de Material de Derrumbe",
+     "m³",
+     "0,0900"
+    ],
+    [
+     "204-1",
+     "Geotextil para Estabilización de Suelos",
+     "m²",
+     "0,0491"
+    ],
+    [
+     "204-3",
+     "Geotextil para Drenaje",
+     "m²",
+     "0,0441"
+    ],
+    [
+     "204-4",
+     "Geotextil para Control de Erosión",
+     "m²",
+     "0,0581"
+    ],
+    [
+     "205-1",
+     "Formación y Conformación de Terraplenes",
+     "m³",
+     "0,1719"
+    ],
+    [
+     "205-6",
+     "Formación y Conformación de Pedraplenes",
+     "m³",
+     "0,0720"
+    ],
+    [
+     "206-1",
+     "Relleno Estructural",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "206-2",
+     "Relleno Estructural Permeable",
+     "m³",
+     "0,4050"
+    ],
+    [
+     "207-1",
+     "Construcción de Pretiles",
+     "m³",
+     "0,1742"
+    ],
+    [
+     "207-2",
+     "Material de Respaldo",
+     "m³",
+     "0,2475"
+    ],
+    [
+     "207-3",
+     "Enrocados de Protección",
+     "m³",
+     "1,3970"
+    ],
+    [
+     "207-4",
+     "Gaviones de Protección",
+     "m³",
+     "2,2314"
+    ],
+    [
+     "208-1",
+     "Obras de Encauzamiento con Cotas de Fondo Preestablecidas",
+     "m³",
+     "0,2277"
+    ],
+    [
+     "208-2",
+     "Obras de Encauzamiento Menores",
+     "m²",
+     "0,3226"
+    ],
+    [
+     "209-1",
+     "Preparación de la Subrasante",
+     "m²",
+     "0,0156"
+    ],
+    [
+     "209-2",
+     "Preparación Especial de la Plataforma Existente",
+     "m³",
+     "0,2835"
+    ],
+    [
+     "210-1",
+     "Apertura, Explotación y Abandono de Empréstito",
+     "Nº",
+     "200,0000"
+    ],
+    [
+     "5300",
+     "CAPAS GRANULARES",
+     "",
+     ""
+    ],
+    [
+     "301-1",
+     "Sub-base Granular, CBR ≥ 40%",
+     "m³",
+     "0,4570"
+    ],
+    [
+     "301-2",
+     "Sub-base Granular, CBR ≥ 50%",
+     "m³",
+     "0,4635"
+    ],
+    [
+     "302-1",
+     "Base Granular, CBR ≥ 80%",
+     "m³",
+     "0,5240"
+    ],
+    [
+     "302-2",
+     "Base Granular, CBR ≥ 100%",
+     "m³",
+     "0,5301"
+    ],
+    [
+     "302-4",
+     "Base Granular, Estabilizada con Bischoffita, CBR ≥ 80%",
+     "m³",
+     "0,7553"
+    ],
+    [
+     "303-1",
+     "Carpeta Granular de Rodadura",
+     "m³",
+     "0,4997"
+    ],
+    [
+     "307-1",
+     "Planta de Producción de Materiales",
+     "Nº",
+     "1.200,0000"
+    ],
+    [
+     "5400",
+     "REVESTIMIENTOS Y PAVIMENTOS",
+     "",
+     ""
+    ],
+    [
+     "401-1",
+     "Imprimación",
+     "m²",
+     "0,0356"
+    ],
+    [
+     "401-2",
+     "Imprimación Reforzada",
+     "m²",
+     "0,0653"
+    ],
+    [
+     "402-1",
+     "Riego de Liga",
+     "m²",
+     "0,0188"
+    ],
+    [
+     "405-1",
+     "Cape Seal",
+     "m²",
+     "0,0612"
+    ],
+    [
+     "406-1",
+     "Lechada Asfáltica",
+     "m²",
+     "0,0786"
+    ],
+    [
+     "407-1",
+     "Tratamiento Superficial Simple",
+     "m²",
+     "0,0661"
+    ],
+    [
+     "407-2",
+     "Tratamiento Superficial Doble",
+     "m²",
+     "0,1418"
+    ],
+    [
+     "408-1",
+     "Concreto Asfáltico de Rodadura",
+     "m³",
+     "5,6278"
+    ],
+    [
+     "408-2",
+     "Concreto Asfáltico Capa Intermedia",
+     "m³",
+     "5,3267"
+    ],
+    [
+     "408-3",
+     "Base Asfáltica en Caliente de Graduación Gruesa",
+     "m³",
+     "4,9920"
+    ],
+    [
+     "408-4",
+     "Base Asfáltica en Caliente de Graduación Abierta",
+     "m³",
+     "4,8423"
+    ],
+    [
+     "410-1",
+     "Pavimento de Hormigón",
+     "m³",
+     "4,8254"
+    ],
+    [
+     "411-1",
+     "Carpeta de Concreto Asfáltico para Puentes",
+     "m³",
+     "5,6278"
+    ],
+    [
+     "411-2",
+     "Carpeta de Hormigón para Puentes",
+     "m³",
+     "4,8254"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

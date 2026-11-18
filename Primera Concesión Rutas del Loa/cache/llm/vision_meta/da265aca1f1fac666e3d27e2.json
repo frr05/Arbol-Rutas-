@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000634,
+ "usage": {
+  "completion_tokens": 963,
+  "prompt_tokens": 4410,
+  "total_tokens": 5373,
+  "completion_tokens_details": {
+   "reasoning_tokens": 131
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"Art\\u00edculo Bases de Licitaci\\u00f3n\", \"Rango Multa (UTM)\", \"Tipo de Infracci\\u00f3n\", \"Criterio de Aplicaci\\u00f3n\", \"Otros\"], \"filas\": [[\"\", \"\", \"\", \"pavimentos de asfalto.\", \"\", \"\"], [\"C31\", \"2.4.3.1\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria, del umbral exigido para el coeficiente de fricci\\u00f3n en los sectores con singularidades en pavimentos de asfalto.\", \"Cada d\\u00eda; por cada 200 m-pista\", \"\"], [\"C32\", \"2.4.3.1\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria, del umbral exigido para la macrotextura en pavimentos de asfalto.\", \"Cada d\\u00eda; por cada 200 m-pista\", \"\"], [\"C33\", \"2.4.3.1\", \"20-30\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI promedio en pavimentos de hormig\\u00f3n.\", \"Cada d\\u00eda; por cada km-pista,\", \"\"], [\"C34\", \"2.4.3.1\", \"20-25\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI individual en pavimentos de hormig\\u00f3n.\", \"Cada d\\u00eda; por cada 200 m-pista\", \"\"], [\"C35\", \"2.4.3.1\", \"30-40\", \"Incumplimiento por parte de la Sociedad Concesionaria tanto del umbral exigido para el IRI promedio como para el IRI individual dentro del mismo kil\\u00f3metro en pavimentos de hormig\\u00f3n.\", \"Cada; por cada Km-pista\", \"\"], [\"C36\", \"2.4.3.1\", \"20-30\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el agrietamiento, en pavimentos de hormig\\u00f3n.\", \"Cada d\\u00eda; por cada km-pista.\", \"\"], [\"C37\", \"2.4.3.1\", \"20-35\", \"Incumplimiento por parte de la Sociedad Concesionaria de m\\u00e1s de un umbral exigido para el agrietamiento dentro de las mismas 40 losas por kilometro, en pavimentos de hormig\\u00f3n.\", \"Cada d\\u00eda; por cada km-pista\", \"\"], [\"C38\", \"2.4.3.1\", \"20-35\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para los baches abiertos en pavimentos de hormig\\u00f3n.\", \"Cada d\\u00eda; por cada bache\", \"\"], [\"C39\", \"2.4.3.1\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para los baches cerrados, en pavimentos de hormig\\u00f3n.\", \"Cada d\\u00eda; por losa parchada\", \"\"], [\"C40\", \"2.4.3.1\", \"10-15\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquier umbral exigido para el estado de las bermas, de\", \"Cada d\\u00eda; cada 250 m-berma o por bache\", \"\"]], \"notas\": null}]}"
+}

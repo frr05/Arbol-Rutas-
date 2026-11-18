@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000888,
+ "usage": {
+  "completion_tokens": 2235,
+  "prompt_tokens": 4410,
+  "total_tokens": 6645,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1113
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 21.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 37: Contenido m\\u00ednimo de los Informes de Seguimiento de Desarrollo Sustentable\", \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"1. INTRODUCCI\\u00d3N\", \"1. INTRODUCCI\\u00d3N\", \"1. INTRODUCCI\\u00d3N\"], [\"1.1\", \"Aspectos Generales\", \"Nombre de la Concesionaria, per\\u00edodo que comprende (trimestre), n\\u00famero de Informes de Seguimiento de Desarrollo Sustentable entregados, observaciones relevantes relacionadas con el trimestre que finaliza y el que comienza, y cronograma general, indicaci\\u00f3n de la etapa actual.\"], [\"1.2\", \"Breve descripci\\u00f3n de la obra\", \"Localizaci\\u00f3n geogr\\u00e1fica, principales caracter\\u00edsticas, obras comprometidas y realizadas en el trimestre, etc.\"], [\"1.3\", \"Actividades Realizadas\", \"Terrenos, inspecciones, entrega de informes o documentos, descripci\\u00f3n de nuevas obras.\"], [\"1.4\", \"Aspectos Ambientales\", \"Descripci\\u00f3n de los principales problemas ambientales del trimestre y cumplimiento de observaciones realizadas al Informe de Seguimiento de Desarrollo Sustentable anterior.\"], [\"2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\", \"2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\", \"2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\"], [\"2.1\", \"Construcci\\u00f3n Vial\", \"Breve descripci\\u00f3n de \\u00e1reas con frente de trabajo actual, indicando avances y actividades por realizar (ej. caminos de acceso construidos, cierre de frentes de trabajo, etc.)\"], [\"2.1\", \"Construcci\\u00f3n Vial\", \"Estado y Avance del Programa de Gesti\\u00f3n Sustentable con especial \\u00e9nfasis en: Medidas de Mitigaci\\u00f3n implementadas (propuestas de soluci\\u00f3n, calendario de aplicaci\\u00f3n de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.2\", \"Plantas de Producci\\u00f3n de Materiales\", \"Breve descripci\\u00f3n de plantas instaladas, su tecnolog\\u00eda y localizaci\\u00f3n\"], [\"2.2\", \"Plantas de Producci\\u00f3n de Materiales\", \"Estado y Avance del Plan de Manejo con especial \\u00e9nfasis en: Medidas de Mitigaci\\u00f3n implementadas (propuestas de soluci\\u00f3n, calendario de aplicaci\\u00f3n de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.3\", \"Botaderos y Escombreras\", \"Breve descripci\\u00f3n de botaderos habilitados o cerrados, sus caracter\\u00edsticas y localizaci\\u00f3n\"], [\"2.3\", \"Botaderos y Escombreras\", \"Estado y Avance del Plan de Manejo con especial \\u00e9nfasis en: Medidas de Mitigaci\\u00f3n Implementadas (propuestas de soluci\\u00f3n, calendario de aplicaci\\u00f3n de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.4\", \"Faenas\", \"Breve descripci\\u00f3n de faenas habilitadas o cerradas para las distintas obras, sus caracter\\u00edsticas y localizaci\\u00f3n\"], [\"2.4\", \"Faenas\", \"Estado y Avance del Plan de Manejo con especial \\u00e9nfasis en: Medidas de Mitigaci\\u00f3n implementadas (propuestas de soluci\\u00f3n, calendario de aplicaci\\u00f3n de las medidas, permisos involucrados) Plan de Seguimiento y Control.\"], [\"3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACI\\u00d3N)\", \"3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACI\\u00d3N)\", \"3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACI\\u00d3N)\"], [\"4. OTRA INFORMACI\\u00d3N\", \"4. OTRA INFORMACI\\u00d3N\", \"\"], [\"Fotos, planos, mapas, Matrices de seguimiento ambiental Certificados, permisos, etc.\", \"Fotos, planos, mapas, Matrices de seguimiento ambiental Certificados, permisos, etc.\", \"Fotos, planos, mapas, Matrices de seguimiento ambiental Certificados, permisos, etc.\"]], \"notas\": null}]}"
+}

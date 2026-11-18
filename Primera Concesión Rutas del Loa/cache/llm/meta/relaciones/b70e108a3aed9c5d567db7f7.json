@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:54",
+ "costo": 0.000364,
+ "usage": {
+  "completion_tokens": 697,
+  "prompt_tokens": 2250,
+  "total_tokens": 2947,
+  "completion_tokens_details": {
+   "reasoning_tokens": 561
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"por la Comisi\\u00f3n de Apertura en acto p\\u00fablico el d\\u00eda 24 de julio de 2012 a las 12:00 horas\", \"debe_decir\": \"por la Comisi\\u00f3n de Apertura en acto p\\u00fablico el d\\u00eda 23 de octubre de 2012 a las 12:00 horas\"}]}"
+}

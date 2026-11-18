@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 535,
+  "prompt_tokens": 4410,
+  "total_tokens": 4945,
+  "completion_tokens_details": {
+   "reasoning_tokens": 247
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 30: Construcción de Calles de Servicio\", \"encabezados\": [\"Sector\", \"Ubicación Aproximada\", \"Longitud Estimada (km)\", \"Tipo de Carpeta de Rodadura\"], \"filas\": [[\"A\", \"Sector Acceso Vertedero Sierra Gorda\", \"1,5\", \"Doble Tratamiento Superficial (DTS)\"], [\"A\", \"Acceso a Cerritos Bayos\", \"0,3\", \"Granular\"], [\"A\", \"Sector Parque Industrial Calama\", \"3,8\", \"Concreto Asfáltico de Rodadura\"], [\"A\", \"Acceso Aeropuerto\", \"0,3\", \"Doble Tratamiento Superficial (DTS)\"], [\"B\", \"Eje Secundario y Conexión Atravieso Dm 2.600\", \"1,3\", \"Concreto Asfáltico de Rodadura\"], [\"B\", \"Eje Secundario Atravieso Dm 5.300\", \"0,6\", \"Concreto Asfáltico de Rodadura\"], [\"B\", \"Acceso a Mirador Yalquincha\", \"0,5\", \"Doble Tratamiento Superficial (DTS)\"]], \"notas\": null}]}"
+}

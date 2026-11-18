@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:33",
+ "costo": 0.00058,
+ "usage": {
+  "completion_tokens": 800,
+  "prompt_tokens": 4196,
+  "total_tokens": 4996,
+  "completion_tokens_details": {
+   "reasoning_tokens": 188
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "truncado": false,
+ "texto": "“Tabla N° 7: Cuotas de Subsidio a la Construcción\nNº | Valor Cuota U.F. | FECHA DE PAGO\n1 | S x 500.000 | Dentro del plazo de ciento ochenta (180) días desde la Puesta en Servicio Provisoria Parcial de las obras correspondientes al Sector A.\n2 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº1.\n3 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº2.\n4 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº3.\n5 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº4.\n6 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº5.\n7 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº6.\n8 | S x 500.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº7.\n9 | S x 125.000 | Dentro del plazo de ciento ochenta (180) días desde la Puesta en Servicio Provisoria de las obras del Sector B.\n10 | S x 125.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº9.\n11 | S x 125.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº10.\n12 | S x 125.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº11.\n13 | S x 125.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº12.\n14 | S x 125.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº13.\n15 | S x 125.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº14.\n16 | S x 150.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº15.\n17 | S x 150.000 | A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota Nº16.\n”\n36"
+}

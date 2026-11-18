@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000677,
+ "usage": {
+  "completion_tokens": 1287,
+  "prompt_tokens": 4196,
+  "total_tokens": 5483,
+  "completion_tokens_details": {
+   "reasoning_tokens": 664
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 18.6,
+ "truncado": false,
+ "texto": "cobro electrónico para el acceso a otros servicios que utilicen dicho TAG o Transponder.\nEn el referido convenio deberán constar, al menos, las siguientes menciones:\n\na.1) Identificación del propietario del vehículo (nombre completo, N° Cédula Nacional\nde Identidad o RUT en su caso, domicilio o residencia, dirección en donde se\nnotificará el cobro, etc.). Para cualquier efecto, el propietario del vehículo será el\nobligado al pago.\n\na.2) Fecha de instalación.\n\na.3) Identificación del Concesionario (razón social, RUT, domicilio legal,\nrepresentante, etc.).\n\na.4) Identificación de la placa patente del vehículo en el que se instalará el TAG o\nTransponder.\n\na.5) Identificación del TAG o Transponder.\n\na.6) Obligaciones y derechos del propietario del vehículo. Deberá considerarse, a lo\nmenos, las siguientes:\n\n▪ Obligación de notificar oportunamente al Concesionario cualquier cambio de\ndomicilio y/o de la propiedad del vehículo.\n\n▪ Obligación de pagar las tarifas que se adeuden por el uso del vehículo en la\nvía concesionada en la forma y dentro del plazo convenido.\n\n▪ Obligación de cumplir con el pago de las tarifas en la forma y plazo\nestipulado por el Concesionario.\n\n▪ Obligación de usar y cuidar el TAG o Transponder de acuerdo con su objeto\nnatural.\n\n▪ Derecho a utilizar el TAG o Transponder entregado en el acceso a otros\nservicios que utilicen la misma tecnología electrónica de cobro.\n\n▪ Obligación de declarar que es el único TAG asociado al vehículo para utilizar\nen las vías concesionadas para el (los) vehículo(s) que se está incorporando al\nconvenio.\n\na.7) Obligaciones y derechos del Concesionario. Se deberá establecer, al menos, las\nsiguientes:\n\n▪ Obligación de reemplazar el TAG o Transponder o bien, su batería, según\ncorresponda, por agotamiento o falla del equipo antes del vencimiento de la\ngarantía señalada en el artículo 1.14.2.2.1 letra e), de las presentes Bases de\nLicitación, en la oficina de Atención a Clientes u otro lugar autorizado por el\nInspector Fiscal.\n\n▪ Derecho del Concesionario de inhabilitar el TAG o Transponder al\npropietario del vehículo o del obligado al pago de las tarifas una vez\ntranscurridos un mínimo de 15 (quince) días de haberse vencido el plazo a\nque se hace referencia en la letra b) del presente artículo, determinado por la\nSociedad Concesionaria en la forma allí descrita.\n\n▪ Obligación de reparar o reemplazar el TAG o Transponder, conforme lo\ndispuesto en la letra e) del artículo 1.14.2.2.1 de las presentes Bases de\nLicitación.\n\n188"
+}

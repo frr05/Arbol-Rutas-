@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:32",
+ "costo": 0.000792,
+ "usage": {
+  "completion_tokens": 1862,
+  "prompt_tokens": 4196,
+  "total_tokens": 6058,
+  "completion_tokens_details": {
+   "reasoning_tokens": 946
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.4,
+ "truncado": false,
+ "texto": "Respuesta: Remítase a lo establecido en el artículo 1.8.16, letra b) de las Bases de Licitación, en el sentido que las pólizas de Seguro de Catástrofe en la Etapa de Explotación se basarán en los valores de reposición de las obras, expresados en unidades reajustables.\n\n53. En el numeral 1.8.16 letra b), primer párrafo, se indica que en ningún caso se aceptarán estimaciones de pérdidas máximas, luego en la letra c) primer párrafo se indica que las pólizas deberán tener las estimaciones de pérdidas máximas estimadas de la obra, para más adelante en la misma letra c), párrafo quinto, se exige que junto con las pólizas (tanto en la etapa de construcción como de explotación) el Concesionario deberá entregar una Estimación de Pérdida Máxima, y el no cumplimiento está sujeto a multa. Las consultas son:\n\na) Si se entrega un informe de Estimación de Pérdida Máxima, ¿se puede contratar una póliza de Catástrofe con un límite máximo de indemnización, ya sea en el período de construcción como de explotación?\n\nRespuesta: Conforme a lo establecido en la letra b) del artículo 1.8.16 de las Bases de Licitación, las estimaciones de pérdida máximas no se aceptarán, en ningún caso, \"...para el efecto de las contrataciones de los seguros que consideren valores residuales o depreciados de la obra.\"\n\nb) En caso de que la póliza no tenga un límite máximo de indemnización, es decir, se cubre el 100% del valor del proyecto asegurado, ¿se requiere de todas formas la entrega de un informe de Estimación de Pérdida Máxima?\n\nRespuesta: Remítase a lo señalado en el artículo 1.8.16, letra c) de las Bases de Licitación, en el sentido que junto con la entrega de la Póliza respectiva, el Concesionario deberá entregar una Estimación de Pérdida Máxima preparada por un tercero independiente, la cual servirá para la revisión, estudio y aprobación de las pólizas por parte del Inspector Fiscal y posterior visto bueno de la Fiscalía del MOP.\n\nc) Al momento de comenzar el período de construcción el único bien que puede analizarse bajo un informe de Estimación de Pérdida Máxima es la obra existente, por lo tanto ¿dicho informe para el período de construcción sólo debe considerar la Estimación de Pérdida Máxima de las obras existentes?\n\nRespuesta: Remítase a lo señalado en el artículo 1.8.16, letra c) de las Bases de Licitación.\n\n54. En el numeral 1.8.16 letra b) se exige que las pólizas de Catástrofe para las etapas de construcción y explotación deben indicar que no se aplica infraseguro, pero la única forma de lograr que las Aseguradoras evalúen eliminar el infraseguro es entregando una tasación actualizada año a año y actualizar los valores de las obras cada vez que una variación de los precios de las principales partidas impacten la valorización total de las obras nuevas y existentes. Las consultas son:\n\na) ¿El presupuesto que presenta el concesionario al MOP debe incluir el costo de las tasaciones que exigen las Aseguradoras?\n\nRespuesta: Entendiendo que la pregunta se refiere al artículo 1.8.16, letra c) de las Bases de Licitación, remítase al artículo 1.9.2.4, en el sentido que el Programa de Ejecución de las Obras que el Concesionario debe presentar a la aprobación del Inspector Fiscal, deberá incluir todas las partidas, sus respectivas cubicaciones y presupuestos sobre la base de los requerimientos establecidos en las Bases de Licitación.\n\nb) ¿El costo de las tasaciones que exigen las Aseguradoras debe formar parte del monto total asegurado?\n\nRespuesta: Entendiendo que la pregunta se refiere al artículo 1.8.16, letra c) de las Bases de Licitación, los costos de las tasaciones asociados a las pólizas de seguro son de cargo de la Sociedad Concesionaria.\n\nc) Si el precio anual de mercado de las principales partidas impactan a la baja la valorización total de las obras nuevas y existentes, ¿el monto asegurado de la póliza de catástrofe debe ajustarse también a la baja?\n\n12"
+}

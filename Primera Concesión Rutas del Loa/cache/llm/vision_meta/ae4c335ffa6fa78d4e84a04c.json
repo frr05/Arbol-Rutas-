@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:25",
+ "costo": 0.000744,
+ "usage": {
+  "completion_tokens": 1624,
+  "prompt_tokens": 4196,
+  "total_tokens": 5820,
+  "completion_tokens_details": {
+   "reasoning_tokens": 883
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.2,
+ "truncado": false,
+ "texto": "Sin perjuicio de los indicadores propios para cada procedimiento que sean definidos en el Plan\nde Medidas de Control de Accidentes o Contingencias durante la Etapa de Explotación\nseñalado en el artículo 2.6.2 de las presentes Bases de Licitación, la Sociedad Concesionaria\ndeberá asegurar que la atención de una incidencia desde el momento que sea notificada, ya sea\nmediante un llamado telefónico, teléfono de emergencia, aviso en caseta de peaje o por otro\nmedio, no supere un tiempo máximo de respuesta de acuerdo a lo siguiente:\n\n• En el periodo comprendido entre el 15 de diciembre y el 15 de marzo un tiempo\nmáximo de 60 minutos;\n\n• En el periodo comprendido entre el 16 de marzo y el 14 de diciembre, un\ntiempo máximo de 40 minutos con excepción de los días en que se celebren\nfestividades (Semana Santa, Fiestas Patrias); y aquellos fines de semanas que\nsean precedidos y/o seguidos de un día feriado, el tiempo de respuesta máximo\nserá de 60 minutos.\n\nEl incumplimiento de las obligaciones establecidas en el presente artículo, hará incurrir a la\nSociedad Concesionaria en la multa que se establezca en el artículo 1.8.11 de las presentes\nBases de Licitación.\n\n2.4.5.3 OPERACIÓN DE PLAZA DE PEAJE\n\nA más tardar noventa (90) días antes de la fecha estimada de la solicitud de Puesta en Servicio\nProvisoria definida en el artículo 1.9.2.7 de las presentes Bases de Licitación, el Concesionario\ndeberá someter a la revisión del Inspector Fiscal, hasta la obtención de su respectiva\naprobación, un Plan de Atención en Plaza de Peaje que contenga, al menos, lo siguiente:\n\n• Tránsito esperado para cada hora de una semana tipo de temporada Normal y Alta,\nexpresado en vehículos/hora, en la plaza de peaje.\n\n• Pistas (sistema de tickets y cobradores) que deben estar operando para cada hora de\nlos días tipo, en temporada Normal y Alta.\n\n• Capacidad de cada Pista y de la Plaza de Peaje para cada hora de los días tipo, en\ntemporada Normal y Alta.\n\n• Duración y fechas de los períodos que comprenden las temporadas Normal y Alta.\n\n• En el caso que el sistema de peaje considere tecnología de Telepeaje, la relación\nDemanda horaria máxima/Capacidad de Atención de las pistas de Telepeaje\nExclusivas (non stop).\n\nLos plazos de revisión, corrección de observaciones y aprobación del Plan se regirán por lo\nseñalado en el décimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación.\n\nEl DGOP no otorgará la autorización de la Puesta en Servicio Provisoria de las obras, si el\nPlan de Atención de Plaza de Peaje no cuenta con la aprobación del Inspector Fiscal.\n\nPara el caso de las pistas manuales, la congestión en la plaza de peaje se medirá por el\n“Tiempo de Espera en Cola por Pista” (TECP) en el sentido del tránsito que se mida. El TECP\nse define como el tiempo transcurrido entre el instante en que el usuario ingresa a la cola\n(cuando está a menos de 2 metros del próximo vehículo) hasta el momento en que se levanta\n\n345"
+}

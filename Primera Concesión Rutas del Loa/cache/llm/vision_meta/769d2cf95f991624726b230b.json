@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:19",
+ "costo": 0.000657,
+ "usage": {
+  "completion_tokens": 1189,
+  "prompt_tokens": 4196,
+  "total_tokens": 5385,
+  "completion_tokens_details": {
+   "reasoning_tokens": 593
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.1,
+ "truncado": false,
+ "texto": "La disminución de tarifa, se realizará de acuerdo al siguiente procedimiento:\n\na) Suspensión de la Tarifa de Cobro\n\nLa Sociedad Concesionaria deberá suspender la tarifa de cobro en la Plaza de\nPeaje en la o las calzadas que se vean afectadas, previa Resolución del DGOP,\nsólo en caso que una Catástrofe afecte la prestación del servicio de la ruta en los\ntérminos indicados anteriormente.\n\nEn caso de incumplimiento se aplicará la multa que se establezca según el artículo\n1.8.11 de las presentes Bases de Licitación. Sin perjuicio de lo anterior, el\nincumplimiento de la aplicación de la suspensión de la tarifa de cobro por parte de\nla Sociedad Concesionaria, será causal de extinción de la concesión por\nincumplimiento grave de las obligaciones impuestas a la Sociedad Concesionaria\nde conformidad con el artículo 1.11.2.3 letra q) de las presentes Bases de\nLicitación.\n\nb) Inspección del Estado de las Obras\n\nDentro de un plazo de 3 (tres) días de ocurrida la Catástrofe la Sociedad\nConcesionaria deberá inspeccionar el estado de las obras, proporcionando a su\nentero cargo, costo y responsabilidad los especialistas en las áreas de Estructuras y\nde Pavimentos que se requieran.\n\nEn caso de incumplimiento de estas obligaciones, se aplicarán las multas que se\nestablezcan según el artículo 1.8.11 de las presentes Bases de Licitación.\n\nc) Emisión del Informe Inicial\n\nDentro de los siguientes 3 (tres) días contados desde el término del plazo indicado\nen la letra b) anterior, la Sociedad Concesionaria deberá emitir un Informe Inicial,\nconsiderando la inspección del estado de las obras realizada y conforme a lo\nestablecido en el artículo 1.13.8.1.2 de las presentes Bases de Licitación.\n\nEn caso de incumplimiento de la obligación antes señalada se aplicará la multa que\nse establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\nd) Proposición de Rebaja de Tarifas\n\nDentro de un plazo de 2 (dos) días, contados desde la fecha de entrega del Informe\nInicial y en conformidad con los resultados del mismo, el Inspector Fiscal\npropondrá al DGOP el monto de la tarifa a aplicar en la Plaza de Peaje en la o las\ncalzadas que se vieron afectadas. Para tal efecto se procederá a la dictación del\nDecreto Supremo del Ministro de Obras Públicas, que llevará además, la firma del\nMinistro de Hacienda, en el que se establecerá con precisión el monto de la tarifa a\ncobrar, dejando constancia del fundamento.\n\ne) Emisión del Informe Detallado\n\n176"
+}

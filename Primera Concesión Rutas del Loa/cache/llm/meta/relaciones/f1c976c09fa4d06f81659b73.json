@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:05",
+ "costo": 0.000345,
+ "usage": {
+  "completion_tokens": 473,
+  "prompt_tokens": 2508,
+  "total_tokens": 2981,
+  "completion_tokens_details": {
+   "reasoning_tokens": 377
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.3.1.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"B | 15.940 | Viaducto Yalquilcha (2)\", \"debe_decir\": \"B | 15.940 | Viaducto Yalquincha^(2)\"}]}"
+}

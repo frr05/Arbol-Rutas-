@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:29",
+ "costo": 0.000619,
+ "usage": {
+  "completion_tokens": 996,
+  "prompt_tokens": 4196,
+  "total_tokens": 5192,
+  "completion_tokens_details": {
+   "reasoning_tokens": 492
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.9,
+ "truncado": false,
+ "texto": "• En “Indicador de servicio: Estado de las Obras de Paisajismo”, “Umbral”, se reemplaza la segunda\nviñeta por la siguiente:\n\n“• Malezas: No se deben observar áreas cubiertas por malezas, en un porcentaje superior al 5%\ncon respecto al total del área de paisajismo correspondiente a cada enlace, retorno o\nmirador.”\n\n• En “Indicador de servicio: Estado de las Obras de Paisajismo”, segundo párrafo de\n“Consideraciones”, donde dice:\n\n“...eliminación periódica (2 veces al año) de especies secundarias que crecen en...”\n\ndebe decir:\n\n“...eliminación periódica (4 veces al año) de especies secundarias que crecen en...”\n\n82. En 2.4.3.8 “CONSERVACIÓN DEL ÁREA DE CONCESIÓN”, se enmienda el artículo de la\nsiguiente manera:\n\n• En el número 1. “Indicador de Servicio: Limpieza de la Vegetación”, “Umbrales”, segunda viñeta,\ndonde dice:\n\n“...en los tópicos 3.202.2 y 3.202.x del Manual de Carreteras,...”\n\ndebe decir:\n\n“...en los tópicos 3.202.2 y 3.202.3 del Manual de Carreteras,...”\n\n83. En 2.4.4 “GESTIÓN DE TRÁFICO”, se rectifica el cuarto párrafo de la siguiente manera:\n\n• Donde dice:\n\n“..., detectar incidentes y tomar las medidas de seguridad necesarias en forma oportuna...”\n\ndebe decir:\n\n“..., detectar incidentes, tomar las medidas de seguridad que se requieran en forma oportuna y\nasegurar la coordinación necesaria con Carabineros de Chile...”\n\n84. En 2.4.4.1 “INDICADORES DE GESTIÓN DE TRÁFICO”, se enmienda el artículo de la\nsiguiente manera:\n\n• En número 1. “Indicador de servicio: Obras de Reparaciones Mayores”, “Multa”, donde dice:\n\n“...incumplimiento por parte de la Sociedad Concesionaria del umbra exigido para...”\n\ndebe decir:\n\n“...incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para...”\n\nWF 447"
+}

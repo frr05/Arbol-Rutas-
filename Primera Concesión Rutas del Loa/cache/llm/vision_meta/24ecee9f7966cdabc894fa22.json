@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:29",
+ "costo": 0.000574,
+ "usage": {
+  "completion_tokens": 772,
+  "prompt_tokens": 4196,
+  "total_tokens": 4968,
+  "completion_tokens_details": {
+   "reasoning_tokens": 384
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "94. En 2.7.2.1 “RUIDO”, se elimina el artículo.\n\n95. En 2.7.3 “PLAN DE GESTIÓN SUSTENTABLE Y EFICIENCIA ENERGÉTICA PARA LAS\nEDIFICACIONES DEL PROYECTO”, se rectifica el artículo de la siguiente manera:\n\n• Se reemplaza el título del artículo por el siguiente:\n\n“PROGRAMAS DE GESTIÓN DE SUSTENTABILIDAD Y EFICIENCIA ENERGÉTICA\nPARA LAS EDIFICACIONES DEL PROYECTO (PSEE)”\n\n• Se elimina el primer párrafo.\n\n• Se reemplaza el segundo párrafo, que pasa a ser primero, por el siguiente:\n\n“Los Programas de Gestión de Sustentabilidad y Eficiencia Energética establecidos en el\nartículo 1.8.10.3.2 para las etapas de Construcción y de Explotación, deberán indicar el\ncumplimiento de los objetivos, metas y estándares específicos, al menos, respecto de las siguientes\ncategorías:...”\n\nIII. ANEXOS\n\n96. En Anexo Nº2 “FORMULARIO Nº2 DECLARACIÓN JURADA DE RESPONSABILIDAD”,\nse rectifica el Anexo de la siguiente manera:\n\n• Donde dice:\n\n“...Firma Representante Legal (*):\n\n________________   ________________   ________________   ________________   ________________   ”\na)                  b)                  c)                  d)                  e)\n\ndebe decir:\n\n“...Firma Representante Legal (*):\n\n                ________________   ________________   ________________   ”\n                a)                  b)                  c)\n\n97. En Anexo Nº2 “FORMULARIO Nº3 IDENTIFICACIÓN DE APORTES”, se rectifica el\nAnexo de la siguiente manera:\n\n• Donde dice:\n\n“(Los montos serán expresados en pesos del 31 de diciembre de 2010)”\n\n453"
+}

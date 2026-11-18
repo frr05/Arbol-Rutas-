@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:30",
+ "costo": 0.000547,
+ "usage": {
+  "completion_tokens": 622,
+  "prompt_tokens": 4223,
+  "total_tokens": 4845,
+  "completion_tokens_details": {
+   "reasoning_tokens": 37
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n“El incumplimiento de cualquiera de las obligaciones y/o los plazos establecidos en el\npresente artículo, hará incurrir a la Sociedad Concesionaria en la multa que para cada\ncaso se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.”\n\n21. En 1.8.15 “SEGUROS DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS”,\nse rectifica el artículo de la siguiente manera:\n\n• En la letra a) “Durante la Etapa de Construcción”, primer párrafo, donde dice:\n\n“..., con un deducible máximo del 2% del total del monto asegurado, pagada al contado...”\n\ndebe decir:\n\n“..., con un deducible máximo del 2% por evento del total del monto asegurado, pagada al\ncontado...”\n\n• En la letra b) “Durante la Etapa de Explotación”, primer párrafo, donde dice:\n\n“..., con un deducible máximo del 2% del total del monto asegurado, pagadas al contado...”\n\ndebe decir:\n\n“..., con un deducible máximo del 2% por evento del total del monto asegurado, pagada al\ncontado...”\n\n• En la letra c) “Requisitos Comunes a las Etapas de Construcción y Explotación”, último\npárrafo, donde dice:\n\n“No constituir o no mantener vigente la póliza de Seguro de Responsabilidad Civil por Daños a\nTerceros, hará incurrir a...”\n\ndebe decir:\n\n“No mantener vigente la póliza de Seguro de Responsabilidad Civil por Daños a Terceros, hará\nincurrir a...”\n\n22. En 1.8.16 “SEGURO POR CATÁSTROFE”, se rectifica el artículo de la siguiente manera:\n\n• En la letra a) “Durante la Etapa de Construcción”, donde dice:\n\n“..., con un deducible máximo del 2% del total del monto asegurado. Las sumas percibidas...”\n\ndebe decir:\n\n“..., con un deducible máximo del 2% por evento del total del monto asegurado. Las sumas\npercibidas...”\n\n• En la letra b) “Durante la Etapa de Explotación”, segundo párrafo, donde dice:\n\n“..., con un deducible máximo del 2% del total del monto asegurado. Las sumas percibidas...”\n\ndebe decir:\n\n“..., con un deducible máximo del 2% por evento del total del monto asegurado. Las sumas\npercibidas...”\n\nCIRCULAR ACLARATORIA N°1. CONCESIÓN VIAL RUTAS DEL LOA.\n16"
+}

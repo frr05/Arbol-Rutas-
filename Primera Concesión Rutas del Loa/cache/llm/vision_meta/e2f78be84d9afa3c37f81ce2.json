@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:26",
+ "costo": 0.00067,
+ "usage": {
+  "completion_tokens": 1254,
+  "prompt_tokens": 4196,
+  "total_tokens": 5450,
+  "completion_tokens_details": {
+   "reasoning_tokens": 659
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.9,
+ "truncado": false,
+ "texto": "CONTINGENCIAS | ACCIONES\n | - Dar aviso inmediato al Inpector Fiscal de lo ocurrido, sus\nconsecuencias y las medidas a implementar.\n- Asegurarse que Carabineros, Bomberos y/o el Servicio\nMédico de Urgencia que corresponda, haya(n) sido\ninformado(s) del accidente.\n- Asegurarse que los accidentados hayan sido rescatados y\ntrasladados a centros de atención médica.\n- Disponer de equipos y maquinaria para despejar la vía en el\nmás breve plazo –una vez autorizado por Carabineros- para\nefectos de restaurar el tránsito vehicular.\n- Asegurarse que las compañías de seguros involucradas\nhayan sido avisadas.\n- Dar aviso a la gerencia de la concesión y a los encargados de\ncomunicaciones, quienes darán la información oficial a la\nprensa en.\n- Registrar el accidente en un formulario previamente\ndefinido.\nDerrame de sustancias\npeligrosas – Transporte | Se aplican las mismas acciones de contingencia que para\naccidentes en la ruta -punto anterior- y además:\n- El supervisor correspondiente deberá trasladar al lugar del\nderrame todos los equipos y maquinarias que permitan\nlimpiar el derrame, en forma rápida y segura para los\ntrabajadores y el medio ambiente, una vez que Carabineros\nlo autorice.\n- Llamar a Bomberos y/u otras instituciones previamente\ndefinidas, si fuese necesario, quienes podrán ayudar a\nenfrentar la contingencia.\n- Si el derrame ha afectado algún curso o masa de agua,\ndeberá diseñarse un plan de monitoreo de contingencia, a fin\nde revisar la calidad de las aguas a futuro.\nDerrame de sustancias\npeligrosas-\nAlmacenamiento | Si el derrame es menor – menos de un tambor – se procederá a:\n- Utilizar los elementos de contención de derrames pequeños –\ntapones - a fin de detener el vertimiento del producto.\n- Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus\nconsecuencias y las medidas a implementar.\n- Se avisará al supervisor correspondiente de la obra, quien\ndeterminará las acciones a seguir para limpiar el área\nafectada.\n- Si existe un derrame hacia algún curso o masa de agua se\ndeberá diseñar un plan de monitoreo de contingencia, a fin\nde revisar la calidad de las aguas a futuro.\n- Se mantendrá un registro –ficha-, indicando la información\nmínima que permita dimensionar el derrame producido.\n- Dar aviso a la gerencia de la concesión y a los encargados de\ncomunicaciones, quienes darán la información oficial a la\nprensa.\nSi el derrame es mayor –igual o más de un tambor- se\nprocederá a:\n359"
+}

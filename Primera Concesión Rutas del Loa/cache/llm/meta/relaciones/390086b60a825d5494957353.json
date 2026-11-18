@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:36",
+ "costo": 0.000266,
+ "usage": {
+  "completion_tokens": 166,
+  "prompt_tokens": 2326,
+  "total_tokens": 2492,
+  "completion_tokens_details": {
+   "reasoning_tokens": 109
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.8.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P4\"], \"texto_nuevo\": [855, 858]}]}"
+}

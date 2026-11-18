@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 268,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 656,
+ "segundos": 13.3,
+ "fecha": "2026-11-18 15:23",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 449,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Los ajustes deberán ser registrados en las tablas históricas de transacciones financieras tal que\npermitan ser auditados. Adicionalmente se deberá generar informes automáticos que detallen\nestos ajustes, identificando, el empleado responsable de crear las transacciones y la persona\nque autorizó la realización del ajuste.\n\nEl Concesionario deberá garantizar que el sistema mantenga una contabilidad y conciliación\ncompleta de todas las transacciones financieras dentro del sistema, con las correspondientes\nmarcas para fines de auditoría. Cada vez que se cree una transacción financiera, el sistema\ndeberá registrarla en tablas históricas de transacciones internas, junto con la identificación de\nfecha y hora, adicionalmente deberá identificar a la persona responsable por esa transacción.\n\n2.2.3.6.6 REQUERIMIENTO DE SEGURIDAD EN EL MANEJO DE CLAVES\n\nLas condiciones y manejo de las claves de seguridad en todos los niveles del Sistema de Cobro\npor telepeaje, deberá cumplir a cabalidad con lo establecido en los documentos ST3: Sistemas\nElectrónicos de Cobro y Otras Aplicaciones, “Gestión de Claves de Seguridad” y ST6:\nSistemas Electrónicos de Cobro y Otras Aplicaciones, “Generación de Claves Maestras –\nInterfaz de Exportación de Claves”, ambos en su versión vigente.\n\n2.2.3.7 SISTEMA DE COMUNICACIONES\n\nEl Sistema de Comunicaciones es el encargado de transportar toda la información entre el\nServidor de Plaza, el Centro de Operaciones, así como también con el Sistema de Atención de\nClientes. Las labores del sistema de comunicación podrán abarcar también las necesidades de\nlos servicios de Asistencia en Ruta y Gestión de Tráfico. El sistema de comunicaciones debe\nasegurar un nivel de confiabilidad y seguridad para el Sistema de Cobro, que lo proteja ante\nagentes externos.\n\nEl Concesionario deberá dimensionar las labores del Sistema de Comunicaciones y elementos,\nnecesarios para la realización de todas sus funcionalidades, actuales y a lo largo del periodo de\nconcesión, además de su implementación a su entero cargo, costo y responsabilidad.\n\n2.2.3.7.1 REQUERIMIENTOS\n\nEl Concesionario deberá instalar una red WAN (World Area Network), utilizando protocolos\nde comunicación de red tipo TCP/IP. Esta red deberá correr a un lado o ambos lados de la\nPlaza de Peaje en toda su extensión y se conectará con el Centro de Operaciones.\n\nEl sistema de comunicaciones deberá ser un elemento integrador de todos los requerimientos\nde comunicaciones de los diferentes sistemas y subsistemas del Sistema de Cobro de Peaje.\n\nLa solución deberá considerar el transporte de información entre las Pistas de Cobro y la\nCentral de Operaciones, satisfaciendo las necesidades de datos, video y voz.\n\nLa red deberá posibilitar comunicaciones de alta velocidad, con disponibilidad para todos los\ntipos de información, incluyendo, entre otros:\n\n• Datos de transacciones.\n• Imágenes.\n• Comunicación entre aplicaciones del Centro de Operaciones y las Pistas de Cobro.\n• Transferencia de archivos de datos.\n\n268"
+}

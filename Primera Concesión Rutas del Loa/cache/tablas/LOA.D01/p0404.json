@@ -1,0 +1,273 @@
+{
+ "documento": "LOA.D01",
+ "pagina": 404,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 15:42",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "DESCRIPCIÓN",
+    "UNIDAD",
+    "(UF)"
+   ],
+   "filas": [
+    [
+     "",
+     "x 2,5)",
+     "",
+     ""
+    ],
+    [
+     "38",
+     "Suministro y Colocación de Piedra Cantera Nº 2 (0,8 x 0,8 x 1,0)",
+     "Nº",
+     "1,3279"
+    ],
+    [
+     "39",
+     "Suministro y Colocación de Solerillas de Hormigón",
+     "m",
+     "0,2306"
+    ],
+    [
+     "40",
+     "Suministro y Colocación de Focos",
+     "Nº",
+     "5,2379"
+    ],
+    [
+     "41",
+     "Radier e= 10 cm con tratamiento superficial de hidrolavadora",
+     "m³",
+     "2,8189"
+    ],
+    [
+     "42",
+     "Barrera de húmedo polietileno de 0,20 mm",
+     "m²",
+     "0,0386"
+    ],
+    [
+     "43",
+     "Ripio e= 5 cm",
+     "m³",
+     "0,7566"
+    ],
+    [
+     "44",
+     "Suministro y colocación de Baldosa Microvibrada 40 x40 cm Ahumada gris",
+     "Nº",
+     "0,3965"
+    ],
+    [
+     "45",
+     "Suministro y colocación de Baldosa Microvibrada 40 x40 cm Florida Negra",
+     "Nº",
+     "0,3965"
+    ],
+    [
+     "46",
+     "Banca de hormigón pulido con sello de agua",
+     "Nº",
+     "5,7226"
+    ],
+    [
+     "47",
+     "Módulo juego hormigón pulido con sello de agua",
+     "Nº",
+     "6,5704"
+    ],
+    [
+     "48",
+     "Basurero hormigón pulido con sello de agua",
+     "Nº",
+     "4,8875"
+    ],
+    [
+     "49",
+     "Jardinera hormigón pulido con sello de agua",
+     "Nº",
+     "4,6841"
+    ],
+    [
+     "50",
+     "Sombreaderos A",
+     "Nº",
+     "36,0311"
+    ],
+    [
+     "51",
+     "Sombreaderos B",
+     "Nº",
+     "23,3142"
+    ],
+    [
+     "52",
+     "Demolición veredas existentes",
+     "m²",
+     "0,1250"
+    ],
+    [
+     "53",
+     "Suministro y Colocación de Brea",
+     "Nº",
+     "0,1810"
+    ],
+    [
+     "54",
+     "Suministro y Colocación de Cachiyuyo",
+     "Nº",
+     "0,1770"
+    ],
+    [
+     "55",
+     "Suministro y Colocación de Espino",
+     "Nº",
+     "0,1884"
+    ],
+    [
+     "56",
+     "Suministro y Colocación de bolones (h= 0,1 m)",
+     "m³",
+     "0,1160"
+    ],
+    [
+     "-",
+     "CAMBIOS DE SERVICIOS",
+     "",
+     ""
+    ],
+    [
+     "CS01",
+     "Excavación en Zanja en Terreno Semiduro (tipo III), sin Entibación y sin Agotamiento de 0 a 2 m",
+     "m³",
+     "0,3379"
+    ],
+    [
+     "CS02",
+     "Preparación y Colocación de la Base de Apoyo",
+     "m³",
+     "0,9397"
+    ],
+    [
+     "CS03",
+     "Relleno Lateral",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "CS04",
+     "Relleno Final",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "CS05",
+     "Relleno Lomo de Toro",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "CS06",
+     "Relleno Cajón de Hormigón",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "CS07",
+     "Relleno de Estructura Omega",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "CS08",
+     "Relleno de Suelo Compactado al 92% del Proctor Normal",
+     "m³",
+     "0,3817"
+    ],
+    [
+     "CS09",
+     "Retiro de Excedentes",
+     "m³",
+     "0,3656"
+    ],
+    [
+     "CS10",
+     "Suministro de Cañerías de Hierro Dúctil K-9, con Unión Estándar L = 6,0 m, D = 350 mm",
+     "m",
+     "5,4720"
+    ],
+    [
+     "CS11",
+     "Suministro de Cañerías de Hierro Dúctil K-9, con Unión Estándar L = 6,0 m, D = 600 mm",
+     "m",
+     "10,0820"
+    ],
+    [
+     "CS12",
+     "Suministro de Piezas Especiales de Hierro Dúctil sin Mecanismo, D = 350 mm y/o D = 600 mm",
+     "kg",
+     "0,2620"
+    ],
+    [
+     "CS13",
+     "Suministro de Uniones GGS Clásicas, D = 350 mm",
+     "N°",
+     "92,9380"
+    ],
+    [
+     "CS14",
+     "Suministro de Uniones GGS Clásicas, D = 600 mm",
+     "N°",
+     "152.810"
+    ],
+    [
+     "CS15",
+     "Transporte de Cañerías y Piezas Especiales, D = 350 mm y/o D = 600 mm",
+     "kg",
+     "0,0113"
+    ],
+    [
+     "CS16",
+     "Transporte Interno, Colocación y Prueba de Cañerías de Hierro Dúctil K-9, con Unión Estándar L = 6,0 m, D = 350 mm y/o D = 600 mm",
+     "m",
+     "0,1530"
+    ],
+    [
+     "CS17",
+     "Transporte Interno, Colocación y Prueba de Piezas Especiales, D = 350 mm y/o D = 600 mm",
+     "N°",
+     "1,5580"
+    ],
+    [
+     "CS18",
+     "Cajón de Hormigón B = 3,0 m x H = 2,5 m",
+     "m",
+     "55,9701"
+    ],
+    [
+     "CS19",
+     "Cajón de Hormigón B = 1,5 m x H = 1,5 m",
+     "m",
+     "24,5328"
+    ],
+    [
+     "CS20",
+     "Machones de Apoyo y Anclajes para Piezas Especiales",
+     "m³",
+     "7,2410"
+    ],
+    [
+     "CS21",
+     "Estructura de Protección Omega",
+     "m",
+     "37,8240"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

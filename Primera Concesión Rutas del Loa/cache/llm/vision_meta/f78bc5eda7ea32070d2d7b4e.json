@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:18",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 642,
+  "prompt_tokens": 4196,
+  "total_tokens": 4838,
+  "completion_tokens_details": {
+   "reasoning_tokens": 58
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "truncado": false,
+ "texto": "Para lo anterior se considerará:\n\n$T_d = TCC_n$\n\nDonde:\n\n$TCC_n$= Tasa de Costo de Capital Ponderado mensual relevante en UF, para el\nmes “n” de la Etapa de Construcción en que se declara la extinción por\ninterés público contado desde la publicación en el Diario Oficial del\nDecreto Supremo de adjudicación.\n\n▪ De esta forma, el monto de indemnización por extinción por interés público ($IND$),\nse calculará de acuerdo a la siguiente fórmula:\n\n$IND = [VF_{inv} + VP_{Bn}] \\times (1 + r)^{\\frac{z}{12}}$\n\nDonde,\n\n$r = r_f + \\theta$\n\nEn que,\n\n$r_f$: Tasa Fija, que para efectos del presente cálculo corresponde a 0,03 (3% real\nanual).\n\n$\\theta$: Premio por riesgo, que para efectos del presente cálculo corresponde a 0,01\n(1% real anual).\n\n$z$: Número de meses entre la declaración de extinción de la concesión por\ninterés público y la fecha acordada de pago.\n\n1.11.3 RECEPCIÓN DE LA CONCESIÓN EN EL CASO DE SU\nEXTINCIÓN POR CUMPLIMIENTO DE PLAZO O DEL VPI\n\nEl MOP exigirá al Concesionario adoptar las medidas que permitan una adecuada continuidad\ndel servicio de cada una de las obras, para lo cual la Sociedad Concesionaria deberá entregar\nal MOP la totalidad de las obras que forman parte del Contrato de Concesión, como son la\ninfraestructura, pavimentos, obras de seguridad vial, obras de iluminación, obras de\nsaneamiento y drenaje, etc., así como las instalaciones, bienes o derechos afectos a la\nconcesión, en las condiciones establecidas en las presentes Bases de Licitación. Las garantías\nvigentes sólo serán devueltas al Concesionario cuando éste cumpla todas las obligaciones\ncontraídas con el MOP, conforme a lo establecido en el Contrato de Concesión.\n\nEl estado de los pavimentos deberá tener niveles de servicio superiores o iguales a los\nseñalados en el artículo 2.4.3.1 de las presentes Bases de Licitación.\n\nAl menos, 12 (doce) meses antes de la extinción de la concesión por cumplimiento de plazo o\ncuando se cumpla que el valor del $VPI_m$ supere el 95% del monto de ITC, valorizado según lo\nindicado en el artículo 1.7.6.1 de las presentes Bases de Licitación según corresponda, el\nInspector Fiscal levantará un acta de los trabajos que debe realizar la Sociedad Concesionaria\npara que las condiciones de entrega cumplan con las exigencias establecidas en las presentes\n\n155"
+}

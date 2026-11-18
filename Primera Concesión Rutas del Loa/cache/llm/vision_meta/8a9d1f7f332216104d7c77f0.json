@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:17",
+ "costo": 0.000587,
+ "usage": {
+  "completion_tokens": 836,
+  "prompt_tokens": 4196,
+  "total_tokens": 5032,
+  "completion_tokens_details": {
+   "reasoning_tokens": 62
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.2,
+ "truncado": false,
+ "texto": "1.8.20.1 TIPOS DE AUDITORÍA\n\nEl MOP está facultado para contratar Auditorías de Seguridad Vial, durante las Etapas de\nConstrucción y Explotación. Para estos efectos, el Concesionario se obliga desde ya a otorgar\ntodas las facilidades a fin de que el equipo auditor realice sus labores en forma segura,\neficiente y oportuna. A su vez el Inspector Fiscal entregará toda la información que se requiera\npara un desarrollo eficiente de la auditoría.\n\nCada una de las Auditorías realizadas deberá proporcionar un listado con los problemas\ndetectados que afecten o puedan afectar la seguridad vial de la ruta, ordenados en forma\ndecreciente de acuerdo a su nivel de relevancia.\n\nLas Auditorías a realizar son:\n\n• Durante la Etapa de Construcción\n\na) Auditoría de Seguridad Vial Inicial: Esta Auditoría se realizará durante el desarrollo\nde los Proyectos de Ingeniería de Detalle, para ello el Inspector Fiscal informará a la\nSociedad Concesionaria mediante una comunicación en el Libro de Obras la fecha en\nque se efectuará la Auditoría, en ella se evaluarán los diseños generales, alineamientos\nhorizontales, verticales, intersecciones y tipo de intersecciones, desarrollos y distancias\nde visibilidad, pistas de circulación y bermas, superestructuras, facilidades para\npeatones y ciclistas. Asimismo, se evaluará cualquier efecto sobre la Seguridad Vial\nque resulte de la desviación de los estándares técnicos definidos en los Antecedentes\nReferenciales.\n\nb) Auditoría de Seguridad Vial del Proyecto de Ingeniería de Detalle: Esta Auditoría se\nrealizará una vez que la Sociedad Concesionaria someta a la aprobación del Inspector\nFiscal los Proyectos de Ingeniería de Detalle de acuerdo a lo señalado en el artículo\n1.9.1.2 de las presentes Bases de Licitación, en ella se evaluarán, al menos, los\nsiguientes tópicos: (i) El diseño geométrico final; (ii) Las señales y demarcaciones; (iii)\nLos planos de iluminación; (iv) El Área de Servicios Generales y Atención de\nEmergencias; (v) El detalle de las intersecciones, estructuras, puntos de retornos,\nparaderos de buses, provisiones para usuarios especiales (ancianos, peatones,\ndiscapacitados, ciclistas u otros), obras de drenaje, pistas de circulación de accesos; y\notros elementos existentes en el borde de la ruta; (vi) Los aspectos de Gestión de\nTráfico como jerarquización vial y regulación de vías; gestión de intersecciones;\nfacilidades a peatones y ciclistas; control de estacionamientos; áreas de parada de\ntransporte público; operación de intersecciones; aspectos de fiscalización, control y\ncomunicación con la comunidad; (vii) Los Proyectos de Seguridad Vial que se\nimplementarán durante la Etapa de Construcción para la segregación de las áreas de\ntrabajo, e información a la comunidad de áreas adyacentes o cercanas al proyecto; y\n(viii) Chequeo de que hayan sido incorporadas las medidas instruidas por el Inspector\nFiscal, como resultado de la Auditoría de Seguridad Vial Inicial, entre otras.\n\nc) Auditoría de Seguridad Vial Previa a la Operación de la Obra: Esta Auditoría se\nrealizará en forma previa a la Puesta en Servicio Provisoria de las obras y en ella se\nevaluarán, al menos, los siguientes tópicos: (i) Chequeos en recorridos con luz de día y\n\n107"
+}

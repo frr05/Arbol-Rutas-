@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 16:00",
+ "costo": 0.000617,
+ "usage": {
+  "completion_tokens": 928,
+  "prompt_tokens": 4312,
+  "total_tokens": 5240,
+  "completion_tokens_details": {
+   "reasoning_tokens": 526
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.10.2\", \"parrafos\": [\"P1\"], \"donde_dice\": \"Puesta en Servicio Provisoria de las obras se\\u00f1alada en el art\\u00edculo 1.10.1 de las presentes Bases de Licitaci\\u00f3n,\", \"debe_decir\": \"Puesta en Servicio Provisoria de la totalidad de las obras se\\u00f1alada en el art\\u00edculo 1.10.1 de las presentes Bases de Licitaci\\u00f3n,\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.10.2\", \"parrafos\": [\"P4\"], \"donde_dice\": \"En caso de fallas graves, el DGOP podr\\u00e1 cesar la Puesta en Servicio Provisoria autorizada y, en consecuencia,\", \"debe_decir\": \"En caso de fallas graves, el DGOP podr\\u00e1 cesar la Puesta en Servicio Provisoria de la totalidad de las obras autorizada y, en consecuencia,\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.10.2\", \"parrafos\": [\"P5\"], \"donde_dice\": \"En caso de fallas menos graves, el DGOP podr\\u00e1 extender la Puesta en Servicio Provisoria de las obras. La autorizaci\\u00f3n se\\u00f1alar\\u00e1\", \"debe_decir\": \"En caso de fallas menos graves, el DGOP podr\\u00e1 extender la Puesta en Servicio Provisoria de la totalidad de las obras. La autorizaci\\u00f3n se\\u00f1alar\\u00e1\"}]}"
+}

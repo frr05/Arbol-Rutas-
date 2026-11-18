@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000745,
+ "usage": {
+  "completion_tokens": 1626,
+  "prompt_tokens": 4196,
+  "total_tokens": 5822,
+  "completion_tokens_details": {
+   "reasoning_tokens": 852
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 18.1,
+ "truncado": false,
+ "texto": "2\t\tBASES TÉCNICAS\n\n2.1\tINTRODUCCIÓN\n\nEl proyecto denominado \"Concesión Vial Rutas del Loa\" ha sido considerado por el\nMinisterio de Obras Públicas como parte de su política tendiente a mejorar la infraestructura\nvial existente en el país, que tiene por objetivo potenciar las rutas asociadas a zonas\nproductivas, como es el caso de la Ruta 25, elevando los estándares técnicos y niveles de\nservicio y mejorando las condiciones de seguridad actuales. El proyecto se emplaza en las\nprovincias de Antofagasta y el Loa, desarrollando su trazado a través de las comunas de Sierra\nGorda y Calama.\n\nEl proyecto plantea realizar el mejoramiento y la ampliación a doble calzada de la Ruta 25 en\nel tramo comprendido entre el enlace Carmen Alto, al final de la Concesión Vial Autopistas de\nla Región de Antofagasta y concluye en el empalme con el proyecto de mejoramiento de la\nAvenida Balmaceda, al norte de la rotonda de acceso sur a Calama, incluyendo las obras de\nconexión que den continuidad de las citadas vías, las que se definirán con exactitud en el\nProyecto de Ingeniería de Detalle. Además, se incluye la construcción de un Enlace\ndesnivelado que conecte con la vía de acceso al Aeropuerto El Loa de Calama y que\nreemplaza la actual Rotonda Acceso Sur a Calama, ubicado al inicio de la Avenida\nCircunvalación de la ciudad de Calama, incluyendo las obras de conexión que den continuidad\nde las citadas vías, las que se definirán con exactitud en el Proyecto de Ingeniería de Detalle.\n\nAdicionalmente, se construirá una nueva circunvalación a la ciudad de Calama por el sector\noriente, que conectará las Rutas 24 (Oriente y Poniente), Ruta 21, Ruta 23 y Ruta 25,\nincluyendo las obras de conexión que den continuidad de las citadas Vías, las que se definirán\ncon exactitud en el Proyecto de Ingeniería de Detalle.\n\nAdemás, se consideran obras tales como: construcción de intersecciones a desnivel,\nconstrucción de pasos superiores de ferrocarril, construcción de puntos de retornos a nivel en\nla mediana, recuperación y cambio del estándar de la calzada preexistente, obras de\nsaneamiento, señalización y seguridad vial, iluminación, pasarelas peatonales, paraderos de\nbuses, calles de servicio y otras obras que permitirán mitigar las principales deficiencias que\npresenta actualmente la Ruta 25.\n\nComo parte de las principales obras que conforman el proyecto, contenidas en los\nAntecedentes Referenciales indicados en el artículo 1.4.3 de las presentes Bases de Licitación,\npodemos mencionar las siguientes:\n\na) Construcción de Variantes en dobles calzadas en el sector de Pampa Unión, Sierra\nGorda y diversos tramos de la Ruta 25 que se rectifican en planta y/o alzado;\nb) Construcción de Circunvalación Oriente a Calama, en calzada simple. En los sectores\nde enlace, la variante en su eje principal debe quedar construida en doble calzada, al\nigual que el eje secundario del enlace Ruta 21;\nc) Ampliación a dobles calzadas en la Ruta 25;\nd) Construcción de 4 (cuatro) intersecciones a desnivel en Ruta 25 y 5 (cinco) en la\nCircunvalación Oriente a Calama;\n\n195"
+}

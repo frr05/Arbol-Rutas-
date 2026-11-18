@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:31",
+ "costo": 0.000535,
+ "usage": {
+  "completion_tokens": 579,
+  "prompt_tokens": 4196,
+  "total_tokens": 4775,
+  "completion_tokens_details": {
+   "reasoning_tokens": 326
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "2. En 1.6.3 \"APERTURA DE LAS OFERTAS ECONÓMICAS\", modificado previamente por\nCirculares Aclaratorias N°1 y N°2, se rectifica el artículo de la siguiente manera:\n\n• En el primer párrafo, donde dice:\n\n\"...Ofertas Económicas se realizará el día 3 de octubre de 2012 a las 12:00 horas,...\"\n\ndebe decir:\n\n\"...Ofertas Económicas se realizará el día 20 de noviembre de 2012 a las 12:00 horas,...\"\n\nII. COMUNÍQUESE a los Licitantes y/o Grupos Licitantes, a la Oficina de Partes de la Dirección General\nde Obras Públicas y a los demás Servicios que corresponda.\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE\n\nFernando Prat Ponce\nIngeniero Comercial\nDirector General de Obras Públicas\n\nLuis Varela Zabala\nIng. Civil\nDepto. Fiscalización de Contratos\nDGOP\n\nDIRECCION DE PRESUPUESTOS\nDIVISION\nFINANZAS\nPUBLICAS\nMINISTERIO DE HACIENDA"
+}

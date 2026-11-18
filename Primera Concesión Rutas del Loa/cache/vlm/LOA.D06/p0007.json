@@ -1,0 +1,21 @@
+{
+ "documento": "LOA.D06",
+ "pagina": 7,
+ "archivo": "1_licitacion/Circular-Aclaratoria-N_5-parte-1-Rutas-del-Loa.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 581,
+ "segundos": 8.6,
+ "fecha": "2026-11-18 15:33",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 286,
+ "frac_rara_vlm": 0.093,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "7. En 1.7.3 “CONSTITUCIÓN DE LA SOCIEDAD CONCESIONARIA”, se rectifica el\nartículo de la siguiente manera:\n\n• Se reemplaza la última viñeta por la siguiente:\n\n“Que la Sociedad está sujeta a las normas que rigen las sociedades anónimas abiertas, de\nacuerdo a lo señalado en el artículo 3 del D.S. Nº702 de 2011, del Ministerio de Hacienda, que\nAprueba Nuevo Reglamento de Sociedades Anónimas.”\n\n8. En 1.7.6 “DURACIÓN DE LA CONCESIÓN”, se rectifica el artículo de la siguiente\nmanera:\n\n• En el primer párrafo, se reemplaza “VPI_m” por lo siguiente:\n\n“VPI_m: Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m” de concesión, contado desde la\nfecha de autorización de la Puesta en Servicio Provisoria Parcial de las obras\ncorrespondiente al Sector A, señalada en el artículo 1.10.1 de las presentes\nBases de Licitación (el mes donde se autoriza la Puesta en Servicio Provisoria de\nlas obras es m=1), y actualizado al mes anterior al de dicha autorización de\nPuesta en Servicio Provisoria de las obras.”\n\n• En el primer párrafo, en “ITC”, segunda viñeta, donde dice:\n\n“..., el valor de ITC será de UF 6.500.000 (seis millones quinientas mil Unidades de\nFomento).”\n\ndebe decir:\n\n“..., el valor de ITC será de UF 7.500.000 (siete millones quinientas mil Unidades de\nFomento).”\n\n9. En 1.7.6.1 “CÁLCULO DE VPI_m”, se rectifica el artículo, reemplazando su texto por el\nsiguiente:\n\n“El valor de VPI_m se calculará mensualmente de acuerdo a la siguiente expresión:\n\nVPI_m = ∑_{i=1}^{m} IM_i / ∏_{j=1}^{i} (1+r_j)^{(1/12)} + ∑_{i=1}^{m} IMG_i / ∏_{j=1}^{i} (1+t_j)^{(1/12)} - ∑_{l=1}^{d+m} CS_l + ∑_{i=1}^{m} C_i / ∏_{j=1}^{i} (1+r_j)^{(1/12)} (2)\n\ndonde,\n\nr_j = r_{j*} + θ_1 (3)\n\nt_j = r_{j*} + θ_2 (4)\n\n7"
+}

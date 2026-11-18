@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:24",
+ "costo": 0.000562,
+ "usage": {
+  "completion_tokens": 711,
+  "prompt_tokens": 4196,
+  "total_tokens": 4907,
+  "completion_tokens_details": {
+   "reasoning_tokens": 175
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "ii) Pavimento de Hormigón:\n\n1. Indicador de servicio: Índice de Rugosidad Internacional (IRI)\n\nUmbral:\n\na) IRI promedio en pista, menor a 3,5 m/km.\n\nEl IRI promedio, corresponde a la media aritmética de todos los valores de IRI individuales de 5 tramos consecutivos de 200 m por pista y sectores homeogéneos.\n\nb) El IRI individual en pista menor a 4,0 m/km.\n\nEl IRI individual se obtendrá de mediciones efectuadas para cada pista y por sectores homogéneos de 200 metros fijos.\n\nConsideraciones:\n\n• Para efectos del cálculo de los indicadores de servicio, se considerará el IRI individual de cada tramo de 200 m, y los promedios móviles de 5 tramos consecutivos de 200 m o fracción.\n\n• En ambos casos, los valores de IRI se informarán en m/km con un decimal.\n\n• Para efectos de la medición de IRI promedio e IRI individual, se excluyen sólo los sectores de puentes, estructuras y badenes.\n\nMétodo de Constatación:\n\n• La medición de IRI se medirá con equipos de alto rendimiento de clasificación clase I, según el Banco Mundial (perfilometría óptica, láser u otros). El procedimiento de medición será el establecido en el topico 8.502.8 del Manual de Carreteras, Volumen 8.\n\n• El Inspector Fiscal, a través de la Dirección de Vialidad o una empresa externa, podrá efectuar revisiones al azar de los pavimentos, durante todo el período que dure la concesión.\n\nPlazo de Restauración: Este indicador de servicio no tiene plazo de restauración. Su incumplimiento hará incurrir a la Sociedad Concesionaria en la multa siguiente.\n\nMulta:\n\n• En el caso de incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI promedio, hará incurrir a ésta en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n• En el caso de incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el IRI individual, hará incurrir a ésta en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n• En el caso de incumplimiento por parte de la Sociedad Concesionaria tanto del umbral exigido para el IRI promedio como para el IRI individual dentro del mismo kilómetro,\n\n312"
+}

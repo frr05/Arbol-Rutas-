@@ -1,0 +1,70 @@
+{
+ "tarea": "relaciones",
+ "modelo": "deepseek/deepseek-v4-flash",
+ "fecha": "2026-11-18 15:53",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "2.7.1",
+    "operacion": "reemplaza_parrafo",
+    "parrafos": [
+     "P2"
+    ],
+    "texto_nuevo": [
+     1501,
+     1501
+    ],
+    "donde_dice": null,
+    "debe_decir": null,
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.7.1.3",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P2"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "...y refinación, transporte, alamcenamiento, distribución y abastecimiento...",
+    "debe_decir": "...y refinación, transporte, almacenamiento, distribución y abastecimiento...",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.7.1.11.1",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P1"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "...deberá cumplir con lo dispuesto en el D.S. Nº594 de 1999 del MINSAL y sus modificaciones. La Sociedad...",
+    "debe_decir": "...deberá cumplir con lo dispuesto en el D.S. Nº594 de 1999 del MINSAL sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo y el D.S. Nº148 de 2003 del MINSAL sobre Manejo de Residuos Peligrosos, según corresponda, y sus modificaciones. La Sociedad...",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.7.1.11.1",
+    "operacion": "reemplaza_parrafo",
+    "parrafos": [
+     "P2"
+    ],
+    "texto_nuevo": [
+     1522,
+     1531
+    ],
+    "donde_dice": null,
+    "debe_decir": null,
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.7.2",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P1"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "",
+    "debe_decir": "",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

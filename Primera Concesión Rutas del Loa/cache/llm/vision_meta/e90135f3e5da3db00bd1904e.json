@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:13",
+ "costo": 0.000597,
+ "usage": {
+  "completion_tokens": 885,
+  "prompt_tokens": 4196,
+  "total_tokens": 5081,
+  "completion_tokens_details": {
+   "reasoning_tokens": 42
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "70. Sistema Interoperable de Gestión de Cobro: Es el sistema en el cual el elemento de cobro,\nes decir, el TAG o Transponder, puede interactuar con los sistemas de cobro electrónicos\nde otras Sociedades Concesionarias y con otras aplicaciones en las cuales se utilice dicho\ndispositivo (por ejemplo en Estacionamientos donde se implemente dicho sistema de\ncobro).\n\n71. Sociedad Concesionaria: La sociedad constituida por el Adjudicatario, con la que se\nentenderá celebrado el Contrato de Concesión, y cuyo objeto será determinado en las\npresentes Bases de Licitación. También denominada Concesionario.\n\n72. Sobre(s) de Oferta: Sobre, paquete, bulto u otro envoltorio en que son entregados los\ndocumentos que forman parte de la Oferta Técnica y Económica en las condiciones\ndeterminadas por los artículos 1.5.5 y 1.5.6 de las presentes Bases de Licitación.\n\n73. Tarifa: Contraprestación del servicio básico prestado por el Concesionario, regulado en el\nContrato de Concesión.\n\n74. Trimestre: Se entenderá por trimestre aquel período comprendido entre el 1º de Enero y el\n31 de Marzo, o entre el 1º de Abril y el 30 de Junio, o entre el 1º de Julio y el 30 de\nSeptiembre, o entre el 1º de Octubre y el 31 de Diciembre de cada año.\n\n75. Umbral: Exigencia o patrón de comparación que sanciona el estado de cumplimiento o\nincumplimiento de un determinado Indicador de Servicio.\n\n76. Valor de la Unidad de Fomento: Cantidad de dinero cuyo monto fije el Banco Central de\nChile en conformidad a la facultad que le confiere el Nº9 del artículo 35 de la ley\nNº18.840, Ley Orgánica Constitucional del Banco Central de Chile, y que dicho\norganismo publica en el Diario Oficial. Si en el futuro la ley otorgara a otro organismo la\nfacultad de fijar y/o publicar el valor de la Unidad de Fomento, se estará sujeto a la\nUnidad de Fomento que dicho organismo fije. En el evento que termine la Unidad de\nFomento, substitutivamente, se aplicará la variación que experimente el Índice de Precios\nal Consumidor (IPC) entre el último día del segundo mes anterior al que dejare de existir\nla Unidad de Fomento, y el último día del segundo mes anterior a la fecha de pago, siendo\nla base sobre la cual se aplicará esta variación, el valor en pesos de la Unidad de Fomento\ndel último día del mes anterior a aquel en que dejare de existir esta última.\n\n77. Valor de la Unidad Tributaria Mensual (UTM): Cantidad de dinero cuyo monto,\ndeterminado por ley y permanentemente actualizado, sirve como medida o como punto de\nreferencia tributario, de acuerdo al artículo 8 número 10 del D.L. Nº 830 de 1974. En el\ncaso de eliminación de la UTM, se aplicará la variación del Índice de Precios al\nConsumidor (IPC), entre el último día del segundo mes anterior al que dejara de existir la\nUTM, y el último día del segundo mes anterior a la fecha de pago, siendo la base sobre la\ncual se aplicará esta situación el valor en pesos de la UTM del último día del mes anterior\na aquel en que dejare de existir esta última.\n\n78. Velocidad de Proyecto (VP): Se considerarán las definiciones dispuestas en el tópico\n3.102.4 del Manual de Carreteras, Volumen 3 de la Dirección de Vialidad (última\nedición). Los diseños geométricos que se efectúen con la velocidad de proyecto, deberán\ncumplir con las normas mínimas definidas en el capítulo 3.200 de este mismo Manual.\n\n10"
+}

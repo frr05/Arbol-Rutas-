@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:42",
+ "costo": 0.000692,
+ "usage": {
+  "completion_tokens": 1257,
+  "prompt_tokens": 4410,
+  "total_tokens": 5667,
+  "completion_tokens_details": {
+   "reasoning_tokens": 594
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 28: Puentes y Estructuras\", \"encabezados\": [\"Sector\", \"Ubicación Aproximada Dm\", \"Nombre Estructura\"], \"filas\": [[\"A\", \"45.300\", \"Paso Superior Enlace Acceso Sur a Sierra Gorda\"], [\"A\", \"47.230\", \"Paso Superior Ruta B-229(2)\"], [\"A\", \"47.740\", \"Paso Superior Enlace El Tesoro(2)\"], [\"A\", \"48.350\", \"Paso Superior FFCC Sierra Gorda\"], [\"A\", \"48.510\", \"Paso Superior Enlace Acceso Norte a Sierra Gorda\"], [\"A\", \"53.100\", \"Paso Superior FFCC Los Arrieros (1)\"], [\"A\", \"66.850\", \"Paso Superior FFCC Cochrane (1)\"], [\"A\", \"109.570\", \"Paso Superior Enlace Parque Industrial\"], [\"A\", \"111.700\", \"Paso Superior Enlace Acceso Sur a Calama\"], [\"A\", \"111.700\", \"Paso Superior FF.CC Circunvalación\"], [\"B\", \"-470\", \"Paso Superior Enlace Ruta 25 (Dupond)\"], [\"B\", \"20\", \"Paso Superior FFCC Ruta 25(1)\"], [\"B\", \"2.610\", \"Paso Superior Atravieso N°1 (1) - (2)\"], [\"B\", \"5.290\", \"Paso Superior Atravieso N°2 (1) - (2)\"], [\"B\", \"11.640\", \"Paso Superior Enlace Ruta 23\"], [\"B\", \"15.940\", \"Viaducto Yalquilcha (2)\"], [\"B\", \"18.560\", \"Paso Superior Enlace Ruta 21\"], [\"B\", \"19.800\", \"Paso Superior Atravieso N°3 (1) - (2)\"], [\"B\", \"20.570\", \"Paso Superior Atravieso N°4 (1) - (2)\"], [\"B\", \"21.650\", \"Paso Superior FFCC Chiu Chiu(1)\"], [\"B\", \"24.540\", \"Paso Superior Enlace Ruta 24 Oriente\"], [\"B\", \"25.310\", \"Paso Superior Enlace Ruta 24 Poniente\"]], \"notas\": \"Notas: (1) Estructuras en Calzada Simple. (2) Estructuras sin conexión a la Ruta 25 o Circunvalación Oriente a Calama.\"}, {\"titulo\": \"Tabla N° 29: Pasarelas Peatonales\", \"encabezados\": [\"Sector\", \"N° Pasarela\", \"Ubicación Aproximada Dm\", \"Observación\"], \"filas\": [[\"A\", \"1\", \"110.700\", \"Pasarela Las Industrias\"], [\"A\", \"2\", \"300(1)\", \"Pasarela Aeropuerto\"]], \"notas\": \"Nota: (1) La ubicación está referida a la Avenida Circunvalación que inicia en la rotonda preexistente de acceso sur a Calama.\"}]}"
+}

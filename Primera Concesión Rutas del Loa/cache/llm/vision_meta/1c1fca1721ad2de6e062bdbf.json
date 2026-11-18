@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:17",
+ "costo": 0.000649,
+ "usage": {
+  "completion_tokens": 1145,
+  "prompt_tokens": 4196,
+  "total_tokens": 5341,
+  "completion_tokens_details": {
+   "reasoning_tokens": 585
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.1,
+ "truncado": false,
+ "texto": "Calidad o de la obligación de que quien encabece dicha unidad sea independiente de los\nprofesionales que tienen a cargo las obras, dará lugar a la aplicación al Concesionario de la\nmulta que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\nEl Concesionario deberá proponer al Inspector Fiscal el profesional candidato a EAC, junto\ncon sus antecedentes. Dicho profesional a cargo de la UAC deberá ser un ingeniero civil,\nconstructor civil o ingeniero constructor, cuyo título, mención o especialidad esté referida a la\nconstrucción de obras civiles, con experiencia acreditada de 5 (cinco) años en obras de\nconstrucción vial. Además, este profesional deberá haber aprobado un curso de capacitación\nbásico en Aseguramiento de la Calidad de, a lo menos, 40 (cuarenta) horas y que haya\ncontemplado, como mínimo, los siguientes módulos:\n\ni. Normas ISO 9001:2008.\n\nii. Fundamentos de la gestión y aseguramiento de la calidad.\n\niii. Estrategia de implementación del Plan de Autocontrol.\n\niv. Talleres de Documentación para el Aseguramiento de la Calidad.\n\nv. Auditorías de Calidad.\n\nvi. Herramientas para el Mejoramiento de la Calidad.\n\nLas principales responsabilidades del encargado de aseguramiento de la calidad antes señalado\nserán:\n\na. Liderar y coordinar la UAC en la obra.\n\nb. Implementar el Plan de Autocontrol de la Etapa de Construcción.\n\nc. Coordinar y gestionar las auditorías internas de calidad.\n\nd. Hacer difusión y capacitación interna relativa la gestión de calidad.\n\ne. Elaborar mensualmente un informe relativo a la aplicación y evolución del Plan de\nAutocontrol durante la Etapa de Construcción.\n\nDar aviso inmediato al Inspector Fiscal si hubiese evidencia de inadmisibilidad de alguna obra\nmayor.El Inspector Fiscal contará con un plazo de 10 (diez) días para aprobar la proposición o\nrechazarla fundadamente. En este último caso, el Concesionario deberá presentar una nueva\nproposición y el Inspector Fiscal dispondrá de idéntico plazo. Este proceso se repetirá hasta\nque la proposición sea aprobada y será el mismo que se utilice en el caso de posterior\nreemplazo del EAC.\n\nEl encargado de aseguramiento de la calidad sólo podrá ser nombrado, removido o\nreemplazado por la Sociedad Concesionaria con aprobación previa y expresa del Inspector\nFiscal. El profesional de reemplazo deberá cumplir los mismos requisitos y exigencias\nseñaladas en los párrafos precedentes.\n\n118"
+}

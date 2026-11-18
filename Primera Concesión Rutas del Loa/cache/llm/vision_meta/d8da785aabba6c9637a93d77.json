@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:41",
+ "costo": 0.000556,
+ "usage": {
+  "completion_tokens": 573,
+  "prompt_tokens": 4410,
+  "total_tokens": 4983,
+  "completion_tokens_details": {
+   "reasoning_tokens": 118
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Tipo\", \"Clase de Veh\\u00edculo\"], \"filas\": [[\"4\", \"Camiones de dos ejes, camionetas de doble rueda trasera, maquinarias agr\\u00edcolas y maquinarias de construcci\\u00f3n que no superen las dimensiones m\\u00e1ximas permitidas.\"], [\"5\", \"Buses de m\\u00e1s de dos ejes que no superen las dimensiones m\\u00e1ximas permitidas.\"], [\"6\", \"Camiones de m\\u00e1s de dos ejes que no superen las dimensiones m\\u00e1ximas permitidas.\"], [\"7\", \"Veh\\u00edculos que superan las dimensiones m\\u00e1ximas permitidas, con ancho mayor a 2,6 metros y menor o igual a 4,5 metros y/o largo mayor a 23 metros y menor o igual a 30 metros independiente del n\\u00famero de ejes.\"], [\"8\", \"Veh\\u00edculos que superan las dimensiones m\\u00e1ximas permitidas, con ancho mayor a 4,5 metros y/o largo mayor a 30 metros independiente del n\\u00famero de ejes.\"]], \"notas\": \"Nota: En la v\\u00eda concesionada regir\\u00e1n las normas de dimensiones m\\u00e1ximas de los veh\\u00edculos establecidas para los caminos p\\u00fablicos y contenidas en la Resoluci\\u00f3n N\\u00ba 1 de 1995 del MTT, que establece dimensiones m\\u00e1ximas a veh\\u00edculos que indica.\"}, {\"titulo\": \"Tabla N\\u00ba 10: Tarifa Base M\\u00e1xima\", \"encabezados\": [\"Sector\", \"Descripci\\u00f3n\", \"T0 ($)\"], \"filas\": [[\"A\", \"Ruta 25, Carmen Alto - Calama\", \"2.405\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 15:20",
+ "costo": 0.000638,
+ "usage": {
+  "completion_tokens": 1091,
+  "prompt_tokens": 4196,
+  "total_tokens": 5287,
+  "completion_tokens_details": {
+   "reasoning_tokens": 560
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.8,
+ "truncado": false,
+ "texto": "1.14.4 CAMBIOS EN EL SISTEMA DE COBRO\n\nSi durante la Etapa de Construcción, la Sociedad Concesionaria decide cambiar la tecnología\nde peaje adoptada según lo señalado en 1.14.1 y/o 1.14.2, ambos artículos de las presentes\nBases de Licitación, fundando su petición en el avance o evolución que haya experimentado la\ntecnología de cobro respecto de la fecha de presentación de las Ofertas Técnicas, deberá\nsometer a la aprobación del Inspector Fiscal la nueva tecnología de cobro que propone. Los\nplazos de revisión, corrección de observaciones y aprobación de esta propuesta, se regirán por\nlo señalado en el décimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación.\n\nDe ser aprobada la propuesta del Concesionario, para la puesta en operación de la nueva\ntecnología, se exigirá igualmente el cumplimiento de las condiciones de servicio mínimas al\nsistema original, siendo el costo de su implementación de exclusivo cargo y responsabilidad\ndel Concesionario. En ningún caso se autorizará el uso de un Sistema de Cobro de tarifas que\npermita constituir un monopolio en la provisión de los equipos o elementos necesarios para su\nimplementación.\n\nDurante la Etapa de Explotación, cualquier modificación a la ingeniería de los sistemas\nasociados al cobro de tarifas autorizado por el MOP, deberá ser sometida a la aprobación del\nInspector Fiscal.\n\nSi a futuro, y sin perjuicio de lo señalado con anterioridad en este artículo, uno o varios\nConcesionarios de obras públicas, fundándose en el avance o evolución de la tecnología de\ncobro, propusieran al MOP un cambio tecnológico del Sistema de Cobro de tarifas que sea\nincompatible con el que se estuviese utilizando hasta ese momento, y su proposición fuese\naceptada por dicho Ministerio, el costo de su implementación será de exclusivo cargo del o los\nConcesionarios que lo propusieron. Este cambio tecnológico debe abarcar a todos aquellos\nusuarios o dueños de vehículos que ya posean TAG o Transponder, sea que les hayan sido\nentregados por el o los concesionarios que proponen el cambio de tecnología como por\ncualquier otro concesionario, organismo o institución, debiendo considerar todas las\ninstalaciones en concesiones viales que posean un Sistema de Cobro de tarifas compatible y\nque hayan sido autorizadas por el MOP u otro organismo competente del Estado.\n\n194"
+}

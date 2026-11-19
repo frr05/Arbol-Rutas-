@@ -55,3 +55,22 @@ VLM_MODELO = env("VLM_MODELO", "Qwen/Qwen2-VL-2B-Instruct")
 VLM_DPI = env_int("VLM_DPI", 200)
 VLM_MAX_PIXELS = env_int("VLM_MAX_PIXELS", 1280 * 28 * 28)     # el procesador de Qwen reduce la imagen a esto
 VLM_MAX_TOKENS = env_int("VLM_MAX_TOKENS", 2048)
+
+
+def escribir(ruta: Path, texto: str, encoding: str = "utf-8") -> None:
+    """Escritura atómica: primero a un temporal y luego un renombre. Si se corta la luz a la mitad queda el archivo
+    anterior o ninguno, nunca un JSON a medio escribir que rompa la corrida siguiente."""
+    import threading
+    import time
+
+    ruta = Path(ruta)
+    tmp = ruta.with_name(f".{ruta.name}.{os.getpid()}.{threading.get_ident()}.tmp")
+    tmp.write_text(texto, encoding=encoding)
+    for intento in range(4):          # Windows: "Acceso denegado" si el antivirus u OneDrive tiene el archivo abierto
+        try:
+            os.replace(tmp, ruta)
+            return
+        except PermissionError:
+            if intento == 3:
+                raise
+            time.sleep(0.5 * (intento + 1))

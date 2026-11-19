@@ -20,6 +20,7 @@ Documento único (cada etapa lee la anterior; todo queda en la carpeta de la con
   python main.py embeddings  [--proyecto X]   # EMBEDDINGS_<ID>.npz (bge-m3 vía OpenRouter; reutiliza lo ya hecho)
   python main.py verificar   [--proyecto X]   # literalidad, chunks y tablas → revision/verificacion.md
   python main.py todo        [--proyecto X]   # todas las etapas en orden
+  python main.py revisar     --proyecto X     # antes de relaciones: avisos + muestra al azar con imágenes (sin LLM)
   python main.py metricas    [--proyecto X]   # revision/metricas.md + COMPARACION_CONCESIONES.md/.csv (sin LLM)
   (--reglas: sin LLM; las etapas con LLM solo usan respuestas ya guardadas)
 
@@ -269,6 +270,15 @@ def cmd_documento(args):
             _etapa(e, p, args)
 
 
+def cmd_revisar(args):
+    from mt import revisar
+
+    for p in indice.proyectos(args.proyecto):
+        print(f"\n[revisar] {p.id} · {p.nombre}")
+        revisar.revisar(p, muestra=args.muestra, semilla=args.semilla,
+                        articulos=[a.strip() for a in args.articulos.split(",")] if args.articulos else None)
+
+
 def cmd_metricas(args):
     from mt import metricas
 
@@ -348,6 +358,13 @@ def main(argv=None):
         s.add_argument("--proyecto")
         s.add_argument("--reglas", action="store_true", help="sin llamar al LLM")
         s.set_defaults(f=cmd_documento)
+
+    s = sub.add_parser("revisar", help="fase 1 antes de relaciones: avisos por reglas + muestra al azar con imágenes")
+    s.add_argument("--proyecto", required=True)
+    s.add_argument("--muestra", type=int, default=10, help="artículos al azar")
+    s.add_argument("--semilla", type=int, help="para repetir la misma muestra")
+    s.add_argument("--articulos", help="en vez del azar, estos artículos (p. ej. 2.4.3.1,1.6.2)")
+    s.set_defaults(f=cmd_revisar)
 
     s = sub.add_parser("metricas", help="revision/metricas.md por concesión y COMPARACION_CONCESIONES.md/.csv")
     s.add_argument("--proyecto")

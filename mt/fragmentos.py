@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import re
 
+from . import config
 from .actos import acto_de_linea
 from .bases import documento_bases, leer_estructura
 from .indice import Documento, Proyecto
@@ -74,9 +75,10 @@ def _ajenas(lineas: list[dict], propio: re.Pattern) -> set[int]:
     return salida
 
 
-def fragmentar(p: Proyecto, doc: Documento, actos: list[dict], claves_bases: set[str]) -> list[dict]:
+def fragmentar(p: Proyecto, doc: Documento, actos: list[dict], claves_bases: set[str],
+               desde_pag: int = 0) -> list[dict]:
     lineas = leer_lineas(p, doc.id)
-    utiles = [ln for ln in lineas if not ln["marginal"]]
+    utiles = [ln for ln in lineas if not ln["marginal"] and ln["pag"] >= desde_pag]
     ajenas = _ajenas(utiles, patron_propio(p.nombre))
     fragmentos: list[dict] = []
 
@@ -126,12 +128,19 @@ def fragmentos_proyecto(p: Proyecto, actos: list[dict], solo: set[str] | None = 
     bases = documento_bases(p)
     salida = {}
     for doc in p.documentos:
-        if doc.id == bases.id or (solo and doc.id not in solo):
+        if solo and doc.id not in solo:
             continue
-        frs = fragmentar(p, doc, actos, claves)
+        desde = 0
+        if doc.id == bases.id:                      # solo los actos embebidos después de las Bases
+            from .bases import paginas_bases
+            desde = paginas_bases(p, doc.id)[1] + 1
+            if not any(a["documento"] == doc.id and int(a["pag_inicio"]) >= desde for a in actos):
+                ruta_fragmentos(p, doc.id).unlink(missing_ok=True)
+                continue
+        frs = fragmentar(p, doc, actos, claves, desde)
         ruta = ruta_fragmentos(p, doc.id)
         ruta.parent.mkdir(parents=True, exist_ok=True)
-        ruta.write_text(json.dumps({"documento": doc.id, "fragmentos": frs}, ensure_ascii=False, indent=1),
+        config.escribir(ruta, json.dumps({"documento": doc.id, "fragmentos": frs}, ensure_ascii=False, indent=1),
                         encoding="utf-8")
         candidatos = sum(1 for f in frs if f["refs"] and not f["ajeno"])
         print(f"  {doc.id}: {len(frs)} fragmentos · {candidatos} citan artículos de las Bases · "

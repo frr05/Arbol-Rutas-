@@ -1,6 +1,6 @@
 # Métricas · Primera Concesión Rutas del Loa (LOA)
 
-Calculado el 2026-11-18 16:50 desde los archivos de la concesión (sin LLM). Tiempo y costo acumulados de todas las corridas registradas en `uso_etapas.csv`.
+Calculado el 2026-11-18 18:27 desde los archivos de la concesión (sin LLM). Tiempo y costo acumulados de todas las corridas registradas en `uso_etapas.csv`.
 
 ## Resumen
 
@@ -9,19 +9,19 @@ Calculado el 2026-11-18 16:50 desde los archivos de la concesión (sin LLM). Tie
 | Documentos | 10 |
 | Páginas (PDF) | 686 |
 | Páginas leídas con visión | 686 (truncadas 0, en bucle 1) |
-| Actos | 12 |
+| Actos | 13 |
 | Artículos de las Bases | 386 |
-| Fragmentos | 549 |
+| Fragmentos | 650 |
 | Artículos modificados por circulares | 193 |
-| Operaciones pendientes | 45 |
-| Nodos | 4622 |
-| Versiones de texto | 4882 |
+| Operaciones pendientes | 44 |
+| Nodos | 3783 |
+| Versiones de texto | 4041 |
 | Nodos con más de una versión | 221 |
 | Tablas | 182 |
 | Verificación | OK (faltan 0, repetidas 0) |
-| Tiempo | 92.7 min (visión 31.7 · nodos 60.6 · árbol y salidas 0.4) |
-| Llamadas · tokens entrada / salida | 1,299 · 5,712,558 / 1,123,604 |
-| US$ | 0.8070 |
+| Tiempo | 95.2 min (visión 31.7 · nodos 62.7 · árbol y salidas 0.7) |
+| Llamadas · tokens entrada / salida | 1,311 · 5,826,178 / 1,135,006 |
+| US$ | 0.8206 |
 
 ## Visión
 
@@ -33,9 +33,9 @@ Calculado el 2026-11-18 16:50 desde los archivos de la concesión (sin LLM). Tie
 
 | Estado | Operaciones |
 |---|---:|
-| aplicada | 483 |
-| nota | 191 |
-| anexo | 44 |
+| aplicada | 481 |
+| nota | 192 |
+| anexo | 45 |
 | pendiente: reemplaza_parrafo sin párrafos | 16 |
 | pendiente: donde_dice «Disposición final en vertederos municipales o auto» no está en el texto vigente de 2.7.1.11.1 | 2 |
 | pendiente: donde_dice «El Inspector Fiscal informará a través del Libro d» no está en el texto vigente de 1.8.6.1 | 1 |
@@ -47,7 +47,7 @@ Calculado el 2026-11-18 16:50 desde los archivos de la concesión (sin LLM). Tie
 | pendiente: donde_dice «...y refinación, transporte, alamcenamiento, distr» no está en el texto vigente de 2.7.1.3 | 1 |
 | pendiente: reemplaza_texto necesita donde_dice y debe_decir | 1 |
 | pendiente: donde_dice «deberá cumplir con lo dispuesto en el D.S. Nº594 d» no está en el texto vigente de 2.7.1.11.1 | 1 |
-| pendiente: donde_dice «613-4 | Excavación en Roca de Canales, Fosos y Con» no está en el texto vigente de A3 | 1 |
+| copia de LOA.D04.F0007 | 1 |
 | pendiente: donde_dice «La Garantía de Construcción de la obra será devuel» no está en el texto vigente de 1.8.1.1 | 1 |
 | pendiente: donde_dice «previos a la solicitud de la Puesta en Servicio Pr» no está en el texto vigente de 1.8.1.2 | 1 |
 | pendiente: donde_dice «Puesta en Servicio Provisoria señalada en el artíc» no está en el texto vigente de 1.8.1.2 | 1 |
@@ -73,28 +73,28 @@ Calculado el 2026-11-18 16:50 desde los archivos de la concesión (sin LLM). Tie
 | Tarea | spark | respaldo | sin_respuesta |
 |---|---:|---:|---:|
 | actos_meta | 1 | 0 | 0 |
-| relaciones | 489 | 7 | 0 |
-| vincular | 3 | 0 | 0 |
+| relaciones | 496 | 7 | 0 |
+| vincular | 8 | 0 | 0 |
 
 ## Destino de los fragmentos (`vincular`)
 
 | Tipo | Fragmentos |
 |---|---:|
-| articulo | 93 |
-| formalidad | 35 |
+| articulo | 191 |
+| formalidad | 39 |
 | tema | 2 |
 
 ## Nodos por tipo
 
 | Tipo | Nodos |
 |---|---:|
-| inciso | 3474 |
+| inciso | 2534 |
 | articulo | 362 |
-| instruccion | 282 |
+| instruccion | 281 |
+| acto_posterior | 193 |
 | tabla | 182 |
 | aclaracion | 128 |
-| acto_posterior | 95 |
-| formalidad | 35 |
+| formalidad | 39 |
 | inciso_eliminado | 27 |
 | capitulo | 25 |
 | parte | 6 |
@@ -110,12 +110,12 @@ Calculado el 2026-11-18 16:50 desde los archivos de la concesión (sin LLM). Tie
 | vlm | 2 | 27.0 min | 683 | 2,867,232 | 719,128 | 0.4305 | meta:muse-spark-1.3-contributor (683) |
 | texto | 1 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
 | tablas | 1 | 4.7 min | 113 | 498,612 | 103,361 | 0.0705 | meta:muse-spark-1.3-contributor (113) |
-| actos | 3 | 0.1 min | 1 | 934 | 326 | 0.0002 | meta:muse-spark-1.3-contributor (1) |
-| bases | 1 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
-| fragmentos | 1 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
-| relaciones | 3 | 58.8 min | 499 | 2,304,570 | 291,850 | 0.2999 | meta:muse-spark-1.3-contributor (496), qwen/qwen3.7-flash (3) |
-| vincular | 1 | 1.6 min | 3 | 41,210 | 8,939 | 0.0059 | meta:muse-spark-1.3-contributor (3) |
-| arbol | 2 | 0.2 min | 0 | 0 | 0 | 0.0000 | — |
-| ensamblar | 2 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
-| chunks | 2 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
-| verificar | 3 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
+| actos | 4 | 0.2 min | 1 | 934 | 326 | 0.0002 | meta:muse-spark-1.3-contributor (1) |
+| bases | 2 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
+| fragmentos | 2 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
+| relaciones | 5 | 59.9 min | 506 | 2,344,758 | 296,236 | 0.3048 | meta:muse-spark-1.3-contributor (503), qwen/qwen3.7-flash (3) |
+| vincular | 3 | 2.6 min | 8 | 114,642 | 15,955 | 0.0147 | meta:muse-spark-1.3-contributor (8) |
+| arbol | 6 | 0.4 min | 0 | 0 | 0 | 0.0000 | — |
+| ensamblar | 4 | 0.2 min | 0 | 0 | 0 | 0.0000 | — |
+| chunks | 5 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
+| verificar | 6 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |

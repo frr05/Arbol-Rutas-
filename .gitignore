@@ -10,3 +10,6 @@ __pycache__/
 
 # Los PDF de cada concesión están en doc-unico / doc-unico-v2 / extractor-dgc
 *.pdf
+
+# Imágenes de la muestra al azar de `revisar` (se regeneran)
+*/revision/muestra/

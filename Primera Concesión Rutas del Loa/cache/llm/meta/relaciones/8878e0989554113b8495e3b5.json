@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 18:23",
+ "costo": 0.001613,
+ "usage": {
+  "completion_tokens": 1301,
+  "prompt_tokens": 13530,
+  "total_tokens": 14831,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1018
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P13\"], \"donde_dice\": \"12 | Tuber\\u00eda Galvanizada 20 mm | Tira/3m | 1,7280\", \"debe_decir\": \"12 | Tuber\\u00eda Galvanizada 20 mm | Tira/3m | 0,7780\"}, {\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P16\"], \"donde_dice\": \"CS14 | Suministro de Uniones GGS Cl\\u00e1sicas, D = 600 mm | N\\u00ba | 152.810\", \"debe_decir\": \"CS14 | Suministro de Uniones GGS Cl\\u00e1sicas, D = 600 mm | N\\u00b0 | 152,810\"}, {\"articulo\": \"A3\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [], \"texto_nuevo\": [1019, 1019]}, {\"articulo\": \"1.5.5\", \"operacion\": \"aclara\"}, {\"operacion\": \"anexo\"}]}"
+}

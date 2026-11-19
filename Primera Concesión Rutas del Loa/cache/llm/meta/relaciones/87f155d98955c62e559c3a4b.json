@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 18:23",
+ "costo": 0.001546,
+ "usage": {
+  "completion_tokens": 1320,
+  "prompt_tokens": 12825,
+  "total_tokens": 14145,
+  "completion_tokens_details": {
+   "reasoning_tokens": 768
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.7,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"A1\", \"parrafos\": [\"P39\"], \"donde_dice\": \"a) | b) | c) | d) | e)\", \"debe_decir\": \"a)                   b)                   c)\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"A1\", \"parrafos\": [\"P44\"], \"donde_dice\": \"(Los montos ser\\u00e1n expresados en pesos del 31 de diciembre de 2010)\", \"debe_decir\": \"(Los montos ser\\u00e1n expresados en pesos del 31 de diciembre de 2011)\"}, {\"operacion\": \"elimina_texto\", \"articulo\": \"A3\", \"parrafos\": [\"P1\"], \"donde_dice\": \"| Sistema de Transporte de Coordenadas | Gl | | Estacado de Eje Geom\\u00e9trico | Km |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"A3\", \"parrafos\": [\"P4\"], \"donde_dice\": \"5.100 | PREPARACI\\u00d3N DEL AREA DE TRABAJO |  |\", \"debe_decir\": \"5100 | PREPARACI\\u00d3N DEL \\u00c1REA DE TRABAJO |  |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"A3\", \"parrafos\": [\"P13\"], \"donde_dice\": \"3 | Poste met\\u00e1lico de 10 m | N\\u00ba | 18,9000 4 | Poste met\\u00e1lico de 12 m | N\\u00ba | 17,1000\", \"debe_decir\": \"3 | Poste met\\u00e1lico de 10 m | N\\u00b0 | 17,1000\\n4 | Poste met\\u00e1lico de 12 m | N\\u00b0 | 18,9000\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"A3\", \"parrafos\": [\"P13\"], \"donde_dice\": \"12a | Tuber\\u00eda Galvanizada 50 mm | Tira/3m | 1,7280\", \"debe_decir\": \"12a | Tuber\\u00eda Galvanizada 50 mm | Tira/3m | 1,9200\"}]}"
+}

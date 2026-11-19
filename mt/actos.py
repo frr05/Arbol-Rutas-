@@ -35,6 +35,16 @@ _TIPOS = [("circular aclaratoria", re.compile(r"CIRCULAR\s+(ACLARA|N[\Wº]{0,3}\
 _RE_NUMERO = re.compile(r"\bN(?:[uú]m)?[\W_º]{0,3}\s*(\d{1,2}(?:[.,]?\d{3})*|\d{1,5})\b", re.I)
 # número en el nombre del archivo o el título del INDICE: "Resol_N-1570", "DS-N-663", "DS-No136", "Res 2965"
 _RE_NUMERO_ARCHIVO = re.compile(r"(?<![A-Za-z])(?:N(?:[o°º]|[_\-])?|Res(?:ol)?[_\- ]|DS[_\- ])\s*(\d+)")
+# Acto embebido en el PDF de las Bases: la resolución DGOP que aprueba las Bases suele aprobar en otro punto
+# resolutivo una circular, un convenio… y trae su texto completo ("3. APRUÉBASE la Circular Aclaratoria Nº 1…").
+_RE_APRUEBA_OTRO = re.compile(r"^\s*\d{1,2}\s*[.)\-]?\s*APRU[ÉE]BA(?:SE|NSE)\s+(?:la|el|los|las)\s+"
+                              r"(?!siguientes?\s+Bases)(?:Circular|Convenio|Decreto|Resoluci|Modificaci|Anexo)", re.I)
+
+
+def es_acto_bases(a: dict) -> bool:
+    return a["tipo"].lower().startswith("bases")
+
+
 # "N°900 de 1996": cita a otro cuerpo legal, no el número del acto
 _RE_CITA_ANIO = re.compile(r"\s*,?\s*del?\s+((?:19|20)\d\d)\b", re.I)
 _RE_SANTIAGO = re.compile(r"santiago\s*,?", re.I)
@@ -114,6 +124,14 @@ def _numero_propio(texto: str, anio: str) -> str | None:
 def detectar(p: Proyecto, doc: Documento, usar_llm: bool = True) -> list[dict]:
     lineas = leer_lineas(p, doc.id)
     inicios = _inicios(lineas, dividir="circular" in doc.subtipo)
+    embebidos: set[int] = set()
+    if doc.subtipo.lower().startswith("bases") and inicios:
+        for ln in lineas:
+            if not ln["marginal"] and ln["pag"] > inicios[0] and _RE_APRUEBA_OTRO.match(ln["texto"]):
+                embebidos.add(ln["pag"])
+                print(f"    {doc.id} p{ln['pag']}: acto embebido en el PDF de las Bases → resolución aparte "
+                      f"(no se aplica a las Bases): {ln['texto'][:80]}")
+        inicios = sorted(set(inicios) | embebidos)
     # fecha del nombre del archivo o del INDICE (confiable cuando existe): la del texto solo se acepta si
     # coincide en el año (el texto cita muchas fechas de otros actos)
     fecha_archivo = fecha_en(Path(doc.archivo).stem.replace("_", " ")) or fecha_en(doc.titulo)
@@ -130,6 +148,13 @@ def detectar(p: Proyecto, doc: Documento, usar_llm: bool = True) -> list[dict]:
         tipo = doc.subtipo
         m = _RE_NUMERO_ARCHIVO.search(f"{Path(doc.archivo).stem} {doc.titulo}")
         numero = m[1] if m and "circular" not in doc.subtipo else None
+        if pag in embebidos and actos:   # parte resolutiva de la misma resolución: misma fecha, sin número propio
+            linea = next(ln["texto"] for ln in cuerpo if _RE_APRUEBA_OTRO.match(ln["texto"]))
+            actos.append({"acto": f"{doc.id}.A{k + 1}", "documento": doc.id, "pag_inicio": pag,
+                          "pag_fin": (fin - 1) if fin < 10 ** 6 else max(ln["pag"] for ln in lineas),
+                          "tipo": "resolucion", "numero": "", "fecha": actos[-1]["fecha"], "origen": "embebido",
+                          "titulo": f"{doc.titulo} · " + re.sub(r"^\s*\d{1,2}\s*[.)\-]?\s*", "", linea)[:90]})
+            continue
         for ln in ([] if numero else cuerpo[:30]):
             if any(r.search(ln["texto"]) for _, r in _TIPOS) or ln["texto"].lower().startswith("núm"):
                 if n := _numero_propio(ln["texto"], anio_archivo):
@@ -189,7 +214,7 @@ def ordenar(p: Proyecto, actos: list[dict]) -> list[dict]:
     # las etapas de la ficha ya son cronológicas (licitación < adjudicación < ejecución/modificación); dentro
     # de cada etapa manda la fecha
     def clave(a):
-        es_bases = p.doc(a["documento"]).subtipo.startswith("bases licitacion")
+        es_bases = es_acto_bases(a)
         return (0 if es_bases else 1, min(etapa[a["documento"]], "3"), a["fecha"] or "9999",
                 pos[a["documento"]], a["pag_inicio"])
     return sorted(actos, key=clave)
@@ -204,6 +229,16 @@ def actos_proyecto(p: Proyecto, usar_llm: bool = True) -> list[dict]:
     for d in p.documentos:
         for a in detectar(p, d, usar_llm):
             actos.append(manuales.get(a["acto"], a))
+    # actos.csv también puede PARTIR un documento: una fila manual con un id que no se detectó (p. ej. X.D01.A2
+    # desde la pág. 405) se agrega y acorta el acto del mismo documento que la contenía
+    detectados = {a["acto"] for a in actos}
+    for m in manuales.values():
+        if m["acto"] in detectados:
+            continue
+        for a in actos:
+            if a["documento"] == m["documento"] and int(a["pag_inicio"]) < int(m["pag_inicio"]) <= int(a["pag_fin"]):
+                a["pag_fin"] = int(m["pag_inicio"]) - 1
+        actos.append(m)
     actos = ordenar(p, actos)
     p.dir_revision.mkdir(parents=True, exist_ok=True)
     with ruta.open("w", encoding="utf-8", newline="") as fh:

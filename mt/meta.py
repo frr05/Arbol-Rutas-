@@ -110,9 +110,19 @@ def pedir(dir_cache: Path, prompt: str, png: bytes, max_tokens: int = 4096,
     ruta = dir_cache / "vision_meta" / f"{clave}.json"
     if ruta.exists():
         guardado = json.loads(ruta.read_text(encoding="utf-8"))
-        if not validar or not validar(guardado["texto"]):
+        if not validar or not (problema := validar(guardado["texto"])):
             return {**guardado, "de_cache": True}
+        raise llm.SinModelos(f"Meta: respuesta rechazada antes (no se vuelve a pagar): {problema}")
     rechazada = ruta.with_suffix(".rechazada.json")
+    if validar and rechazada.exists():
+        # ya se pagó: si el validador actual la acepta se usa; si no, no se vuelve a llamar (temperatura 0)
+        previas = json.loads(rechazada.read_text(encoding="utf-8"))
+        for previa in previas:
+            if not validar(previa["texto"]):
+                limpia = {k: v for k, v in previa.items() if k != "error"}
+                config.escribir(ruta, json.dumps(limpia, ensure_ascii=False, indent=1))
+                return {**limpia, "de_cache": True}
+        raise llm.SinModelos(f"Meta: respuesta rechazada antes (no se vuelve a pagar): {previas[-1].get('error', '')}")
 
     r = llm._router(dir_cache)
     if r.estado["gasto_usd"] >= llm.TOPE_USD:
@@ -133,10 +143,10 @@ def pedir(dir_cache: Path, prompt: str, png: bytes, max_tokens: int = 4096,
     ruta.parent.mkdir(parents=True, exist_ok=True)
     if validar and (problema := validar(texto)):
         previas = json.loads(rechazada.read_text(encoding="utf-8")) if rechazada.exists() else []
-        rechazada.write_text(json.dumps(previas + [{**guardado, "error": problema}], ensure_ascii=False, indent=1),
+        config.escribir(rechazada, json.dumps(previas + [{**guardado, "error": problema}], ensure_ascii=False, indent=1),
                              encoding="utf-8")
         raise llm.SinModelos(f"Meta: respuesta inválida: {problema}")
-    ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
+    config.escribir(ruta, json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
     return {**guardado, "de_cache": False}
 
 

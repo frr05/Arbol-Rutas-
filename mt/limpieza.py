@@ -208,7 +208,8 @@ def palabras_ajenas(p: Proyecto, nodos: dict[str, dict], md: str) -> list[tuple[
         ids = re.findall(r"<!-- (\S+) · ", linea)
         if not ids or not all(i in nodos for i in ids):
             continue
-        texto = re.sub(r"<!--.*?-->", " ", linea).replace("&lt;", "<")     # "&lt;" lo escapa ensamblar
+        texto = re.sub(r"<!--.*?-->", " ", linea)
+        texto = re.sub(r"</?[a-z]+[^>]*>", " ", texto).replace("&lt;", "<")   # etiquetas y "&lt;" de ensamblar
         texto = re.sub(r"(?<!\\)\*\*.*?(?<!\\)\*\*|(?<!\\)\*[^*]+?(?<!\\)\*", " ", texto)
         literal = {w.lower() for i in ids for v in nodos[i].get("versiones", []) for w in _RE_PALABRA.findall(v["texto"])}
         literal |= {w.lower() for i in ids for w in _RE_PALABRA.findall(nodos[i].get("titulo") or "")}

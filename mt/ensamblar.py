@@ -208,7 +208,7 @@ class Escritor:
             return
         t, v = n["tabla"], n["versiones"][0]
         celda = lambda x: x.replace("|", "\\|").replace("<", "&lt;").replace("$", "\\$")
-        self.md += [f"*{md_escapar(n['titulo'])} — tabla transcrita con visión ({self.cita(v)})* "
+        self.md += [f"*{md_escapar(' '.join(n['titulo'].split()))} — tabla transcrita con visión ({self.cita(v)})* "
                     f"<!-- {n['id']} · tabla -->", "",
                     "| " + " | ".join(celda(h) for h in t["encabezados"]) + " |",
                     "|" + "---|" * len(t["encabezados"])] \

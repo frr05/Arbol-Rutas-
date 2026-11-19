@@ -13,11 +13,17 @@ Escribe `revision/verificacion.md`.
 from __future__ import annotations
 
 import json
+import re
 from collections import Counter
 
 from .arbol import leer_arbol
 from .indice import Proyecto
 from .texto import leer_lineas
+
+
+_RE_INSTR = re.compile(r"^\s*\d{1,3}\s*[.)\-]\s*En\s+(?:el\s+)?(?:art[íi]culo\s+|numeral\s+)?[\dIVXA]+(?:\.\d+)+.*"
+                       r"se\s+(?:rectifica|reemplaza|agrega|elimina|modifica|adiciona)", re.I)
+MIN_INSTR_EN_BASES = 3
 
 
 def verificar(p: Proyecto) -> bool:
@@ -70,7 +76,16 @@ def verificar(p: Proyecto) -> bool:
     from .limpieza import palabras_ajenas
     ruta_md = p.carpeta / f"DOCUMENTO_UNICO_{p.id}.md"
     ajenas = palabras_ajenas(p, nodos, ruta_md.read_text(encoding="utf-8")) if ruta_md.exists() else []
-    ok = not (faltan or repetidas or sobran or distinto or sin_chunk or tablas_malas or sin_vector or ajenas)
+    # Las Bases no traen instrucciones de modificación ("12. En 1.2.2 … se rectifica…"): si aparecen en sus incisos,
+    # hay otro acto (una circular, la resolución que la aprueba) metido en el texto de las Bases.
+    instr_en_bases = []
+    for n in arbol["nodos"]:
+        if n["tipo"] == "inciso" and n.get("versiones") and n["versiones"][0]["acto"]["tipo"].startswith("bases"):
+            instr_en_bases += [(n["id"], ln) for ln in n["versiones"][0]["texto"].splitlines() if _RE_INSTR.match(ln)]
+    if len(instr_en_bases) < MIN_INSTR_EN_BASES:
+        instr_en_bases = []
+    ok = not (faltan or repetidas or sobran or distinto or sin_chunk or tablas_malas or sin_vector or ajenas
+              or instr_en_bases)
 
     tipos = Counter(n["tipo"] for n in arbol["nodos"])
     md = [f"# Verificación · {p.id}", "",
@@ -79,6 +94,7 @@ def verificar(p: Proyecto) -> bool:
           f"- Líneas que no existen en el texto: {len(sobran)}", f"- Versiones con texto no literal: {len(distinto)}",
           f"- Nodos sin chunk: {len(sin_chunk)}", f"- Tablas con filas de largo distinto: {len(tablas_malas)}",
           f"- Palabras del documento que no están en su texto literal ni en el diccionario: {len(ajenas)}",
+          f"- Instrucciones de modificación dentro del texto de las Bases (otro acto embebido): {len(instr_en_bases)}",
           f"- Chunks a embeber sin vector: {len(sin_vector) if vec is not None else 'sin EMBEDDINGS (etapa no corrida)'}", "",
           "## Nodos", "", "| Tipo | Nodos |", "|---|---:|"] + [f"| {t} | {c} |" for t, c in tipos.most_common()]
     md += ["", "## Chunks", "", f"- Total: {len(chunks)} · vigentes: {sum(c['metadatos']['vigente'] for c in chunks)}"
@@ -87,6 +103,9 @@ def verificar(p: Proyecto) -> bool:
         md += ["", "## Ejemplos", ""] + [f"- falta {d}:{i} «{lineas[d][i]['texto'][:80]}»" for d, i in faltan[:15]] \
               + [f"- repetida {d}:{i} «{lineas[d][i]['texto'][:80]}»" for d, i in repetidas[:15]] \
               + [f"- sin chunk {x}" for x in sin_chunk[:15]] + [f"- no literal {x}" for x in distinto[:15]]
+    if instr_en_bases:
+        md += ["", "## Instrucciones dentro de las Bases", "",
+               "Separar ese tramo como otro acto (actos.csv) o revisar actos._RE_APRUEBA_OTRO.", ""]               + [f"- {i}: «{ln[:90]}»" for i, ln in instr_en_bases[:15]]
     if ajenas:
         md += ["", "## Palabras ajenas al literal", ""] + [f"- {i}: «{w}»" for i, w in ajenas[:30]]
     p.dir_revision.mkdir(parents=True, exist_ok=True)
@@ -94,5 +113,6 @@ def verificar(p: Proyecto) -> bool:
     print(f"  verificación {'OK' if ok else 'CON PROBLEMAS'} · {len(esperadas)} líneas · faltan {len(faltan)} · "
           f"repetidas {len(repetidas)} · no literales {len(distinto)} · nodos sin chunk {len(sin_chunk)} · "
           f"tablas mal formadas {len(tablas_malas)} · palabras ajenas en el documento {len(ajenas)}"
-          + (f" · chunks sin vector {len(sin_vector)}" if vec is not None else " · sin embeddings"))
+          + (f" · chunks sin vector {len(sin_vector)}" if vec is not None else " · sin embeddings")
+          + (f" · ⚠ {len(instr_en_bases)} instrucciones dentro de las Bases" if instr_en_bases else ""))
     return ok

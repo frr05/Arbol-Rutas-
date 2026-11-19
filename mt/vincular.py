@@ -17,6 +17,7 @@ import re
 from pydantic import BaseModel
 
 from . import config, llm
+from .actos import es_acto_bases
 from .indice import Proyecto
 from .numerales import citas, clave_numero
 from .relaciones import RE_BASES, Procesador, cita_explicita, nombre_acto
@@ -60,7 +61,7 @@ def pendientes(pr: Procesador) -> list[dict]:
     salida = []
     for acto in pr.actos:
         doc = acto["documento"]
-        if doc == pr.bases.id:
+        if es_acto_bases(acto):
             continue
         for f in pr.fragmentos[doc]:
             if f["acto"] != acto["acto"]:
@@ -120,7 +121,7 @@ def vincular(p: Proyecto, usar_llm: bool = True) -> list[dict]:
             continue
         filas.append(_fila(item, destino, origen))
 
-    if resto and usar_llm:
+    if resto:                     # con --reglas (usar_llm=False) solo se usan las respuestas ya guardadas
         listado = "\n".join(f"BL:{s.numero} — {re.sub(r'\s+', ' ', s.titulo)[:90]}" for s in pr.estado.secciones
                             if s.numero != "0")
         temas = "\n".join(f"TEMA:{t} — {d}" for t, d in TEMAS.items())
@@ -155,7 +156,7 @@ def vincular(p: Proyecto, usar_llm: bool = True) -> list[dict]:
 
             try:
                 r = llm.pedir_json(p.carpeta / "cache" / "llm", "vincular", prompt, _Lote, validar=validar,
-                                   modelos=MODELOS, razonar=False, alias=alias)
+                                   modelos=MODELOS, razonar=False, alias=alias, solo_cache=not usar_llm)
             except llm.SinModelos as e:
                 if len(lote) > MIN_LOTE and "faltan o sobran" in str(e):
                     mitad = len(lote) // 2

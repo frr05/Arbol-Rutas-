@@ -2484,8 +2484,8 @@
   "paginas": [
    170
   ],
-  "nodo": "BL:1.13.1",
-  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.13 SISTEMA TARIFARIO › artículo 1.13.1 CLASIFICACIÓN DE LOS TIPOS DE VEHÍCULOS"
+  "nodo": "BL:1.13.2",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.13 SISTEMA TARIFARIO › artículo 1.13.2 TARIFA BASE Y FÓRMULA DE REAJUSTE TARIFARIO"
  },
  {
   "id": "TABLA:LOA.D01.p0172.1",
@@ -4195,544 +4195,6 @@
   ],
   "nodo": "BL:2.7.1.12.1",
   "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.7 DE LA SUSTENTABILIDAD DEL PROYECTO › artículo 2.7.1 PLAN DE MANEJO AMBIENTAL Y TERRITORIAL MÍNIMO DURANTE LA ETAPA DE CONSTRUCCIÓN › artículo 2.7.1.12 INFORMES DE SEGUIMIENTO DE DESARROLLO SUSTENTABLE DURANTE LA ETAPA DE CONSTRUCCIÓ › artículo 2.7.1.12.1 CONTENIDOS MÍNIMOS DE LOS INFORMES DE SEGUIMIENTO DE DESARROLLO SUSTENTABLE"
- },
- {
-  "id": "TABLA:LOA.D01.p0388.1",
-  "titulo": null,
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "NOMBRE",
-    ""
-   ],
-   [
-    "DOMICILIO",
-    ""
-   ],
-   [
-    "FONO",
-    ""
-   ],
-   [
-    "FAX",
-    ""
-   ],
-   [
-    "CORREO ELECTRÓNICO",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D01",
-  "paginas": [
-   388
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
- },
- {
-  "id": "TABLA:LOA.D01.p0388.2",
-  "titulo": null,
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "LICITANTE",
-    ""
-   ],
-   [
-    "GRUPO LICITANTE",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D01",
-  "paginas": [
-   388
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
- },
- {
-  "id": "TABLA:LOA.D01.p0388.3",
-  "titulo": null,
-  "encabezados": [
-   "Nombre o Razón Social del Licitante o de cada Integrante del Grupo Licitante",
-   "RUT"
-  ],
-  "filas": [
-   [
-    "Privado 1",
-    ""
-   ],
-   [
-    "Privado 2",
-    ""
-   ],
-   [
-    "...",
-    ""
-   ],
-   [
-    "...",
-    ""
-   ],
-   [
-    "Privado n",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ],
-   [
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D01",
-  "paginas": [
-   388
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
- },
- {
-  "id": "TABLA:LOA.D01.p0388.4",
-  "titulo": null,
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "Firma del Representante ante el MOP (*)",
-    ""
-   ],
-   [
-    "Nombre",
-    ""
-   ],
-   [
-    "RUT",
-    ""
-   ]
-  ],
-  "notas": "(*) Representante Designado de Acuerdo al artículo 1.5.5 letra A) Documento Nº 3 de las Bases de Licitación.",
-  "documento": "LOA.D01",
-  "paginas": [
-   388
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
- },
- {
-  "id": "TABLA:LOA.D01.p0391.1",
-  "titulo": null,
-  "encabezados": [
-   "Nombre Integrante del Licitante/Grupo Licitante",
-   "Participación (Porcentaje) (A)",
-   "Patrimonio Ponderado (Millones de pesos) (B)",
-   "Patrimonio Total Individual (Millones de pesos) (C)"
-  ],
-  "filas": [
-   [
-    "Privado 1",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Privado 2",
-    "",
-    "",
-    ""
-   ],
-   [
-    "...",
-    "",
-    "",
-    ""
-   ],
-   [
-    "...",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Privado n",
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Totales",
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": "Notas: (A) Corresponde al porcentaje del patrimonio total que cada uno de los integrantes aporta al Licitante o Grupo Licitante. La suma de todos los asociados debe ser un 100%. (B) Corresponde a la multiplicación de (A) por $42.000.000.000 (cuarenta y dos mil millones de pesos). (C) Corresponde al patrimonio total individual de cada uno de los integrantes del Licitante o Grupo Licitante. Se deberá cumplir para cada asociado que (C) sea mayor o igual a (B).",
-  "documento": "LOA.D01",
-  "paginas": [
-   391
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
- },
- {
-  "id": "TABLA:LOA.D01.p0392.1",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "INTEGRANTE 1 / r% / Antepenúltimo",
-   "INTEGRANTE 1 / Penúltimo",
-   "INTEGRANTE 1 / Último",
-   "/ r% / Antepenúltimo",
-   "/ Penúltimo",
-   "/ Último",
-   "INTEGRANTE N / r% / Antepenúltimo",
-   "INTEGRANTE N / Penúltimo",
-   "INTEGRANTE N / Último",
-   "CONSOLIDADO / 100% / Antepenúltimo",
-   "CONSOLIDADO / Penúltimo",
-   "CONSOLIDADO / Último"
-  ],
-  "filas": [
-   [
-    "Nombre Integrante",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Participación (%)",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Año Contable",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "ACTIVO CIRCULANTE",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Existencias",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Cuentas por Cobrar",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "ACTIVO FIJO",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "TOTAL ACTIVOS",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "PASIVO CIRCULANTE",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "PASIVO LARGO PLAZO",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "TOTAL PASIVOS CP+LP",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "PATRIMONIO",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D01",
-  "paginas": [
-   392
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
- },
- {
-  "id": "TABLA:LOA.D01.p0392.2",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "INGRESOS DE",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "MARGEN DE EXPLOTACIÓN",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO NO",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO Antes",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Impuestos",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Gastos Financieros",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Corrección Monetaria",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "UTILIDAD Después",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": "Notas: (1) La columna Consolidado corresponde a la suma ponderada según el porcentaje de participación dentro de la sociedad de cada integrante del Grupo Licitante. (2) Las cifras deben ser expresadas en pesos del 31 de Diciembre del año respectivo. (3) Cuando se trate de 1 (un) sólo Licitante, éste deberá completar sólo la columna “Integrante 1”",
-  "documento": "LOA.D01",
-  "paginas": [
-   392
-  ],
-  "nodo": "BL:A1",
-  "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA"
  },
  {
   "id": "TABLA:LOA.D01.p0394.1",
@@ -7723,8 +7185,8 @@
   "paginas": [
    413
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0020",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.9 ETAPA DE CONSTRUCCIÓN › artículo 1.9.1 FASE DE INGENIERÍA › artículo 1.9.1.2 DE LOS PROYECTOS DE INGENIERÍA DE DETALLE EJECUTADOS POR EL CONCESIONARIO › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0413.2",
@@ -7761,8 +7223,8 @@
    413,
    414
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0020",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.9 ETAPA DE CONSTRUCCIÓN › artículo 1.9.1 FASE DE INGENIERÍA › artículo 1.9.1.2 DE LOS PROYECTOS DE INGENIERÍA DE DETALLE EJECUTADOS POR EL CONCESIONARIO › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0414.1",
@@ -7790,8 +7252,8 @@
   "paginas": [
    414
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0414.2",
@@ -7819,8 +7281,8 @@
   "paginas": [
    414
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0414.3",
@@ -7848,8 +7310,8 @@
   "paginas": [
    414
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0414.4",
@@ -7877,8 +7339,8 @@
   "paginas": [
    414
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0414.5",
@@ -7906,8 +7368,8 @@
   "paginas": [
    414
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0416.1",
@@ -7935,8 +7397,8 @@
   "paginas": [
    416
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0416.2",
@@ -7964,8 +7426,8 @@
   "paginas": [
    416
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0416.3",
@@ -7993,8 +7455,8 @@
   "paginas": [
    416
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0416.4",
@@ -8022,8 +7484,8 @@
   "paginas": [
    416
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0416.5",
@@ -8051,8 +7513,8 @@
   "paginas": [
    416
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0418.1",
@@ -8080,8 +7542,8 @@
   "paginas": [
    418
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0418.2",
@@ -8109,8 +7571,8 @@
   "paginas": [
    418
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0418.3",
@@ -8138,8 +7600,8 @@
   "paginas": [
    418
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0418.4",
@@ -8167,8 +7629,8 @@
   "paginas": [
    418
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0418.5",
@@ -8205,8 +7667,8 @@
    418,
    419
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0419.1",
@@ -8234,8 +7696,8 @@
   "paginas": [
    419
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0419.2",
@@ -8263,8 +7725,8 @@
   "paginas": [
    419
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0419.3",
@@ -8292,8 +7754,8 @@
   "paginas": [
    419
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0419.4",
@@ -8321,8 +7783,8 @@
   "paginas": [
    419
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0021",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0419.5",
@@ -8359,8 +7821,8 @@
    419,
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.1",
@@ -8388,8 +7850,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.2",
@@ -8417,8 +7879,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.3",
@@ -8446,8 +7908,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.4",
@@ -8475,8 +7937,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.5",
@@ -8504,8 +7966,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.6",
@@ -8533,8 +7995,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0420.7",
@@ -8562,8 +8024,8 @@
   "paginas": [
    420
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0022",
+  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0444.1",
@@ -8736,8 +8198,8 @@
   "paginas": [
    444
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0076",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.3 DE LA CONSTRUCCIÓN DE LAS OBRAS › artículo 2.3.1 OBRAS A REALIZAR › artículo 2.3.1.8 OTRAS OBRAS › artículo 2.3.1.8.1 INTERSECCIONES Y ACCESOS A NIVEL › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0449.1",
@@ -8757,8 +8219,8 @@
   "paginas": [
    449
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0092",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.1 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE CONSTRU › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0449.2",
@@ -8778,8 +8240,8 @@
   "paginas": [
    449
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0092",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.1 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE CONSTRU › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0449.3",
@@ -8799,8 +8261,8 @@
   "paginas": [
    449
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0092",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.1 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE CONSTRU › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0449.4",
@@ -8820,8 +8282,8 @@
   "paginas": [
    449
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0092",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.1 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE CONSTRU › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0449.5",
@@ -8834,44 +8296,18 @@
    [
     "Derrame de sustancias peligrosas – Transporte",
     "Se aplican las mismas acciones de contingencia que para \"Accidentes en la ruta\" -punto anterior- y además: - Determinar, dentro de lo posible la sustancia derramada. - El supervisor correspondiente deberá trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma rápida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice. ..."
-   ],
-   [
-    "Derrame de sustancias peligrosas-Almacenamiento",
-    "Si el derrame es menor – menos de un tambor – se procederá a: - Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto. ..."
    ]
   ],
   "notas": null,
   "documento": "LOA.D01",
   "paginas": [
-   449,
-   450
+   449
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0092",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.1 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE CONSTRU › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0450.1",
-  "titulo": null,
-  "encabezados": [
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "Derrame de sustancias peligrosas-Almacenamiento",
-    "Si el derrame es menor – menos de un tambor – se procederá a: - Aislar y asegurar el lugar del accidente. - Determinar, dentro de lo posible la sustancia derramada. - Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto. ...."
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D01",
-  "paginas": [
-   450
-  ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
- },
- {
-  "id": "TABLA:LOA.D01.p0450.2",
   "titulo": null,
   "encabezados": [
    "",
@@ -8888,11 +8324,11 @@
   "paginas": [
    450
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0093",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.2 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE EXPLOTA › Resolucion (2012-06-13)"
  },
  {
-  "id": "TABLA:LOA.D01.p0450.3",
+  "id": "TABLA:LOA.D01.p0450.2",
   "titulo": null,
   "encabezados": [
    "",
@@ -8909,8 +8345,8 @@
   "paginas": [
    450
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0093",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.2 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE EXPLOTA › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0452.1",
@@ -9002,8 +8438,8 @@
   "paginas": [
    452
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0097",
+  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.7 DE LA SUSTENTABILIDAD DEL PROYECTO › artículo 2.7.1 PLAN DE MANEJO AMBIENTAL Y TERRITORIAL MÍNIMO DURANTE LA ETAPA DE CONSTRUCCIÓN › artículo 2.7.1.11 OBLIGACIONES AMBIENTALES PARA LA EJECUCIÓN DE FAENAS › artículo 2.7.1.11.1 REUTILIZACIÓN Y DISPOSICIÓN FINAL DE LOS RESIDUOS DE LA CONSTRUCCIÓN › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.1",
@@ -9033,8 +8469,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.2",
@@ -9058,8 +8494,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.3",
@@ -9083,8 +8519,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.4",
@@ -9108,8 +8544,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.5",
@@ -9133,8 +8569,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.6",
@@ -9164,8 +8600,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D01.p0454.7",
@@ -9195,89 +8631,8 @@
   "paginas": [
    454
   ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
- },
- {
-  "id": "TABLA:LOA.D01.p0456.1",
-  "titulo": null,
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "Con Oficio Nº",
-    ""
-   ],
-   [
-    "DEPART. JURIDICO",
-    ""
-   ],
-   [
-    "DEP. T. R. Y REGISTRO",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    ""
-   ],
-   [
-    "SUB. DEP. C. P. Y BIENES NAC.",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U y T.",
-    ""
-   ],
-   [
-    "SUB. DEP. MUNICIP.",
-    ""
-   ],
-   [
-    "REFRENDACION",
-    ""
-   ],
-   [
-    "REF. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "ANOT. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "DEDUC DTO.",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D01",
-  "paginas": [
-   456
-  ],
-  "nodo": "BL:A3",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES"
+  "nodo": "LOA.D01.F0101",
+  "ruta": "Bases de Licitación › ANEXO Nº 2: FORMULARIO Nº5 ACEPTACIÓN DE ANTECEDENTES REFERENCIALES › Resolucion (2012-06-13)"
  },
  {
   "id": "TABLA:LOA.D02.p0010.1",
@@ -10453,27 +9808,6 @@
   "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.2 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE EXPLOTA › instrucción 1"
  },
  {
-  "id": "TABLA:LOA.D02.p0041.5",
-  "titulo": null,
-  "encabezados": [
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "Derrame de sustancias peligrosas-Almacenamiento",
-    "Si el derrame es menor – menos de un tambor – se procederá a: - Aislar y asegurar el lugar del accidente. - Determinar, dentro de lo posible la sustancia derramada. - Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto. ...."
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D02",
-  "paginas": [
-   41
-  ],
-  "nodo": "BL:2.6.2-ins1",
-  "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.6 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS › artículo 2.6.2 PLAN DE MEDIDAS DE CONTROL DE ACCIDENTES O CONTINGENCIAS DURANTE LA ETAPA DE EXPLOTA › instrucción 1"
- },
- {
   "id": "TABLA:LOA.D02.p0043.1",
   "titulo": "Tabla N°36 “Alternativas de Reutilización y Disposición Final de Residuos”",
   "encabezados": [
@@ -10783,523 +10117,6 @@
   ],
   "nodo": "BL:A1-ins1",
   "ruta": "Bases de Licitación › ANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D04.p0001.1",
-  "titulo": null,
-  "encabezados": [
-   "CONTRALORIA GENERAL TOMA DE RAZON RECEPCION",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEPT. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U. y T.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. MUNICIP.",
-    "- 6 SET. 2012",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D04",
-  "paginas": [
-   1
-  ],
-  "nodo": "LOA.D04.F0002",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°3 (2012-09-04)"
- },
- {
-  "id": "TABLA:LOA.D04.p0001.2",
-  "titulo": "REFRENDACION",
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "REF. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "ANOT. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "DEDUC.DTO.",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D04",
-  "paginas": [
-   1
-  ],
-  "nodo": "LOA.D04.F0002",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°3 (2012-09-04)"
- },
- {
-  "id": "TABLA:LOA.D04.p0004.1",
-  "titulo": null,
-  "encabezados": [
-   "CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION",
-   "CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION",
-   "CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION"
-  ],
-  "filas": [
-   [
-    "Con Oficio Nº",
-    "Con Oficio Nº",
-    "Con Oficio Nº"
-   ],
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEP. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEP. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U y T.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U y T.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. MUNICIP.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. MUNICIP.",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "REFRENDACION",
-    "REFRENDACION",
-    "REFRENDACION"
-   ],
-   [
-    "REF. POR $",
-    "REF. POR $",
-    "REF. POR $"
-   ],
-   [
-    "IMPUTAC.",
-    "IMPUTAC.",
-    "IMPUTAC."
-   ],
-   [
-    "ANOT. POR $",
-    "ANOT. POR $",
-    "ANOT. POR $"
-   ],
-   [
-    "IMPUTAC.",
-    "IMPUTAC.",
-    "IMPUTAC."
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "DEDUC DTO.",
-    "DEDUC DTO.",
-    "DEDUC DTO."
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": "Nº Proceso 6058 S06",
-  "documento": "LOA.D04",
-  "paginas": [
-   4
-  ],
-  "nodo": "LOA.D04.F0009",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°3 (2012-09-04)"
- },
- {
-  "id": "TABLA:LOA.D05.p0001.1",
-  "titulo": "CONTRALORIA GENERAL TOMA DE RAZON RECEPCION",
-  "encabezados": [
-   "Departamento",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEPT. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEPT. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U. y T.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U. y T.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. MUNICIP.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. MUNICIP.",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D05",
-  "paginas": [
-   1
-  ],
-  "nodo": "LOA.D05.F0001",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°4 (2012-09-07)"
- },
- {
-  "id": "TABLA:LOA.D05.p0001.2",
-  "titulo": "REFRENDACION",
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "REF. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "ANOT. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "DEDUC.DTO.",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D05",
-  "paginas": [
-   1
-  ],
-  "nodo": "LOA.D05.F0001",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°4 (2012-09-07)"
- },
- {
-  "id": "TABLA:LOA.D05.p0034.1",
-  "titulo": null,
-  "encabezados": [
-   "Campo",
-   "Valor"
-  ],
-  "filas": [
-   [
-    "CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION",
-    ""
-   ],
-   [
-    "Con Oficio Nº",
-    ""
-   ],
-   [
-    "DEPART. JURIDICO",
-    ""
-   ],
-   [
-    "DEP. T. R. Y REGISTRO",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    ""
-   ],
-   [
-    "SUB. DEP. C. P. Y BIENES NAC.",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U y T.",
-    ""
-   ],
-   [
-    "SUB. DEP. MUNICIP.",
-    ""
-   ],
-   [
-    "REFRENDACION",
-    ""
-   ],
-   [
-    "REF. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "ANOT. POR $",
-    ""
-   ],
-   [
-    "IMPUTAC.",
-    ""
-   ],
-   [
-    "DEDUC DTO.",
-    ""
-   ],
-   [
-    "Nº Proceso",
-    "603 47 36"
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D05",
-  "paginas": [
-   34
-  ],
-  "nodo": "LOA.D05.F0116",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°4 (2012-09-07)"
  },
  {
   "id": "TABLA:LOA.D06.p0010.1",
@@ -12104,558 +10921,7 @@
   "ruta": "Bases de Licitación › 2 BASES TÉCNICAS › 2.3 DE LA CONSTRUCCIÓN DE LAS OBRAS › artículo 2.3.1 OBRAS A REALIZAR › artículo 2.3.1.15 REHABILITACIÓN Y MEJORAMIENTO DE LA INFRAESTRUCTURA PREEXISTENTE › artículo 2.3.1.15.5 ACCESOS PRIVADOS PREEXISTENTES › instrucción 1"
  },
  {
-  "id": "TABLA:LOA.D07.p0030.1",
-  "titulo": null,
-  "encabezados": [
-   "INGRESOS DE",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "MÁRGEN DE EXPLOTACIÓN",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO NO",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO Antes",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Impuestos",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Gastos Financieros",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "Corrección Monetaria",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "UTILIDAD Después",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D07.p0030.2",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D07.p0030.3",
-  "titulo": null,
-  "encabezados": [
-   "INGRESOS DE EXPLOTACIÓN",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "MÁRGEN DE EXPLOTACIÓN",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO OPERACIONAL",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO NO OPERACIONAL",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "RESULTADO ANTES DE IMPUESTOS",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "IMPUESTOS",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "GASTOS FINANCIEROS",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "CORRECCIÓN MONETARIA",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "UTILIDAD DESPUÉS DE IMPUESTOS",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D07.p0030.4",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D07.p0030.5",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "12",
-    "Tubería Galvanizada 20 mm",
-    "Tira/3m",
-    "1,7280"
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D07.p0030.6",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "12",
-    "Tubería Galvanizada 20 mm",
-    "Tira/3m",
-    "0,7780"
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D07.p0030.7",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "CS14",
-    "Suministro de Uniones GGS Clásicas, D = 600 mm",
-    "N°",
-    "152.810"
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D07",
-  "paginas": [
-   30
-  ],
-  "nodo": "BL:A3-ins1",
-  "ruta": "Bases de Licitación › ANEXO Nº 3: PRECIOS UNITARIOS OFICIALES › instrucción 1"
- },
- {
-  "id": "TABLA:LOA.D08.p0001.1",
-  "titulo": "CONTRALORIA GENERAL TOMA DE RAZON RECEPCION",
-  "encabezados": [
-   "Departamento",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. JURIDICO",
-    "",
-    ""
-   ],
-   [
-    "DEPT. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEPT. T. R. Y REGISTRO",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. CONTABIL.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. C. CENTRAL",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEP. E. CUENTAS",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. C. P. Y BIENES NAC.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. AUDITORIA",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U. y T.",
-    "",
-    ""
-   ],
-   [
-    "DEPART. V. O. P., U. y T.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. MUNICIP.",
-    "",
-    ""
-   ],
-   [
-    "SUB. DEPTO. MUNICIP.",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ],
-   [
-    "",
-    "",
-    ""
-   ]
-  ],
-  "notas": "REFRENDACION REF. POR $ IMPUTAC. ANOT. POR $ IMPUTAC. DEDUC.DTO.",
-  "documento": "LOA.D08",
-  "paginas": [
-   1
-  ],
-  "nodo": "LOA.D08.F0001",
-  "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas) › Circular aclaratoria N°6 (2012-11-21)"
- },
- {
-  "id": "TABLA:LOA.D08.p0008.1",
+  "id": "TABLA:LOA.D08.p0009.1",
   "titulo": null,
   "encabezados": [
    "",
@@ -12666,43 +10932,6 @@
    ""
   ],
   "filas": [
-   [
-    "A7",
-    "1.9.2.6",
-    "350-490",
-    "Incumplimiento de los porcentajes mínimos de avance en los plazos máximos señalados en el artículo.",
-    "Cada vez",
-    ""
-   ]
-  ],
-  "notas": null,
-  "documento": "LOA.D08",
-  "paginas": [
-   8
-  ],
-  "nodo": "BL:1.8.10.3.2-ins3",
-  "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.10 OBLIGACIONES PARA EL DESARROLLO SUSTENTABLE DEL PROYECTO › artículo 1.8.10.3 PROGRAMA PARA LAS EDIFICACIONES DEL PROYECTO › artículo 1.8.10.3.2 PROGRAMA DE GESTIÓN DE SUSTENTABILIDAD Y EFICIENCIA ENERGÉTICA PARA LAS EDIFICA › instrucción 3"
- },
- {
-  "id": "TABLA:LOA.D08.p0008.2",
-  "titulo": null,
-  "encabezados": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  "filas": [
-   [
-    "A13",
-    "2.7.1",
-    "350-490",
-    "La no implementación de las medidas del Plan de Manejo Ambiental y Territorial Mínimo.",
-    "Cada vez",
-    ""
-   ],
    [
     "A36",
     "2.7.2",
@@ -12715,14 +10944,13 @@
   "notas": null,
   "documento": "LOA.D08",
   "paginas": [
-   8,
    9
   ],
   "nodo": "BL:1.8.11-ins3",
   "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › instrucción 3"
  },
  {
-  "id": "TABLA:LOA.D08.p0009.1",
+  "id": "TABLA:LOA.D08.p0009.2",
   "titulo": null,
   "encabezados": [
    "",
@@ -12751,7 +10979,7 @@
   "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › instrucción 3"
  },
  {
-  "id": "TABLA:LOA.D08.p0009.2",
+  "id": "TABLA:LOA.D08.p0009.3",
   "titulo": null,
   "encabezados": [
    "",
@@ -12780,7 +11008,7 @@
   "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › instrucción 3"
  },
  {
-  "id": "TABLA:LOA.D08.p0009.3",
+  "id": "TABLA:LOA.D08.p0009.4",
   "titulo": null,
   "encabezados": [
    "",
@@ -12809,7 +11037,7 @@
   "ruta": "Bases de Licitación › 1 BASES ADMINISTRATIVAS › 1.8 DE LAS RELACIONES ENTRE EL CONCESIONARIO Y EL MINISTERIO DE OBRAS PÚBLICAS › artículo 1.8.11 DE INFRACCIONES, MULTAS Y SANCIONES › instrucción 3"
  },
  {
-  "id": "TABLA:LOA.D08.p0009.4",
+  "id": "TABLA:LOA.D08.p0009.5",
   "titulo": null,
   "encabezados": [
    "",

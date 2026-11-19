@@ -177,6 +177,41 @@ def _marcar_marginales(lineas: list[dict]):
             mancha = len(t) <= 20 and ln["conf"] is not None and ln["conf"] < 0.5   # timbres y firmas
             if en_borde and (repetida or _NUM_PAGINA.fullmatch(t) or mancha):
                 ln["marginal"] = True
+    _marginales_partidas(lineas, por_pag, paginas_por_forma, min_paginas)
+
+
+def _completa(t: str) -> str:
+    return re.sub(r"[^a-záéíóúñ]", "", t.lower())
+
+
+def _marginales_partidas(lineas: list[dict], por_pag: dict, paginas_por_forma: dict, min_paginas: float):
+    """La visión a veces parte en dos líneas un encabezado que en la mayoría de las páginas viene en una
+    ("MINISTERIO DE OBRAS PÚBLICAS" / "COORDINACIÓN GENERAL DE CONCESIONES"): la primera mitad se reconoce como
+    marginal y la segunda no, y queda colada en el texto. Una línea de borde que, junto con su vecina marginal,
+    forma una línea marginal frecuente del documento también es marginal. Solo cambia la marca, no los índices."""
+    frecuentes = {_completa(ln["texto"]) for ln in lineas if ln["marginal"]
+                  and len(paginas_por_forma.get(_forma(ln["texto"]), ())) >= min_paginas
+                  and len(_completa(ln["texto"])) >= 12}
+    if not frecuentes:
+        return
+    for ls in por_pag.values():
+        borde = sorted(set(range(min(4, len(ls)))) | set(range(max(0, len(ls) - 4), len(ls))))
+        for j in borde:
+            ln = ls[j]
+            propia = _completa(ln["texto"])
+            if ln["marginal"] or len(propia) < 8 or _NUMERAL_INICIAL.match(ln["texto"]) or _ANEXO.match(ln["texto"]):
+                continue
+            for k in (j - 1, j + 1):
+                if not (0 <= k < len(ls) and ls[k]["marginal"]):
+                    continue
+                a, b = (ls[k], ln) if k < j else (ln, ls[k])
+                junta = _completa(a["texto"] + b["texto"])
+                # la línea tiene que ser un trozo sustancial del encabezado frecuente (≥ 25 % y contenida en él):
+                # pegarle un título corto a un encabezado largo casi no cambia el parecido
+                if any(len(propia) >= 0.25 * len(f) and fuzz.partial_ratio(propia, f) >= 90
+                       and fuzz.ratio(junta, f) >= 90 for f in frecuentes):
+                    ln["marginal"] = True
+                    break
 
 
 def agrupar_parrafos(lineas: list[dict], unir_sin_punto: bool = False) -> list[list[dict]]:
@@ -201,7 +236,7 @@ def texto_documento(p: Proyecto, doc: Documento) -> dict:
     datos = construir(p, doc)
     ruta = ruta_texto(p, doc.id)
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    ruta.write_text(json.dumps(datos, ensure_ascii=False), encoding="utf-8")
+    config.escribir(ruta, json.dumps(datos, ensure_ascii=False), encoding="utf-8")
     ls = datos["lineas"]
     print(f"  {doc.id}: {len(ls)} líneas · {sum(l['marginal'] for l in ls)} marginales · "
           f"{len({l['parrafo'] for l in ls})} párrafos · vlm en {len({l['pag'] for l in ls if l['fuente'] == 'vlm'})} págs.")

@@ -1,7 +1,7 @@
 {
  "codigo": "LOA",
  "nombre": "Primera Concesión Rutas del Loa",
- "fecha": "2026-11-18 16:50",
+ "fecha": "2026-11-18 18:27",
  "documentos": 10,
  "paginas": 686,
  "vision": {
@@ -12,13 +12,13 @@
    "meta:muse-spark-1.3-contributor": 686
   }
  },
- "actos": 12,
+ "actos": 13,
  "articulos": 386,
- "fragmentos": 549,
+ "fragmentos": 650,
  "relaciones": {
-  "aplicada": 483,
-  "nota": 191,
-  "anexo": 44,
+  "aplicada": 481,
+  "nota": 192,
+  "anexo": 45,
   "pendiente: reemplaza_parrafo sin párrafos": 16,
   "pendiente: donde_dice «Disposición final en vertederos municipales o auto» no está en el texto vigente de 2.7.1.11.1": 2,
   "pendiente: donde_dice «El Inspector Fiscal informará a través del Libro d» no está en el texto vigente de 1.8.6.1": 1,
@@ -30,7 +30,7 @@
   "pendiente: donde_dice «...y refinación, transporte, alamcenamiento, distr» no está en el texto vigente de 2.7.1.3": 1,
   "pendiente: reemplaza_texto necesita donde_dice y debe_decir": 1,
   "pendiente: donde_dice «deberá cumplir con lo dispuesto en el D.S. Nº594 d» no está en el texto vigente de 2.7.1.11.1": 1,
-  "pendiente: donde_dice «613-4 | Excavación en Roca de Canales, Fosos y Con» no está en el texto vigente de A3": 1,
+  "copia de LOA.D04.F0007": 1,
   "pendiente: donde_dice «La Garantía de Construcción de la obra será devuel» no está en el texto vigente de 1.8.1.1": 1,
   "pendiente: donde_dice «previos a la solicitud de la Puesta en Servicio Pr» no está en el texto vigente de 1.8.1.2": 1,
   "pendiente: donde_dice «Puesta en Servicio Provisoria señalada en el artíc» no está en el texto vigente de 1.8.1.2": 1,
@@ -50,34 +50,34 @@
   "pendiente: donde_dice «Disposición final en vertederos para residuos peli» no está en el texto vigente de 2.7.1.11.1": 1
  },
  "articulos_modificados": 193,
- "pendientes": 45,
+ "pendientes": 44,
  "proveedor_nodos": {
   "actos_meta": {
    "spark": 1
   },
   "relaciones": {
-   "spark": 489,
+   "spark": 496,
    "respaldo": 7
   },
   "vincular": {
-   "spark": 3
+   "spark": 8
   }
  },
  "vinculos": {
-  "articulo": 93,
-  "formalidad": 35,
+  "articulo": 191,
+  "formalidad": 39,
   "tema": 2
  },
  "arbol": {
-  "nodos": 4622,
+  "nodos": 3783,
   "por_tipo": {
-   "inciso": 3474,
+   "inciso": 2534,
    "articulo": 362,
-   "instruccion": 282,
+   "instruccion": 281,
+   "acto_posterior": 193,
    "tabla": 182,
    "aclaracion": 128,
-   "acto_posterior": 95,
-   "formalidad": 35,
+   "formalidad": 39,
    "inciso_eliminado": 27,
    "capitulo": 25,
    "parte": 6,
@@ -86,7 +86,7 @@
    "portada": 1,
    "ficha": 1
   },
-  "versiones": 4882,
+  "versiones": 4041,
   "modificados": 221,
   "tablas": 182
  },
@@ -133,8 +133,8 @@
    }
   },
   "actos": {
-   "corridas": 3,
-   "segundos": 8.9,
+   "corridas": 4,
+   "segundos": 9.5,
    "llamadas": 1,
    "tokens_entrada": 934,
    "tokens_salida": 326,
@@ -145,8 +145,8 @@
    }
   },
   "bases": {
-   "corridas": 1,
-   "segundos": 2.0,
+   "corridas": 2,
+   "segundos": 2.7,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -155,8 +155,8 @@
    "modelos": {}
   },
   "fragmentos": {
-   "corridas": 1,
-   "segundos": 0.3,
+   "corridas": 2,
+   "segundos": 0.4,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -165,33 +165,33 @@
    "modelos": {}
   },
   "relaciones": {
-   "corridas": 3,
-   "segundos": 3526.7,
-   "llamadas": 499,
-   "tokens_entrada": 2304570,
-   "tokens_salida": 291850,
-   "tokens_razonamiento": 215521,
-   "costo_usd": 0.299867,
+   "corridas": 5,
+   "segundos": 3593.2,
+   "llamadas": 506,
+   "tokens_entrada": 2344758,
+   "tokens_salida": 296236,
+   "tokens_razonamiento": 218657,
+   "costo_usd": 0.30476200000000003,
    "modelos": {
-    "meta:muse-spark-1.3-contributor": 496,
+    "meta:muse-spark-1.3-contributor": 503,
     "qwen/qwen3.7-flash": 3
    }
   },
   "vincular": {
-   "corridas": 1,
-   "segundos": 95.2,
-   "llamadas": 3,
-   "tokens_entrada": 41210,
-   "tokens_salida": 8939,
-   "tokens_razonamiento": 2234,
-   "costo_usd": 0.005909,
+   "corridas": 3,
+   "segundos": 155.7,
+   "llamadas": 8,
+   "tokens_entrada": 114642,
+   "tokens_salida": 15955,
+   "tokens_razonamiento": 6062,
+   "costo_usd": 0.014655999999999999,
    "modelos": {
-    "meta:muse-spark-1.3-contributor": 3
+    "meta:muse-spark-1.3-contributor": 8
    }
   },
   "arbol": {
-   "corridas": 2,
-   "segundos": 12.2,
+   "corridas": 6,
+   "segundos": 23.2,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -200,8 +200,8 @@
    "modelos": {}
   },
   "ensamblar": {
-   "corridas": 2,
-   "segundos": 7.1,
+   "corridas": 4,
+   "segundos": 10.2,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -210,8 +210,8 @@
    "modelos": {}
   },
   "chunks": {
-   "corridas": 2,
-   "segundos": 1.7000000000000002,
+   "corridas": 5,
+   "segundos": 2.9,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -220,8 +220,8 @@
    "modelos": {}
   },
   "verificar": {
-   "corridas": 3,
-   "segundos": 4.800000000000001,
+   "corridas": 6,
+   "segundos": 7.0,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -232,12 +232,12 @@
  },
  "segundos": {
   "vision": 1904.4,
-  "nodos": 3633.1,
-  "arbol": 25.8,
-  "total": 5563.3
+  "nodos": 3761.5,
+  "arbol": 43.3,
+  "total": 5709.2
  },
- "llamadas": 1299,
- "tokens_entrada": 5712558,
- "tokens_salida": 1123604,
- "costo_usd": 0.807
+ "llamadas": 1311,
+ "tokens_entrada": 5826178,
+ "tokens_salida": 1135006,
+ "costo_usd": 0.8206
 }

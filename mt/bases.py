@@ -17,6 +17,7 @@ import re
 from pydantic import BaseModel
 from rapidfuzz import fuzz
 
+from . import config
 from . import llm
 from .indice import Documento, Proyecto
 from .numerales import RE_NUMERAL, clave_numero, creciente_mas_larga, orden_numero
@@ -24,7 +25,18 @@ from .texto import agrupar_parrafos, leer_lineas
 
 # Partes de primer nivel: "1. BASES ADMINISTRATIVAS", "4. ANEXO N°1" (el OCR a veces lee "5." como "S.")
 _RE_PARTE = re.compile(r"^\s*(\d{1,2}|S)\s*[.)]?\s+((?:BASES\s+[A-ZÁÉÍÓÚ]+|ANEXO\b).*)$")
-_RE_ANEXO = re.compile(r"^\s*ANEXO\s*N?\s*[°º*o9]?\s*(\d{1,2})\b(.*)$", re.I)
+# "ANEXO Nº 10-A": el sufijo de letra distingue anexos hermanos (10-A, 10-B) → claves A10A, A10B
+_RE_ANEXO = re.compile(r"^\s*ANEXO\s*N?\s*[°º*o9]?\s*(\d{1,2})(?:\s*[-–]\s*((?-i:[A-Z]))\b|((?-i:[A-Z]))\b)?\b(.*)$", re.I)
+
+
+def clave_anexo(m: re.Match) -> str:
+    sufijo = (m[2] or m[3] or "").upper()
+    return f"A{int(m[1])}{sufijo}"
+
+
+def orden_anexo(clave: str) -> tuple:
+    m = re.fullmatch(r"A(\d+)([A-Z]?)", clave)
+    return (1000 + int(m[1]), ord(m[2]) if m[2] else 0) if m else (10_000, 0)
 _RE_RELLENO = re.compile(r"\s*(\.{2,}|…).*$")
 # numeral solo en su línea ("1.5.8"): en Bases antiguas el título del artículo está únicamente en el índice
 MIN_SOLOS = 0.25
@@ -44,6 +56,18 @@ def documento_bases(p: Proyecto) -> Documento:
         if d.subtipo.lower().startswith("bases licitacion"):
             return d
     raise ValueError(f"{p.id}: el INDICE no tiene un documento 'bases licitacion'")
+
+
+def paginas_bases(p: Proyecto, doc_id: str) -> tuple[int, int]:
+    """Páginas del acto Bases dentro de su PDF (un acto embebido, como la resolución que aprueba una circular,
+    queda fuera: ver actos._RE_APRUEBA_OTRO). Sin actos.csv, todo el documento."""
+    from .actos import es_acto_bases, leer_actos
+
+    try:
+        a = next(a for a in leer_actos(p) if a["documento"] == doc_id and es_acto_bases(a))
+        return int(a["pag_inicio"]), int(a["pag_fin"])
+    except (FileNotFoundError, StopIteration):
+        return 1, 10 ** 6
 
 
 def _limpiar_titulo(t: str) -> str:
@@ -96,7 +120,7 @@ class _Eleccion(BaseModel):
     linea: int | None
 
 
-def _buscar_con_llm(p: Proyecto, entrada: dict, candidatas: list[dict]) -> int | None:
+def _buscar_con_llm(p: Proyecto, entrada: dict, candidatas: list[dict], solo_cache: bool = False) -> int | None:
     if not candidatas:
         return None
     listado = "\n".join(f"[{ln['i']}] {ln['texto'][:150]}" for ln in candidatas)
@@ -105,7 +129,8 @@ def _buscar_con_llm(p: Proyecto, entrada: dict, candidatas: list[dict]) -> int |
               f"Indica el número entre corchetes de la línea que es ese encabezado, o null si no está.\n\n{listado}")
     ids = {ln["i"] for ln in candidatas}
     r = llm.pedir_json(p.carpeta / "cache" / "llm", "bases_encabezado", prompt, _Eleccion,
-                       validar=lambda o: None if o.linea is None or o.linea in ids else "línea fuera de la lista")
+                       validar=lambda o: None if o.linea is None or o.linea in ids else "línea fuera de la lista",
+                       solo_cache=solo_cache)
     return r.linea
 
 
@@ -120,7 +145,8 @@ def _correcciones(p: Proyecto) -> list[dict]:
 def estructurar(p: Proyecto, usar_llm: bool = True) -> dict:
     doc = documento_bases(p)
     lineas = leer_lineas(p, doc.id)
-    utiles = [ln for ln in lineas if not ln["marginal"]]
+    hasta = paginas_bases(p, doc.id)[1]
+    utiles = [ln for ln in lineas if not ln["marginal"] and ln["pag"] <= hasta]
     pags_indice = _paginas_indice(utiles)
     indice = _entradas_indice(utiles, pags_indice)
     titulo_indice = {e["clave"]: e["titulo"] for e in indice}
@@ -140,7 +166,7 @@ def estructurar(p: Proyecto, usar_llm: bool = True) -> dict:
             cand.append({"clave": "5" if m[1] == "S" else m[1], "titulo": m[2].strip(), "linea": ln["i"], "origen": "regla"})
         elif m := _RE_ANEXO.match(t):
             if len(t) <= 120:
-                cand.append({"clave": f"A{int(m[1])}", "titulo": t.strip(), "linea": ln["i"], "origen": "regla"})
+                cand.append({"clave": clave_anexo(m), "titulo": t.strip(), "linea": ln["i"], "origen": "regla"})
         elif usar_solos and (m := _RE_NUMERAL_SOLO.match(t)) and (
                 clave_numero(m[1]) in titulo_indice or clave_numero(m[1]).count(".") >= 2):
             # también los que faltan en el índice (página del índice ilegible): el orden creciente filtra
@@ -158,7 +184,7 @@ def estructurar(p: Proyecto, usar_llm: bool = True) -> dict:
 
     # 2) orden creciente (los anexos van después de todo el articulado)
     def orden(c):
-        return (1000 + int(c["clave"][1:]),) if c["clave"].startswith("A") else orden_numero(c["clave"])
+        return orden_anexo(c["clave"]) if c["clave"].startswith("A") else orden_numero(c["clave"])
     elegidos = creciente_mas_larga([orden(c) for c in cand])
     heads = [c for k, c in enumerate(cand) if k in elegidos]
 
@@ -177,11 +203,13 @@ def estructurar(p: Proyecto, usar_llm: bool = True) -> dict:
         if (mejor and len(e["titulo"]) >= 6 and len(mejor["texto"]) >= 0.6 * len(e["titulo"])
                 and fuzz.partial_ratio(e["titulo"].lower(), mejor["texto"].lower()) >= 85):
             linea, origen = mejor["i"], "titulo"
-        elif usar_llm and rango:
+        elif rango:                   # con --reglas (usar_llm=False) solo respuestas ya guardadas
             try:
-                linea, origen = _buscar_con_llm(p, e, [ln for ln in rango if _es_titulo(ln["texto"]) or RE_NUMERAL.match(ln["texto"])][:120]), "llm"
+                linea, origen = _buscar_con_llm(p, e, [ln for ln in rango if _es_titulo(ln["texto"]) or RE_NUMERAL.match(ln["texto"])][:120],
+                                                solo_cache=not usar_llm), "llm"
             except llm.SinModelos as err:
-                print(f"    {e['clave']}: sin LLM disponible ({str(err)[:80]})")
+                if usar_llm:
+                    print(f"    {e['clave']}: sin LLM disponible ({str(err)[:80]})")
         if linea is not None and linea not in {h["linea"] for h in heads}:
             heads.append({"clave": e["clave"], "titulo": lineas[linea]["texto"], "linea": linea, "origen": origen})
             encontrados.add(e["clave"])
@@ -215,7 +243,7 @@ def estructurar(p: Proyecto, usar_llm: bool = True) -> dict:
              "faltan": faltan, "secciones": secciones}
     ruta = ruta_estructura(p)
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    ruta.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
+    config.escribir(ruta, json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     _exportar(p, datos, lineas)
     cubiertas = len(indice) - len(faltan)
     print(f"  {doc.id}: {len(secciones) - 1} secciones · índice con {len(indice)} entradas, "

@@ -33,6 +33,24 @@ _RE_ENCABEZADO = re.compile(r"\b(Monto|Multa|UTM|U\.?F\.?|Art[ií]culo|Año|Tota
 MIN_BORDES = 4          # líneas con "|" del OCR (bordes verticales de una tabla)
 UMBRAL_TITULO = 85     # parecido mínimo del título con una línea del OCR de la página
 MIN_ENCABEZADOS = 4     # líneas cortas con palabras típicas de encabezado (3 si además hay líneas numéricas)
+# Para contar "líneas numéricas" no sirven las fechas en prosa ni las citas a normas o numerales (una lista de
+# "Vistos" no es una tabla): se quitan antes de contar.
+_RE_FECHA_PROSA = re.compile(r"\b\d{1,2}\s+de\s+[a-záéíóú]+\s+(?:de|del)\s+\d{4}\b", re.I)
+_RE_REFERENCIA = re.compile(r"\bN\s?[º°o*]?\.?\s*\d[\d.]*|\bLey\s+(?:N\s?[º°]?\s*)?\d[\d.]*|\bart[íi]culos?\s+\d[\d.]*"
+                            r"|\bnumerales?\s+\d[\d.]*|\b\d{1,2}(?:\.\d{1,2}){1,5}(?![\d.,])", re.I)
+_RE_MONTO = re.compile(r"\b\d{1,3}(?:\.\d{3})+(?:,\d+)?\b|\b\d+,\d+\b")
+_RE_CITA_TABLA = re.compile(r",\s*(?:incluid|indicad|señalad|contenid|establecid)", re.I)
+
+
+def _numeros(t: str) -> list[str]:
+    return _RE_NUMEROS.findall(_RE_REFERENCIA.sub(" ", _RE_FECHA_PROSA.sub(" ", t)))
+
+
+def _celdas_utiles(t: str) -> int:
+    """Celdas con contenido de una línea con "|" (un recuadro de timbre trae una etiqueta y celdas vacías)."""
+    celdas = [c.strip() for c in t.strip().strip("|").split("|")]
+    return sum(1 for c in celdas if c and c not in ("-", "—", ",") and "ilegible" not in c.lower()
+               and not re.fullmatch(r":?-{2,}:?", c))
 
 PROMPT_JSON = (
     "Transcribe TODAS las tablas de esta página de un documento legal chileno (concesiones de obras públicas) "
@@ -89,6 +107,14 @@ def _ruta_json(p: Proyecto, doc_id: str, pagina: int):
     return p.carpeta / "cache" / "tablas" / doc_id / f"p{pagina:04d}.json"
 
 
+def _estado_json(p: Proyecto, doc_id: str, pagina: int) -> str:
+    """si | no | rechazada (la respuesta de visión no pasó la validación: se reintenta solo desde la caché)."""
+    ruta = _ruta_json(p, doc_id, pagina)
+    if not ruta.exists():
+        return "no"
+    return "rechazada" if json.loads(ruta.read_text(encoding="utf-8")).get("estado") == "rechazada" else "si"
+
+
 # --- 1. detección -------------------------------------------------------------------------------
 def detectar(p: Proyecto) -> list[dict]:
     filas = []
@@ -99,20 +125,24 @@ def detectar(p: Proyecto) -> list[dict]:
                 por_pag.setdefault(ln["pag"], []).append(ln)
         for pag, ls in sorted(por_pag.items()):
             textos = [ln["texto"] for ln in ls]
-            md = sum(es_fila(t) for t in textos)
-            num = sum(1 for t in textos if len(_RE_NUMEROS.findall(t)) >= 3 and len(t) < 160)
-            bordes = sum(1 for t in textos if "|" in t and not es_fila(t))
+            md = sum(es_fila(t) and _celdas_utiles(t) >= 2 for t in textos)
+            numericas = [k for k, t in enumerate(textos) if len(_numeros(t)) >= 3 and len(t) < 160]
+            num = len(numericas)
+            bordes = sum(1 for t in textos if "|" in t and not es_fila(t) and _celdas_utiles(t) >= 2)
             encabezados = sum(1 for t in textos if len(t) < 45 and _RE_ENCABEZADO.search(t))
-            titulo = any(_RE_TITULO.match(t) for t in textos)
+            montos = sum(1 for t in textos if _RE_MONTO.search(t))
+            # "Tabla N° 3: …" con filas numéricas debajo; "Tabla 2-12, incluida en 2.3.2.3." es una cita
+            titulo = any(_RE_TITULO.match(t) and not t.rstrip().endswith(".") and not _RE_CITA_TABLA.search(t)
+                         and sum(1 for n in numericas if k < n <= k + 15) >= 3 for k, t in enumerate(textos))
             motivo = ("oferta_economica" if d.subtipo.startswith("oferta economica") else
                       "tabla_markdown" if md >= 3 else
                       "lineas_numericas" if len(ls) >= 8 and num >= 0.35 * len(ls) else
                       "bordes_tabla" if bordes >= MIN_BORDES else
-                      "encabezados" if encabezados >= MIN_ENCABEZADOS or (encabezados >= 3 and num >= 2) else
-                      "titulo_tabla" if titulo and num >= 3 else None)
+                      "encabezados" if montos >= 2 and (encabezados >= MIN_ENCABEZADOS or (encabezados >= 3 and num >= 2)) else
+                      "titulo_tabla" if titulo else None)
             if motivo:
                 filas.append({"documento": d.id, "pagina": pag, "motivos": motivo,
-                              "json": "si" if _ruta_json(p, d.id, pag).exists() else "no", "incluir": "si"})
+                              "json": _estado_json(p, d.id, pag), "incluir": "si"})
     ruta = p.dir_revision / "paginas_tabla.csv"
     manual = {}
     if ruta.exists():
@@ -127,7 +157,9 @@ def detectar(p: Proyecto) -> list[dict]:
         w.writeheader()
         w.writerows(filas)
     pendientes = sum(f["json"] == "no" and f["incluir"] == "si" for f in filas)
-    print(f"  {p.id}: {len(filas)} páginas con tabla · {pendientes} por transcribir a JSON")
+    rechazadas = sum(f["json"] == "rechazada" and f["incluir"] == "si" for f in filas)
+    print(f"  {p.id}: {len(filas)} páginas con tabla · {pendientes} por transcribir a JSON"
+          + (f" · {rechazadas} rechazadas (se revalidan desde la caché, sin pagar)" if rechazadas else ""))
     return filas
 
 
@@ -151,7 +183,13 @@ def _leer_respuesta(texto: str) -> _Pagina:
     tablas = []
     for obj in objetos:
         tablas += obj.get("tablas", []) if "tablas" in obj else ([obj] if "encabezados" in obj else [])
-    return _Pagina.model_validate({"tablas": tablas})
+    pagina = _Pagina.model_validate({"tablas": tablas})
+    for t in pagina.tablas:            # una minoría de filas con 1–2 celdas de menos al final: se rellenan con ""
+        n = len(t.encabezados)
+        cortas = [f for f in t.filas if 0 < n - len(f) <= 2]
+        if cortas and len(cortas) <= 0.2 * len(t.filas) and all(len(f) <= n for f in t.filas):
+            t.filas = [f + [""] * (n - len(f)) if 0 < n - len(f) <= 2 else f for f in t.filas]
+    return pagina
 
 
 def _validar(texto: str) -> str | None:
@@ -175,7 +213,7 @@ def transcribir_json(p: Proyecto, limite: int | None = None) -> int:
     from . import llm, meta
     from .ocr import SIN_OCR, pagina_ocr, renderizar
 
-    paginas = [f for f in detectar(p) if f["incluir"] == "si" and f["json"] == "no"][:limite]
+    paginas = [f for f in detectar(p) if f["incluir"] == "si" and f["json"] in ("no", "rechazada")][:limite]
     if not paginas:
         return 0
     modelos = [m.strip() for m in config.env(
@@ -209,16 +247,26 @@ def transcribir_json(p: Proyecto, limite: int | None = None) -> int:
                 f, pagina, modelo, segundos = fut.result()
             except Exception as e:                      # sin modelos, tope de gasto, JSON inválido en todos
                 print(f"  [{i}/{len(trabajos)}] {f['documento']} p{f['pagina']:04d} · sin tablas JSON: {str(e)[:140]}")
+                if "inválida" in str(e) or "rechazada" in str(e):
+                    # la respuesta quedó en *.rechazada.json: se marca para no reintentarla (su texto ya está en el
+                    # árbol desde cache/vlm); si un validador posterior la acepta, se toma de ahí sin pagar
+                    ruta = _ruta_json(p, f["documento"], f["pagina"])
+                    ruta.parent.mkdir(parents=True, exist_ok=True)
+                    config.escribir(ruta, json.dumps({"documento": f["documento"], "pagina": f["pagina"],
+                                                      "estado": "rechazada", "motivo": str(e)[:300],
+                                                      "fecha": time.strftime("%Y-%m-%d %H:%M"), "tablas": []},
+                                                     ensure_ascii=False, indent=1))
                 continue
             ruta = _ruta_json(p, f["documento"], f["pagina"])
             ruta.parent.mkdir(parents=True, exist_ok=True)
-            ruta.write_text(json.dumps({"documento": f["documento"], "pagina": f["pagina"], "modelo": modelo,
+            config.escribir(ruta, json.dumps({"documento": f["documento"], "pagina": f["pagina"], "modelo": modelo,
                                         "version_prompt": VERSION_PROMPT_JSON, "fecha": time.strftime("%Y-%m-%d %H:%M"),
                                         "tablas": [t.model_dump() for t in pagina.tablas]},
                                        ensure_ascii=False, indent=1), encoding="utf-8")
             hechas += 1
             print(f"  [{i}/{len(trabajos)}] {f['documento']} p{f['pagina']:04d} · {len(pagina.tablas)} tablas · "
                   f"{sum(len(t.filas) for t in pagina.tablas)} filas · {segundos}s · {modelo}")
+    detectar(p)                         # refresca la columna json de paginas_tabla.csv (si / rechazada)
     return hechas
 
 
@@ -251,6 +299,7 @@ def tablas_json(p: Proyecto) -> list[dict]:
             incluidas = {(f["documento"], int(f["pagina"])) for f in csv.DictReader(fh, delimiter=";")
                          if f.get("incluir", "si") == "si"}
     salida: list[dict] = []
+    vistas: dict[tuple, int] = {}
     for d in p.documentos:
         carpeta = p.carpeta / "cache" / "tablas" / d.id
         if not carpeta.exists():
@@ -264,7 +313,12 @@ def tablas_json(p: Proyecto) -> list[dict]:
             pag = datos["pagina"]
             if incluidas is not None and (d.id, pag) not in incluidas:
                 continue
-            for k, t in enumerate(_formulario(_limpiar(t)) for t in datos["tablas"]):
+            utiles = [t for t in (_formulario(_limpiar(t)) for t in datos["tablas"]) if not _descartable(t)]
+            for k, t in enumerate(utiles):
+                firma = (d.id, json.dumps([t["encabezados"], t["filas"]], ensure_ascii=False))
+                if firma in vistas and vistas[firma] >= pag - 1:       # la misma tabla repetida en la página
+                    continue
+                vistas[firma] = pag
                 titulo = _titulo_literal(t.get("titulo"), textos.get(pag, []))
                 previa = salida[-1] if salida else None
                 if (k == 0 and previa and previa["documento"] == d.id and previa["paginas"][-1] == pag - 1
@@ -275,6 +329,26 @@ def tablas_json(p: Proyecto) -> list[dict]:
                 salida.append({"documento": d.id, "paginas": [pag], "titulo": titulo,
                                "encabezados": t["encabezados"], "filas": t["filas"], "notas": t.get("notas")})
     return salida
+
+
+_RE_TIMBRE = re.compile(r"CONTRALOR|TOMA\s+DE\s+RAZ|OFICINA\s+DE\s+PARTES|REFRENDACI|DEPART\.|SUB\.?\s*DEP|IMPUTAC|"
+                        r"ANOT\.\s*POR|DEDUC|RECEPCI[ÓO]N|V\.\s*O\.\s*P|MUNICIP|CONTABIL|JUR[ÍI]DICO|BIENES\s+NAC", re.I)
+
+
+def _vacia(c: str) -> bool:
+    return not c.strip() or c.strip() in ("-", "—", "–") or "ilegible" in c.lower()
+
+
+def _descartable(t: dict) -> bool:
+    """Timbre de oficina (Contraloría, Oficina de Partes…) con casilleros vacíos, o tabla casi vacía (formulario en
+    blanco, bloque suelto "TOTAL → -"). Su texto sigue en el árbol: solo no va a TABLAS_<ID>."""
+    celdas = [c for f in t["filas"] for c in f]
+    todo = " ".join(t["encabezados"] + celdas)
+    vacias = sum(_vacia(c) for c in celdas) / max(1, len(celdas))
+    if len(_RE_TIMBRE.findall(todo)) >= 2 and vacias >= 0.6:
+        return True
+    primera = [f[0] for f in t["filas"] if f]
+    return bool(celdas) and vacias > 0.9 and sum(_vacia(c) for c in primera) >= 0.5 * max(1, len(primera))
 
 
 def _formulario(t: dict) -> dict:

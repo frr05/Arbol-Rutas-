@@ -63,7 +63,7 @@ class _Router:
 
     def guardar(self):
         self.ruta.parent.mkdir(parents=True, exist_ok=True)
-        self.ruta.write_text(json.dumps(self.estado, ensure_ascii=False, indent=1), encoding="utf-8")
+        config.escribir(self.ruta, json.dumps(self.estado, ensure_ascii=False, indent=1), encoding="utf-8")
 
     def saldo_ok(self) -> bool:
         """Consulta el saldo real de la clave cada ~20 llamadas o 2 minutos (el costo informado por llamada
@@ -303,7 +303,7 @@ def _pedir_spark(dir_cache: Path, tarea: str, prompt: str, esquema: type[T], val
             guardado = json.loads(previa.read_text(encoding="utf-8"))
             obj, _ = evaluar(guardado)
             if obj is not None:
-                ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
+                config.escribir(ruta, json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
                 return obj, ruta.stem, ""
     if solo_cache:
         return None, ruta.stem, "no está en caché"
@@ -317,7 +317,7 @@ def _pedir_spark(dir_cache: Path, tarea: str, prompt: str, esquema: type[T], val
                 "fecha": time.strftime("%Y-%m-%d %H:%M"), "costo": resp["costo"], "usage": resp["usage"],
                 "finish_reason": resp["finish_reason"], "segundos": resp["segundos"], "texto": resp["texto"]}
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
+    config.escribir(ruta, json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
     obj, error = evaluar(guardado)
     return obj, ruta.stem, error
 
@@ -342,8 +342,12 @@ def pedir_json(dir_cache: Path, tarea: str, prompt: str, esquema: type[T],
         _anotar(dir_cache, tarea, clave, "meta", meta.nombre(), "spark")
         return obj
     sin_spark = solo_cache and error == "no está en caché"     # con --reglas, que Spark no esté no es un fallo suyo
+    # Respaldo solo con modelos de pago (rápidos): los gratuitos se saturan y meten pausas largas, y una consulta
+    # rechazada podía frenar `relaciones` 10–15 min. NODOS_RESPALDO cambia la lista.
+    respaldo = modelos or [m.strip() for m in config.env("NODOS_RESPALDO", ",".join(MODELOS_PAGO)).split(",")
+                           if m.strip()]
     try:
-        obj, modelo = _pedir_openrouter(dir_cache, tarea, prompt, esquema, validar, sistema, solo_cache, modelos,
+        obj, modelo = _pedir_openrouter(dir_cache, tarea, prompt, esquema, validar, sistema, solo_cache, respaldo,
                                         razonar, alias, firma)
     except SinModelos as e:
         if not sin_spark:
@@ -375,7 +379,7 @@ def _pedir_openrouter(dir_cache: Path, tarea: str, prompt: str, esquema: type[T]
         if validar and validar(obj):
             continue
         if previa != ruta:                                   # respuesta guardada con una versión anterior del prompt
-            ruta.write_text(json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
+            config.escribir(ruta, json.dumps(guardado, ensure_ascii=False, indent=1), encoding="utf-8")
         return obj, guardado.get("modelo", "?")
 
     if solo_cache:
@@ -419,7 +423,7 @@ def _pedir_openrouter(dir_cache: Path, tarea: str, prompt: str, esquema: type[T]
                 errores.append(f"{modelo}: formato {str(e)[:160]}")
                 continue
             ruta.parent.mkdir(parents=True, exist_ok=True)
-            ruta.write_text(json.dumps({"tarea": tarea, "modelo": modelo, "fecha": time.strftime("%Y-%m-%d %H:%M"),
+            config.escribir(ruta, json.dumps({"tarea": tarea, "modelo": modelo, "fecha": time.strftime("%Y-%m-%d %H:%M"),
                                         "respuesta": obj.model_dump()}, ensure_ascii=False, indent=1),
                             encoding="utf-8")
             return obj, modelo
@@ -485,7 +489,7 @@ def pedir_vision(dir_cache: Path, prompt: str, png: bytes, modelos: list[str], m
     if validar and rechazada.exists():
         for previa in json.loads(rechazada.read_text(encoding="utf-8")):
             if not validar(previa["texto"]):
-                ruta.write_text(json.dumps(previa, ensure_ascii=False, indent=1), encoding="utf-8")
+                config.escribir(ruta, json.dumps(previa, ensure_ascii=False, indent=1), encoding="utf-8")
                 return previa["texto"], previa["modelo"]
     r = _router(dir_cache)
     partes = [{"type": "text", "text": prompt},
@@ -505,7 +509,7 @@ def pedir_vision(dir_cache: Path, prompt: str, png: bytes, modelos: list[str], m
             if validar and (problema := validar(texto)):
                 previas = json.loads(rechazada.read_text(encoding="utf-8")) if rechazada.exists() else []
                 rechazada.parent.mkdir(parents=True, exist_ok=True)
-                rechazada.write_text(json.dumps(previas + [{"modelo": modelo, "costo": costo, "error": problema,
+                config.escribir(rechazada, json.dumps(previas + [{"modelo": modelo, "costo": costo, "error": problema,
                                                             "texto": texto}], ensure_ascii=False, indent=1),
                                      encoding="utf-8")
                 raise _Falla("formato", problema)
@@ -517,7 +521,7 @@ def pedir_vision(dir_cache: Path, prompt: str, png: bytes, modelos: list[str], m
                 r.apartar(modelo, 6 * 3600, str(f))     # una página lenta no aparta al modelo para las demás
             continue
         ruta.parent.mkdir(parents=True, exist_ok=True)
-        ruta.write_text(json.dumps({"modelo": modelo, "fecha": time.strftime("%Y-%m-%d %H:%M"), "costo": costo,
+        config.escribir(ruta, json.dumps({"modelo": modelo, "fecha": time.strftime("%Y-%m-%d %H:%M"), "costo": costo,
                                     "texto": texto}, ensure_ascii=False, indent=1), encoding="utf-8")
         return texto, modelo
     raise SinModelos("visión: ningún modelo respondió. " + " | ".join(errores[-3:]))

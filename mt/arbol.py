@@ -17,8 +17,9 @@ import re
 import time
 
 from . import tablas as tb
-from .actos import actos_citados
+from .actos import actos_citados, es_acto_bases
 from .indice import Proyecto
+from .numerales import clave_numero
 from .relaciones import Procesador, nombre_acto
 from .vincular import TEMAS, leer_vinculos, pendientes
 
@@ -44,29 +45,145 @@ SIGLAS_DGC = {"PSP": "Puesta en Servicio Provisoria", "PSD": "Puesta en Servicio
 
 
 _RE_FIN_FRASE = re.compile(r"[.:;?!»”\")]\s*$")
-_RE_ENUMERACION = re.compile(r"^\s*(?:[a-zA-Z]\)|\d{1,3}[.)-]\s|\d{1,2}(?:\.\d{1,2})+\s|[-•–*e]\s)")
+_RE_ENUMERACION = re.compile(r"^\s*(?:[a-zA-Z]\)|[ivxIVX]{1,4}\)|\d{1,3}[.)-]\s|\d{1,2}(?:\.\d{1,2})+\s|[-•–*e▪●■◆◇►➢✓]\s)")
+_RE_TITULO_TABLA = re.compile(r"^\s*(?:TABLA|CUADRO)\s*(?:N\s*[°º]?\s*)?\d", re.I)
+SUBTITULO_MAX = 60       # "vi) Señalización.": un ítem corto que encabeza el párrafo que sigue
+_RE_FILA = re.compile(r"\|.*\|")                  # fila de tabla Markdown de la visión
+ROTULO_MAX = 60          # "Umbral:", "Consideraciones:", "i) Pavimento Asfáltico:" (rótulo de lo que sigue)
+ITEM_CORTO = 110         # "a) IRI promedio en cada pista menor a 3,5 m/km." (su explicación va con él)
+GRUPO_MAX = 1500         # tope de caracteres de un inciso armado con un rótulo y sus ítems
+TABLA_MAX = 2500         # tope de un inciso armado con filas de tabla seguidas
+
+
+def _es_item(t: str) -> bool:
+    return bool(_RE_ENUMERACION.match(t))
+
+
+def _es_rotulo(t: str) -> bool:
+    t = t.strip()
+    return len(t) <= ROTULO_MAX and t.endswith(":") and "\n" not in t
+
+
+def _abre(t: str) -> bool:
+    """Termina en ":": introduce lo que sigue (rótulo, "Donde:", "deberá incluir lo siguiente:")."""
+    return t.rstrip().endswith(":")
+
+
+def _es_tabla(t: str) -> bool:
+    filas = [x for x in t.splitlines() if x.strip()]
+    return bool(filas) and all(_RE_FILA.search(x) for x in filas)
 
 
 def _parrafos_logicos(parrafos: list) -> list:
-    """Une párrafos ORIGINALES (sin cambios de circulares) que el OCR cortó: el anterior no termina la frase y el
-    siguiente no empieza una enumeración, o el siguiente empieza con minúscula. El texto unido sigue siendo la
-    unión literal de las líneas; los párrafos modificados no se tocan (sus versiones quedan intactas)."""
+    """Une párrafos ORIGINALES (sin cambios de circulares) en incisos que siguen la estructura del texto. El texto
+    unido sigue siendo la unión literal de las líneas; los párrafos modificados no se tocan.
+
+    - Frase cortada por el OCR o la visión: el anterior no termina la frase y el siguiente no es un ítem, o el
+      siguiente empieza con minúscula (un ítem "a)", "i)" no cuenta como minúscula).
+    - Introducción + contenido: un párrafo que termina en ":" ("Umbral:", "Donde:", "…deberá incluir:") abre un
+      grupo con lo que introduce, los ítems que siguen y la explicación de cada ítem corto, hasta otra
+      introducción, un texto que no es ítem tras un ítem largo, o GRUPO_MAX caracteres. Un rótulo corto
+      ("i) Pavimento Asfáltico:") siempre abre su propio inciso.
+    - Subtítulo: un ítem corto ("vi) Señalización.", "b) niveles de iluminancia.") que no sigue a otro ítem se une
+      con el párrafo siguiente si este no es ítem, aunque termine en punto (en una lista, el último ítem corto
+      sigue a otro ítem y no se une con el texto de después).
+    - Filas de tabla seguidas forman un solo inciso (hasta TABLA_MAX), junto con su título ("Tabla 2-11 …") o la
+      introducción que termina en ":"."""
     from .consolidar import Parrafo
 
-    salida = []
+    def original(par) -> bool:
+        return not par.acto and not par.cita and len(par.segmentos) == 1
+
+    salida: list = []
+    grupo = None             # {"ultimo": texto del último trozo} si salida[-1] es un grupo de rótulo abierto
+    entradas: list[str] = []   # textos de los párrafos de entrada, en orden
+    solo = False               # salida[-1] es un único párrafo de entrada (sin uniones)
     for par in parrafos:
         previo = salida[-1] if salida else None
-        original = not par.acto and not par.cita and len(par.segmentos) == 1
-        if previo is not None and original and not previo.acto and not previo.cita and len(previo.segmentos) == 1 \
+        b = par.texto.strip()
+        antes = entradas[-2] if len(entradas) >= 2 else ""     # el párrafo de entrada anterior a `previo`
+        entradas.append(b)
+        unir = False
+        if previo is not None and original(par) and original(previo) \
                 and previo.segmentos[0]["doc"] == par.segmentos[0]["doc"]:
-            a, b = previo.texto.rstrip(), par.texto.lstrip()
-            minuscula = b[:1].islower()
-            if minuscula or (not _RE_FIN_FRASE.search(a) and not _RE_ENUMERACION.match(b)):
-                s0, s1 = previo.segmentos[0], par.segmentos[0]
-                salida[-1] = Parrafo(previo.id, [{"doc": s0["doc"], "lineas": s0["lineas"] + s1["lineas"],
-                                                  "texto": s0["texto"] + "\n" + s1["texto"], "cuenta": True}])
-                continue
+            a = previo.texto.rstrip()
+            largo = len(a) + len(b)
+            minuscula = b[:1].islower() and not _es_item(b)
+            continua = minuscula or (not _RE_FIN_FRASE.search(a) and not _es_item(b) and not _es_tabla(b))
+            ultima = a.splitlines()[-1] if a else ""
+            subtitulo = (solo and _es_item(a) and len(a) <= SUBTITULO_MAX and not _es_item(antes)
+                         and not _es_item(b) and not _es_tabla(b) and not _abre(b))
+            if _es_tabla(b) and (_es_tabla(ultima) or _abre(a) or _RE_TITULO_TABLA.match(ultima)):
+                unir = largo <= TABLA_MAX                     # filas con su tabla, su título o su introducción
+            elif continua:
+                unir = True                                   # frase cortada
+            elif largo > GRUPO_MAX or _es_rotulo(b) or (_abre(b) and not _es_item(b)):
+                unir = False                                  # otra introducción abre su propio inciso
+            elif subtitulo:
+                unir = True
+            elif grupo is not None:
+                # dentro de un grupo: lo que introduce un ":", los ítems y la explicación de un ítem corto
+                ultimo = grupo["ultimo"]
+                unir = (_abre(ultimo) or _es_item(b)
+                        or (_es_item(ultimo) and len(ultimo) <= ITEM_CORTO and not _es_tabla(b)))
+            else:
+                unir = _abre(a)                               # la introducción va con lo que introduce
+        if unir:
+            s0, s1 = previo.segmentos[0], par.segmentos[0]
+            salida[-1] = Parrafo(previo.id, [{"doc": s0["doc"], "lineas": s0["lineas"] + s1["lineas"],
+                                              "texto": s0["texto"] + "\n" + s1["texto"], "cuenta": True}])
+            if grupo is not None or _abre(previo.texto):
+                grupo = {"ultimo": b}
+            solo = False
+            continue
         salida.append(par)
+        solo = original(par)
+        grupo = {"ultimo": b} if original(par) and _abre(b) else None
+    return salida
+
+
+def leer_agrupaciones(p) -> dict[str, list[tuple[int, int]]]:
+    """revision/incisos_correcciones.csv (articulo;desde;hasta;nota): las líneas desde–hasta (índice `i` de
+    cache/texto del PDF de las Bases) de ese artículo forman UN inciso. Lo escribe a mano el usuario o el agente
+    revisor-incisos tras mirar la página. Solo une párrafos originales consecutivos (la literalidad no cambia)."""
+    import csv
+
+    ruta = p.dir_revision / "incisos_correcciones.csv"
+    salida: dict[str, list[tuple[int, int]]] = {}
+    if not ruta.exists():
+        return salida
+    with ruta.open(encoding="utf-8-sig", newline="") as fh:
+        for f in csv.DictReader(fh, delimiter=";"):
+            try:
+                desde, hasta = int(f["desde"]), int(f["hasta"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            salida.setdefault(clave_numero((f.get("articulo") or "").strip()), []).append((desde, hasta))
+    return salida
+
+
+def agrupar_manual(parrafos: list, rangos: list[tuple[int, int]]) -> list:
+    """Une los párrafos originales consecutivos cuyas líneas caen todas dentro de un mismo rango."""
+    if not rangos:
+        return parrafos
+    from .consolidar import Parrafo
+
+    def rango_de(par):
+        if par.acto or par.cita or len(par.segmentos) != 1 or not par.segmentos[0]["lineas"]:
+            return None
+        ls = par.segmentos[0]["lineas"]
+        return next((r for r in rangos if r[0] <= min(ls) and max(ls) <= r[1]), None)
+
+    salida, previo_rango = [], None
+    for par in parrafos:
+        rango = rango_de(par)
+        if salida and rango is not None and rango == previo_rango:
+            s0, s1 = salida[-1].segmentos[0], par.segmentos[0]
+            salida[-1] = Parrafo(salida[-1].id, [{"doc": s0["doc"], "lineas": s0["lineas"] + s1["lineas"],
+                                                  "texto": s0["texto"] + "\n" + s1["texto"], "cuenta": True}])
+            continue
+        salida.append(par)
+        previo_rango = rango
     return salida
 
 
@@ -81,10 +198,12 @@ class Constructor:
     def __init__(self, p: Proyecto):
         self.p = p
         self.pr = Procesador(p, solo_cache=True)
+        self.agrupaciones = leer_agrupaciones(p)
         self.pr.procesar()
         self.actos = {a["acto"]: a for a in self.pr.actos}
         self.orden_acto = {a["acto"]: k for k, a in enumerate(self.pr.actos)}
-        self.acto_bases = next(a["acto"] for a in self.pr.actos if a["documento"] == self.pr.bases.id)
+        self.acto_bases = next(a["acto"] for a in self.pr.actos
+                               if a["documento"] == self.pr.bases.id and es_acto_bases(a))
         self.nodos: dict[str, dict] = {}
         self.orden: list[str] = []
         self.tablas: list[dict] = []
@@ -219,7 +338,7 @@ class Constructor:
 
     def _incisos(self, s, nodo: dict):
         usados: set[int] = set()
-        for k, par in enumerate(_parrafos_logicos(s.parrafos), 1):
+        for k, par in enumerate(agrupar_manual(_parrafos_logicos(s.parrafos), self.agrupaciones.get(s.numero, [])), 1):
             vigente = self.version(par.segmentos, True, par.acto or self.acto_bases,
                                    "original" if not par.acto else "modificacion", operacion=_operacion(s, par))
             self.agregar({"id": f"{nodo['id']}-i{k}", "tipo": "inciso", "numero": k, "titulo": f"inciso {k}",

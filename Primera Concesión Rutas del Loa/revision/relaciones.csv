@@ -191,11 +191,10 @@ LOA.D02.F0101;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44;2.7.3;elimina
 LOA.D02.F0101;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44;2.7.3;reemplaza_parrafo;P2;1553-1556;;;;aplicada;llm
 LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A1;reemplaza_texto;P39;;a) | b) | c) | d) | e);a)                   b)                   c);;aplicada;llm
 LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A1;reemplaza_texto;P44;;(Los montos serán expresados en pesos del 31 de diciembre de 2010);(Los montos serán expresados en pesos del 31 de diciembre de 2011);;aplicada;llm
-LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;elimina_texto;P1;;| Sistema de Transporte de Coordenadas | Gl |;;;aplicada;llm
-LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;elimina_texto;P1;;| Estacado de Eje Geométrico | Km |;;;aplicada;llm
+LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;elimina_texto;P1;;| Sistema de Transporte de Coordenadas | Gl | | Estacado de Eje Geométrico | Km |;;;aplicada;llm
 LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;reemplaza_texto;P4;;5.100 | PREPARACIÓN DEL AREA DE TRABAJO |  |;5100 | PREPARACIÓN DEL ÁREA DE TRABAJO |  |;;aplicada;llm
-LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;reemplaza_texto;P9;;613-4 | Excavación en Roca de Canales, Fosos y Contrafosos | m3 |;613-4 | Excavación en Roca de Canales, Fosos y Contrafosos | m3 | 0,473;;pendiente: donde_dice «613-4 | Excavación en Roca de Canales, Fosos y Con» no está en el texto vigente de A3;llm
-LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;reemplaza_texto;P13;;3 | Poste metálico de 10 m | Nº | 18,9000 4 | Poste metálico de 12 m | Nº | 17,1000;3 | Poste metálico de 10 m | N° | 17,1000 4 | Poste metálico de 12 m | N° | 18,9000;;aplicada;llm
+LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;reemplaza_texto;P13;;3 | Poste metálico de 10 m | Nº | 18,9000 4 | Poste metálico de 12 m | Nº | 17,1000;"3 | Poste metálico de 10 m | N° | 17,1000
+4 | Poste metálico de 12 m | N° | 18,9000";;aplicada;llm
 LOA.D02.F0102;LOA.D02.A1;Circular aclaratoria N°1 (2012-06-13);44,45,46;A3;reemplaza_texto;P13;;12a | Tubería Galvanizada 50 mm | Tira/3m | 1,7280;12a | Tubería Galvanizada 50 mm | Tira/3m | 1,9200;;aplicada;llm
 LOA.D03.F0001;LOA.D03.A1;Circular aclaratoria N°2 (2012-07-13);1;;anexo;;;;;;anexo;llm
 LOA.D03.F0002;LOA.D03.A1;Circular aclaratoria N°2 (2012-07-13);1;1.6.1;reemplaza_texto;P1;;por la Comisión de Apertura en acto público el día 24 de julio de 2012 a las 12:00 horas;por la Comisión de Apertura en acto público el día 5 de septiembre de 2012 a las 12:00 horas;;aplicada;llm
@@ -204,7 +203,7 @@ LOA.D04.F0004;LOA.D04.A1;Circular aclaratoria N°3 (2012-09-04);2;;anexo;;;;;;an
 LOA.D04.F0007;LOA.D04.A1;Circular aclaratoria N°3 (2012-09-04);2;1.6.1;reemplaza_texto;P1;;por la Comisión de Apertura en acto público el día 5 de septiembre de 2012 a las 12:00 horas;por la Comisión de Apertura en acto público el día 23 de octubre de 2012 a las 12:00 horas;;aplicada;llm
 LOA.D04.F0008;LOA.D04.A1;Circular aclaratoria N°3 (2012-09-04);3;1.6.3;reemplaza_texto;P1;;Ofertas Económicas se realizará el día 3 de octubre de 2012 a las 12:00 horas,;Ofertas Económicas se realizará el día 20 de noviembre de 2012 a las 12:00 horas,;;aplicada;llm
 LOA.D04.F0010;LOA.D04.A2;Circular aclaratoria N°3 (2012-09-04);5;;anexo;;;;;;anexo;llm
-LOA.D04.F0011;LOA.D04.A2;Circular aclaratoria N°3 (2012-09-04);5;1.6.1;reemplaza_texto;P1;;por la Comisión de Apertura en acto público el día 5 de septiembre de 2012 a las 12:00 horas;por la Comisión de Apertura en acto público el día 23 de octubre de 2012 a las 12:00 horas;;aplicada;llm
+LOA.D04.F0011;LOA.D04.A2;Circular aclaratoria N°3 (2012-09-04);5;;aclara;;;;;;copia de LOA.D04.F0007;regla
 LOA.D04.F0012;LOA.D04.A2;Circular aclaratoria N°3 (2012-09-04);5,6;;anexo;;;;;;anexo;llm
 LOA.D05.F0003;LOA.D05.A1;Circular aclaratoria N°4 (2012-09-07);2;;anexo;;;;;;anexo;llm
 LOA.D05.F0007;LOA.D05.A1;Circular aclaratoria N°4 (2012-09-07);3;1.4.5;aclara;;;;;;nota;llm
@@ -604,7 +603,9 @@ LOA.D07.F0051;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);28;3.2.1;reempla
 LOA.D07.F0052;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);28,29;3.2.2;reemplaza_articulo;;944-946;;;;aplicada;llm
 LOA.D07.F0055;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);29,30,31;A3;reemplaza_texto;P13;;12 | Tubería Galvanizada 20 mm | Tira/3m | 1,7280;12 | Tubería Galvanizada 20 mm | Tira/3m | 0,7780;;aplicada;llm
 LOA.D07.F0055;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);29,30,31;A3;reemplaza_texto;P16;;CS14 | Suministro de Uniones GGS Clásicas, D = 600 mm | Nº | 152.810;CS14 | Suministro de Uniones GGS Clásicas, D = 600 mm | N° | 152,810;;aplicada;llm
-LOA.D07.F0055;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);29,30,31;A3;agrega_parrafo;P17;1019-1019;;;;aplicada;llm
+LOA.D07.F0055;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);29,30,31;A3;agrega_parrafo;;1019-1019;;;;aplicada;llm
+LOA.D07.F0055;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);29,30,31;1.5.5;aclara;;;;;;nota;llm
+LOA.D07.F0055;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);29,30,31;;anexo;;;;;;anexo;llm
 LOA.D07.F0056;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);31;;anexo;;;;;;anexo;llm
 LOA.D07.F0057;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);31;;anexo;;;;;;anexo;llm
 LOA.D07.F0058;LOA.D07.A1;Circular aclaratoria N°5 (2012-10-22);31,32;1.5.5;aclara;;;;;;nota;llm

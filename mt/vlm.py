@@ -156,16 +156,18 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
 
     vlm = vlm or ModeloVLM(nombre)
     inicio_total = time.time()
-    # pdfium no es seguro entre hilos: se renderiza todo aquí; con OpenRouter las llamadas van en paralelo
-    trabajos = []
-    for f in pendientes:
+    # pdfium no es seguro entre hilos: se renderiza aquí, en el hilo principal, y las llamadas van en paralelo. Se
+    # renderiza por lotes (VLM_LOTE páginas): todo de una vez son ~4 MB por página (1.718 págs. ≈ 7 GB de RAM).
+    def preparar(f):
         doc = p.doc(f["documento"])
         n = f["pagina"]
         ocr = pagina_ocr(p, doc.id, n) or SIN_OCR          # sin OCR: solo visión (rotación 0)
         imagen = renderizar(doc.ruta, n, config.VLM_DPI)
         if ocr.get("rotacion"):
             imagen = imagen.rotate(-ocr["rotacion"], expand=True)
-        trabajos.append((f, doc, n, ocr, imagen))
+        return f, doc, n, ocr, imagen
+
+    lote = config.env_int("VLM_LOTE", 60)
 
     remoto = isinstance(vlm, (ModeloOpenRouter, ModeloMeta))
 
@@ -185,9 +187,18 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
 
     hilos = config.env_int("VLM_HILOS", 6) if remoto else 1
     from concurrent.futures import ThreadPoolExecutor
+    def lotes():
+        """(trabajo, futuro) en orden; el lote siguiente se renderiza mientras el pool trabaja en el actual, así que
+        en memoria hay a lo más dos lotes de imágenes."""
+        siguiente = [preparar(f) for f in pendientes[:lote]]
+        for ini in range(0, len(pendientes), lote):
+            trabajos = siguiente
+            futuros = [pool.submit(transcribir, t) for t in trabajos]
+            siguiente = [preparar(f) for f in pendientes[ini + lote: ini + 2 * lote]]
+            yield from zip(trabajos, futuros)
+
     with ThreadPoolExecutor(hilos) as pool:
-        futuros = [pool.submit(transcribir, t) for t in trabajos]
-        for i, (trabajo, fut) in enumerate(zip(trabajos, futuros), 1):
+        for i, (trabajo, fut) in enumerate(lotes(), 1):
             f, doc, n, ocr, _ = trabajo
             try:
                 texto, tokens, usado, segundos, truncado = fut.result()
@@ -210,7 +221,7 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
             }
             ruta = ruta_vlm(p, doc.id, n)
             ruta.parent.mkdir(parents=True, exist_ok=True)
-            ruta.write_text(json.dumps(resultado, ensure_ascii=False, indent=1), encoding="utf-8")
+            config.escribir(ruta, json.dumps(resultado, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"  [{i}/{len(pendientes)}] {doc.id} p{n:04d} · {tokens} tokens · {segundos}s · {usado} · "
                   + (f"similitud con OCR {resultado['similitud']:.2f}" if resultado["similitud"] is not None else "sin OCR")
                   + (" · ⚠ truncado" if resultado["truncado"] else ""),
@@ -252,5 +263,5 @@ def comparar(p: Proyecto) -> Path:
                f"<td valign=\"top\"><pre>{html.escape(r['texto_vlm'])}</pre></td>",
                "</tr></table>", ""]
     ruta = p.dir_revision / "comparacion_vlm.md"
-    ruta.write_text("\n".join(md) + "\n", encoding="utf-8")
+    config.escribir(ruta, "\n".join(md) + "\n", encoding="utf-8")
     return ruta

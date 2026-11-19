@@ -20,7 +20,7 @@ from pydantic import BaseModel, Field
 from rapidfuzz import fuzz
 
 from . import llm
-from .actos import leer_actos
+from .actos import es_acto_bases, leer_actos
 from .bases import documento_bases, leer_estructura
 from .consolidar import Estado, Seccion, buscar_en, titulo_y_cuerpo
 from .fragmentos import leer_fragmentos
@@ -183,6 +183,10 @@ def _correcciones(p: Proyecto) -> dict[str, list[Operacion]]:
     return salida
 
 
+COPIA_MIN = 60             # caracteres: un fragmento más corto ("II. BASES TÉCNICAS") no se compara
+COPIA_SIMILITUD = 90       # rapidfuzz.ratio entre fragmentos del mismo acto lógico
+
+
 class Procesador:
     def __init__(self, p: Proyecto, usar_llm: bool = True, solo_cache: bool = False):
         self.p, self.usar_llm, self.solo_cache = p, usar_llm, solo_cache
@@ -191,11 +195,15 @@ class Procesador:
         self.lineas = {d.id: leer_lineas(p, d.id) for d in p.documentos}
         self.actos = leer_actos(p)
         self.estado = Estado(p.id, self.bases.id, self.estructura, self.lineas[self.bases.id])
-        self.fragmentos = {d.id: leer_fragmentos(p, d.id) for d in p.documentos if d.id != self.bases.id}
+        from .fragmentos import ruta_fragmentos
+        self.fragmentos = {d.id: leer_fragmentos(p, d.id) for d in p.documentos
+                           if d.id != self.bases.id or ruta_fragmentos(p, d.id).exists()}
         self.correcciones = _correcciones(p)
         self.filas: list[dict] = []
         self.ajenos: list[dict] = []
         self.sin_respuesta: list[str] = []
+        self.copias: dict[str, str] = {}        # fragmento → fragmento anterior del que es copia (no se aplica)
+        self._inicios_punto: dict[str, set[int]] = {}
 
     # --- utilidades ---------------------------------------------------------------------------------
     def _libres(self, doc: str, ids: list[int]) -> list[dict]:
@@ -203,11 +211,26 @@ class Procesador:
                 if (doc, i) not in self.estado.usadas and not self.lineas[doc][i]["marginal"]]
 
     def _continuacion(self, doc: str, ultimo: int) -> list[dict]:
+        """Líneas que siguen al fragmento (texto nuevo que el corte dejó afuera). Se detiene donde empieza el punto
+        siguiente ("36. En 1.8.2.4 … se reemplaza el artículo…") o un bloque ("II. BASES TÉCNICAS"): eso es otro
+        fragmento, y si se mostrara el modelo podía aplicar su texto como parte de este (CN.D02.F0076 tomó el
+        artículo nuevo del punto 36 y el punto 36 quedó solo con su línea de instrucción)."""
+        from .fragmentos import RE_BLOQUE, RE_PUNTO, RE_PUNTO_EN
+
+        if doc not in self._inicios_punto:     # primera línea de cada fragmento que abre un punto o un bloque
+            self._inicios_punto[doc] = {f["lineas"][0] for f in self.fragmentos.get(doc, []) if f["lineas"] and (
+                (t := self.lineas[doc][f["lineas"][0]]["texto"]) and (RE_PUNTO.match(t) or RE_PUNTO_EN.match(t)
+                                                                       or RE_BLOQUE.match(t)))}
         salida = []
         for ln in self.lineas[doc][ultimo + 1:]:
             if len(salida) >= CONTINUACION:
                 break
-            if not ln["marginal"] and (doc, ln["i"]) not in self.estado.usadas:
+            if ln["marginal"]:
+                continue
+            # el punto siguiente es otro fragmento ("48. Se crea un nuevo artículo 1.9.11…"): no es continuación
+            if ln["i"] in self._inicios_punto[doc] or RE_PUNTO_EN.match(ln["texto"]) or RE_BLOQUE.match(ln["texto"]):
+                break
+            if (doc, ln["i"]) not in self.estado.usadas:
                 salida.append(ln)
         return salida
 
@@ -234,7 +257,10 @@ class Procesador:
                 return f"el artículo {op.articulo} no está entre los candidatos {sorted(claves)}"
             sec = self.estado.seccion(op.articulo) if op.articulo else None
             if sec and any(self.estado.parrafo(sec, x) is None for x in op.parrafos):
-                return f"párrafo inexistente en {sec.numero}: {op.parrafos}"
+                if op.operacion in ("reemplaza_texto", "elimina_texto") and op.donde_dice:
+                    op.parrafos = []          # etiqueta corrida: el "donde dice" literal se busca en todo el artículo
+                else:
+                    return f"párrafo inexistente en {sec.numero}: {op.parrafos}"
             if op.operacion in ("reemplaza_parrafo", "reemplaza_articulo", "agrega_parrafo", "agrega_articulo"):
                 if len(op.texto_nuevo) != 2 or op.texto_nuevo[0] > op.texto_nuevo[1]:
                     return f"{op.operacion} necesita texto_nuevo = [primera, última]"
@@ -254,11 +280,19 @@ class Procesador:
                     return f"debe_decir «{op.debe_decir[:50]}» no está en el fragmento"
                 pars = [sec.parrafos[self.estado.parrafo(sec, x)] for x in op.parrafos] if op.parrafos else sec.parrafos
                 if op.donde_dice and not any(buscar_en(op.donde_dice, par.texto) for par in pars):
-                    # el LLM eligió mal el artículo: si el texto citado está en otro candidato (uno solo), va ahí
-                    otros = [c for c in candidatos if c is not sec and not op.parrafos and _contiene(c, op.donde_dice)]
-                    if len(otros) != 1:
-                        return f"donde_dice «{op.donde_dice[:50]}» no está en el texto vigente de {sec.numero}"
-                    op.articulo = otros[0].numero
+                    # El "donde dice" es literal: si está en el artículo pero en otro párrafo (la numeración P# se
+                    # corre con los cambios anteriores), se corrige la etiqueta; si está en otro candidato (uno
+                    # solo), el LLM eligió mal el artículo y va ahí.
+                    donde = [k for k, par in enumerate(sec.parrafos) if buscar_en(op.donde_dice, par.texto)]
+                    if op.parrafos and len(donde) == 1:
+                        op.parrafos = [f"P{donde[0] + 1}"]
+                    elif not donde:
+                        otros = [c for c in candidatos if c is not sec and _contiene(c, op.donde_dice)]
+                        if len(otros) != 1:
+                            return f"donde_dice «{op.donde_dice[:50]}» no está en el texto vigente de {sec.numero}"
+                        op.articulo, op.parrafos = otros[0].numero, []
+                    else:
+                        return f"donde_dice «{op.donde_dice[:50]}» aparece en varios párrafos de {sec.numero}"
         return None
 
     def _aplicar(self, op: Operacion, frag: dict, acto: dict, permitidas: dict[int, dict], texto_frag: str,
@@ -315,8 +349,33 @@ class Procesador:
         return sec, None
 
     # --- recorrido ------------------------------------------------------------------------------------
+    def _copias(self, tareas: list[tuple[dict, dict]]) -> dict[str, str]:
+        """Fragmentos de circular que repiten uno anterior del MISMO acto lógico (mismo tipo y número, otro acto):
+        la resolución que aprueba la Circular N°3 trae los cambios en su parte resolutiva y el mismo PDF trae
+        después la carta de la circular con los mismos puntos. Se aplica solo la primera aparición."""
+        vistos: dict[tuple, list] = {}
+        salida = {}
+        for acto, frag in tareas:
+            if "circular" not in acto["tipo"] or not acto.get("numero") or frag["id"] in self.correcciones:
+                continue
+            doc = acto["documento"]
+            texto = re.sub(r"\s+", " ", " ".join(self.lineas[doc][i]["texto"] for i in frag["lineas"])).lower()
+            if len(texto) < COPIA_MIN:
+                continue
+            clave = (acto["tipo"], acto["numero"])
+            for otro_acto, otro_frag, otro_texto, otras_refs in vistos.get(clave, []):
+                if otro_acto != acto["acto"] and set(frag["refs"]) & set(otras_refs) \
+                        and fuzz.ratio(texto, otro_texto) >= COPIA_SIMILITUD:
+                    salida[frag["id"]] = otro_frag
+                    break
+            else:
+                vistos.setdefault(clave, []).append((acto["acto"], frag["id"], texto, frag["refs"]))
+        return salida
+
     def _preparar(self, acto: dict, frag: dict) -> dict | None:
         """Lo que necesita el LLM para un fragmento, según el estado vigente (None = no se consulta)."""
+        if frag["id"] in self.copias:
+            return None
         doc = acto["documento"]
         lineas = self._libres(doc, frag["lineas"])
         if not lineas or frag["ajeno"]:
@@ -351,9 +410,10 @@ class Procesador:
         from concurrent.futures import ThreadPoolExecutor
 
         dir_llm = self.p.carpeta / "cache" / "llm"
-        tareas = [(a, f) for a in self.actos if a["documento"] != self.bases.id
+        tareas = [(a, f) for a in self.actos if not es_acto_bases(a)
                   and not (solo_docs and a["documento"] not in solo_docs)
                   for f in self.fragmentos[a["documento"]] if f["acto"] == a["acto"]]
+        self.copias = self._copias(tareas)
         precarga: dict[str, object] = {}
         pool = ThreadPoolExecutor(hilos) if (self.usar_llm and not self.solo_cache and hilos > 1) else None
 
@@ -373,6 +433,12 @@ class Procesador:
                 doc = acto["documento"]
                 if frag["ajeno"] and self._libres(doc, frag["lineas"]):
                     self.ajenos.append(frag)
+                    continue
+                if frag["id"] in self.copias:           # su texto queda libre: vincular lo cuelga como acto posterior
+                    self._fila(frag, acto, Operacion(operacion="aclara"), f"copia de {self.copias[frag['id']]}",
+                               "regla")
+                    if not self.solo_cache:
+                        print(f"    {frag['id']} → copia de {self.copias[frag['id']]} (no se aplica)", flush=True)
                     continue
                 if pool:
                     precargar(k)

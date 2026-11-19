@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.00074,
+ "usage": {
+  "completion_tokens": 1495,
+  "prompt_tokens": 4413,
+  "total_tokens": 5908,
+  "completion_tokens_details": {
+   "reasoning_tokens": 542
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACIÓN\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"5.1 PARQUE DE LAS ÉTNIAS\", \"5.1 PARQUE DE LAS ÉTNIAS\", \"5.1 PARQUE DE LAS ÉTNIAS\", \"5.1 PARQUE DE LAS ÉTNIAS\", \"5.1 PARQUE DE LAS ÉTNIAS\"], [\"1 ESPECIES VEGETALES\", \"\", \"\", \"\", \"\"], [\"1.1 Árboles\", \"\", \"\", \"\", \"\"], [\"1.1.1 Sauce Chileno\", \"C/U\", \"15,00\", \"0,3437\", \"5,15\"], [\"1.1.2 Sauce Llorón\", \"C/U\", \"19,00\", \"0,5093\", \"9,68\"], [\"1.1.3 Alcaparra\", \"C/U\", \"6,00\", \"0,1909\", \"1,15\"], [\"1.1.4 Peumo\", \"C/U\", \"2,00\", \"1,0690\", \"2,14\"], [\"1.1.5 Patagua\", \"C/U\", \"10,00\", \"0,4200\", \"4,20\"], [\"1.1.6 Ligustro\", \"C/U\", \"1,00\", \"0,1374\", \"0,14\"], [\"1.1.7 Manzano\", \"C/U\", \"1,00\", \"0,5093\", \"0,51\"], [\"1.1.8 Hacer\", \"C/U\", \"1,00\", \"0,3054\", \"0,31\"], [\"1.1.9 Tutores y Amarras\", \"C/U\", \"54,00\", \"0,0343\", \"1,85\"], [\"1.1.10 Enmienda y plantación\", \"C/U\", \"55,00\", \"0,0714\", \"3,93\"], [\"1.2 Arbustos\", \"\", \"\", \"\", \"\"], [\"1.2.1 Corona del Poeta\", \"C/U\", \"8,00\", \"0,1069\", \"0,86\"], [\"1.2.2 Paquerette\", \"C/U\", \"6,00\", \"0,0573\", \"0,34\"], [\"1.2.3 Mahonia\", \"C/U\", \"5,00\", \"0,3437\", \"1,72\"], [\"1.2.4 Berberis Rojo\", \"C/U\", \"1,00\", \"0,2673\", \"0,27\"], [\"1.2.5 Lirio Blanco\", \"C/U\", \"73,00\", \"0,1069\", \"7,80\"], [\"1.2.6 Enmienda y Plantación\", \"C/U\", \"93,00\", \"0,0593\", \"5,51\"], [\"1.3 Cubresuelos\", \"\", \"\", \"\", \"\"], [\"1.3.1 Docas\", \"C/U\", \"217,50\", \"0,0825\", \"17,93\"], [\"1.3.2 Vincas\", \"C/U\", \"242,00\", \"0,0825\", \"19,95\"], [\"1.3.3 Enmienda y Plantación\", \"C/U\", \"459,50\", \"0,0608\", \"27,94\"], [\"2 RELLENO\", \"\", \"\", \"\", \"\"], [\"2.1 Relleno\", \"M3\", \"12.400,00\", \"0,1909\", \"2.367,53\"], [\"3 CÉSPED\", \"\", \"\", \"\", \"\"], [\"3.1 Césped\", \"M2\", \"179,50\", \"0,0944\", \"16,94\"], [\"4 SOLERILLAS\", \"\", \"\", \"\", \"\"], [\"4.1 Solerillas\", \"ML\", \"456,00\", \"0,2291\", \"104,46\"], [\"5 GASTOS GENERALES Y UTILIDADES 35%\", \"\", \"\", \"\", \"\"], [\"5.1 Gastos Generales y Utilidades 35%\", \"GL\", \"0,35\", \"2.600,2998\", \"910,10\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"3.510,40\"]], \"notas\": \"NOTAS: 1.- No se considera ningún Cambio de Servicio\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:54",
+ "costo": 0.000541,
+ "usage": {
+  "completion_tokens": 607,
+  "prompt_tokens": 4199,
+  "total_tokens": 4806,
+  "completion_tokens_details": {
+   "reasoning_tokens": 381
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "37\n6 | ACTIVIDADES DE LA EXPLOTACIÓN Y CONSERVACIÓN DE LA OBRA\n\nPOLÍTICA DE DIVIDENDOS\nLa sociedad durante el ejercicio 2013 registró un\nresultado positivo equivalente a M$ 38.059.847.\n\nLa política de dividendos de la Sociedad, se en-\ncuentra supeditada a las obligaciones financieras\ncontraídas por la emisión de Bono. La distribu-\nción de dividendos se podrá dar cuando existan\nrecursos financieros disponibles y se cumplan las\nobligaciones o restricciones establecidas en los\ncontratos de financiamientos.\n\nDurante el año 2013 la sociedad no distribuyó\ndividendos.\n\nUTILIDAD DISTRIBUIBLE\nLa Sociedad no presenta un esquema respecto a\nla determinación de la utilidad distribuible, debido\na que durante este año no distribuyó dividendos.\n\nINFORMACIÓN SOBRE\nFILIALES Y COLIGADAS\nAl 31 de diciembre de 2013, la Sociedad no\ncuenta con filiales, coligadas o inversiones en\notras sociedades."
+}

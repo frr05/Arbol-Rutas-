@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000448,
+ "usage": {
+  "completion_tokens": 140,
+  "prompt_tokens": 4199,
+  "total_tokens": 4339,
+  "completion_tokens_details": {
+   "reasoning_tokens": 85
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "truncado": false,
+ "texto": "ANEXO Nº 7\n\nITEM 2\nNUEVOS PRECIOS UNITARIOS NO INCLUIDOS EN\nOFERTA TECNICA\n\n(2 HOJAS)\n\nGERMAN MILLAN\nInspector Fiscal"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:05",
+ "costo": 0.000839,
+ "usage": {
+  "completion_tokens": 1992,
+  "prompt_tokens": 4410,
+  "total_tokens": 6402,
+  "completion_tokens_details": {
+   "reasoning_tokens": 986
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Fecha de Entrega de la Infraestructura Existente:\", \"encabezados\": [\"Infraestructura existente\", \"Fecha de entrega\"], \"filas\": [[\"Av. Kennedy (1)\", \"El día de inicio del plazo de concesión indicado en 1.10.1 de las Bases de Licitación\"], [\"Av. Comodoro Arturo Merino Benítez\", \"El día de inicio del plazo de concesión indicado en 1.10.1 de las Bases de Licitación\"], [\"Av. Sor Teresa de Los Andes\", \"El día de inicio del plazo de concesión indicado en 1.10.1 de las Bases de Licitación.\"], [\"Desnivel Padre Hurtado\", \"1 de octubre de 2001\"], [\"Desnivel Gerónimo de Alderete\", \"31 de diciembre de 2002\"], [\"Puente La Dehesa\", \"31 de agosto de 2002\"]], \"notas\": \"(1) Considera toda la Av. Kennedy, a excepción de los desniveles de Padre Hurtado y Gerónimo de Alderete.\"}, {\"titulo\": \"Eje Costanera Norte - Oriente Poniente\", \"encabezados\": [\"Eje Costanera Norte - Oriente Poniente\", \"Ubicación\"], \"filas\": [[\"Puente Tabancura - Gran Vía\", \"Kilómetro 4\"], [\"Puente Centenario - Puente Los Saldes\", \"Kilómetro 10\"], [\"Puente El Cerro - Bifurcación Bellavista / Santa María\", \"Kilómetro 12,8\"], [\"Vivaceta - Walker Martínez\", \"Kilómetro 20\"], [\"Carrascal - Petersen\", \"Kilómetro 26\"]], \"notas\": null}, {\"titulo\": \"Eje Kennedy - Oriente Poniente\", \"encabezados\": [\"Eje Kennedy - Oriente Poniente\", \"\"], \"filas\": [[\"Estoril - Padre Hurtado\", \"Kilómetro 1,2\"], [\"Rotonda Pérez Zujovic - Puente Lo Saldes\", \"Kilómetro 7\"]], \"notas\": null}, {\"titulo\": \"Eje Costanera Norte - Oriente Poniente\", \"encabezados\": [\"Eje Costanera Norte - Oriente Poniente\", \"\"], \"filas\": [[\"Puente Tabancura - Gran Vía\", \"Kilómetro 4\"], [\"Puente Centenario - Puente Los Saldes\", \"Kilómetro 10\"], [\"Puente El Cerro - Bifurcación Bellavista / Santa María\", \"Kilómetro 12,8\"], [\"Recoleta - Vivaceta\", \"Kilómetro 17,5\"], [\"Vivaceta - Walker Martínez\", \"Kilómetro 20\"], [\"Petersen - Américo Vespucio Poniente\", \"Kilómetro 28,5\"]], \"notas\": null}, {\"titulo\": \"Eje Kennedy - Oriente Poniente\", \"encabezados\": [\"Eje Kennedy - Oriente Poniente\", \"\"], \"filas\": [[\"Estoril - Padre Hurtado\", \"Kilómetro 1,2\"], [\"Rotonda Pérez Zujovic - Puente Lo Saldes\", \"Kilómetro 7\"]], \"notas\": null}, {\"titulo\": \"Tipología de vehículos\", \"encabezados\": [\"Tipo\", \"Clasificación\"], \"filas\": [[\"1\", \"Motos y motonetas\"], [\"1\", \"Autos y camionetas\"], [\"1\", \"Autos y camionetas con remolque\"], [\"2\", \"Buses y Camiones\"], [\"3\", \"Camiones con remolque\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Categoría\", \"Tipo de Vehículo\", \"Factor (F)\"], \"filas\": [[\"1\", \"Motos y motonetas\", \"1,0\"], [\"1\", \"Autos y camionetas\", \"1,0\"], [\"1\", \"Autos y camionetas con remolque\", \"1,0\"], [\"2\", \"Buses y camiones\", \"2,0\"], [\"3\", \"Camiones con remolque\", \"3,0\"]], \"notas\": null}, {\"titulo\": \"Calendario de Pagos Concesionario\", \"encabezados\": [\"Nº Cuota\", \"Fecha de Pago\", \"Monto (UF)\"], \"filas\": [[\"1\", \"60 días de constituida la Sociedad Concesionaria\", \"154.300\"], [\"2\", \"270 días de constituida la Sociedad Concesionaria\", \"116.300\"], [\"3\", \"630 días de constituida la Sociedad Concesionaria\", \"58.200\"], [\"4\", \"990 días de constituida la Sociedad Concesionaria\", \"31.300\"]], \"notas\": null}]}"
+}

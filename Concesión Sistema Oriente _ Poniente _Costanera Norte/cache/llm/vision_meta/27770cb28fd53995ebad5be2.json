@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:54",
+ "costo": 0.000509,
+ "usage": {
+  "completion_tokens": 443,
+  "prompt_tokens": 4199,
+  "total_tokens": 4642,
+  "completion_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "30\n6 | ACTIVIDADES DE LA EXPLOTACIÓN Y CONSERVACIÓN DE LA OBRA\n\nCANALES DE RECAUDACIÓN\n\n%\n40%\n35%\n30%\n25%\n20%\n15%\n10%\n19%\n9%\n27%\n29%\n18%\n21%\n36%\n42%\nOficinas de Costanera Norte | Oficinas de pago externas | Pagos automáticos | Pagos vía internet\n2012 | 2013\n\nDentro de la amplia gama de alternativas de pa-\ngos que Costanera Norte ha habilitado para sus\nusuarios, durante el 2013 se destaca la creciente\nevolución que han tenido los pagos automáticos y\na través de Internet.\n\nEn el siguiente gráfico se pueden observar los me-\ndios de pago elegidos por nuestros usuarios y su\ncomparación respecto al ejercicio 2012: (izquierda)\n\nEl uso de los canales de pagos automáticos y vía\nInternet se incrementó en el 2013, lo que se ve\nreflejado en una variación positiva en ambos ca-\nnales, de un 17% en comparación al año 2012.\n\nPor el contrario, durante el mismo periodo se re-\ngistra una baja significativa en el pago presencial\nen las oficinas de la Concesionaria, correspon-\ndiente a un 53% comparada con el año anterior."
+}

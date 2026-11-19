@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:05",
+ "costo": 0.000598,
+ "usage": {
+  "completion_tokens": 890,
+  "prompt_tokens": 4195,
+  "total_tokens": 5085,
+  "completion_tokens_details": {
+   "reasoning_tokens": 137
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n2.2.2.13.4.5.5 SUBSISTEMA AUTOMÁTICO DE CLASIFICACIÓN DE VEHÍCULOS\nEl concesionario deberá especificar el sistema con el cual detectará y clasificará los vehículos. Para esto deberá\nespecificar claramente la forma en que lo realizará, ya sea por perfil vehicular, volumen u otro. De cualquier forma\ndeberá responder a las necesidades de clasificación indicadas en estas bases.\n\nEl sistema propuesto deberá contar con capacidades de autocalibración de modo de eliminar necesidades de ajustes\nen terreno, cada vez que sean encendidos.\n\nEl subsistema automático de clasificación deberá contener facilidades en su software que permitan variar las\nespecificaciones de clasificación en forma fácil y ejecutiva. Adicionalmente deberá tener la capacidad de recordar\na lo menos, los parámetros de dos configuraciones.\n\nEl software deberá contener todas las tareas necesarias para que guarde en forma independiente y para efectos de\nauditoría todos los datos por lo menos de los últimos 3 meses. Los datos deberán contener a lo menos, posición del\nvehículo, velocidad del vehículo, clasificación del vehículo .\n\nEl sistema propuesto deberá efectuar las siguientes funciones a lo menos:\n\n• Detección de presencia de vehículo\n• Detección de barras de remolque\n• Detección de vehículos muy poco espaciados (separación de vehículos)\n• Clasificación de vehículos\n• Velocidad del vehículo\n• Posición del vehículo dentro de la pista\n• Una señal de disparo a la Cámara del Sistema de Fiscalización para la captación de imagen\n• Adicionalmente deberá contener facilidades para el monitoreo del flujo de tráfico\n\nLa información recogida por el sistema deberá incluir a lo menos, la altura, el largo y el ancho del vehículo, su\nposición en la pista y su velocidad.\n\n2.2.2.13.4.5.6 SUBSISTEMA DE FISCALIZACIÓN DE INFRACCIONES\n\n2.2.2.13.4.5.6.1 INTRODUCCIÓN\nEl subsistema de fiscalización de infracciones por la importancia propia que reviste deberá ser un subsistema\nautónomo, que permita el registro de las imágenes de los vehículos que circulan por el punto de cobro que han\ncometido una posible infracción, que deberá funcionar día y noche, en ambientes que van de inviernos rigurosos a\nveranos calurosos.\n\nEl concesionario deberá demostrar experiencia de aplicaciones similares para peaje electrónicos abiertos sin\ncanalizar, así como la eficiencia del subsistema ofrecido en cada una de sus etapas. El producto debe corresponder\na un estándar comprobado en terreno.\n\nEl subsistema deberá contemplar a lo menos el control de las cámaras y de las fuentes de luz para las diferentes\npistas de tráfico que cubre el punto de cobro.\n\nEl concesionario deberá contemplar la forma de protección para sus equipos contra condiciones ambientales\nadversas.\n\nDebido a que la legislación Chilena exige la utilización de placas en la parte frontal y posterior del vehículo, el\nconcesionario deberá indicar cual placa patente se está capturando.\n\nLa iluminación necesaria para las cámaras de fiscalización de infracciones no deberá producir resplandor ni\ndistorsión indebida del visor. La iluminación no interferirá, ni siquiera deberá ser notoria para los conductores\nindependientemente de las condiciones ambientales, eliminando el riesgo de deslumbrar al conductor.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 159"
+}

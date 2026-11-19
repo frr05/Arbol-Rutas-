@@ -1,0 +1,272 @@
+{
+ "documento": "CN.D44",
+ "pagina": 86,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": "ANEXO N° 8 Programa de Ingenieria Convenio Complementario N° 2",
+   "encabezados": [
+    "Activity ID",
+    "Activity Description",
+    "Orig Dur",
+    "Early Start",
+    "Early Finish"
+   ],
+   "filas": [
+    [
+     "PSN020",
+     "Proyecto Definitivo",
+     "170",
+     "31DEC01",
+     "18JUN02"
+    ],
+    [
+     "PSN025",
+     "Aprobacion Organismo Correspondientes",
+     "155",
+     "14FEB02",
+     "18JUL02"
+    ],
+    [
+     "PSN030",
+     "Aprobacion I.F.",
+     "165",
+     "16MAR02",
+     "27AUG02"
+    ],
+    [
+     "PSN035",
+     "Correcciones",
+     "145",
+     "25APR02",
+     "16SEP02"
+    ],
+    [
+     "PSN040",
+     "Aprobacion I.F.",
+     "165",
+     "15MAY02",
+     "26OCT02"
+    ],
+    [
+     "",
+     "INGENIERIA TRAMOS 1-2-3a-9 (ORIENTE)",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Proyecto Desvios de Transito",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PD0005",
+     "Anteproyecto",
+     "75",
+     "28OCT01",
+     "10JAN02"
+    ],
+    [
+     "PD0010",
+     "Revision y Comentarios Organ. Correspondientes",
+     "75",
+     "27NOV01",
+     "09FEB02"
+    ],
+    [
+     "PD0015",
+     "Revision y Comentarios I.F.",
+     "75",
+     "27NOV01",
+     "09FEB02"
+    ],
+    [
+     "PD0020",
+     "Proyecto Definitivo",
+     "120",
+     "11JAN02",
+     "10MAY02"
+    ],
+    [
+     "PD0025",
+     "Aprobacion Organismos Correspondientes",
+     "120",
+     "10FEB02",
+     "09JUN02"
+    ],
+    [
+     "PD0030",
+     "Aprobacion I.F.",
+     "120",
+     "12MAR02",
+     "09JUL02"
+    ],
+    [
+     "PD0040",
+     "Correcciones",
+     "100",
+     "11APR02",
+     "19JUL02"
+    ],
+    [
+     "PD0050",
+     "Aprobacion I.F.",
+     "105",
+     "21APR02",
+     "03AUG02"
+    ],
+    [
+     "",
+     "Proyecto Estructuras Y Obras Accesorias+Drenaje",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PET0008",
+     "Anteproyecto",
+     "180",
+     "01MAY01",
+     "27OCT01"
+    ],
+    [
+     "PET0010",
+     "Revision y Control Organ. Correspondientes",
+     "180",
+     "01JUL01",
+     "27DEC01"
+    ],
+    [
+     "PET0015",
+     "Revision y Control I.F.",
+     "180",
+     "01JUL01",
+     "27DEC01"
+    ],
+    [
+     "PET0016",
+     "Proyecto Definitivo",
+     "390",
+     "15AUG01",
+     "08SEP02"
+    ],
+    [
+     "PET0020",
+     "Aprobacion Organismos Corespondientes",
+     "330",
+     "13NOV01",
+     "08OCT02"
+    ],
+    [
+     "PET0030",
+     "Aprobacion I.F.",
+     "335",
+     "13DEC01",
+     "12NOV02"
+    ],
+    [
+     "PET0040",
+     "Correcciones",
+     "335",
+     "22JAN02",
+     "22DEC02"
+    ],
+    [
+     "PET0050",
+     "Aprobacion I.F.",
+     "330",
+     "11FEB02",
+     "06JAN03"
+    ],
+    [
+     "",
+     "Proyecto Urbanistico y Paisajismo",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PU0001",
+     "Anteproyecto",
+     "120",
+     "28OCT01",
+     "24FEB02"
+    ],
+    [
+     "PU0003",
+     "Revision y Comentarios Organ. Correspondientes",
+     "90",
+     "27DEC01",
+     "26MAR02"
+    ],
+    [
+     "PU0005",
+     "Proyecto Definitivo",
+     "120",
+     "25FEB02",
+     "24JUN02"
+    ],
+    [
+     "PU0008",
+     "Aprobacion Organismo C.",
+     "90",
+     "26APR02",
+     "24JUL02"
+    ],
+    [
+     "PU0010",
+     "Aprobacion I.F.",
+     "100",
+     "26MAY02",
+     "02SEP02"
+    ],
+    [
+     "PU0015",
+     "Correcciones",
+     "80",
+     "05JUL02",
+     "22SEP02"
+    ],
+    [
+     "PU0020",
+     "Aprobacion I.F.",
+     "90",
+     "25JUL02",
+     "22OCT02"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Start Date",
+     "01APR00"
+    ],
+    [
+     "Finish Date",
+     "25AUG04"
+    ],
+    [
+     "Data Date",
+     "18MAY00"
+    ],
+    [
+     "Run Date",
+     "31AUG01 17:41"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

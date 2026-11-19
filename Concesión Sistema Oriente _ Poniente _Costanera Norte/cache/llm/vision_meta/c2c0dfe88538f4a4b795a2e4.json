@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000521,
+ "usage": {
+  "completion_tokens": 402,
+  "prompt_tokens": 4409,
+  "total_tokens": 4811,
+  "completion_tokens_details": {
+   "reasoning_tokens": 188
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 2-16 Se\\u00f1alizaci\\u00f3n Variable\", \"encabezados\": [\"Evento\", \"Tipo de se\\u00f1al\"], \"filas\": [[\"Tramo supera los 475 veh/calzada en 5 minutos, para calzada de tres pistas y 320 veh/calzada en 5 minutos para calzada de dos pistas.\", \"Indicar en se\\u00f1al aguas arriba, del anterior egreso, congesti\\u00f3n y dar alternativas.\"], [\"Accidente en la calzada.\", \"Disminuci\\u00f3n de velocidad, la pista ocupada y el evento.\"], [\"Lluvia o neblina.\", \"Velocidad m\\u00e1xima y alg\\u00fan tipo de advertencia.\"], [\"Trabajos de mantenci\\u00f3n.\", \"Alg\\u00fan tipo de advertencia.\"]], \"notas\": null}]}"
+}

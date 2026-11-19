@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000618,
+ "usage": {
+  "completion_tokens": 994,
+  "prompt_tokens": 4195,
+  "total_tokens": 5189,
+  "completion_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nnuevos montos cubiertos por el mecanismo (S_t) y tendrá las características señaladas en el numeral 1.11.7.3.5 a).\n\nLa modificación de los montos de servicios de deuda no afectará en ningún caso el valor de TC_o, el cual mantendrá su valor original y que consta en la Resolución indicada en el numeral 1.11.7.3.5 b) anterior.\n\nSi la solicitud y antecedentes acompañados no cumplen con los requisitos señalados en el presente convenio complementario, el DGOP otorgará al concesionario un plazo no superior a 15 días, para que complemente o subsane los errores u omisiones de la solicitud original. Subsanados los defectos u omisiones el DGOP, en un plazo de 15 días desde la complementación de la presentación original, dictará una Resolución con las mismas características y menciones de la señalada precedentemente. En caso contrario, la solicitud se entenderá como no presentada.\n\nEl valor de las inversiones complementarias calculado según los numerales 1.11.7.3.3 y 1.11.7.3.4. e) y que consta en la Resolución a que se refiere el numeral 1.11.7.3.5 a), no será modificado ni tampoco la obligación de ejecutarlas por la Sociedad Concesionaria.\n\nSe entenderá por refinanciamiento a la obtención por parte del concesionario de un nuevo crédito en la misma moneda del crédito original cuyo destino es el prepago o pago anticipado de éste último.\n\nAsimismo, la repactación corresponderá a una modificación del contrato de crédito convenida entre el concesionario y el financista cuyo objeto es alterar los montos futuros de pago o reembolso de servicio de la deuda (S_j).\n\nEl plazo promedio ponderado de los servicios de deuda se calculará de acuerdo con la siguiente expresión:\n\nPPP = ∑_{j=1}^{j=m} j × A_j / ∑_{j=1}^{j=m} A_j\n\ndonde,\nPPP Plazo promedio ponderado, con dos decimales.\nJ Período anual o semestral según corresponda, donde el valor j=1 corresponde al del primer monto de servicio de la deuda que se modifica.\nAj Pago por amortización del principal de la deuda correspondiente al período j.\nM Plazo total del nuevo perfil de pagos de servicio de la deuda contado desde el primer pago (j=1).\n\nc) El Mecanismo de Cobertura Cambiaria será en exclusivo beneficio del Contrato de Concesión a través de la Sociedad Concesionaria y cubrirá exactamente los montos de pago o reembolso de servicio de la deuda (St) del crédito individualizado en la Resolución indicada en 1.11.7.3.5 a) o 1.11.7.3.5 c) según corresponda, y las modificaciones que puedan existir por aplicación de lo dispuesto en 1.11.7.3.7 b).\n\nSin perjuicio de lo anterior, en el caso de la cesión o transferencia de la concesión, sea voluntaria o forzosa, el nuevo concesionario tendrá derecho a requerir el otorgamiento del Mecanismo de Cobertura Cambiaria, debiendo cumplir para ello con los siguientes requisitos y condiciones:\n\n- La solicitud deberá presentarse en la Oficina de Partes de la DGOP a más tardar dentro del mes de agosto del año calendario correspondiente al del primer monto de servicio de deuda del crédito que se postula, previo al pago respectivo y, en todo caso, dentro de los 12 meses siguientes a la fecha de cesión o transferencia de la concesión.\n\n- El nuevo concesionario deberá presentar los antecedentes de la operación con el mismo nivel de detalle exigido al concesionario original, rigiendo para ello el mismo procedimiento de presentación, plazos y requisitos establecidos en los números 1.11.7.3.3 y 1.11.7.3.4 anteriores, en lo que corresponda.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 88"
+}

@@ -1,0 +1,99 @@
+{
+ "documento": "CN.D44",
+ "pagina": 91,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": "ANEXO N° 8 Programa de Ingenieria Convenio Complementario N° 2",
+   "encabezados": [
+    "Activity ID",
+    "Activity Description",
+    "Org Dur",
+    "Early Start",
+    "Early Finish"
+   ],
+   "filas": [
+    [
+     "PCA225",
+     "Aprobacion I.F.",
+     "65",
+     "12JAN02",
+     "17MAR02"
+    ],
+    [
+     "PCA230",
+     "Correcciones",
+     "55",
+     "21FEB02",
+     "16APR02"
+    ],
+    [
+     "PCA235",
+     "Aprobacion I.F.",
+     "60",
+     "13MAR02",
+     "11MAY02"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Start Date",
+     "01APR00"
+    ],
+    [
+     "Finish Date",
+     "25AUG04"
+    ],
+    [
+     "Data Date",
+     "18MAY00"
+    ],
+    [
+     "Run Date",
+     "31AUG01 17:41"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Date",
+    "Revision",
+    "Checked",
+    "Approved"
+   ],
+   "filas": [
+    [
+     "25SEP00",
+     "Revision 1",
+     "",
+     ""
+    ],
+    [
+     "14MAY01",
+     "Revision 2 (incluye Tunel Bajo Rio Mapocho",
+     "",
+     ""
+    ],
+    [
+     "30JUL01",
+     "Revision 3 (no incluye fecha inicio Construc",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

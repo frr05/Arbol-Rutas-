@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 119,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 793,
+ "segundos": 13.1,
+ "fecha": "2026-11-18 22:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 601,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n2.2.2.5.5 SERVICIOS\n\nEn este capítulo se especifican los estándares mínimos, que deberá cumplir el concesionario, en la elaboración del proyecto de ingeniería definitivo del túnel.\n\ni) Diseño del Sistema de Control\n\nEl Sistema de control será el resultado de la integración jerarquizada de todos los sistemas y subsistemas asociados al túnel, utilizando las ventajas del control tipo SCADA (software de Supervisión) y control distribuido, dando como resultado un sistema adaptado específicamente para el control del túnel y tráfico.\n\nSe exigirá que todos los equipos de monitorización y control se centralicen en un único sistema en que se integren todos los subsistemas en el centro de control y puedan interaccionar entre ellos. De esta forma no será precisa la actuación de más de un operador y se podrá conseguir una interacción entre todos los subsistemas con una funcionalidad única.\n\nLas prestaciones de la integración de todos los sistemas considerarán al menos:\n\n• Control de todos los sistemas desde un único puesto de operación.\n• Optimización del uso de la ventilación e iluminación en función del tráfico detectado.\n• Adecuación de la señalización a las condiciones reales del túnel (limitación de velocidad en función de las condiciones de visibilidad o del tráfico en cada momento, cierre del túnel con niveles demasiado altos de CO, etc.)\n• Enclavamiento automático de cámaras de TV y grabación de la imagen captada ante llamadas de teléfonos de emergencia, detecciones de alarma de incendio o extracción de extintores, detección de incidencias de tráfico.\n• Registro de todos los eventos y alarmas ocurridos en una base de datos única.\n• Visión del estado de todos los equipos con un solo vistazo a la pantalla general del sistema de control.\n\nEl diseño del sistema de control se basará en Unidades de Control principal o Master, instalada en uno de los portales del túnel (Bellavista). Cada una de ellas comandará y supervisará las instalaciones de cada uno de los sectores del túnel por medio de una red de unidades remotas conectadas a través de un bus de comunicación.\n\nSin embargo, las unidades de control remotas deberán tener la capacidad de utilizar la información indicada por los equipos de campo como medio de activación de elementos (alumbrado, ventilación o señalización) en caso de funcionamiento autónomo degradado, cumpliendo con los siguientes objetivos:\n\n- Poder manejar la iluminación y señalización en modo automático, aún con fallos en el ordenador del centro de control.\n\n- Tener lógica automática activa el mayor tiempo posible, aún con funcionamientos degradados.\n\n- Tener un control de tráfico en tiempo real con detección automática de incidentes que transmitan la correspondiente señal de alarma al sistema central y que sea capaz de controlar en modo local la señalización, de manera que aún con falta de conexión con el centro de control se pueda prevenir a los conductores. El sistema de control debe basarse en el siguiente ciclo:\n\nDETECCIÓN MEDIDA DE RIESGO →ADQUISICIÓN/ TRANSMISIÓN DE DATOS → PROCESO DE DATOS EN EL CENTRO DE CONTROL → TRANSMISIÓN DE DATOS/MANDO/SEÑALIZACIÓN\n\nEste ciclo no será rígido, de manera que el sistema se puede adaptar a condiciones particulares de uso o de estado con el fin de lograr mayor flexibilidad y fiabilidad. Así, por ejemplo, si falla la comunicación con el centro de control el proceso de datos se puede realizar por el propio equipo ubicado en la instalación.\n\nEl sistema de control tendrá como característica central la capacidad de integrar funcionalmente un amplio entorno de instalaciones (SOS, CCTV, Detección de incendios, Control de cuadros eléctricos, Control de grupos\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 118"
+}

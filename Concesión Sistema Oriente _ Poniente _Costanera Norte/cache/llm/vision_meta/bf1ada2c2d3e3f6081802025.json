@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000595,
+ "usage": {
+  "completion_tokens": 876,
+  "prompt_tokens": 4195,
+  "total_tokens": 5071,
+  "completion_tokens_details": {
+   "reasoning_tokens": 73
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n$T_t = \\begin{cases} TBFP_t \\\\ TBP_t \\\\ TS_t \\end{cases}$\n\ndonde:\nTBFP_t: Tarifa máxima base en período fuera de punta para el período temporal t definido de acuerdo al punto h) que se indica más adelante, en $/km\nTBP_t: Tarifa máxima base en período punta correspondiente al período temporal t definido de acuerdo al punto h) que se indica más adelante, en $/km\nTS_t: Tarifa máxima en período punta aplicable en condiciones de congestión de la vía, para el período temporal t definido de acuerdo al punto h) que se indica más adelante, en $/km\n• En Costanera Norte, el concesionario podrá cobrar tarifa en cada uno de los sectores que se indican en la tabla siguiente, para lo cual se aplicará lo indicado en 1.12.2 y 1.12.3:\n\nTabla 2-11\nTramos Costanera Norte Afectos a Tarifa\n\nSector | Tramo | Descripción | Longitud (Km)\n | Tramo 1 | Puente La Dehesa – Puente San Francisco | 0,7\n | Tramo 2 | Puente San Francisco – Puente Tabancura | 1,98\n | Tramo 3 | Puente Tabancura – Gran Vía | 2,22\n | Tramo 4 | Gran Vía – Lo Curro | 0,80\n | Tramo 5 | Lo Curro – Puente Centenario | 3,18\n1 | Tramo 6 | Puente Centenario – Puente Lo Saldes | 2,47\n | Tramo 7 | Puente Lo Saldes – Puente El Cerro | 0,85\n | Tramo 8 | Puente El Cerro – Bifurcación Bellavista / Santa María | 1,30\n | Tramo 9 | Bifurcación Bellavista / Santa María – Purísima | 2,35\n | Tramo 10 | Purísima – Recoleta | 0,95\n2 | Tramo 11 | Recoleta – Vivaceta | 1,16\n | Tramo 12 | Vivaceta – Walker Martínez | 3,09\n | Tramo 13 | Walker Martínez – Dorsal | 1,81\n | Tramo 14 | Dorsal – Carrascal | 1,79\n | Tramo 15 | Carrascal – Petersen | 2,24\n3 | Tramo 16 | Petersen – Américo Vespucio Poniente | 3,41\n\nEn la eventualidad que se produzca una subdivisión de estos tramos debido a la incorporación de nuevos accesos, se deberá considerar la nueva longitud resultante de esta subdivisión.\n\n• En Kennedy , el Concesionario sólo podrá cobrar tarifas en los puntos indicados en 1.12.2\n\n• Las tarifas estarán sometidas a las siguientes condiciones:\n\na) En Costanera Norte, todos los tramos que pertenezcan a un mismo sector señalado en la Tabla 1-8, deberán tener la misma tarifa T_t por período y sentido\n\nb) El concesionario tendrá derecho a cobrar una tarifa máxima base fuera de punta (TBFP) en todos los tramos y sentidos de la vía concesionada, indicados en la tabla 1-11, para Costanera Norte, y en los puntos indicados en 1.12.2, para Kennedy, en cualquier hora del día.\n\nc) El Concesionario siempre podrá cobrar la tarifa base punta (TBP) en aquellos tramos de la vía, horas y días que se definen en la tabla 1-12.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 92"
+}

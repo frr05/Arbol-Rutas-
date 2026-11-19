@@ -1,0 +1,71 @@
+{
+ "documento": "CN.D01",
+ "pagina": 177,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-7 Calzadas Nuevas Eje Kennedy",
+   "encabezados": [
+    "Tramo Estoril-Puente Lo Saldes",
+    "Vía Expresa / Longitud (Km)",
+    "Vía Expresa / Ancho (m)",
+    "Calle Local / (Km)",
+    "Calle Local / Ancho (m)"
+   ],
+   "filas": [
+    [
+     "Estoril – Puente P. Hurtado",
+     "0,8",
+     "10,5+10,5",
+     "0,7",
+     "7,0+7,0"
+    ],
+    [
+     "Puente P. Hurtado - Av. Las Tranqueras",
+     "-",
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Av. Las Tranqueras - Pte. Gerónimo de Alderete",
+     "-",
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Pte. Gerónimo de Alderete – Manquehue",
+     "-",
+     "-",
+     "-",
+     "-"
+    ],
+    [
+     "Manquehue - Av. Américo Vespucio",
+     "0,3",
+     "10,5",
+     "-",
+     "-"
+    ],
+    [
+     "Av. Américo Vespucio - Rot. Pérez Zujovic",
+     "0,7",
+     "1,0",
+     "-",
+     "-"
+    ],
+    [
+     "Rot. Pérez Zujovic - Puente Lo Saldes",
+     "0,2",
+     "2,0",
+     "*0,2",
+     "7,0"
+    ]
+   ],
+   "notas": "* Estas obras se refieren a los enlaces necesarios para las conexiones entre la Rotonda Pérez Zujovic y Av. Kennedy"
+  }
+ ]
+}

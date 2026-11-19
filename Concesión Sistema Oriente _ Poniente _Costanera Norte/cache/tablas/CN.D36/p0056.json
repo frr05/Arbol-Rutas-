@@ -1,0 +1,77 @@
+{
+ "documento": "CN.D36",
+ "pagina": 56,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:07",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "SB",
+     "Salida Bellavista (Ramal de Salida)",
+     "O-P",
+     "Salida Bellavista",
+     "2,185"
+    ],
+    [
+     "EP",
+     "Entrada Purísima (Ramal de Entrada)",
+     "O-P",
+     "Entrada Purísima",
+     "2,110"
+    ],
+    [
+     "EV",
+     "Entrada Vivaceta (Ramal de Entrada)",
+     "O-P",
+     "Entrada Vivaceta",
+     "1,116"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla 2-2 Tramificación Eje Kennedy",
+   "encabezados": [
+    "Tramo",
+    "Zona",
+    "Comuna",
+    "Subtramo",
+    "Longitud / (km) / Proyecto"
+   ],
+   "filas": [
+    [
+     "1",
+     "Oriente",
+     "Vitacura – Las Condes",
+     "Estoril – A. Vespucio",
+     "5.60"
+    ],
+    [
+     "1",
+     "Oriente",
+     "Vitacura – Las Condes",
+     "A. Vespucio – C. Norte",
+     "2.22"
+    ],
+    [
+     "Longitud Total",
+     "",
+     "",
+     "",
+     "7.82"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

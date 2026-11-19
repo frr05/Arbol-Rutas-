@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:36",
+ "costo": 0.001617,
+ "usage": {
+  "completion_tokens": 1618,
+  "prompt_tokens": 12935,
+  "total_tokens": 14553,
+  "completion_tokens_details": {
+   "reasoning_tokens": 992
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10225
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.0,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D56.F0024\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D56.F0025\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D56.F0026\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D56.F0027\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D56.F0028\", \"destino\": \"BL:1.7.9\"}, {\"fragmento\": \"CN.D56.F0029\", \"destino\": \"BL:1.7.9.1\"}, {\"fragmento\": \"CN.D56.F0030\", \"destino\": \"BL:1.9.5\"}, {\"fragmento\": \"CN.D56.F0032\", \"destino\": \"BL:1.7.17\"}, {\"fragmento\": \"CN.D56.F0035\", \"destino\": \"BL:1.7.3\"}, {\"fragmento\": \"CN.D56.F0036\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D56.F0037\", \"destino\": \"BL:1.8.1.1\"}, {\"fragmento\": \"CN.D56.F0038\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D56.F0039\", \"destino\": \"BL:1.8.1\"}, {\"fragmento\": \"CN.D56.F0040\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D56.F0041\", \"destino\": \"BL:1.9.5\"}, {\"fragmento\": \"CN.D56.F0042\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D56.F0043\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D56.F0044\", \"destino\": \"TEMA:multas\"}, {\"fragmento\": \"CN.D56.F0045\", \"destino\": \"TEMA:multas\"}, {\"fragmento\": \"CN.D56.F0046\", \"destino\": \"BL:1.3\"}, {\"fragmento\": \"CN.D56.F0047\", \"destino\": \"BL:1.5.3\"}, {\"fragmento\": \"CN.D56.F0049\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D56.F0051\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D56.F0052\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D56.F0053\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}]}"
+}

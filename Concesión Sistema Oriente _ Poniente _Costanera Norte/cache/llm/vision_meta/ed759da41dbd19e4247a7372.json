@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:18",
+ "costo": 0.000582,
+ "usage": {
+  "completion_tokens": 797,
+  "prompt_tokens": 4223,
+  "total_tokens": 5020,
+  "completion_tokens_details": {
+   "reasoning_tokens": 445
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "Las controversias que se susciten entre la Sociedad Concesionaria y el Ministerio de Obras\nPúblicas acerca de dichas compensaciones se resolverán en conformidad a lo señalado en\nel artículo 36º de la Ley de Concesiones de Obras Públicas.\n\n8. DENTRO DEL PLAZO de 10 días hábiles contados desde la total tramitación de la\npresente Resolución, tres transcripciones de ésta deberán ser suscritas ante notario por\nSociedad Concesionaria Costanera Norte S.A. en señal de aceptación de su contenido,\ndebiendo protocolizar ante el mismo uno de los ejemplares. Dentro de los cinco días\nhábiles siguientes, dos de las transcripciones debidamente suscritas deberán entregarse,\nuna en la Oficina de Partes de la Dirección General de Obras Públicas y otra en la\nCoordinación de Concesiones de Obras Públicas, ambas con una copia autorizada de la\nprotocolización efectuada.\n\n9. COMUNÍQUESE la presente Resolución a Sociedad Concesionaria Costanera Norte\nS.A., a la Coordinación de Concesiones de Obras Públicas, al Inspector Fiscal y demás\nservicios que corresponda.\n\nANÓTESE Y COMUNÍQUESE\n\nJORGE ALÉ YARAD\nIngeniero Civil Industrial\nDirector General de Obras Públicas\n\nREPUBLICA DE CHILE\nMINISTRO\nMINISTERIO DE HACIENDA\nVº Bº Sr. Ministro de Obras Públicas | Vº Bº Sr. Ministro de Hacienda\nHernán de Solminihac T.\nMINISTRO DE OBRAS PÚBLICAS\n\n9"
+}

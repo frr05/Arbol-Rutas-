@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000667,
+ "usage": {
+  "completion_tokens": 1234,
+  "prompt_tokens": 4199,
+  "total_tokens": 5433,
+  "completion_tokens_details": {
+   "reasoning_tokens": 631
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "2.6 MEDIDAS DE SEGURIDAD PREVENTIVAS.\n\n2.6.1 PROHIBICIÓN DE DETENCIÓN EN LA CALZADA.\n\nSe prohíbe la detención de vehículos en todas las calzadas de la vía concesionada, salvo en caso de situaciones de inmovilización forzosa.\n\nSe consideran inmovilizaciones forzosas las siguientes:\n\n• Detención dispuesta por Carabineros\n• Detención por falla mecánica.\n• Detención por paralización del tránsito, accidente, hechos de la naturaleza, tales como: rodados, nieve, inundación, neblina, etc.\n• Detención dispuesta por la Sociedad Concesionaria.\n\nLa prohibición de detención también se aplica a los vehículos de transporte de pasajeros, los que no podrán bajar o subir pasajeros en la calzada o las bermas de la vía concesionada, debiendo hacerlo fuera del Área de Concesión.\n\n2.6.2 INMOVILIZACIÓN FORZOSA POR FALLA MECÁNICA.\n\nEn caso de inmovilización forzosa por falla mecánica, el Usuario deberá cumplir el siguiente procedimiento:\n\n• En zona de túneles, encender las luces intermitentes de estacionamiento y esperar las instrucciones que le serán dadas por altavoz y/o en forma personal por funcionarios de la Sociedad Concesionaria.\n• En el resto de la vía concesionada, encender las luces intermitentes de estacionamiento y existiendo la posibilidad intentar colocar el vehículo en la berma que pudiera existir y colocar los triángulos de emergencia conforme a la normativa de tránsito vigente.\n\nEl Usuario deberá dar aviso inmediato a la Sociedad Concesionaria, mediante el Sistema de teléfonos de emergencia (S.O.S.) o llamando al Centro de Control al (56 2) 4900767, solicitando su asistencia. La Sociedad Concesionaria activará el sistema de emergencia, en forma inmediata, y despachará los equipos y personal necesarios para la adecuada asistencia al Usuario, quienes realizarán todas las acciones necesarias para minimizar situaciones de riesgo y luego remover el vehículo hasta un lugar seguro, que permita restablecer lo antes posible la circulación normal del tránsito.\n\n2.6.3 INMOVILIZACIÓN FORZOSA POR PARALIZACIÓN DEL TRÁNSITO.\n\nEn caso de inmovilización forzosa por paralización del tránsito, el Usuario deberá permanecer en la calzada en su pista correspondiente y encenderá las luces intermitentes de estacionamiento, las que podrá apagar cuando se estacionen vehículos detrás de él.\n\nQuedará prohibido en este caso, a excepción de los vehículos de emergencia de Carabineros, Bomberos, Ambulancias, la detención en la berma o circulación por la misma.\n\nLa Sociedad Concesionaria activará en forma inmediata las medidas de seguridad previstas, las cuales se detallan en el Plan de Gestión de Tránsito.\n\n. 23 ."
+}

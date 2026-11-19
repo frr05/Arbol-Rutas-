@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:43",
+ "costo": 0.000496,
+ "usage": {
+  "completion_tokens": 588,
+  "prompt_tokens": 3783,
+  "total_tokens": 4371,
+  "completion_tokens_details": {
+   "reasoning_tokens": 381
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.7.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\", \"P3\"], \"donde_dice\": \"Del mismo modo, la misma Resoluci\\u00f3n que nombre al Inspector Fiscal Titular, nombrar\\u00e1 un Inspector Fiscal Adjunto para cada uno de ellos, quienes actuar\\u00e1n como subrogantes en caso de impedimento del titular sin tener que acreditar esta condici\\u00f3n ante terceros.\", \"debe_decir\": \"Del mismo modo, la misma Resoluci\\u00f3n que nombre al Inspector Fiscal Titular, nombrar\\u00e1 un Inspector Fiscal Suplente para cada uno de ellos, quienes actuar\\u00e1n como subrogantes en caso de impedimento del titular sin tener que acreditar esta condici\\u00f3n ante terceros.\"}]}"
+}

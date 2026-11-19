@@ -1,0 +1,236 @@
+{
+ "documento": "CN.D71",
+ "pagina": 20,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:17",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Eje vial",
+    "Sector",
+    "Ubicación aproximada"
+   ],
+   "filas": [
+    [
+     "Eje Oriente – Poniente",
+     "1",
+     "Puente La Dehesa – Puente Tabancura"
+    ],
+    [
+     "Eje Oriente – Poniente",
+     "2",
+     "Puente Tabancura – Puente Lo Saldes"
+    ],
+    [
+     "Eje Oriente – Poniente",
+     "3",
+     "Puente Lo Saldes – Vivaceta"
+    ],
+    [
+     "Eje Oriente – Poniente",
+     "4",
+     "Vivaceta – Américo Vespucio"
+    ],
+    [
+     "Eje Kennedy",
+     "5",
+     "Estoril – Puente Lo Saldes"
+    ],
+    [
+     "Eje Oriente – Poniente",
+     "6",
+     "Américo Vespucio – Ruta 68"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Proveedor",
+    "Monto facturado M$"
+   ],
+   "filas": [
+    [
+     "Sacyr Chile S.A.",
+     "17.296.021"
+    ],
+    [
+     "Kapsch Trafficcom Ab",
+     "1.267.850"
+    ],
+    [
+     "Gestión Vial S.A.",
+     "1.140.027"
+    ],
+    [
+     "Sociedad de Recaudación y Pago de Servicios Ltda.",
+     "1.085.129"
+    ],
+    [
+     "Kapsch Trafficcom Chile S.A.",
+     "1.007.944"
+    ],
+    [
+     "Núcleo Paisajismo S.A.",
+     "873.012"
+    ],
+    [
+     "Chilectra S.A.",
+     "853.113"
+    ],
+    [
+     "Constr. de Pavimentos A. Bitumix S.A.",
+     "845.306"
+    ],
+    [
+     "Ace Seguros S.A.",
+     "802.058"
+    ],
+    [
+     "Grupo Costanera S.p.A.",
+     "705.003"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Marca",
+    "Tipo",
+    "Nº Solicitud",
+    "Fecha solicitud",
+    "Nº Registro",
+    "Fecha de registro",
+    "Clases",
+    "País"
+   ],
+   "filas": [
+    [
+     "Costanera Norte",
+     "Denominativa",
+     "486.128",
+     "15.05.2000",
+     "584.886",
+     "12.12.2000",
+     "37",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Etiqueta Mixta",
+     "491.675",
+     "30.06.2000",
+     "593.713",
+     "03.04.2001",
+     "37",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Denominativa",
+     "589.966",
+     "26.11.2002",
+     "728.478",
+     "29.06.2005",
+     "16",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Denominativa",
+     "654982",
+     "29.07.2004",
+     "717.199",
+     "09.02.2005",
+     "36",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Denominativa",
+     "654981",
+     "29.07.2004",
+     "717.200",
+     "09.02.2005",
+     "35",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Denominativa",
+     "654983",
+     "29.07.2004",
+     "721.831",
+     "31.03.2005",
+     "39",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Denominativa",
+     "654985",
+     "29.07.2004",
+     "717.197",
+     "09.02.2005",
+     "36",
+     "Chile"
+    ],
+    [
+     "Etiqueta",
+     "Etiqueta Simple",
+     "491.676",
+     "30.06.2000",
+     "589.385",
+     "01.02.2001",
+     "37",
+     "Chile"
+    ],
+    [
+     "Etiqueta",
+     "Etiqueta Simple",
+     "654.984",
+     "29.07.2004",
+     "717.198",
+     "09.02.2005",
+     "35",
+     "Chile"
+    ],
+    [
+     "Costanera Norte",
+     "Etiqueta Mixta",
+     "589.965",
+     "29.11.2002",
+     "736.285",
+     "17.10.2005",
+     "16",
+     "Chile"
+    ],
+    [
+     "Etiqueta",
+     "Etiqueta Simple",
+     "654.986",
+     "29.07.2004",
+     "736.284",
+     "17.10.2005",
+     "39",
+     "Chile"
+    ],
+    [
+     "Etiqueta",
+     "Etiqueta Simple",
+     "942.103",
+     "23.02.2011",
+     "916.433",
+     "01-02-2011",
+     "37",
+     "Chile"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

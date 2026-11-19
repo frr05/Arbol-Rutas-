@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:05",
+ "costo": 0.000703,
+ "usage": {
+  "completion_tokens": 1417,
+  "prompt_tokens": 4195,
+  "total_tokens": 5612,
+  "completion_tokens_details": {
+   "reasoning_tokens": 89
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n2.3.2.2 ESTRUCTURAS DESNIVELADAS\n\nPara dar continuidad a los ejes Costanera Norte y Kennedy con la red vial transversal existente, así como\npermitir la funcionalidad de la trama urbana circundante, el proyecto referencial considera las estructuras que se\ndetallan en la Tabla 2-11.\n\nTabla 2-11\nEstructuras Desniveladas\nEje Vial | Tramo | Estructura Desnivelada | Longitud (m) | (*)Ancho Calzada (m) | Pasillos (m)\nCostanera Norte | Puente La Dehesa – Puente Tabancura | Paso Inferior Ramal Raúl Labbé | 15 | 12 | 1,0 + 1,0\n |  | Enlace Ramal C- La Dehesa | 18 | 5,5(***) | 1,0 + 1,0\n |  | Paso Superior San Francisco | 92 | 28,0 | 0,5 + 0,5\n |  | Raúl Labbé | 26 | 15,0 | 2,0 + 2,0\n |  | Las Hualtatas | 34 | 10,5 | 1,0 + 3,0\n |  | Paso Superior Ramal A | 38 | 8,4 | 0,8 + 0,8\n |  | Enlace Ramal C – Tabancura | 20 | 7,0 | 0,8 + 0,8\n |  | Enlace Ramal D - Tabancura | 72 | 6,5(***) | 0,8 + 0,8\n | Puente Tabancura – Puente Centenario | Paso Inferior Gran Vía | 30 | 15,0 | 1,5 + 1,5\n |  | Paso Inferior Lo Curro | 90 | 28,0 | 0,5 + 0,5\n |  | Paso Inferior Ramal A | 32 | 6,0 (***) | 0,3 + 0,3\n |  | Paso Inferior Centenario–Oriente | 29 | 2x7 (**) | 2x(3 + 3)\n |  | Paso Inferior Centenario– Poniente | 29 | 2x5 (**) | 2x(3 +3)\n |  | Paso Inferior Ramal Centenario | 60 | 5,5 | 1,0 + 1,0\n | Puente Centenario – Bifurcación Bellavista | Paso Inferior Santa María | 64 | 7,6 | 0,3 + 0,3\n |  | Paso Superior Los Conquistadores | 13 | 11,0 | 1,0 + 1,0\n |  | Paso Inferior El Cerro | 40 | 7,5 | 0,3 + 0,3\n |  | Paso Inferior Pedro de Valdivia | 29 | 30,0 | 10,0+10,0\n | Bifurcación Bellavista – Vivaceta | Paso Inferior Purísima | 16 | 19 | 3,0 + 3,0\n |  | Paso Inferior Pdte. Edo. Frei M. 3 | 100 | 8 | 0,5 + 0,5\n |  | Paso Inferior Pdte. Edo. Frei M. 1 | 122 | 11,5 | 0,5 + 0,5\n |  | Paso Inferior Vivaceta | 124 | 31,5 | 0,5 + 0,5\n |  | Vivaceta 2- (Túnel) | 60 | 8 | 0,5 + 0,5\n | Vivaceta - W. Martínez | Paso Inferior Bulnes | 140 | 24,0 | 0,5 + 0,5\n |  | Paso Superior La Máquina | 36 | 28,0 | 0,5 + 0,5\n |  | Paso Inferior Walker Martínez | 78 | 13,5 | 0,5 + 0,5\n |  | Paso Inferior Jorge Hirmas | 20 | 6,0 (***) | 0,5 + 0,5\n | Walker Martínez – Petersen | Paso Superior Dorsal | 73 | 28 | 0,5 + 0,5\n |  | Paso Superior Carrascal | 33 | 28 | 0,5 + 0,5\n |  | Paso Superior Resbalón | 19 | 28 | 0,5 + 0,5\n |  | Paso Superior Petersen | 19 | 28 | 0,5 + 0,5\n | Petersen – Américo Vespucio | Paso Inferior A. Vespucio Poniente | 29 | 31,5 | 1,5 + 1,5\nKennedy | Estoril – Puente Lo Saldes | Paso Inferior Tabancura | 30 | 22,0 | 3,0 + 3,0\n |  | Paso Superior Las Condes | 37 | 10,5 | 1,0 + 1,0\n |  | Paso Superior A. de Córdova | 21 | 5,0 (***) | 2,0 + 2,0\n |  | Paso Inferior Rot. Pérez Zujovic | 26 | 7,0 | 1,0 + 1,0\n\n(*) este ancho incluye calzadas, bermas y mediana.\n(**) corresponden a estructuras gemelas.\n(***) corresponden a calzadas con una pista más bermas.\n\nEl Concesionario deberá proyectar la estructura “Paso Superior La Máquina” con un dimensionamiento\nadicional, tal que permita dar continuidad a las líneas férreas existentes en el sector.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 179"
+}

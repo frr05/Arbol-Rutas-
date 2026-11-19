@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.00055,
+ "usage": {
+  "completion_tokens": 653,
+  "prompt_tokens": 4199,
+  "total_tokens": 4852,
+  "completion_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "truncado": false,
+ "texto": "CONCESIÓN INTERNACIONAL SISTEMA\nORIENTE - PONIENTE - ANEXO 6 - ITEM 3\nPRESUPUESTO DE LAS NUEVAS OBRAS EN SE RECONOCE LA MAYOR INVERSION - TRAMO 4B\nSECTOR PURÍSIMA - INDEPENDENCIA\n\nITEM : F361.2.1.2, Tramo Bellavista - Vivaceta Sección \"D\"\nTOTAL | 712.103\n\nITEM : F361.2.1.3, Tramo Bellavista - Vivaceta Sección \"E\" Y \"F\"\nTOTAL | 203.504\n\nITEM : F361.2.1.4, Tramo Bellavista - Vivaceta Sección \"G\"\nTOTAL | 255.731\n\nITEM : F361.2.1.5, Tramo Bellavista - Vivaceta Sección Bajo Puentes\nTOTAL | 72.556\n\nITEM : F361.2.2.TB, Túnel De Entradas Y Salidas\nTOTAL | 186.049\n\nITEM : F361.2.4.TB, Salida Peatonal Lateral\nTOTAL | 31.481\n\nITEM : F361.2.20.TB, Ventilación Inv. Y Ext. En Túnel Obras Civiles\nTOTAL | 40.622\n\nITEM : F361.2.9, Remoción Y Recolocación Revestimiento Lecho\nTOTAL | 179.932\n\nITEM : F361.2.10.TB, Canalización Río Mapocho\nTOTAL | 60.770\n\nITEM : F361.2.13.TB, Tajamares Nuevos\nTOTAL | 4.730\n\nITEM : F361.2.17, Demolición Tajamares\nTOTAL | 1.892\n\nTOTAL TRAMO 4 b | UF | 1.749.369\n\nGERMAN MILLAN\nInspector Fiscal"
+}

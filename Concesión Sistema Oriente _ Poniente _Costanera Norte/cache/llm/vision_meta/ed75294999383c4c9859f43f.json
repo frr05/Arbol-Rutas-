@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000703,
+ "usage": {
+  "completion_tokens": 1415,
+  "prompt_tokens": 4199,
+  "total_tokens": 5614,
+  "completion_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "truncado": false,
+ "texto": "ITEM | DESCRIPCION | UNI | P. U. (UF)\nA20106 | Levantar Pavimento Provisorio | M2 | 0,0866\nA20108 | Solerillas De Islas | MI | 0,3535\nA20109 | Malla De Señalización | MI | 0,0646\nA20111 | Pintura | M2 | 0,1129\nA20116 | Gaviones 3 X 1 X 1 | Un | 5,7179\nA20117 | Defensas Camineras Provisorias | MI | 1,5907\nA20119 | Cilindro Delineador | Un | 1,2284\nA20120 | Señales Provisorias | Un | 4,5344\nA20121 | Barrera Delineadora | MI | 0,9168\nT0510C | 5.510.C Base Asfaltica | M3 | 2,9012\nT10.1.1 | Excavación | M3 | 0,2085\nT10.1.10 | Compuerta | Un | 44,0161\nT10.1.11 | Tubo Acustermic D = 1,5 M | MI | 9,2735\nT10.1.12 | Cámara De Inspección Nº2 ( Tipo B Emos Alt De 2,00 A 2,50 M) | GI | 40,1410\nT10.1.13 | Cámara De Inspección Nº3 ( Tipo A Emos Alt De 3,01 A 3,50 M) | GI | 43,0069\nT10.1.14 | Tapas De Cámaras H.A Para Calzada | Un | 4,5473\nT10.1.2 | Relleno | M3 | 0,9857\nT10.1.3 | Retiro De Excedentes | M3 | 0,4804\nT10.1.4 | Hormigón H-30 | M3 | 13,2024\nT10.1.5 | Hormigón H-20 | M3 | 11,9954\nT10.1.6 | Acero A44-28 H | Kg | 0,0395\nT10.1.7 | Juntas De Dilatación | MI | 0,8038\nT10.1.8 | Escalines | Un | 0,2336\nT10.1.9 | Grating | Un | 9,2271\nT10.3.1.1 | Excavación | M3 | 0,2085\nT10.3.1.2 | Relleno | M3 | 0,9857\nT10.3.1.3 | Hormigón H-30 | M3 | 13,2024\nT10.3.1.4 | Acero A44-28 H | Kg | 0,0395\nT10.3.1.5 | Juntas De Dilatación | MI | 0,6779\nT10.3.1.6 | Grating | M2 | 9,2271\nT10.3.2.1 | Hormigón H-40 | M3 | 8,8265\nT10.3.2.2 | Acero A44-28 H | Kg | 0,0395\nT10.3.2.3 | Moldaje | M2 | 1,0336\nT10.3.2.4 | Sistema De Postensado | GI | 547,7560\nT10010 | Trazado Y Niveles | M2 | 0,1472\nT10020 | Excavación Dados Fund.0.5x0.5x0.9 | M3 | 0,4091\nT10030 | Excavación Cimientos Corridos | M3 | 0,2557\nT10040 | Dados De Fundación 0.5x0.5x1.0m | M3 | 5,6844\nT10050 | Cimientos Corridos | M3 | 8,5606\nT10060 | Desarme Y Rearme Estructuras Soportantes | M2 | 0,4244\nT10070 | Base De Radier | M2 | 0,0826\nT10080 | Radier | M2 | 0,3918\nT10090 | Instalación Eléctrica | GI | 391,2543\nT10100 | Reinstalación Cubiertas | M2 | 0,5472\nT10110 | Reinstalación Revestim.Laterales | M2 | 0,7329\nT10210 | Trazado Y Niveles | M2 | 0,1472\nT10220 | Excavación Cimientos Corridos | M3 | 0,2557\nT10230 | Cimientos Corridos | M3 | 8,5606\nT10240 | Sobrecimientos 0.2x0.5m | M3 | 14,6570\nT10250 | Reubicación De Estructura Soportante | M2 | 0,8569\nT10260 | Reubicación De Estructura De Techumbre | M2 | 0,2341\nT10270 | Reubicación De Cubierta | M2 | 0,5472\nT10280 | Base De Radier | M2 | 0,0826\nT10290 | Radier | M2 | 0,3918\nT10295 | Instalación Eléctrica | GI | 48,9068\nT10310 | Trazado Y Niveles | M2 | 0,1472\nT10320 | Excavación Dados Fund.0.5x0.5x0.9 | M3 | 0,4091\nT10330 | Cimientos Corridos | M3 | 8,5606\nGERMAN MILLAN\nInspector Fiscal"
+}

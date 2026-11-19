@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000661,
+ "usage": {
+  "completion_tokens": 1101,
+  "prompt_tokens": 4413,
+  "total_tokens": 5514,
+  "completion_tokens_details": {
+   "reasoning_tokens": 320
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACION\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1 INFRAESTRUCTURA\", \"\", \"\", \"\", \"\"], [\"1.1 156 Relleno Estructural\", \"M3\", \"280,00\", \"0,5800\", \"162,40\"], [\"1.2 202 Excavaci\\u00f3n\", \"M3\", \"320,00\", \"0,1772\", \"56,70\"], [\"1.3 251 Moldajes Infra\", \"M2\", \"991,00\", \"1,1422\", \"1.131,92\"], [\"1.4 261 Acero A63-42h Infra\", \"KG\", \"24.560,00\", \"0,0341\", \"837,50\"], [\"1.5 271 Hormig\\u00f3n H-5\", \"M3\", \"8,00\", \"3,7169\", \"29,74\"], [\"1.6 276 Hormig\\u00f3n H30/40/10 Infra\", \"M3\", \"260,00\", \"4,6380\", \"1.205,88\"], [\"2 SUPERESTRUCTURA\", \"\", \"\", \"\", \"\"], [\"2.1 276 Hormig\\u00f3n H30/40/10 S\\u00faper\", \"M3\", \"90,00\", \"4,6380\", \"417,42\"], [\"2.2 261 Acero A63-42h S\\u00faper\", \"KG\", \"11.400,00\", \"0,0341\", \"388,74\"], [\"2.3 251 Moldajes S\\u00faper\", \"M2\", \"164,00\", \"1,1422\", \"187,32\"], [\"2.4 282 Losas De Aproximaci\\u00f3n\", \"M3\", \"19,00\", \"8,3879\", \"159,37\"], [\"2.5 Barbacanas\", \"C/U\", \"6,00\", \"0,4974\", \"2,98\"], [\"2.6 281 Hormig\\u00f3n Para Pavimento\", \"M3\", \"6,30\", \"5,3338\", \"33,60\"], [\"2.7 355 Baranda Mixta\", \"ML\", \"24,00\", \"6,9732\", \"167,36\"], [\"2.8 Alzaprimado Ptes Losa\", \"M2\", \"150,00\", \"1,4750\", \"221,25\"], [\"2.9 184 Defensas Camineras\", \"ML\", \"40,00\", \"0,9390\", \"37,56\"], [\"3 VARIOS\", \"\", \"\", \"\", \"\"], [\"3.1 541 Postes Se\\u00f1alizadores\", \"C/U\", \"4,00\", \"2,3351\", \"9,34\"], [\"3.2 551 Se\\u00f1alizaci\\u00f3n\", \"GL\", \"1,00\", \"88,5568\", \"88,56\"], [\"3.3 Impermeabilizaci\\u00f3n Tablero\", \"M2\", \"150,00\", \"0,3070\", \"46,05\"], [\"3.4 Impermeabilizaci\\u00f3n Muros\", \"M2\", \"420,00\", \"0,1161\", \"48,76\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"5.232,45\"]], \"notas\": null}]}"
+}

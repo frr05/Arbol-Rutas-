@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000551,
+ "usage": {
+  "completion_tokens": 549,
+  "prompt_tokens": 4413,
+  "total_tokens": 4962,
+  "completion_tokens_details": {
+   "reasoning_tokens": 172
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Nº\", \"Nombre\", \"Descripción\"], \"filas\": [[\"1\", \"Entrada Los Leones\", \"Conecta la autopista con Avenida Andrés Bello a la altura de Avenida Los Leones.\"], [\"2\", \"Salida La Concepción\", \"Conecta la autopista con Avenida Andrés Bello a la altura de calle Concepción.\"], [\"3\", \"Entrada Los Conquistadores\", \"Conecta la autopista con calle Los Conquistadores a la altura del Hotel Sheraton San Cristóbal.\"], [\"4\", \"Salida Bellavista\", \"Conecta la autopista con calle Los Conquistadores a la altura del Hotel Sheraton San Cristóbal.\"], [\"5\", \"Entrada Torres de Tajamar\", \"Conecta la autopista con Avenida Andrés Bello a la altura de las Torres de Tajamar.\"], [\"6\", \"Entrada Baquedano\", \"Conecta la autopista con Avenida Andrés Bello a la altura de la Plaza Baquedano.\"], [\"7\", \"Salida Bombero Núñez\", \"Conecta la autopista con calle Bellavista, entre calle Purísima y Avenida Bombero Núñez.\"], [\"8\", \"Entrada Purísima\", \"Conecta la autopista con calle Bellavista entre calle Purísima y Avenida Bombero Núñez.\"], [\"9\", \"Salida Forestal\", \"Conecta la autopista con Avenida Cardenal Caro frente al Parque Forestal.\"], [\"10\", \"Salida Recoleta\", \"Conecta la autopista con calle Artesanos a la altura de Avenida Recoleta.\"], [\"11\", \"Entrada Vivaceta\", \"Conecta la autopista con calle General Borgoño.\"]], \"notas\": null}]}"
+}

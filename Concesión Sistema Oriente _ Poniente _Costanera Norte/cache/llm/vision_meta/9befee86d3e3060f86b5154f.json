@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:07",
+ "costo": 0.000622,
+ "usage": {
+  "completion_tokens": 906,
+  "prompt_tokens": 4410,
+  "total_tokens": 5316,
+  "completion_tokens_details": {
+   "reasoning_tokens": 267
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"\", \"Tramo 2\", \"Puente San Francisco \\u2013 Puente Tabancura\", \"1,98\"], [\"\", \"Tramo 3\", \"Puente Tabancura \\u2013 Gran V\\u00eda\", \"2,22\"], [\"\", \"Tramo 4\", \"Gran V\\u00eda \\u2013 Lo Curro\", \"0,80\"], [\"\", \"Tramo 5\", \"Lo Curro \\u2013 Puente Centenario\", \"3,18\"], [\"\", \"Tramo 6\", \"Puente Centenario \\u2013 Puente Lo Saldes\", \"2,47\"], [\"2\", \"Tramo 7 a\", \"Puente Lo Saldes \\u2013 Puente Los Leones\", \"0,95\"], [\"2\", \"Tramo 7 b\", \"Puente Los Leones \\u2013 Puente La Concepci\\u00f3n\", \"1,00\"], [\"2\", \"Tramo 8\", \"Puente La Concepci\\u00f3n \\u2013 Puente Torres de Tajamar\", \"0,91\"], [\"2\", \"Tramo 9\", \"Puente Torres de Tajamar \\u2013 Pur\\u00edsima\", \"1,75\"], [\"2\", \"Tramo 10\", \"Pur\\u00edsima \\u2013 Recoleta\", \"0,95\"], [\"2\", \"Tramo 11\", \"Recoleta \\u2013 Vivaceta\", \"1,16\"], [\"3\", \"Tramo 12\", \"Vivaceta \\u2013 Walker Mart\\u00ednez\", \"3,09\"], [\"3\", \"Tramo 13\", \"Walker Mart\\u00ednez \\u2013 Dorsal\", \"1,81\"], [\"3\", \"Tramo 14\", \"Dorsal \\u2013 Carrascal\", \"1,79\"], [\"3\", \"Tramo 15\", \"Carrascal \\u2013 Petersen\", \"2,24\"], [\"3\", \"Tramo 16\", \"Petersen \\u2013 Am\\u00e9rico Vespucio Poniente\", \"3,41\"], [\"4\", \"Tramo 17\", \"Am\\u00e9rico Vespucio Poniente \\u2013 Acceso Aeropuerto\", \"1,05\"], [\"4\", \"Tramo 18\", \"Acceso Aeropuerto \\u2013 Ruta 68\", \"3,95\"]], \"notas\": null}, {\"titulo\": \"Tabla N\\u00b0 5\", \"encabezados\": [\"Denominaci\\u00f3n\", \"Punto de Cobro\", \"Sentido\", \"Entrada \\u2013 Salida que tarifica\", \"Longitud afecta a Cobro (Km.)\"], \"filas\": [], \"notas\": null}]}"
+}

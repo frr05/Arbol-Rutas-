@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:16",
+ "costo": 0.000666,
+ "usage": {
+  "completion_tokens": 1124,
+  "prompt_tokens": 4410,
+  "total_tokens": 5534,
+  "completion_tokens_details": {
+   "reasoning_tokens": 692
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\", \"\"], \"filas\": [[\"CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION\", \"CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION\", \"CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION\"], [\"Con Oficio N\\u00ba\", \"\", \"\"], [\"DEPART. JURIDICO\", \"\", \"\"], [\"DEPART. JURIDICO\", \"\", \"\"], [\"DEP. T. R. Y REGISTRO\", \"\", \"\"], [\"DEP. T. R. Y REGISTRO\", \"\", \"\"], [\"DEPART. CONTABIL.\", \"\", \"\"], [\"DEPART. CONTABIL.\", \"\", \"\"], [\"SUB. DEP. C. CENTRAL\", \"\", \"\"], [\"SUB. DEP. C. CENTRAL\", \"\", \"\"], [\"SUB. DEP. E. CUENTAS\", \"\", \"\"], [\"SUB. DEP. E. CUENTAS\", \"\", \"\"], [\"SUB. DEP. C. P. Y BIENES NAC.\", \"\", \"\"], [\"SUB. DEP. C. P. Y BIENES NAC.\", \"\", \"\"], [\"DEPART. AUDITORIA\", \"\", \"\"], [\"DEPART. AUDITORIA\", \"\", \"\"], [\"DEPART. V. O. P., U y T.\", \"\", \"\"], [\"DEPART. V. O. P., U y T.\", \"\", \"\"], [\"SUB. DEP. MUNICIP.\", \"\", \"\"], [\"SUB. DEP. MUNICIP.\", \"\", \"\"], [\"\", \"\", \"\"], [\"\", \"\", \"\"], [\"REFRENDACION\", \"REFRENDACION\", \"REFRENDACION\"], [\"REF. POR $\", \"\", \"\"], [\"IMPUTAC.\", \"\", \"\"], [\"ANOT. POR $\", \"\", \"\"], [\"IMPUTAC.\", \"\", \"\"], [\"DEDUC DTO.\", \"\", \"\"], [\"\", \"\", \"\"], [\"\", \"\", \"\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:12",
+ "costo": 0.000734,
+ "usage": {
+  "completion_tokens": 1464,
+  "prompt_tokens": 4413,
+  "total_tokens": 5877,
+  "completion_tokens_details": {
+   "reasoning_tokens": 556
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"\\u25aa\", \"Trinchera de Entrada y Salida\", \"F361.2.3.1\", \"5\", \"Como consecuencia del cambio del Proyecto de Ingenier\\u00eda del Nudo Vivaceta y la interferencia de lotes no expropiados a la fecha, se ha modificado el proyecto de la trinchera de salida en Vivaceta. Al no ser una actividad cr\\u00edtica se difiere su construcci\\u00f3n reemplaz\\u00e1ndolas por obras que pasan por el camino cr\\u00edtico de las obras.\", \"14.939\"], [\"\\u25aa\", \"Canalizaci\\u00f3n R\\u00edo Mapocho Pur\\u00edsima - Vivaceta\", \"F361.2.10.TB\", \"4B y 5\", \"Se considera conveniente no retirar en esta temporada el canal de desv\\u00edo en el sector.\", \"5.357\"], [\"\\u25aa\", \"Desv\\u00edo de R\\u00edo y Canal San Carlos\", \"F361.2.10.TC\", \"3C\", \"Se ha realizado un cambio del Proyecto y su posterior verificaci\\u00f3n a trav\\u00e9s de un modelo hidr\\u00e1ulico, para atender las exigencias de la Sociedad Canalista del Maipo con relaci\\u00f3n al Proyecto del sector de la desembocadura del Canal San Carlos.\", \"14.755\"], [\"\\u25aa\", \"Revestimiento del Lecho del R\\u00edo\", \"F361.2.11.TC\", \"3C\", \"Se ha realizado un cambio del Proyecto y su posterior verificaci\\u00f3n a trav\\u00e9s de un modelo hidr\\u00e1ulico, para atender las exigencias de la Sociedad Canalista del Maipo con relaci\\u00f3n al Proyecto del sector de la desembocadura del Canal San Carlos.\", \"72.464\"], [\"\\u25aa\", \"Tajamar Nuevos\", \"F361.2.13.TC\", \"3C\", \"Dado que este tema es oportuno que sea analizado por la Direcci\\u00f3n de Obras Hidr\\u00e1ulicas (DOH) antes de su aprobaci\\u00f3n se considera oportuno diferir la construcci\\u00f3n de estas obras para la temporada 2003 reemplaz\\u00e1ndolas por obras que pasan por el camino cr\\u00edtico y son necesarias para la seguridad del proyecto y de la ciudad.\", \"25.573\"], [\"\\u25aa\", \"T\\u00fanel Secci\\u00f3n Bajo el R\\u00edo\", \"Losa Inferior\", \"4B\", \"Se considera oportuno reemplazar la ejecuci\\u00f3n de obras de construcci\\u00f3n de losas inferior y excavaci\\u00f3n de t\\u00fanel por la construcci\\u00f3n de las losas superior y del revestimiento del r\\u00edo de tal manera de garantizar y minimizar cualquier riesgo de posibles inundaciones en el \\u00e1rea de intervenci\\u00f3n del r\\u00edo.\", \"164.349\"], [\"\\u25aa\", \"T\\u00fanel Secci\\u00f3n Bajo el R\\u00edo\", \"Excavaci\\u00f3n en t\\u00fanel\", \"4B\", \"Se considera oportuno reemplazar la ejecuci\\u00f3n de obras de construcci\\u00f3n de losas inferior y excavaci\\u00f3n de t\\u00fanel por la construcci\\u00f3n de las losas superior y del revestimiento del r\\u00edo de tal manera de garantizar y minimizar cualquier riesgo de posibles inundaciones en el \\u00e1rea de intervenci\\u00f3n del r\\u00edo.\", \"12.076\"], [\"\", \"\", \"\", \"\", \"TOTAL\", \"532.591\"]], \"notas\": null}]}"
+}

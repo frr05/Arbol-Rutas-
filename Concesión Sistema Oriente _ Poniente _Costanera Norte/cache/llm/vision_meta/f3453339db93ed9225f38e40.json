@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000593,
+ "usage": {
+  "completion_tokens": 761,
+  "prompt_tokens": 4409,
+  "total_tokens": 5170,
+  "completion_tokens_details": {
+   "reasoning_tokens": 211
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 2-11 Tramos Costanera Norte Afectos a Tarifa\", \"encabezados\": [\"Sector\", \"Tramo\", \"Descripci\\u00f3n\", \"Longitud (Km)\"], \"filas\": [[\"1\", \"Tramo 1\", \"Puente La Dehesa \\u2013 Puente San Francisco\", \"0,7\"], [\"1\", \"Tramo 2\", \"Puente San Francisco \\u2013 Puente Tabancura\", \"1,98\"], [\"1\", \"Tramo 3\", \"Puente Tabancura \\u2013 Gran V\\u00eda\", \"2,22\"], [\"1\", \"Tramo 4\", \"Gran V\\u00eda \\u2013 Lo Curro\", \"0,80\"], [\"1\", \"Tramo 5\", \"Lo Curro \\u2013 Puente Centenario\", \"3,18\"], [\"1\", \"Tramo 6\", \"Puente Centenario \\u2013 Puente Lo Saldes\", \"2,47\"], [\"2\", \"Tramo 7\", \"Puente Lo Saldes \\u2013 Puente El Cerro\", \"0,85\"], [\"2\", \"Tramo 8\", \"Puente El Cerro \\u2013 Bifurcaci\\u00f3n Bellavista / Santa Mar\\u00eda\", \"1,30\"], [\"2\", \"Tramo 9\", \"Bifurcaci\\u00f3n Bellavista / Santa Mar\\u00eda \\u2013 Pur\\u00edsima\", \"2,35\"], [\"2\", \"Tramo 10\", \"Pur\\u00edsima \\u2013 Recoleta\", \"0,95\"], [\"2\", \"Tramo 11\", \"Recoleta \\u2013 Vivaceta\", \"1,16\"], [\"3\", \"Tramo 12\", \"Vivaceta \\u2013 Walker Mart\\u00ednez\", \"3,09\"], [\"3\", \"Tramo 13\", \"Walker Mart\\u00ednez \\u2013 Dorsal\", \"1,81\"], [\"3\", \"Tramo 14\", \"Dorsal \\u2013 Carrascal\", \"1,79\"], [\"3\", \"Tramo 15\", \"Carrascal \\u2013 Petersen\", \"2,24\"], [\"3\", \"Tramo 16\", \"Petersen \\u2013 Am\\u00e9rico Vespucio Poniente\", \"3,41\"]], \"notas\": null}]}"
+}

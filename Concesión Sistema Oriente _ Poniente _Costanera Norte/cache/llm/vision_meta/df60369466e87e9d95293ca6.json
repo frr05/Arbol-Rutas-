@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000672,
+ "usage": {
+  "completion_tokens": 1157,
+  "prompt_tokens": 4409,
+  "total_tokens": 5566,
+  "completion_tokens_details": {
+   "reasoning_tokens": 834
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Item\", \"Descripci\\u00f3n\", \"Unidad\", \"Cantidad\", \"Valor UF\", \"Total UF\"], \"filas\": [[\"1\", \"Proyecto Vial\", \"Gl\", \"\", \"\", \"\"], [\"2\", \"Proyecto de Gesti\\u00f3n de Tr\\u00e1fico y Seguridad Vial\", \"\", \"\", \"\", \"\"], [\"2.1\", \"Gesti\\u00f3n de Tr\\u00e1fico\", \"Gl\", \"\", \"\", \"\"], [\"2.2\", \"Seguridad Vial\", \"Gl\", \"\", \"\", \"\"], [\"3\", \"Proyecto de Saneamiento, Drenaje y Plantas Elev.\", \"Gl\", \"\", \"\", \"\"], [\"4\", \"Proyecto de Estructuras\", \"Gl\", \"\", \"\", \"\"], [\"5\", \"Proyecto de Paisajismo\", \"Gl\", \"\", \"\", \"\"], [\"6\", \"Proyecto de Desv\\u00edos de Tr\\u00e1nsito\", \"Gl\", \"\", \"\", \"\"], [\"7\", \"Proyecto de Iluminaci\\u00f3n\", \"Gl\", \"\", \"\", \"\"], [\"8\", \"Proyecto de Semaforizaci\\u00f3n\", \"Gl\", \"\", \"\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\"], \"filas\": [[\"Subtotal 3.3.1 (UF)\", \"\"]], \"notas\": null}]}"
+}

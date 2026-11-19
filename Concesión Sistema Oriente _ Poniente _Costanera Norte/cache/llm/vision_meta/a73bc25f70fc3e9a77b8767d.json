@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 0.000511,
+ "usage": {
+  "completion_tokens": 349,
+  "prompt_tokens": 4413,
+  "total_tokens": 4762,
+  "completion_tokens_details": {
+   "reasoning_tokens": 160
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"C\\u00eda. de seguro\", \"Cobertura\", \"Vencimiento\", \"Moneda\", \"Monto\"], \"filas\": [[\"ACE Seguros S.A.\", \"Todo Riesgo Bienes F\\u00edsicos\", \"30-06-14\", \"UF\", \"14.580.000\"], [\"ACE Seguros S.A.\", \"Perjuicio por Paralizaci\\u00f3n\", \"30-06-14\", \"UF\", \"1.391.000\"], [\"AIG Chile\", \"Fidelidad Funcionaria\", \"09-10-14\", \"UF\", \"45.000\"], [\"Penta Security S.A.\", \"Responsabilidad Civil\", \"30-09-14\", \"UF\", \"600.000\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000836,
+ "usage": {
+  "completion_tokens": 1974,
+  "prompt_tokens": 4410,
+  "total_tokens": 6384,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1078
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-12 Per\\u00edodos Punta Lunes a Viernes H\\u00e1biles\", \"encabezados\": [\"Eje Vial\", \"Tramo\", \"Sentido\", \"Horario\"], \"filas\": [[\"Costanera Norte\", \"La Dehesa \\u2013 Vivaceta\", \"Oriente \\u2013 Poniente\", \"7:00 -10:00 12:00-15:00\"], [\"Costanera Norte\", \"La Dehesa \\u2013 Vivaceta\", \"Poniente \\u2013 Oriente\", \"12:00-15:00 18:00 - 21:00\"], [\"Costanera Norte\", \"Am\\u00e9rico Vespucio Poniente \\u2013 Lo Saldes\", \"Poniente \\u2013 Oriente\", \"7:00 -10:00 12:00-15:00\"], [\"Costanera Norte\", \"Am\\u00e9rico Vespucio Poniente \\u2013 Lo Saldes\", \"Oriente \\u2013 Poniente\", \"12:00-15:00 18:00 - 21:00\"], [\"Av. Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Oriente \\u2013 Poniente\", \"7:00 -10:00 12:00-15:00\"], [\"Av. Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Poniente \\u2013 Oriente\", \"12:00-15:00 18:00 - 21:00\"], [\"Av. Kennedy\", \"Rotonda P\\u00e9rez Z. \\u2013 Puente Lo Saldes\", \"Oriente \\u2013 Poniente\", \"7:00 -10:00 12:00-15:00\"], [\"Av. Kennedy\", \"Rotonda P\\u00e9rez Z. \\u2013 Puente Lo Saldes\", \"Poniente \\u2013 Oriente\", \"12:00-15:00 18:00 - 21:00\"]], \"notas\": null}, {\"titulo\": \"Tabla 1-12-1 Per\\u00edodos de Congesti\\u00f3n de Lunes a Viernes H\\u00e1biles\", \"encabezados\": [\"Eje Vial\", \"Tramo\", \"Sentido\", \"Horario\"], \"filas\": [[\"Costanera Norte\", \"La Dehesa \\u2013 Vivaceta\", \"Oriente \\u2013 Poniente\", \"7:30 -8:30 13:00-14:00\"], [\"Costanera Norte\", \"La Dehesa \\u2013 Vivaceta\", \"Poniente \\u2013 Oriente\", \"13:00-14:00 18:30-19:30\"], [\"Costanera Norte\", \"Vivaceta \\u2013 Lo Saldes\", \"Poniente \\u2013 Oriente\", \"7:30 -8:30\"], [\"Costanera Norte\", \"Vivaceta \\u2013 Lo Saldes\", \"Oriente \\u2013 Poniente\", \"18:30-19:30\"], [\"Av. Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Oriente \\u2013 Poniente\", \"7:30 -8:30 13:00-14:00\"], [\"Av. Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Poniente \\u2013 Oriente\", \"13:00-14:00 18:30-19:30\"], [\"Av. Kennedy\", \"Rotonda P\\u00e9rez Z. \\u2013 Puente Lo Saldes\", \"Oriente \\u2013 Poniente\", \"7:30 -8:30 13:00-14:00\"], [\"Av. Kennedy\", \"Rotonda P\\u00e9rez Z. \\u2013 Puente Lo Saldes\", \"Poniente \\u2013 Oriente\", \"13:00-14:00 18:30-19:30\"]], \"notas\": null}]}"
+}

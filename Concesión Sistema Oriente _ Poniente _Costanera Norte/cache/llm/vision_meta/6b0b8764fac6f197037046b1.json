@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000709,
+ "usage": {
+  "completion_tokens": 1445,
+  "prompt_tokens": 4199,
+  "total_tokens": 5644,
+  "completion_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.2,
+ "truncado": false,
+ "texto": "ITEM | DESCRIPCION | UNI | P. U. (UF)\n61212 | Provision De Cable T M 2 A W G 14 | M | 0,0532\n61213 | Provision De Cable N S Y A 16mm2 | M | 0,0616\n61214 | Provision De Cable N Y A 4mm2 P/Tierra | M | 0,0105\n61215 | Provision De Cable P R T 14 A W G | M | 0,0079\n61216 | Provision Electrodo Tierra Con Mordaza | Un | 0,3072\n61217 | Provision Poste Simple Vehicular | Un | 3,9160\n61218 | Provision Poste Simple Peatonal | Un | 3,1522\n61219 | Provision Poste Con Brazo | Un | 18,2230\n61220 | Provision Soporte Adosado P/Lampara Semaforo | Un | 0,6586\n61221 | Provision Soporte Colgado P/Lampara Semaforo | Un | 1,3464\n61222 | Provision Soporte Doble P/Lampara Semaforo | Un | 1,9142\n61223 | Provision Lampara 3x200mm Aluminio | Un | 8,1814\n61224 | Provision Placa De Respaldo 3 Cuerpos P/Lamp.Alum. | Un | 1,6029\n61225 | Provision Lampara 2x200mm + 2x300 Aluminio | Un | 14,4121\n61226 | Provision Placa De Respaldo 4 Cuerpos P/Lamp.Alum. | Un | 2,4043\n61227 | Provision Lampara Peatonal 2x300mm Aluminio | Un | 7,3281\n61228 | Provision De Caja Y Soporte Empalme | Un | 5,0980\n61229 | Provision Interruptor Automatico 10 A | Un | 0,3314\n61231 | Demarcacion C/Pintura Trafico Bca.Termopl. | M2 | 1,2946\n61232 | Demarcacion C/Pintura Trafico Amarillatermopl. | M2 | 1,2946\n61233 | Construccion Y Montaje Basamento Controlador | Un | 10,4998\n61234 | Instalacion Fotocelda | Un | 0,2288\n61235 | Construccion E Instalacion Espiras C/Cable P T R A W G 14 | MI | 0,4300\n61236 | Instalacion Cable Instrumentacion 1 Par | MI | 0,0354\n61237 | Construccion E Instalacion Canalizacion B/Acera | MI | 0,3785\n61238 | Construccion E Instalacion Canalizacion B/Calzada | MI | 2,1040\n61239 | Reposicion Calzada En Mat.Exist. | M2 | 3,8725\n61240 | Reposicion Acera En Mat.Exist. | M2 | 0,8738\n61241 | Construccion Camara Acera 0.4x0.5m | Un | 5,3402\n61242 | Construccion Camara Acera 0.6x0.7m | Un | 6,4933\n61243 | Construccion Camara Acera 0.6x1.1m | Un | 7,6489\n61244 | Construccion Camara Calzada 0.6x1.1m | Un | 7,6489\n61245 | Instalacion Cable T M Telefonico | MI | 0,0396\n61246 | Instalacion Cable N Y S A 16mm2 | MI | 0,0270\n61247 | Instalacion Cable N Y A 4mm2 P/Tierra | MI | 0,0209\n61248 | Instalacion Electrodo Tierra | Un | 0,2706\n61249 | Montaje Poste Simple Vehicular O Peatonal | Un | 2,1040\n61250 | Montaje Poste Con Brazo | Un | 3,8987\n61251 | Retiro Poste Simple | Un | 1,4148\n61252 | Retiro Poste Con Brazo | Un | 2,2180\n61253 | Retiro Lampara De Semaforo | Un | 0,3538\n61254 | Instalacion De Soporte Adosado P/Lamp.Semaforo | Un | 0,1145\n61255 | Instalacion De Soporte Colgado P/Lamp.Semaforo | Un | 0,2080\n61256 | Instalacion De Soporte Doble P/Lamp.Semaforo | Un | 0,1145\n61257 | Instalacion Lampara Poste Simple O Adosado | Un | 0,4161\n61258 | Instalacion Lampara Poste Con Brazo | Un | 0,8323\n61259 | Montaje Caja Y Soporte Empalme | Un | 2,2886\n61260 | Tramitacion Empalme Nuevo 10 A | Un | 25,6224\n61262 | Traslado De Ubicacion Empalme | Un | 16,1826\n61263 | Retiro Controlador | Un | 0,7281\n61264 | Retiro Caja Y Soporte Empalme | Un | 1,0404\n61265 | Instalacion Interruptor Automatico 10 A | Un | 0,1873\n61267 | Construccion De Aceras De Pastelon | M2 | 1,1097\n61268 | Construccion De Pavimento De Hormigon | M2 | 3,6989\n61269 | Unidad De Comunicacion Sistema Scat Telcom 12 | Un | 254,0120\n61270 | Controlador 4 Etapas S/Det. | Un | 288,4197\n61271 | Controlador 6 Etapas S/Det. | Un | 305,4580\n61272 | Controlador 8 Etapas S/Det. | Un | 325,8242\nGERMAN MILLAN\nInspector Fiscal"
+}

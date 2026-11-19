@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:26",
+ "costo": 0.000552,
+ "usage": {
+  "completion_tokens": 668,
+  "prompt_tokens": 4185,
+  "total_tokens": 4853,
+  "completion_tokens_details": {
+   "reasoning_tokens": 296
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.9,
+ "truncado": false,
+ "texto": "alude el artículo 1.7.17 de las Bases de Licitación, deben tener un plazo de vigencia mínimo de 12\nmeses, sin considerar las renovaciones de vigencia que éstas establezcan\n\n5. DÉJASE CONSTANCIA que las pólizas de seguro de responsabilidad civil por daños a terceros antes\nreferidas, en lo demás, deberán cumplir con las exigencias y requisitos establecidos en las\nrespectivas Bases de Licitación.\n\n6. DÉJASE CONSTANCIA que las modificaciones materia del presente Decreto Supremo, no generan\nperjuicios a las Sociedades Concesionarias respectivas, no siendo procedente ninguna compensación\npor parte del MOP.\n\n7. DENTRO DEL PLAZO de 10 días hábiles contados desde la publicación en el Diario Oficial del\npresente Decreto Supremo, tres transcripciones de éste serán suscritas ante notario por las\nrespectivas Sociedades Concesionarias, por separado, en señal de aceptación de su contenido,\ndebiendo protocolizarse ante el mismo notario uno de los ejemplares. Dentro de los cinco días\nhábiles siguientes, una de las transcripciones referidas precedentemente será entregada para su\narchivo a la Dirección General de Obras Públicas y la otra a la Fiscalía del Ministerio de Obras\nPúblicas, ambas deberán acompañarse de una copia autorizada de la protocolización efectuada.\n\nANÓTESE, TÓMESE RAZÓN Y PUBLÍQUESE\n\nMICHELLE BACHELET JERIA\nPRESIDENTA DE LA REPÚBLICA\n\nALBERTO UNDURRAGA VICUÑA\nMinistro de Obras Públicas\n\nALBERTO ARENAS DE MESA\nMinistro de Hacienda\n\nFiscal\n\nPágina 5 de 6"
+}

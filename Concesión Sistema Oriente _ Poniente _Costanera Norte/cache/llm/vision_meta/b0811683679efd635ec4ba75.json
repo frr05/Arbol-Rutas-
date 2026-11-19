@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:43",
+ "costo": 0.000785,
+ "usage": {
+  "completion_tokens": 1829,
+  "prompt_tokens": 4196,
+  "total_tokens": 6025,
+  "completion_tokens_details": {
+   "reasoning_tokens": 927
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.5,
+ "truncado": false,
+ "texto": "• FRAC : Corresponde a la Función de Fraccionamiento que\nconsiste en ajustar cada $50 el cobro del PTT. Esta función operará de la\nsiguiente manera: Si el remanente por sobre las centenas de pesos del valor\ndel PTT, debidamente reajustados es menor a $50, el fraccionamiento se hará\na la baja si dicho remanente se encuentra entre $1 y $24, y se hará al alza si\ndicho remanente se encuentra entre $25 y $49. Por su parte, si el remanente\npor sobre las centenas de pesos del valor del PTT, debidamente reajustados\nes mayor a $50, el fraccionamiento se hará a la baja si dicho remanente se\nencuentra entre $51 y $74, y se hará al alza si dicho remanente se encuentra\nentre $75 y $99.\n\nSe deja constancia que la diferencia de ingresos que se genere entre las tarifas PTT y TC,\nluego de aplicar el fraccionamiento, no será considerada, bajo ningún respecto, como\ningreso por recaudación de peajes o tarifas para efectos del cálculo del VPIm que trata el\nartículo 1.7.7.1 de las Bases de Licitación, debiendo considerarse en dicho cálculo solo los\ningresos que se hubieren generado al aplicar la tarifa TC, debidamente fraccionada.\n\nAsimismo, se deja constancia que en virtud de la implementación del sistema de cobro\nPago Tardío de Transacciones, que se dispone en el presente N°3; Sociedad\nConcesionaria AMB S.A podrá solicitar al Inspector Fiscal la autorización para desmantelar\ntotal o parcialmente, las casetas de peaje manual y la inhabilitación y/o acondicionamiento\nde la vialidad que opera bajo dicha modalidad, de conformidad con lo dispuesto en el\nartículo 2.7.18.3 de las Bases de Licitación.\n\n3.6. Aquellos usuarios que suscriban un Contrato de Arrendamiento de TAG con alguna de las\nSociedades Concesionarias de las obras públicas fiscales citadas en el presente N°3, los\ntránsitos del (los) vehículo(s) asociado(s) que haya(n) circulado por alguna de las\nautopistas con Sistema Electrónico de Cobro de tarifas hasta 3 (tres) días previos a la firma\nde dicho Contrato, sin haber adquirido el respectivo sistema complementario de cobro para\nusuarios poco frecuentes, serán reconocidos como tránsitos amparados bajo el Contrato,\ny por ende, se les considerará en los 3 (tres) días corridos anteriores a la firma como si\nhubiesen circulado con un medio de pago habilitado a valor pórtico. Esta situación se hará\nextensible tanto a los vehículos nuevos como usados que circulen con su placa patente\núnica y siempre que el vehículo no tenga un contrato vigente durante dicho plazo.\n\n3.7. Cada Sociedad Concesionaria, a través de sus sitios web y redes sociales, deberá informar\na los usuarios las condiciones de uso y de habilitación del sistema de cobro\ncomplementario denominado \"Pago Tardío de Transacciones\" (PTT), de acuerdo con lo\nseñalado en la presente resolución, en especial, los lugares de venta, plazos en que estará\ndisponible el cobro para realizar el pago, plazos máximos de compra, cobros, devoluciones\ny multas a las que se arriesgan si no cumplen con la compra de éste.\n\nPara ello se deberán utilizar los medios de comunicación con los usuarios que cada\nSociedad Concesionaria tenga disponibles, incluidos los canales de pago del respectivo\nsistema complementario de cobro para usuarios poco frecuentes, de acuerdo con los\ncanales estipulados en la presente resolución y a los establecidos en sus respectivas\nBases de Licitación.\n\n3.8. Se deja constancia que se mantiene plenamente vigente lo dispuesto en el Decreto\nSupremo MOP N°429, de fecha 16 de diciembre de 2011, y en el Decreto Supremo MOP\nN°160, de fecha 16 de marzo de 2012; respecto de las condiciones de cobro de tarifas o\n\nPágina 20 de 26"
+}

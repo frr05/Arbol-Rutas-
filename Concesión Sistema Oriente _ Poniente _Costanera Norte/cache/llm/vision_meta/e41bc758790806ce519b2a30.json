@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.0007,
+ "usage": {
+  "completion_tokens": 1293,
+  "prompt_tokens": 4410,
+  "total_tokens": 5703,
+  "completion_tokens_details": {
+   "reasoning_tokens": 106
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCIÓN\", \"UNIDAD\", \"P. U. (U.F.)\"], \"filas\": [[\"PROYECTO DE GESTIÓN DE TRÁFICO Y SEGURIDAD VIAL\", \"PROYECTO DE GESTIÓN DE TRÁFICO Y SEGURIDAD VIAL\", \"PROYECTO DE GESTIÓN DE TRÁFICO Y SEGURIDAD VIAL\", \"PROYECTO DE GESTIÓN DE TRÁFICO Y SEGURIDAD VIAL\"], [\"1.\", \"Señales Verticales\", \"\", \"\"], [\"1.1.\", \"Señales Reglamentarias\", \"\", \"\"], [\"1.1.1\", \"Velocidad Máxima\", \"Un\", \"2,986\"], [\"1.1.2\", \"Pare\", \"Un\", \"2,239\"], [\"1.1.3\", \"Ceda el Paso\", \"Un\", \"2,239\"], [\"1.1.4\", \"Señales Circulares\", \"Un\", \"2,239\"], [\"1.1.5\", \"Gran Dimensión (3x2 m.)\", \"Un\", \"22,394\"], [\"1.2.\", \"Señales Preventivas\", \"\", \"\"], [\"1.2.1.\", \"Preventiva de Salida\", \"Un\", \"3,359\"], [\"1.2.2.\", \"Preventiva de Acceso\", \"Un\", \"3,359\"], [\"1.2.3.\", \"Reducción de Pistas\", \"Un\", \"3,359\"], [\"1.2.4.\", \"Aumento de Pistas\", \"Un\", \"3,359\"], [\"1.3.\", \"Señales Informativas\", \"\", \"\"], [\"1.3.1.\", \"Señales Kilometradoras\", \"Un\", \"2,239\"], [\"1.3.2.\", \"Numeración de Salida\", \"Un\", \"2,986\"], [\"1.3.3.\", \"Informativa 2 Lecturas\", \"Un\", \"5,240\"], [\"1.3.4.\", \"Informativa 3 Lecturas\", \"Un\", \"5,240\"], [\"1.3.5.\", \"Informativas Especiales\", \"Un\", \"8,700\"], [\"1.3.6\", \"Letrero Tipo Bandera\", \"Un\", \"8,700\"], [\"1.3.7.\", \"Letrero Marco 2 pistas\", \"Un\", \"186,614\"], [\"1.3.8.\", \"Letrero Marco 1 pista\", \"Un\", \"261,259\"], [\"1.3.9.\", \"Estructuras Bandera\", \"Un\", \"223,937\"], [\"1.3.10\", \"Estructuras Marco\", \"Un\", \"223,937\"], [\"2.\", \"Señalización Horizontal\", \"\", \"\"], [\"2.1.\", \"Líneas Longitudinales\", \"\", \"\"], [\"2.1.1.\", \"Línea contínua (Acrílica )\", \"M2\", \"0,090\"], [\"2.1.2.\", \"Línea Segmentada(Term)\", \"M2\", \"0,220\"], [\"2.1.3.\", \"Líneas 1x 1 \\\"D\\\"\", \"M2\", \"0,634\"], [\"2.2.\", \"Marcas y Símbolos\", \"\", \"\"], [\"2.2.1.\", \"Flechas Fin de Pista (T)\", \"M2\", \"0,634\"], [\"2.2.2.\", \"Flechas Direccionales (T)\", \"M2\", \"0,634\"], [\"2.3.\", \"Achurados\", \"\", \"\"], [\"2.3.1.\", \"En \\\" V \\\" ( Acrílica )\", \"M2\", \"0,119\"], [\"2.3.2.\", \"Diagonal\", \"M2\", \"0,090\"], [\"2.4.\", \"Borde Alertador\", \"\", \"\"], [\"2.4.1.\", \"Líneas de Bermas\", \"M2\", \"0,224\"], [\"3.\", \"Elementos de Canalización y Balizamiento\", \"\", \"\"], [\"3.1.\", \"Tachas Reflectantes\", \"\", \"\"], [\"3.1.1.\", \"Tachas Tipo \\\"A\\\"\", \"Un\", \"0,450\"], [\"3.1.2.\", \"Tachas Tipo \\\"B\\\"\", \"Un\", \"0,450\"], [\"3.1.3.\", \"Tachones\", \"Un\", \"0,600\"], [\"3.1.4.\", \"Delineadores Franqueables\", \"Un\", \"0,448\"], [\"3.1.5.\", \"Delineadores Laterales\", \"Un\", \"0,082\"], [\"3.2.\", \"Hitos\", \"\", \"\"], [\"3.2.1.\", \"Hitos de Arista\", \"Un\", \"0,373\"], [\"3.2.2.\", \"Hitos de Vértice\", \"Un\", \"9,704\"], [\"3.2.3.\", \"Hitos Tubulares\", \"Un\", \"0,821\"], [\"3.3.\", \"Delineadores\", \"\", \"\"], [\"3.3.1.\", \"Delineadores Direccionales\", \"Un\", \"2,239\"], [\"3.3.2.\", \"Delineadores Verticales\", \"Un\", \"1,120\"], [\"3.3.3.\", \"Delineadores de Barrera\", \"Un\", \"0,060\"]], \"notas\": null}]}"
+}

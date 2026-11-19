@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D02",
+ "pagina": 67,
+ "archivo": "1_licitacion/Concesion-Sistema-Oriente-Poniente-Costanera-Norte-Circulares-Aclaratorias.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 805,
+ "segundos": 12.2,
+ "fecha": "2026-11-18 22:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 484,
+ "frac_rara_vlm": 0.118,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n$I_t = \\sum_{i=1}^{12} (I'_i)$\n\nDonde:\n\nI'$_i$: Son los Ingresos $devengados$ por la Sociedad Concesionaria por concepto de peajes, en el mes i del\naño calendario t de explotación de la concesión, calculados de acuerdo a lo solicitado en 1.7.8 punto 5,\nletra f).\n\n• Donde dice:\n\n“Considerando las definiciones anteriores, los Ingresos de la Sociedad Concesionaria (ING$_t$), que serán\nconsiderados para efectos de este mecanismo se calcularán de la siguiente manera:\n\n(1) Si en el año calendario t no existe una disposición normativa que regule el ingreso y\ncirculación de vehículos sin tag o transponder a una vía tarificada mediante un sistema de cobro\nelectrónico basado en dichos dispositivos, los ingresos de la Concesion que se considerarán\nserán los siguientes:\n\nING$_t$ = I$_t$ + I$_{IC,t}$ - I$_{INF,t}$\n\n(2) Si el 1 de Enero del año calendario t existe una disposición normativa que regule el ingreso y\ncirculación de vehículos sin tag o transponder a una vía tarificada mediante un sistema de cobro\nelectrónico basado en dichos dispositivos, los ingresos de la Concesión que se considerarán\nserán los siguientes:\n\nING$_t$ = I$_t$\n\nEn todo caso esta última expresión se usará siempre cuando el concesionario establezca un\nsistema de cobro no electrónico para usuarios poco frecuentes, según lo dispuesto en 1.14, a\nmenos que dicho sistema conlleve el uso de un distintivo en el vehículo que permita distinguir\neste caso de aquel en que existe una infracción al pago de la tarifa por no uso de dispositivo\nelectrónico.”\n\n• Debe decir:\n\n“Considerando las definiciones anteriores, los Ingresos de la Sociedad Concesionaria (ING$_t$), que serán\nconsiderados para efectos de este mecanismo se calcularán de la siguiente manera:\n\nING$_t$ = I$_t$ + I$_{IC,t}$ - I$_{INF,t}$\n\n$En todo caso, cuando el concesionario establezca un sistema de cobro no electrónico para usuarios poco$\n$frecuentes, según lo dispuesto en 1.14, se usará ING_t = I_t , a menos que dicho sistema conlleve el uso de$\n$un distintivo en el vehículo que permita distinguir este caso de aquel en que existe una infracción al pago$\n$de la tarifa por no uso de dispositivo electrónico.”$\n\n• Donde dice:\n\n“ii) Los ingresos percibidos por la Sociedad Concesionaria en el año calendario t (I$_t$) de operación,\ncalculados de acuerdo a lo indicado en a), deben ser superiores al 70% del Ingreso Potencial (IP$_t$)\ncalculado de acuerdo a lo indicado en d).”\n\n• Debe decir:\n\n“ii) Los ingresos $devengados$ por la Sociedad Concesionaria en el año calendario t (I$_t$) de operación,\ncalculados de acuerdo a lo indicado en a), deben ser superiores al 70% del Ingreso Potencial $del año$\n$calendario t (IP_t) de operación,$ calculado de acuerdo a lo indicado en d).\n\n13. En 1.11.7.3.5 $FORMALIZACIÓN DEL MECANISMO DE COBERTURA CAMBIARIA,$ se rectifica el artículo de\nla siguiente manera , letra a), cuarto párrafo, se elimina último punto, que señala:\n\nCIRCULAR ACLARATORIA N°5 SISTEMA ORIENTE - PONIENTE\n6"
+}

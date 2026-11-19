@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:22",
+ "costo": 0.001324,
+ "usage": {
+  "completion_tokens": 759,
+  "prompt_tokens": 11727,
+  "total_tokens": 12486,
+  "completion_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D47.F0113\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0114\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0115\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0116\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0117\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0118\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0119\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0120\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0121\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0122\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0123\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0124\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0125\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0126\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0127\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0128\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0129\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0130\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0131\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0132\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0133\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0134\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0135\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0136\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0137\", \"destino\": \"TEMA:obras\"}]}"
+}

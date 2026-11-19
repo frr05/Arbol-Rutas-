@@ -1,0 +1,109 @@
+{
+ "tarea": "vincular",
+ "modelo": "qwen/qwen3.7-flash",
+ "fecha": "2026-11-19 00:35",
+ "respuesta": {
+  "asignaciones": [
+   {
+    "fragmento": "[CN.D51.F0033]",
+    "destino": "TEMA:otros"
+   },
+   {
+    "fragmento": "[CN.D51.F0034]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0035]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0036]",
+    "destino": "TEMA:otros"
+   },
+   {
+    "fragmento": "[CN.D51.F0037]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0038]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0039]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0040]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0041]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0042]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0043]",
+    "destino": "FORMALIDAD"
+   },
+   {
+    "fragmento": "[CN.D51.F0044]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0045]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0046]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0047]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0048]",
+    "destino": "BL:1.13.1"
+   },
+   {
+    "fragmento": "[CN.D51.F0049]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0050]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0051]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0052]",
+    "destino": "BL:1.13.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0053]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0054]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0055]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0056]",
+    "destino": "BL:1.12.2"
+   },
+   {
+    "fragmento": "[CN.D51.F0057]",
+    "destino": "BL:1.12.2"
+   }
+  ]
+ }
+}

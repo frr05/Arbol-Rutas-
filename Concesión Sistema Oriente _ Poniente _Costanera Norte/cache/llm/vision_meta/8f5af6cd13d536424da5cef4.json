@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:12",
+ "costo": 0.000696,
+ "usage": {
+  "completion_tokens": 1276,
+  "prompt_tokens": 4413,
+  "total_tokens": 5689,
+  "completion_tokens_details": {
+   "reasoning_tokens": 753
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACION\", \"TOTAL UF\"], \"filas\": [[\"3 a PROYECTO DE INGENIERIA\", \"8.717,10\"], [\"3 b PREPARACION FAJA TRABAJO\", \"39.833,33\"], [\"3 c DESVIOS DE TRANSITO\", \"36.518,17\"], [\"3 d RAMPA ORIENTE\", \"30.181,52\"], [\"3 e ESTRUCTURA ORIENTE\", \"171.903,65\"], [\"3 f ZONA CENTRAL\", \"29.436,54\"], [\"3 g ESTRUCTURA PONIENTE\", \"156.917,70\"], [\"3 h RAMPA PONIENTE\", \"15.805,62\"], [\"3 i CALETERAS\", \"5.946,28\"], [\"3 j PAISAJISMO\", \"37.556,52\"], [\"3 k ELECTROMECANICA\", \"34.544,56\"], [\"3 l SANEAMIENTO\", \"38.806,89\"], [\"3 m DEMARCACION Y SENALIZACION\", \"25.427,90\"], [\"3 n SERVICIOS GENERALES\", \"11.537,90\"], [\"3 \\u00f1 TRABAJOS COMPLETADOS ANTERIORMENTE\", \"20.849,47\"], [\"SUB-TOTAL NUDO ESTORIL-TABANCURA\", \"663.983,15\"], [\"3 o CONSTRUCCION COLECTOR AGUAS LLUVIA\", \"80.891,70\"], [\"TOTAL PROYECTO Y OBRAS NUDO ESTORIL-TABANCURA\", \"744.874,85\"], [\"3 p SEGUROS DE CONSTRUCCION\", \"6.256,95\"], [\"3 q GASTOS DE ADMINISTRACION DE CONSTRUCCION\", \"4.060,38\"], [\"TOTAL NUDO ESTORIL-TABANCURA + Seguro\", \"755.192,18\"], [\"3 r COSTOS DE CONSERVACION, MANTENCION, OPERACION Y EXPLOTACION\", \"32.306,93\"], [\"3 s SEGUROS DE EXPLOTACION\", \"14.773,79\"], [\"TOTAL NUDO ESTORIL-TABANCURA + Seguro + mantenimiento paisajismo UF\", \"802.272,89\"]], \"notas\": \"NOTA: 1.- No se considera ning\\u00fan Cambio de Servicio\"}]}"
+}

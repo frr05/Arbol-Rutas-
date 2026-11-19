@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.000683,
+ "usage": {
+  "completion_tokens": 1209,
+  "prompt_tokens": 4413,
+  "total_tokens": 5622,
+  "completion_tokens_details": {
+   "reasoning_tokens": 859
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"SANEAMIENTO\", \"encabezados\": [\"Descripci\\u00f3n\", \"Unidad\", \"Cantidad\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"Revestimiento talud con suelo vegetal (*)\", \"m3\", \"359,3\", \"0,876\", \"314,75\"], [\"SUB TOTAL\", \"SUB TOTAL\", \"SUB TOTAL\", \"SUB TOTAL\", \"314,75\"]], \"notas\": \"(*) Nota: El item s\\u00f3lo incluye la provision y colocacion del suelo vegetal.\"}, {\"titulo\": \"ILUMINACION\", \"encabezados\": [\"Descripci\\u00f3n\", \"Unidad\", \"Cantidad\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"Postes y Luminaria instalados\", \"UND\", \"12\", \"21,07\", \"252,84\"], [\"Cableado\", \"ml\", \"1336\", \"0,12\", \"160,32\"], [\"Tablero\", \"UND\", \"1\", \"17,08\", \"17,08\"], [\"Mano de Obra\", \"Gl\", \"3\", \"33\", \"99,00\"], [\"Empalme\", \"UND\", \"1\", \"125,88\", \"125,88\"], [\"SUB TOTAL\", \"SUB TOTAL\", \"SUB TOTAL\", \"SUB TOTAL\", \"655,12\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"TOTAL ITEM 2.b.1\", \"UF\", \"3026,71\"], \"filas\": [], \"notas\": null}]}"
+}

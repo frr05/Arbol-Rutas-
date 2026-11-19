@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:41",
+ "costo": 0.000461,
+ "usage": {
+  "completion_tokens": 203,
+  "prompt_tokens": 4199,
+  "total_tokens": 4402,
+  "completion_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.4,
+ "truncado": false,
+ "texto": "ANEXO Nº 3\n\nEjemplo numérico y modelo de contabilización de los\nCostos del Convenio Complementario Nº 6, del numeral\n4.2.\n\n(2 HOJAS)\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE"
+}

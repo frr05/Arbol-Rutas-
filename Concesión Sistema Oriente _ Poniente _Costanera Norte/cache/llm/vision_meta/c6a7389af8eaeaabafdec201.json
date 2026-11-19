@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.000599,
+ "usage": {
+  "completion_tokens": 788,
+  "prompt_tokens": 4413,
+  "total_tokens": 5201,
+  "completion_tokens_details": {
+   "reasoning_tokens": 551
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACIÓN\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1 PRESUPUESTO POR PANTALLA PARAPIEDRA. UF = 17.190,78\", \"\", \"\", \"\", \"\"], [\"1.1 Pantalla Parapiedra Galvanizada y Pintada Tipo TSB 6 de 3 m. de altura, con Postes Tipo HA 140 con Placa Base Soldada y una Distancia entre si de 10 m.\", \"ML\", \"200,00\", \"21,5232\", \"4.304,63\"], [\"2 Gs Ge Y Uts.\", \"\", \"\", \"\", \"\"], [\"2.1 Gs Ge Y Uts. (35%)\", \"GL\", \"0,35\", \"4.304,6331\", \"1.506,62\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"5.811,25\"]], \"notas\": \"NOTAS: 1.- No se considera ningún Cambio de Servicio\"}]}"
+}

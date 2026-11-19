@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:08",
+ "costo": 0.000565,
+ "usage": {
+  "completion_tokens": 729,
+  "prompt_tokens": 4196,
+  "total_tokens": 4925,
+  "completion_tokens_details": {
+   "reasoning_tokens": 67
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n3. En 1.2.3. DESCRIPCION DEL PROYECTO, se rectifica el tercer párrafo, primer punto de la siguiente\nmanera:\n\ndonde dice:\n\n“Sin perjuicio de lo anterior, las terceras pistas, para los tramos comprendidos entre el Puente La Dehesa y el\nPuente Centenario en la zona oriente, y para los tramos comprendidos entre Vivaceta y A. Vespucio en la zona\nponiente, deberán quedar absolutamente construidas y habilitadas al uso público, a más tardar, al décimo año de\nexplotación de la concesión.”\n\nDebe decir:\n\n“Sin perjuicio de lo anterior, las terceras pistas, para los tramos comprendidos entre el Puente La Dehesa y el\nPuente Centenario en la zona oriente, y para los tramos comprendidos entre Vivaceta y A. Vespucio en la zona\nponiente, deberán quedar absolutamente construidas y habilitadas al uso público, a más tardar, a los 120 meses\ncontados desde la autorización de la puesta en servicio definitiva indicada en 1.9.2.”\n\n4. En 1.3. DE LA LICITACION, se rectifica el artículo en la tercera línea donde dice:\n\n“ Internacional para la Precalificación del Primer Programa de Concesiones Viales Urbanas (en adelante REI),”\n\nDebe decir:\n\n“ Internacional para la Precalificación del Primer Programa de Concesiones Urbanas (en adelante REI),”\n\n5. En 1.3.1. PRESUPUESTO OFICIAL ESTIMADO DE LA OBRA, se reemplaza el artículo por el siguiente:\n\n“El presupuesto Oficial estimado de la Obra es de UF 9.482.776 (nueve millones cuatrocientos ochenta y dos\nmil setecientos setenta y seis unidades de fomento), este valor considera todos los costos del proyecto,\nincluyendo los Gastos Generales y Utilidades, no se incluye el Impuesto al Valor Agregado (IVA).”\n\n6. En 1.3.3. PROYECTOS Y ESTUDIOS REFERENCIALES, se rectifica el artículo, de acuerdo a lo siguiente:\n\n• Donde dice:\nTabla 2-1\nProyectos y Estudios Referenciales\n\nEje Costanera Norte\nN° | Descripción | Proyecto | Anteproyecto\n. 10 | Proyecto de Cambios de Servicios Públicos (1) |  | X\n. 13 | Proyectos Especiales | X | \n\nEje Kennedy\nN° | Descripción | Proyecto | Anteproyecto\n. 16 | Modificación de Servicios y Alumbrado Público(2) |  | \n16.1 | Alcantarillado Aguas Lluvias y Aguas Servidas | X | \n16.2 | Agua Potable | X | \n16.3 | Alumbrado Público |  | X\n\nCIRCULAR ACLARATORIA N°2 SISTEMA ORIENTE - PONIENTE\n2"
+}

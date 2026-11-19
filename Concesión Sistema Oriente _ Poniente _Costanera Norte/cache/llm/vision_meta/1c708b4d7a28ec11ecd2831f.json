@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:25",
+ "costo": 0.000596,
+ "usage": {
+  "completion_tokens": 882,
+  "prompt_tokens": 4196,
+  "total_tokens": 5078,
+  "completion_tokens_details": {
+   "reasoning_tokens": 23
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "truncado": false,
+ "texto": "CONCESIÓN INTERNACIONAL SISTEMA ORIENTE - PONIENTE\n\nCONVENIO AD – REFERÉNDUM N° 2\n\nANEXO N° 4\n\nEJEMPLOS NUMÉRICOS\n\n- Ítem 6: Ejemplo de la forma de cálculo del monto a pagar por el MOP de acuerdo a la\nfecha de aprobación y pago efectivo, según lo dispuesto en el numeral 5.2 del\npresente Convenio.\n\nAnexo N° 4: Ejemplos Numéricos\nÍtem 6: Ejemplo de la forma de cálculo del monto a pagar por el MOP de acuerdo a la fecha de aprobación y pago efectivo,\nsegún lo dispuesto en el numeral 5.2 del presente Convenio.\n\nTasa de Interés Anual (Ta) | 5,3%\nTasa de interés Diaria (Td) | 0,0141% Td = (1 + Ta) ^ (1/365) - 1\n\na) A modo de ejemplo, si el Inspector Fiscal aprobara el denominado \"Proyecto N° 5 Manquehue – Pasarelas Peatonales\", el 31\nde octubre de 2013, entonces:\n\nFecha de Aprobación | Total UF\n31/10/2013 | 2.557,96\n\ni) Si el MOP pagase el 31 de diciembre de 2013, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n31/12/2013 | 2.580,13\n\nii) Si el MOP pagase en el plazo máximo, es decir, el 31 de marzo de 2014, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n31/03/2014 | 2.613,20\n\niii) Si el MOP pagase en una fecha posterior al plazo máximo, entonces, el monto adeudado al 31 de marzo de 2014 (UF\n2.613,20) devengará intereses hasta la fecha de su pago efectivo, considerando una tasa de interés real diaria de 0,0198%, de\nconformidad a lo dispuesto en el numeral 5.16 del presente convenio. A modo de ejemplo, si el MOP pagase el 30 de abril de\n2014, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n30/04/2014 | 2.628,77\n\nb) A modo de ejemplo, si el Inspector Fiscal aprobara el denominado \"Proyecto N° 5 Manquehue – Pasarelas Peatonales\", el 10\nde febrero de 2014, entonces:\n\nFecha de Aprobación | Total UF\n10/02/2014 | 2.557,96\n\ni) Si el MOP pagase el 31 de marzo de 2014, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n31/03/2014 | 2.575,76\n\nii) Si el MOP pagase en el plazo máximo, es decir, el 11 de abril de 2014, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n11/04/2014 | 2.579,77\n\niii) Si el MOP pagase en una fecha posterior al plazo máximo, entonces, el monto adeudado al 11 de abril de 2014 (UF\n2.579,77) devengará intereses hasta la fecha de su pago efectivo, considerando una tasa de interés real diaria de 0,0198%, de\nconformidad a lo dispuesto en el numeral 5.16 del presente convenio. A modo de ejemplo, si el MOP pagase el 30 de abril de\n2014, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n30/04/2014 | 2.589,49\n\nNota:\nEl cálculo de la Tasa de Interés Diaria considera en su cálculo todos los decimales.\n\nPágina 82 de 90"
+}

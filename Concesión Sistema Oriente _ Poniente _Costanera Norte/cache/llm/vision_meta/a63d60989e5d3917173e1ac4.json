@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:06",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 829,
+  "prompt_tokens": 4195,
+  "total_tokens": 5024,
+  "completion_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n2.5.3.7.7 OPACIDAD\n\nEn directa relación con el sistema de ventilación y renovación del aire está el índice de opacidad. Ese índice depende de la cantidad de partículas en suspensión en el aire dentro del túnel.\n\nLos detectores de opacidad, que también están interconectados con el sistema de evacuación de aire viciado, darán las señales pertinentes para aumentar el caudal de renovación de aire y así disminuir la concentración de partículas. Los valores de visibilidad máximos admisibles serán:\nTabla 2-15\nVisibilidad Máxima Admisible\n\nTipo de tráfico | Límite para tráfico peak 1/m\nFluido | \nVelocidad = 60 - 80 km/h | 0,005 - 0,007\nVelocidad = 100 km/h | 0,005\nCongestionado | 0,007 - 0,009\nTúnel cerrado | 0,012\n\n2.5.3.7.8 CONTROL DE GÁLIBO VERTICAL\n\nEl concesionario deberá instalar un sistema de detección para el control de gálibo vertical.\n\nEl concesionario es responsable de la mantención y conservación del sistema de detección visual y sonoro implementado para el control de gálibo vertical en el túnel. El sistema de detección propuesto por el concesionario en cuanto al tipo, ubicación y cantidad, deberá ser sometido la aprobación del Inspector Fiscal.\n\n2.5.3.7.9 MANUALES Y SOFTWARE\n\nLos servicios de mantenimiento, conservación y operación del túnel serán ejecutados en conformidad a los siguientes manuales:\n\n• Manual de operación\n• Manual de mantenimiento\n• Manual de equipos\n• Manual de prevención de Riesgos\n• Manual de Contingencias\n\nEstos manuales contendrán en forma detallada las pautas de los trabajos a realizar, los cronogramas previstos y todo lo relacionado con los planes de mantenimiento, conservación y operación del túnel.\n\nEstos manuales serán preparados por el concesionario como parte de la ingeniería de detalle y serán revisados y aprobados por el MOP; se entregarán 5 ejemplares una vez que estén aprobados por el MOP.\n\nSe complementará el eventual mejoramiento, actualización y complementación de los manuales, incluyéndose los de aquellos equipos que se instalen durante el período de explotación del contrato de concesión, cuyas modificaciones y complementaciones deberán ser aprobadas por el Inspector Fiscal..\n\nSe perfeccionará el eventual mejoramiento, actualización y complementación de los manuales, incluyéndose los de aquellos equipos que se instalen durante el período de explotación del contrato de concesión, cuyas modificaciones y complementaciones deberán ser aprobadas por el Inspector Fiscal.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 199"
+}

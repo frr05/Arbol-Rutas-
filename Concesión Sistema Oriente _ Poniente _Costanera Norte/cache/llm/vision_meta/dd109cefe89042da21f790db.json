@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000555,
+ "usage": {
+  "completion_tokens": 569,
+  "prompt_tokens": 4413,
+  "total_tokens": 4982,
+  "completion_tokens_details": {
+   "reasoning_tokens": 89
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-11 Tramos Costanera Norte Afectos a Tarifa\", \"encabezados\": [\"Sector\", \"Tramo\", \"Descripción\", \"Longitud (km)\"], \"filas\": [[\"1\", \"Tramo 1\", \"Puente La Dehesa – Puente San Francisco\", \"0,70\"], [\"1\", \"Tramo 2\", \"Puente San Francisco – Puente Tabancura\", \"1,98\"], [\"1\", \"Tramo 3\", \"Puente Tabancura – Gran Vía\", \"2,22\"], [\"1\", \"Tramo 4\", \"Gran Vía – Lo Curro\", \"0,80\"], [\"1\", \"Tramo 5\", \"Lo Curro – Puente Centenario\", \"3,18\"], [\"1\", \"Tramo 6\", \"Puente Centenario – Puente Lo Saldes\", \"2,47\"], [\"2\", \"Tramo 7 a\", \"Puente Lo Saldes – Puente Los Leones\", \"0,95\"], [\"2\", \"Tramo 7 b\", \"Puente Los Leones – Puente La Concepción\", \"1,00\"], [\"2\", \"Tramo 8\", \"Puente La Concepción – Puente Torres de Tajamar\", \"0,91\"], [\"2\", \"Tramo 9\", \"Puente Torres de Tajamar – Purísima\", \"1,75\"], [\"2\", \"Tramo 10\", \"Purísima – Recoleta\", \"0,95\"], [\"2\", \"Tramo 11\", \"Recoleta – Vivaceta\", \"1,16\"], [\"3\", \"Tramo 12\", \"Vivaceta – Walker Martínez\", \"3,09\"], [\"3\", \"Tramo 13\", \"Walker Martínez – Dorsal\", \"1,81\"], [\"3\", \"Tramo 14\", \"Dorsal – Carrascal\", \"1,79\"], [\"3\", \"Tramo 15\", \"Carrascal – Petersen\", \"2,24\"], [\"3\", \"Tramo 16\", \"Petersen – Américo Vespucio Poniente\", \"3,41\"]], \"notas\": null}]}"
+}

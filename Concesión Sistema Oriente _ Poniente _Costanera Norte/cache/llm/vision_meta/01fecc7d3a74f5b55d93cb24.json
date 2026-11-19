@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:15",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 531,
+  "prompt_tokens": 4413,
+  "total_tokens": 4944,
+  "completion_tokens_details": {
+   "reasoning_tokens": 381
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Obra\", \"Monto / (UF)\"], \"filas\": [[\"Modificaci\\u00f3n Enlace Tabancura Norte\", \"44.371,26\"], [\"Modificaci\\u00f3n Enlace San Francisco\", \"60.893,58\"], [\"Modificaci\\u00f3n Enlace La Dehesa\", \"50.000,00\"], [\"Mejora Eje San Francisco\", \"5.000,00\"], [\"Limpieza del cauce del Rio Mapocho\", \"178.775,30\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:01",
+ "costo": 0.000587,
+ "usage": {
+  "completion_tokens": 839,
+  "prompt_tokens": 4195,
+  "total_tokens": 5034,
+  "completion_tokens_details": {
+   "reasoning_tokens": 125
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n1.8.2.1 | 20 | Incumplimiento de las instrucciones impartidas por el Inspector Fiscal, a través del Libro de Obras | Cada día | \n1.8.2.3 | 150 | Atraso en el avance del 4% de la obra | Cada día | En dichos avances no se incluirán el presupuesto estimado para las expropiaciones y otros pagos que la Sociedad Concesionaria tenga que realizar al MOP.\n1.8.2.3 | 150 | Atraso en el avance del 40% de la obra | Cada día | Las Obras que se considerarán en el cálculo de las declaraciones de avance serán las incluidas en el Anexo 9.\n1.8.2.3 | 150 | Atraso en el avance del 70% de la obra | Cada día | \n1.8.2.4 | 1.250 | Atraso en el plazo máximo más las prórrogas autorizadas para la puesta en servicio provisoria de la obra. | Cada día | \n1.8.2.5 | 100 | Incumplimiento de lo establecido en el Plan de Desvíos, aprobado por el Inspector Fiscal. | Cada día | En caso de incumplimiento por más de tres veces el MOP cobrará la garantía estipulada en 1.7.3, según lo establecido en la letra g) de 1.7.1\n1.8.2.6 | 50 | Incumplimiento de las normas sobre señalización y seguridad para el tránsito. | Cada día | \n1.8.2.7 | 10 | Atraso en la entrega de las instalaciones y equipamiento al Inspector Fiscal. | Cada día | \n1.8.2.9 | 20 | Incumplimiento de las Instrucciones impartidas por el Inspector Fiscal sobre retiro de instalaciones y faenas | Cada día | \n1.8.2.11 | 100 | No entregar dentro del plazo los planos de construcción y memorias explicativas de las obras correspondientes. | Cada Semana | \n1.8.2.16 | 50 | No poner en operación el sistema de Libros de Reclamos y Sugerencias, cuyo diseño y ubicación debe ser aprobado por el Inspector Fiscal. | Cada Semana | \n1.8.2.16 | 120 | Modificación y/o adulteración de los reclamos presentados por los usuarios en el Libro de Reclamos y Sugerencias. | Cada vez | \n1.9.2 | 200 | Atraso en la puesta en servicio definitiva de la obra según los plazos y la forma establecidas. | Cada día | \n2.2 | 1.500 | No entregar los proyectos de ingeniería de detalle | Cada vez | En caso de reincidencia en el incumplimiento de las condiciones de entrega establecidas en el párrafo segundo, el MOP cobrará las garantía establecidas en 1.7.1\n2.2.2 | 100 | Se compruebe el incumplimiento del criterio de diseño para los proyectos | Cada vez | \n2.3 | 100 | El Inspector Fiscal compruebe que haya incumplido alguna norma y/o condición establecida para las obras a realizar. | Cada vez | \nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 45"
+}

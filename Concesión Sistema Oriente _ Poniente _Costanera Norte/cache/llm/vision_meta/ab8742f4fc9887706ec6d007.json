@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:46",
+ "costo": 0.000521,
+ "usage": {
+  "completion_tokens": 508,
+  "prompt_tokens": 4196,
+  "total_tokens": 4704,
+  "completion_tokens_details": {
+   "reasoning_tokens": 271
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "DIARIO OFICIAL DE LA REPUBLICA DE CHILE\nNúm. 44.342 Miércoles 7 de Enero de 2026 Página 27 de 27\n\nAnótese, tómese razón y publíquese.- Por orden del Presidente de la República, Jessica López\nSaffie, Ministra de Obras Públicas.- Ministro de Hacienda.\nLo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud., Danilo Núñez Izquierdo,\nSubsecretario de Obras Públicas.\n\nCVE 2745682 | Director: Felipe Andrés Peroti Díaz | Mesa Central: 600 712 0001 E-mail: consultas@diarioficial.cl\nSitio Web: www.diarioficial.cl Dirección: Dr. Torres Boonen N°511, Providencia, Santiago, Chile.\nEste documento ha sido firmado electrónicamente de acuerdo con la ley N°19.799 e incluye sellado de tiempo y firma electrónica\navanzada. Para verificar la autenticidad de una representación impresa del mismo, ingrese este código en el sitio web www.diarioficial.cl"
+}

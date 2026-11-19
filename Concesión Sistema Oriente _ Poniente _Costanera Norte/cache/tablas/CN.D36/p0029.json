@@ -1,0 +1,69 @@
+{
+ "documento": "CN.D36",
+ "pagina": 29,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:07",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 4: Plazos de elaboración del “PID Par Vial Andrés Bello - Vitacura”.",
+   "encabezados": [
+    "PID Par Vial Andrés Bello-Vitacura / Fase",
+    "PID Par Vial Andrés Bello-Vitacura / Informe",
+    "PID Par Vial Andrés Bello-Vitacura / Plazo Entrega",
+    "PID Par Vial Andrés Bello-Vitacura / Plazo Revisión"
+   ],
+   "filas": [
+    [
+     "1",
+     "Informe Unificado Fase 1",
+     "120",
+     "30"
+    ],
+    [
+     "2",
+     "Informe de Ingeniería Definitiva",
+     "120",
+     "30"
+    ],
+    [
+     "3",
+     "Estudio Medio Ambiental",
+     "60",
+     "30"
+    ],
+    [
+     "4",
+     "Informe Electromecánico",
+     "60",
+     "30"
+    ],
+    [
+     "5 A",
+     "Informe de Diagnóstico de Expropiaciones",
+     "60",
+     "30"
+    ],
+    [
+     "5 B",
+     "Informe de Proyecto Definitivo de Expropiaciones",
+     "60",
+     "30"
+    ],
+    [
+     "6 A",
+     "Informe de Estudio de Tráfico",
+     "60",
+     "30"
+    ],
+    [
+     "6 B",
+     "Informe de Microsimulación",
+     "60",
+     "30"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

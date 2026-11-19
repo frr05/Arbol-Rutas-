@@ -1,0 +1,50 @@
+{
+ "documento": "CN.D70",
+ "pagina": 27,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:16",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "SECTOR – TRAMO",
+    "KM TARIFICADOS",
+    "SENTIDO",
+    "UBICACIÓN PÓRTICO KM",
+    "N° PÓRTICO"
+   ],
+   "filas": [
+    [
+     "Estoril - Padre Hurtado",
+     "1,85",
+     "O - P",
+     "1.134",
+     "P7"
+    ],
+    [
+     "Padre Hurtado - Estoril",
+     "1,85",
+     "P - O",
+     "1.156",
+     "P7"
+    ],
+    [
+     "Rotonda Pérez Zujovic - Lo Saldes",
+     "3,00",
+     "O- P",
+     "6.980",
+     "P8"
+    ],
+    [
+     "Lo Saldes - Rotonda Pérez Zujovic",
+     "3,00",
+     "P - O",
+     "7.005",
+     "P8"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

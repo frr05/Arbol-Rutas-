@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:13",
+ "costo": 0.000605,
+ "usage": {
+  "completion_tokens": 929,
+  "prompt_tokens": 4196,
+  "total_tokens": 5125,
+  "completion_tokens_details": {
+   "reasoning_tokens": 432
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.6,
+ "truncado": false,
+ "texto": "Que mediante carta DGOP-07-007 de fecha 14 de septiembre de 2007, la Sociedad\nConcesionaria Costanera Norte S.A., solicitó al DGOP la verificación de la correcta\nejecución de las obras del tramo N° 1 \"Puente La Dehesa – Puente Tabancura\".\n\nQue mediante el Ord. N° 858 de fecha 01 de octubre de 2007, el Inspector Fiscal de\nConstrucción informa que ha revisado las obras del Sector 1, Tramo 1, esto es, desde el\nPuente La Dehesa al Puente Tabancura (inclusive), comprobando que estas se encuentran\ncorrectamente ejecutadas, comunicando que no hay inconvenientes para que el Director\nGeneral de Obras Públicas autorice la Puesta en Servicio Provisoria del tramo en comento.\nLo anterior en conformidad a lo establecido en el artículo 1.9.1 de las Bases de Licitación.\n\nRESUELVO\nDGOP N° 3059 / (Exenta)\nTRAMITADA\n03. OCT. 2007\nOFICINA DE [ilegible]\n\n1. AUTORIZASE, en virtud de lo expuesto en el numeral 1° anterior, a partir de las\n0:00 horas del día siguiente a la fecha de la presente Resolución, la Puesta en Servicio\nProvisoria del Tramo 1: Puente La Dehesa – Puente Tabancura (inclusive),\nperteneciente a la obra pública fiscal denominada \"Concesión Internacional Sistema\nOriente – Poniente\".\n\n2. ESTABLECESE que la Puesta en Servicio Provisoria materia del presente acto\nadministrativo, dará derecho a la explotación de las obras que se ponen en servicio,\ncomo asimismo al cobro de tarifas respectivas.\n\n3. COMUNÍQUESE la presente Resolución a los interesados, a la Sociedad\nConcesionaria Costanera Norte S.A., a la Coordinación de Concesiones de Obras\nPúblicas, a la División de Construcción de Obras Concesionadas, a la Dirección de\nVialidad, a la Fiscalía MOP, a la División Jurídica, y demás servicios que\ncorrespondan.\n\nANOTESE Y COMUNIQUESE\n\nPATRICIO AGUILERA POBLETE\nINGENIERO CIVIL\nDirector General de Obras Públicas"
+}

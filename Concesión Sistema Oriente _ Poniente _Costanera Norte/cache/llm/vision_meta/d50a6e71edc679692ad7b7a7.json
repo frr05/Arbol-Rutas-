@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:17",
+ "costo": 0.000579,
+ "usage": {
+  "completion_tokens": 784,
+  "prompt_tokens": 4223,
+  "total_tokens": 5007,
+  "completion_tokens_details": {
+   "reasoning_tokens": 25
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "Los plazos máximos para la entrega de los informes al Inspector Fiscal serán los que\nse fijan en la columna Plazo Entrega del Cuadro Nº 1 anterior, los que se contarán de\nacuerdo a lo siguiente:\n\na. Respecto de cada Informe Unificado Fase 1, se contarán desde la fecha de la total\ntramitación de la presente Resolución.\n\nb. Respecto de cada Informe de Ingeniería Definitiva, se contarán desde la fecha de\naprobación por parte del Inspector Fiscal del respectivo Informe Unificado Fase 1.\n\nc. Respecto de cada Informe de Pertinencia de Sometimiento al Sistema de\nEvaluación de Impacto Ambiental, se contarán desde la fecha de aprobación por\nparte del Inspector Fiscal del respectivo Informe Unificado Fase 1.\n\nd. Respecto de cada Informe de Declaración de Impacto Ambiental (DIA) o Estudio\nde Impacto Ambiental (EIA), según corresponda, se contarán desde lo último que\nocurra entre la fecha de aprobación por parte del Inspector Fiscal del respectivo\nInforme de Pertinencia de Sometimiento al Sistema de Evaluación de Impacto\nAmbiental y la fecha de aprobación por parte del Inspector Fiscal del respectivo\nInforme de Ingeniería Definitiva. Lo anterior es sin perjuicio de lo indicado en (*)\ndel Cuadro Nº 1.\n\ne. Respecto de cada Informe Electromecánico, se contarán desde la fecha de\naprobación por parte del Inspector Fiscal del respectivo Informe Unificado Fase 1.\n\nf. Respecto de cada Informe de Diagnóstico de Expropiaciones, se contarán desde la\nfecha de la total tramitación de la presente Resolución.\n\ng. Respecto de cada Informe Proyecto Definitivo de Expropiaciones, se contarán\ndesde lo último que ocurra entre la fecha de aprobación por parte del Inspector\nFiscal del respectivo Informe de Diagnóstico de Expropiaciones y la fecha de\naprobación por parte del Inspector Fiscal del respectivo Informe de Ingeniería\nDefinitiva.\n\nii. El Inspector Fiscal deberá revisar cada uno de los informes de los estudios dentro de\nlos plazos indicados en la columna Plazo Revisión del Cuadro Nº 1 anterior, contados\ndesde la entrega de los mismos por parte de la Sociedad Concesionaria.\n\niii. Dentro del período de revisión, el Inspector Fiscal podrá realizar observaciones una\nsola vez a cada informe, las que deberán ser subsanadas por la Sociedad\nConcesionaria dentro de los 45 días siguientes a la comunicación por escrito de las\nmismas. El Inspector Fiscal tendrá un plazo de 30 días para revisar cada informe\ncorregido, contado desde la entrega de los mismos por la Sociedad Concesionaria. En\ncaso que, a juicio del Inspector Fiscal, las correcciones sean satisfactorias, éste deberá\naprobar los informes dentro del mismo plazo.\n\nEn el evento que dichas correcciones no sean satisfactorias para el Inspector Fiscal, la\nSociedad Concesionaria dispondrá de un plazo adicional de 30 días para subsanarlas.\nSólo para los informes de la Fase 5 (Expropiaciones), el plazo adicional que\ndispondrá la Sociedad Concesionaria para subsanarlas será de 15 días. El Inspector\nFiscal dispondrá de un plazo de 20 días para aprobarlos si ellos han sido corregidos\ncorrectamente. Si la Sociedad Concesionaria no hubiera corregido los informes\nsatisfactoriamente, se aplicarán las multas establecidas en el número vi del presente\nresuelvo hasta que la Sociedad Concesionaria subsane dichas observaciones.\n\n6"
+}

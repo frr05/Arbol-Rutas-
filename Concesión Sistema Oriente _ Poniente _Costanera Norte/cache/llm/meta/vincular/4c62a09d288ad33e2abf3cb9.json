@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:32",
+ "costo": 0.001543,
+ "usage": {
+  "completion_tokens": 1099,
+  "prompt_tokens": 13237,
+  "total_tokens": 14336,
+  "completion_tokens_details": {
+   "reasoning_tokens": 553
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10225
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D12.F0015\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0016\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0017\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0018\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0019\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0020\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0021\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0022\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0023\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0024\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0025\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0026\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0027\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0028\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0029\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0030\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0031\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0032\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0033\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0034\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0035\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0036\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0037\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0038\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0039\", \"destino\": \"TEMA:tarifas_y_peajes\"}]}"
+}

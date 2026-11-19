@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:09",
+ "costo": 0.000642,
+ "usage": {
+  "completion_tokens": 1114,
+  "prompt_tokens": 4196,
+  "total_tokens": 5310,
+  "completion_tokens_details": {
+   "reasoning_tokens": 355
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n7. En 1.7.17. SEGUROS DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS, modificado por la\nCircular Aclaratoria N° 2, se rectifica el artículo de la siguiente manera:\n\n• Se reemplaza el primer párrafo por el siguiente:\n\nQuince días antes del inicio de la construcción de la Obra, la Sociedad Concesionaria deberá hacer entrega al\nInspector Fiscal de una o más pólizas de seguro por responsabilidad civil a favor del MOP y del Concesionario,\npor un monto mínimo de UF 25.000 (veinticinco mil unidades de fomento) con un deducible máximo del 1%,\npagadas al contado y que deberá estar vigente durante toda la construcción de las obras por un período\nequivalente al plazo máximo de Puesta en Servicio Provisoria de la Totalidad de la Obra. Dicha póliza cubrirá la\nresponsabilidad civil durante toda la construcción de las obras, incluyendo las Puestas en Servicio Provisorio\nParciales de los sectores indicados en 1.8.2.4 hasta la Puesta en Servicio Provisoria de la totalidad de las\nObras y las eventuales indemnizaciones que la Sociedad Concesionaria o el MOP se encontrasen obligados a\npagar por daños que con motivo de la ejecución de la obra sufran terceros en sus bienes y/o en sus personas y\nque hubiesen acontecido dentro del Area de Concesión.\n\n• En el tercer párrafo,\n\nDonde dice:\n\n“Con una anticipación de 60 días a la Puesta en Servicio Provisoria de un sector o de la totalidad de las obras,\nla Sociedad Concesionaria deberá entregar otra póliza de seguro, ...”\n\nDebe decir:\n\n“Con una anticipación de 60 días a la Puesta en Servicio Provisoria de la totalidad de las obras, la Sociedad\nConcesionaria deberá entregar otra póliza de seguro, ...”\n\n• Se reemplaza el cuarto párrafo por el siguiente:\n\nDichas pólizas deberán tener una vigencia mínima de tres años, debiendo acreditarse su renovación 60 días antes\nde la expiración de la anterior. A su vez, en todas y cada una de estas pólizas deberá constar el pago al contado\nde las mismas. Será responsabilidad de la Sociedad Concesionaria mantener vigente el Seguro por\nResponsabilidad Civil por daños a terceros durante todo el plazo de concesión.\n\n• En el séptimo párrafo,\n\nDonde dice:\n\nEn todo caso, la Sociedad Concesionaria no podrá iniciar la construcción de las obras ni solicitar la Puesta en\nServicio Provisoria de ningún Sector ni de la Totalidad de las obras mientras no estén aprobadas las respectivas\npólizas de Seguro de responsabilidad civil por daños a terceros.\n\nDebe decir:\n\nEn todo caso, la Sociedad Concesionaria no podrá iniciar la construcción de las obras ni solicitar la Puesta en\nServicio Provisoria de la Totalidad de las obras mientras no estén aprobadas las respectivas pólizas de Seguro de\nresponsabilidad civil por daños a terceros.\n\n8. En 1.8.1. ETAPA DE INGENIERÍA, modificado por las Circulares Aclaratorias N°s 1 y 2, se reemplaza el\núltimo párrafo por el siguiente:\n\n“Estas cifras no incluyen IVA (Impuesto al Valor Agregado) y serán pagadas el último día hábil del mes de\nAgosto del año respectivo.”\n\nCIRCULAR ACLARATORIA N°3 SISTEMA ORIENTE - PONIENTE 4"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:16",
+ "costo": 0.000695,
+ "usage": {
+  "completion_tokens": 1363,
+  "prompt_tokens": 4223,
+  "total_tokens": 5586,
+  "completion_tokens_details": {
+   "reasoning_tokens": 742
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.7,
+ "truncado": false,
+ "texto": "- La Resolución DGOP Nº 915 (Exenta), de fecha 11 de Abril de 2005, que aprueba sistema\ncomplementario transitorio del sistema electrónico de cobro de peajes del contrato de\nconcesión de \"Sistema Oriente-Poniente\".\n\n- La Resolución Nº 520 de 1996, de la Contraloría General de la República que fijó el texto\nrefundido, coordinado y sistematizado de la Resolución Nº 55 de 1992.\n\nCONSIDERANDO:\n\n- Que el artículo 1.14.1, punto 3 de las Bases de Licitación señala que la sociedad\nconcesionaria podrá ofrecer un sistema complementario, en ningún caso sustitutivo a la\ntecnología electrónica de cobro de peajes, destinado al cobro de tarifas a aquellos usuarios\npoco frecuentes o que no deseen utilizar el tag, pudiendo optar por aplicar un cobro fijo\npor día denominado \"Pase Diario\".\n\n- Que se encuentran en etapa de operación la obra pública fiscal denominada \"Sistema\nNorte-Sur\" y en etapa de construcción las obras públicas concesionadas denominadas\n\"Sistema Américo Vespucio Nor -- Poniente, Av. El Salto -- Ruta 78\" y \"Sistema Américo\nVespucio Sur. Ruta 78 -- Av. Grecia\", todas ellas vías urbanas en las cuales se utilizará un\nsistema electrónico de cobro de peajes interoperable, mediante la utilización del dispositivo\ntag o transponder.\n\n- Que en el Protocolo de Acuerdo mencionado en los vistos, las sociedades concesionarias\nacordaron la necesidad de la existencia de un pase diario único para las cuatro concesiones\nurbanas, la regulación necesaria para repartir los fondos recaudados y la forma de ajustar el\nprecio del Pase Diario Único.\n\n- Que existe interés público comprometido en la existencia de un pase diario único, el\ncual requiere ser implementado con urgencia, atendido el estado de ejecución de las\nconcesionadas urbanas mencionadas precedentemente,\n\nRESUELVO:\nDGOP Nº 927 / (Exento)\n\nTRAMITADA\n20 ABR. 2005\nOFICINA DE PARTES\nDIREC. GRAL. DE OBRAS PUBLICAS\n\n1. MODIFÍCASE, por razones de interés público, el sistema complementario denominado\n\"Pase Diario\" que la Sociedad Concesionaria Costanera Norte S.A. puede implementar en\nla obra pública fiscal denominada \"Sistema Oriente - Poniente\", conforme a las Bases de\nLicitación, en el sentido que éste deberá corresponder a un \"Pase Diario Único\", esto es, a\nun sistema de pago alternativo al tag o transponder que permita utilizar, en un día\ndeterminado, las obras públicas concesionadas denominadas \"Sistema Norte -- Sur\" y\n\"Sistema Oriente -- Poniente, a través de un único evento de adquisición de dicho derecho\nde paso."
+}

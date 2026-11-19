@@ -1,0 +1,45 @@
+{
+ "documento": "CN.D01",
+ "pagina": 95,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 1-13 Factor Tarifas Máximas para Cada Tipo de Vehículo",
+   "encabezados": [
+    "Categoría",
+    "Tipo de Vehículo",
+    "Factor (F)"
+   ],
+   "filas": [
+    [
+     "1",
+     "Motos y motonetas",
+     "1,0"
+    ],
+    [
+     "1",
+     "Autos y camionetas",
+     "1,0"
+    ],
+    [
+     "1",
+     "Autos y camionetas con remolque",
+     "1,0"
+    ],
+    [
+     "2",
+     "Buses y camiones",
+     "2,0"
+    ],
+    [
+     "3",
+     "Camiones con remolques",
+     "3,0"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:01",
+ "costo": 0.000276,
+ "usage": {
+  "completion_tokens": 448,
+  "prompt_tokens": 1868,
+  "total_tokens": 2316,
+  "completion_tokens_details": {
+   "reasoning_tokens": 275
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.13.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"T_t:Es la tarifa reajustada para el a\\u00f1o t de explotaci\\u00f3n de la Concesi\\u00f3n en pesos por kil\\u00f3metro recorrido ($/km)\", \"debe_decir\": \"Tt: Es la tarifa reajustada para el a\\u00f1o t de explotaci\\u00f3n de la Concesi\\u00f3n en pesos por kil\\u00f3metro recorrido ($/km), redondeada al entero m\\u00e1s pr\\u00f3ximo.\"}]}"
+}

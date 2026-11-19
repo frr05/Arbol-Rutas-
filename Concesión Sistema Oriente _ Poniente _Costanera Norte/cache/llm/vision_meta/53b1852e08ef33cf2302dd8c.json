@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:43",
+ "costo": 0.000713,
+ "usage": {
+  "completion_tokens": 1465,
+  "prompt_tokens": 4196,
+  "total_tokens": 5661,
+  "completion_tokens_details": {
+   "reasoning_tokens": 759
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.0,
+ "truncado": false,
+ "texto": "archivo requerido en el estándar técnico ST10 - Sistemas de Cobro Electrónico y Otras\nAplicaciones: \"Gestión de Infractores. Procedimiento Relación Concesionarios - Inspección\nFiscal Sistema de Telepeaje\", según los plazos y formato indicados en dicho documento.\n\n3.2. Desde un plazo máximo de 11 (once) días contados desde la fecha del tránsito, cada\nSociedad Concesionaria deberá dejar disponible el cobro del respectivo sistema\ncomplementario de cobro del día calendario, fecha a partir de la cual los usuarios podrán\nefectuar su correspondiente pago, en todos los sitios web propio y en lugares o canales de\nventa de la respectiva Sociedad Concesionaria.\n\n3.3. Cada Sociedad Concesionaria de las obras públicas fiscales, citadas en el presente N°3,\ndeberán validar los tránsitos y enviar la información de cobro al portal web denominado\nwww.pasastesintag.cl, y/o aquel que el MOP designe al efecto, en un plazo máximo de 10\ndías contado desde el día del respectivo tránsito. No obstante, una vez iniciada la\noperación de la funcionalidad de consulta y pago de cobros para tránsitos efectuados por\nusuarios poco frecuentes, a la que se refiere el numeral 11) del artículo 19 del Decreto\nSupremo MOP N°262 de 2023, cada Sociedad Concesionaria deberá enviar la información\nde cobro al Sitio Electrónico Unificado de Tarifas y Peajes establecido en la Ley 21.547 y/o\naquel que el MOP designe al efecto, en un plazo máximo de 10 días contado desde el día\ndel respectivo tránsito.\n\n3.4. La tarifa del \"Pago Tardío de Transacciones\" para los contratos de concesión de las obras\npúblicas fiscales denominadas \"Concesión Internacional Sistema Oriente – Poniente\",\n\"Sistema Norte – Sur\" y \"Sistema Américo Vespucio Sur, Ruta 78 – Av. Grecia\", será la\nsiguiente:\n\nPTT (i) = Tc(i) * F\n\ndonde:\n\nPTT (i) : Pago Tardío de Transacción en el Punto de Cobro (i).\n\nTc(i) : Tarifa aplicada en el Punto de Cobro (i).\n\nF : Factor de recargo por no uso de TAG con un valor de 2,00.\n\n3.5. Por su parte, la tarifa del \"Pago Tardío de Transacciones\" para el contrato de concesión de\nla obra pública fiscal denominada \"Acceso Vial Aeropuerto Arturo Merino Benítez\", será la\nsiguiente:\n\nPTT(i) = FRAC(TC * F)\n\ndonde:\n\n• PTT (i) : Pago Tardío de Transacción en el Punto de Cobro (i).\n\n• TC : Tarifa aplicada en el Punto de Cobro (i), según lo\nestablecido en el artículo 1.14.6 de las Bases de Licitación.\n\n• F : Factor de recargo por no uso de TAG, según lo siguiente:\n\no Vehículos Tipo 1 y 4 factor igual a 2,00.\no Vehículos Tipo 2 factor igual a 1,50.\no Vehículos Tipo 3 factor igual a 1,33.\n\nPágina 19 de 26"
+}

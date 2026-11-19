@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:24",
+ "costo": 0.000763,
+ "usage": {
+  "completion_tokens": 1715,
+  "prompt_tokens": 4196,
+  "total_tokens": 5911,
+  "completion_tokens_details": {
+   "reasoning_tokens": 295
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.0,
+ "truncado": false,
+ "texto": "CONCESIÓN INTERNACIONAL SISTEMA ORIENTE - PONIENTE\n\nCONVENIO AD – REFERÉNDUM N° 2\n\nANEXO N° 1\n\nDetalle de cálculo del monto total actualizado al 31 de mayo de 2013, por la elaboración de los\nEstudios dispuestos mediante Resolución DGOP (Exenta) N° 1212, sancionada por Decreto\nSupremo MOP N° 178.\n\nAnexo N° 1: Detalle de cálculo del monto total actualizado al 31 de mayo de 2013, por la\nelaboración de los Estudios dispuestos mediante Resolución DGOP (Exenta) N° 1212,\nsancionada por Decreto Supremo MOP N° 178.\n\nTasa de Interés Anual (Ta) | 5,3%\nTasa de Interés Mensual (Tm) | 0,4313% Tm = (1 + Ta) ^ (1/12) - 1\n\nTodos los valores en UF netos de IVA\nMes | Monto certificado A | Interés del Mes B = Redondear (C-1 * Tm ;2) | Saldo Acumulado C = C-1 + A + B\n |  |  | 0,00\nmar-09 |  |  | \nabr-09 | 35.371,15 | 0,00 | 35.371,15\nmay-09 | 40.273,90 | 152,55 | 75.797,60\njun-09 | 28.454,98 | 326,91 | 104.579,49\njul-09 | 20.057,90 | 451,04 | 125.088,43\nago-09 | 23.741,16 | 539,49 | 149.369,08\nsep-09 | 9.260,60 | 644,21 | 159.273,89\noct-09 | 8.013,00 | 686,93 | 167.973,82\nnov-09 | 8.961,94 | 724,45 | 177.660,21\ndic-09 | 15.808,16 | 766,23 | 194.234,60\nene-10 | 15.741,39 | 837,71 | 210.813,70\nfeb-10 | 17.639,62 | 909,21 | 229.362,53\nmar-10 | 19.251,50 | 989,21 | 249.603,24\nabr-10 | 16.978,73 | 1.076,51 | 267.658,48\nmay-10 | 10.002,76 | 1.154,38 | 278.815,62\njun-10 | 8.647,01 | 1.202,50 | 288.665,13\njul-10 | 6.601,28 | 1.244,98 | 296.511,39\nago-10 | 308,79 | 1.278,82 | 298.099,00\nsep-10 | 2.267,91 | 1.285,66 | 301.652,57\noct-10 | 6.278,41 | 1.300,99 | 309.231,97\nnov-10 | 428,00 | 1.333,68 | 310.993,65\ndic-10 |  | 1.341,28 | 312.334,93\nene-11 | 0,00 | 1.347,06 | 313.681,99\nfeb-11 | 103,07 | 1.352,87 | 315.137,93\nmar-11 | 0,00 | 1.359,15 | 316.497,08\nabr-11 | 321,00 | 1.365,01 | 318.183,09\nmay-11 | 0,00 | 1.372,28 | 319.555,37\njun-11 | 30,45 | 1.378,20 | 320.964,02\njul-11 | 0,00 | 1.384,28 | 322.348,30\nago-11 | 0,00 | 1.390,25 | 323.738,55\nsep-11 | 0,00 | 1.396,24 | 325.134,79\noct-11 | 161,24 | 1.402,27 | 326.698,30\nnov-11 |  | 1.409,01 | 328.107,31\ndic-11 |  | 1.415,09 | 329.522,40\nene-12 |  | 1.421,19 | 330.943,59\nfeb-12 |  | 1.427,32 | 332.370,91\nmar-12 |  | 1.433,47 | 333.804,38\nabr-12 |  | 1.439,66 | 335.244,04\nmay-12 |  | 1.445,87 | 336.689,91\njun-12 |  | 1.452,10 | 338.142,01\njul-12 |  | 1.458,36 | 339.600,37\nago-12 |  | 1.464,65 | 341.065,02\nsep-12 |  | 1.470,97 | 342.535,99\noct-12 |  | 1.477,32 | 344.013,31\nnov-12 |  | 1.483,69 | 345.497,00\ndic-12 |  | 1.490,09 | 346.987,09\nene-13 |  | 1.496,51 | 348.483,60\nfeb-13 |  | 1.502,97 | 349.986,57\nmar-13 |  | 1.509,45 | 351.496,02\nabr-13 |  | 1.515,96 | 353.011,98\nmay-13 |  | 1.522,50 | 354.534,48\nTOTAL | 294.703,95 |  | \n\nNota:\nEl cálculo de la Tasa de Interés Mensual considera todos los decimales.\n\nPágina 64 de 90"
+}

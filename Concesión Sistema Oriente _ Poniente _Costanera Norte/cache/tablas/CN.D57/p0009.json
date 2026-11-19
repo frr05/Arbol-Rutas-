@@ -1,0 +1,136 @@
+{
+ "documento": "CN.D57",
+ "pagina": 9,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:15",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor",
+    ""
+   ],
+   "filas": [
+    [
+     "Tasa de interés real anual",
+     "4,22%",
+     "(ra)"
+    ],
+    [
+     "Tasa de interés real mensual",
+     "0,3450%",
+     "(rm) = (1+ra)(1/12) -1"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Mes",
+    "Obras denominadas \"Mejoramiento Parque Renca\" / 2.1",
+    "Administración y control de la ejecución de las obras denominadas \"Mejoramiento Parque Renca\" / 2.2",
+    "Garantía de construcción / 2.3",
+    "Seguros de responsabilidad civil por daños a terceros y catástrofe / 2.4",
+    "TOTAL AVANCE MENSUAL",
+    "INTERÉS DEL MES",
+    "SALDO ACUMULADO Y ACTUALIZADO"
+   ],
+   "filas": [
+    [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)",
+     "(E)",
+     "(F) / (F) = B+ C + D + E",
+     "(G) / (G) = redondear ( H-1 * ( 1 + rm ) - H-1 ; 2 )",
+     "(H) / (H) = F + G + H-1"
+    ],
+    [
+     "mar-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "",
+     "-17.694,80",
+     "0,00",
+     "-17.694,80"
+    ],
+    [
+     "abr-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "-2.100,00",
+     "-19.794,80",
+     "-61,05",
+     "-37.550,65"
+    ],
+    [
+     "may-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "",
+     "-17.694,80",
+     "-129,57",
+     "-65.375,02"
+    ],
+    [
+     "jun-25",
+     "-17.347,80",
+     "-347,00",
+     "-282,00",
+     "",
+     "-17.976,80",
+     "-191,07",
+     "-73.542,89"
+    ],
+    [
+     "jul-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "",
+     "-17.694,80",
+     "-253,75",
+     "-91.491,44"
+    ],
+    [
+     "ago-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "",
+     "-17.694,80",
+     "-315,68",
+     "-109.501,92"
+    ],
+    [
+     "sept-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "",
+     "-17.694,80",
+     "-377,83",
+     "-127.574,55"
+    ],
+    [
+     "oct-25",
+     "-17.347,80",
+     "-347,00",
+     "",
+     "",
+     "-17.694,80",
+     "-440,19",
+     "-145.709,54"
+    ]
+   ],
+   "notas": "Notas: (1) La tasa de interés real mensual considera todos sus decimales. (2) Se ha supuesto el mes de octubre de 2025 como el mes de entrada en vigencia del Convenio Ad-Referéndum N° 7. (3) El monto y la oportunidad de cada avance de las inversiones que para los efectos de este ejemplo se utilizan, son sólo referenciales y no comprometen a las partes. Monto que, para efectos del presente ejemplo, debería informar la Sociedad Concesionaria según lo establecido en el numeral 3.2 del presente Convenio."
+  }
+ ]
+}

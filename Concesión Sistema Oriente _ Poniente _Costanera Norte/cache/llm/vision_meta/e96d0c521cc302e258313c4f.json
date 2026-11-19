@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000711,
+ "usage": {
+  "completion_tokens": 1457,
+  "prompt_tokens": 4196,
+  "total_tokens": 5653,
+  "completion_tokens_details": {
+   "reasoning_tokens": 743
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "Este portal deberá contener información sobre las condiciones de venta y uso del\nPase Diario Único Interoperable, además de disponer para los usuarios del PDUI\nde una serie de funcionalidades que permitan facilitar las gestiones sobre este\nmedio de pago alternativo, tales como:\n\n- Posibilidad de comprar PDUI en sus modalidades de prepago como de\npospago.\n- Consulta de PDUI vendidos y usados.\n- Consulta de días con tránsitos sin medio de pago habilitado en las diferentes\nAutopistas.\n- Ingreso de solicitudes de cambio de fecha de PDUI comprados mediante\nmodalidad de prepago; y de devoluciones del valor de PDUI, comprados\nmediante las modalidades de prepago y pospago.\n- Registro de todas las patentes inscritas por usuarios en el Portal Web para\nrecibir avisos de tránsitos que requieren la compra de un PDUI en modalidad\nde pospago.\n- Plataforma Web que es visualizada en Computadores Personales, en Tablet y\nSmartphone.\n\nxvi. El MOP y las Sociedades Concesionarias extenderán para el año 2018 el plazo\nmáximo para el desarrollo y presentación de los informes N° 3, 4 y 5 del estudio\ndenominado “Pase Proporcional (PP)”, que fue contratado durante el año 2017. El\nestudio tendrá como objeto determinar los requerimientos de diseño necesarios\npara implementar y operar un nuevo mecanismo de pago alternativo y\nexcepcional al dispositivo TAG, consistente en un nuevo sistema de peaje (PP)\npara los usuarios no frecuentes, que considere un costo fijo y otro variable\nproporcional al uso efectivo de las Autopistas Concesionadas por parte de los\nusuarios.\n\nEste estudio, entre otras cosas, deberá determinar el valor del costo fijo con\nmotivo de los gastos de administración de este nuevo sistema de Peaje, más el\ncosto de validación vía video tolling y manual, el que junto al costo variable\ncorrespondiente al valor de los pórticos por los cuales transite un usuario,\ndeterminarán el valor a pagar por los usuarios de este sistema de Pase\nProporcional.\n\nTambién deberá indicar las modalidades de pago que tendrán los usuarios de\neste PP para pagar pre y pospaso por la vía concesionada, considerando las\nvariadas modalidades de pago existentes en el mercado, tales como pago en\nefectivo, transferencia electrónica, tarjetas de crédito, PAT, PAC, PAM, monedero\nelectrónico, entre otros, así como las modificaciones que se deberán realizar al\nPortal Web para adaptarse a esta nueva modalidad de Pase Diario.\n\nCon los resultados de dicho estudio, el MOP evaluará junto a las Sociedades\nConcesionarias los actos administrativos y requerimientos necesarios para la\nimplementación de la nueva modalidad de Pase Diario Único Interoperable, de\nmanera de que existan las condiciones para realizar los cambios sin afectar el\nequilibrio económico de los Contratos de Concesión.\n\nSin perjuicio de lo señalado precedentemente, el MOP velará porque los ingresos\nque genere la eventual implementación del “Pase Proporcional (PP)”, permitan\ncubrir los ingresos que, por concepto de Pase Diario destinado a Usuarios Poco\nFrecuentes, tienen derecho cada una de las Sociedades Concesionarias,\n\nPágina 14 de 18"
+}

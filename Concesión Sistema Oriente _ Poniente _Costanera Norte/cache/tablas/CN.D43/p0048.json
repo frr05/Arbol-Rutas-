@@ -1,0 +1,303 @@
+{
+ "documento": "CN.D43",
+ "pagina": 48,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:09",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ÍTEM",
+    "DESCRIPCIÓN",
+    "UNIDAD",
+    "P. U. (U.F.)"
+   ],
+   "filas": [
+    [
+     "1.3.",
+     "Señales Informativas",
+     "",
+     ""
+    ],
+    [
+     "1.3.1.",
+     "Señales Kilometradoras",
+     "Un",
+     "2,239"
+    ],
+    [
+     "1.3.2.",
+     "Numeración de Salida",
+     "Un",
+     "2,986"
+    ],
+    [
+     "1.3.3.",
+     "Informativa 2 Lecturas",
+     "Un",
+     "5,240"
+    ],
+    [
+     "1.3.4.",
+     "Informativa 3 Lecturas",
+     "Un",
+     "5,240"
+    ],
+    [
+     "1.3.5.",
+     "Informativas Especiales",
+     "Un",
+     "8,700"
+    ],
+    [
+     "1.3.6",
+     "Letrero Tipo Bandera",
+     "Un",
+     "8,700"
+    ],
+    [
+     "1.3.7.",
+     "Letrero Marco 2 pistas",
+     "Un",
+     "186,614"
+    ],
+    [
+     "1.3.8.",
+     "Letrero Marco 1 pista",
+     "Un",
+     "261,259"
+    ],
+    [
+     "1.3.9.",
+     "Estructuras Bandera",
+     "Un",
+     "223,937"
+    ],
+    [
+     "1.3.10",
+     "Estructuras Marco",
+     "Un",
+     "223,937"
+    ],
+    [
+     "2.",
+     "Señalización Horizontal",
+     "",
+     ""
+    ],
+    [
+     "2.1.",
+     "Líneas Longitudinales",
+     "",
+     ""
+    ],
+    [
+     "2.1.1.",
+     "Línea continua (Acrílica )",
+     "M2",
+     "0,090"
+    ],
+    [
+     "2.1.2.",
+     "Línea Segmentada(Term)",
+     "M2",
+     "0,220"
+    ],
+    [
+     "2.1.3.",
+     "Líneas 1x 1 \"D\"",
+     "M2",
+     "0,634"
+    ],
+    [
+     "2.2.",
+     "Marcas y Símbolos",
+     "",
+     ""
+    ],
+    [
+     "2.2.1.",
+     "Flechas Fin de Pista (T)",
+     "M2",
+     "0,634"
+    ],
+    [
+     "2.2.2.",
+     "Flechas Direccionales (T)",
+     "M2",
+     "0,634"
+    ],
+    [
+     "2.3.",
+     "Achurados",
+     "",
+     ""
+    ],
+    [
+     "2.3.1.",
+     "En \" V \" ( Acrílica )",
+     "M2",
+     "0,119"
+    ],
+    [
+     "2.3.2.",
+     "Diagonal",
+     "M2",
+     "0,090"
+    ],
+    [
+     "2.4.",
+     "Borde Alertador",
+     "",
+     ""
+    ],
+    [
+     "2.4.1.",
+     "Líneas de Bermas",
+     "M2",
+     "0,224"
+    ],
+    [
+     "3.",
+     "Elementos de Canalización y Balizamiento",
+     "",
+     ""
+    ],
+    [
+     "3.1.",
+     "Tachas Reflectantes",
+     "",
+     ""
+    ],
+    [
+     "3.1.1.",
+     "Tachas Tipo \"A\"",
+     "Un",
+     "0,450"
+    ],
+    [
+     "3.1.2.",
+     "Tachas Tipo \"B\"",
+     "Un",
+     "0,450"
+    ],
+    [
+     "3.1.3.",
+     "Tachones",
+     "Un",
+     "0,600"
+    ],
+    [
+     "3.1.4.",
+     "Delineadores Franqueables",
+     "Un",
+     "0,448"
+    ],
+    [
+     "3.1.5.",
+     "Delineadores Laterales",
+     "Un",
+     "0,082"
+    ],
+    [
+     "3.2.",
+     "Hitos",
+     "",
+     ""
+    ],
+    [
+     "3.2.1.",
+     "Hitos de Arista",
+     "Un",
+     "0,373"
+    ],
+    [
+     "3.2.2.",
+     "Hitos de Vértice",
+     "Un",
+     "9,704"
+    ],
+    [
+     "3.2.3.",
+     "Hitos Tubulares",
+     "Un",
+     "0,821"
+    ],
+    [
+     "3.3.",
+     "Delineadores",
+     "",
+     ""
+    ],
+    [
+     "3.3.1.",
+     "Delineadores Direccionales",
+     "Un",
+     "2,239"
+    ],
+    [
+     "3.3.2.",
+     "Delineadores Verticales",
+     "Un",
+     "1,120"
+    ],
+    [
+     "3.3.3.",
+     "Delineadores de Barrera",
+     "Un",
+     "0,060"
+    ],
+    [
+     "4.",
+     "Defensas Camineras",
+     "",
+     ""
+    ],
+    [
+     "4.1.",
+     "Defensa Caminera",
+     "",
+     ""
+    ],
+    [
+     "4.1.1.",
+     "Defensa Tipo 1 A (44 Kn)",
+     "Ml",
+     "1,045"
+    ],
+    [
+     "4.1.2.",
+     "Defensa Tipo 1 B (82 Kn)",
+     "Ml",
+     "1,344"
+    ],
+    [
+     "4.1.3.",
+     "Defensa Tipo 2 (463 Kn )",
+     "Ml",
+     "4,479"
+    ],
+    [
+     "4.1.4.",
+     "Piezas de Transición",
+     "Un",
+     "0,746"
+    ],
+    [
+     "4.2.",
+     "Vallas y Rejas",
+     "",
+     ""
+    ],
+    [
+     "4.2.1.",
+     "Valla Peatonal",
+     "Ml",
+     "0,672"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

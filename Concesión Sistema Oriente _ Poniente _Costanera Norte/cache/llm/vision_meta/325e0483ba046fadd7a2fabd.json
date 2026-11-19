@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000648,
+ "usage": {
+  "completion_tokens": 1035,
+  "prompt_tokens": 4409,
+  "total_tokens": 5444,
+  "completion_tokens_details": {
+   "reasoning_tokens": 644
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-12 Per\\u00edodos Punta Lunes a Viernes\", \"encabezados\": [\"Eje Vial\", \"Tramo\", \"Sentido\", \"Horario\"], \"filas\": [[\"Costanera Norte\", \"La Dehesa \\u2013 Vivaceta\", \"Oriente \\u2013 Poniente\", \"7:30 - 9:30\"], [\"Costanera Norte\", \"La Dehesa \\u2013 Vivaceta\", \"Poniente \\u2013 Oriente\", \"18:30 - 20:30\"], [\"Costanera Norte\", \"A. Am\\u00e9rico Vespucio \\u2013 Lo Saldes\", \"Poniente \\u2013 Oriente\", \"7:30 - 9:30\"], [\"Costanera Norte\", \"A. Am\\u00e9rico Vespucio \\u2013 Lo Saldes\", \"Oriente \\u2013 Poniente\", \"18:30 - 20:30\"], [\"Av. Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Oriente \\u2013 Poniente\", \"7:30 - 9:30\"], [\"Av. Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Poniente \\u2013 Oriente\", \"18:30 - 20:30\"], [\"Av. Kennedy\", \"Rotonda Perez Z. \\u2013 Puente Lo Saldes\", \"Oriente \\u2013 Poniente\", \"7:30 - 9:30\"], [\"Av. Kennedy\", \"Rotonda Perez Z. \\u2013 Puente Lo Saldes\", \"Poniente \\u2013 Oriente\", \"18:30 - 20:30\"]], \"notas\": null}]}"
+}

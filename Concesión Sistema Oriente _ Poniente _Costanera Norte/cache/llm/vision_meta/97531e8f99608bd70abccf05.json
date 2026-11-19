@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:06",
+ "costo": 0.000596,
+ "usage": {
+  "completion_tokens": 771,
+  "prompt_tokens": 4413,
+  "total_tokens": 5184,
+  "completion_tokens_details": {
+   "reasoning_tokens": 328
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"REGION\", \"AREA\", \"LIM. NORTE\", \"LIM. SUR\", \"Enero \\u2013 Junio / CUOTA REGI\\u00d3N\", \"Enero \\u2013 Junio / CUOTA \\u00c1REA\", \"Julio - Diciembre / CUOTA REGI\\u00d3N\", \"Julio - Diciembre / CUOTA \\u00c1REA\"], \"filas\": [[\"VI\", \"Norte\", \"33\\u00ba 53' 43\\\"\", \"34\\u00ba 00' 00\\\"\", \"208,458\", \"10,903\", \"608,458\", \"10,903\"], [\"VI\", \"Sur\", \"34\\u00ba 00' 00\\\"\", \"34\\u00ba 41' 00\\\"\", \"208,458\", \"197,555\", \"608,458\", \"597,555\"], [\"VII\", \"Norte 1\", \"34\\u00ba 41' 00\\\"\", \"34\\u00ba 49' 00\\\"\", \"3.640,874\", \"162,462\", \"2.360,873\", \"276,462\"], [\"VII\", \"Norte 2\", \"34\\u00ba 49' 00\\\"\", \"35\\u00ba 10' 00\\\"\", \"3.640,874\", \"1.088,060\", \"2.360,873\", \"1.165,448\"], [\"VII\", \"Centro\", \"35\\u00ba 10' 00\\\"\", \"35\\u00ba 21' 16,7\\\"\", \"3.640,874\", \"39,139\", \"2.360,873\", \"39,139\"], [\"VII\", \"Sur\", \"35\\u00ba 21' 16,7\\\"\", \"36\\u00ba 00' 39\\\"\", \"3.640,874\", \"2.351,212\", \"2.360,873\", \"879,824\"]], \"notas\": null}]}"
+}

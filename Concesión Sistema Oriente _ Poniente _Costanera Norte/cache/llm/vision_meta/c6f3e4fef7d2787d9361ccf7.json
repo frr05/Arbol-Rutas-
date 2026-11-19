@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:07",
+ "costo": 0.000597,
+ "usage": {
+  "completion_tokens": 781,
+  "prompt_tokens": 4410,
+  "total_tokens": 5191,
+  "completion_tokens_details": {
+   "reasoning_tokens": 432
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N°7\", \"encabezados\": [\"A / Pórtico\", \"B / Sentido\", \"C / % Transacción de Negocio tarificada que se contabiliza\", \"D / % Transacción de Negocio tarificada que se excluyen de la BSI-IMG\"], \"filas\": [[\"SB\", \"O-P\", \"64,00%\", \"100,00%\"], [\"EP\", \"O-P\", \"64,00%\", \"100,00%\"], [\"EV\", \"O-P\", \"64,00%\", \"100,00%\"], [\"P0\", \"O-P, P-O\", \"31,50%\", \"50,00%\"], [\"P7\", \"O-P, P-O\", \"19,89%\", \"20,89%\"], [\"P7\", \"O-P, P-O\", \"12,58%\", \"20,89%\"], [\"P8 Provisorio (O-P y P-O)\", \"O-P, P-O\", \"28,26%\", \"45,02%\"], [\"P8.0\", \"O-P, P-O\", \"28,26%\", \"45,02%\"], [\"P8.1\", \"O-P\", \"31,50%\", \"50,00%\"], [\"P8.2\", \"P-O\", \"28,26%\", \"45,02%\"], [\"P8.3\", \"P-O\", \"64,00%\", \"100,00%\"], [\"P8.1\", \"P-O\", \"64,00%\", \"100,00%\"]], \"notas\": null}]}"
+}

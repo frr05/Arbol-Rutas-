@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000524,
+ "usage": {
+  "completion_tokens": 522,
+  "prompt_tokens": 4199,
+  "total_tokens": 4721,
+  "completion_tokens_details": {
+   "reasoning_tokens": 184
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "truncado": false,
+ "texto": "5. ANEXO Nº 1 DE LA SOCIEDAD CONCESIONARIA\n\n1 Información Sociedad Concesionaria\nRazón Social : Sociedad Concesionaria Costanera Norte S.A.\nGiro : Concesión de Obra Pública\n\n2 Antecedentes\nRUT : 96.920.010-4\nDomicilio : General Prieto 1430, Independencia, Santiago\nTeléfono : (56 2) 4 900 900\nFax : (56 2) 4 900 704\nE-mail : informaciones@cnorte.cl\nObjeto : Concesión de Obra Pública Sistema Oriente Poniente\nDuración : Hasta el 30 de junio de 2034\nCapital : $ 35.600.000.000.- (no considera aumento por concepto de revalorización de capital\npropio)\n\n3 Representante Legal\nNombre : Diego Savino\nProfesión : Ingeniero Comercial\nRUT : 14.492.093-7\nDomicilio : General Prieto 1430, Independencia, Santiago\nTeléfono : (56 2) 4 900 703\n\n4 Organigrama de Concesionaria Costanera Norte S.A.\n\nGerencia\nGeneral\n\nResponsable\nSector Legal\nSecretaria\nGerencia\n\nGerencia Técnica y de Mantenimeinto Electromecánico | Gerencia de Operación y Mantenimeinto Vial | Gerencia Comercial | Secretaria | Gerencia Administrativa Financiera | Recepcionista | Gerencia Atención al Usuario\n\n. 44 ."
+}

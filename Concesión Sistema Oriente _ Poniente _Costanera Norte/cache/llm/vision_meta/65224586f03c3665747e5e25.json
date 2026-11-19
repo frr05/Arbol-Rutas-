@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000563,
+ "usage": {
+  "completion_tokens": 718,
+  "prompt_tokens": 4199,
+  "total_tokens": 4917,
+  "completion_tokens_details": {
+   "reasoning_tokens": 323
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY Y\nPASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: OBRAS QUE SE ELIMINAN\n3 c. PAVIMENTOS, BASES Y SUBBASES\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n1 Preparación De La Subrasante | M2 | 22.209,93 | 0,0211 | 468,63\n2 5.402 Base Granular Chancada Cbr>80% (K.) | M3 | 5.349,40 | 0,6680 | 3.573,40\n3 5.511 Pav. De Hormigón (Kennedy) | M3 | 4.768,42 | 4,2164 | 20.105,57\n4 5.502 Riego De Liga | M2 | 106.160,89 | 0,0032 | 339,71\n5 Concreto Asfált.De Rodado (Kennedy 5 cm.) | M3 | 2.654,04 | 3,5785 | 9.497,50\n6 Base Asfáltica (Kennedy - 5 cm.) | M3 | 2.654,04 | 3,0108 | 7.990,80\n7 5.605 Construcción De Aceras | M2 | 1.363,69 | 0,3082 | 420,29\n| | | SUBTOTAL | 42.395,90"
+}

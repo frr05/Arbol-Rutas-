@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.000546,
+ "usage": {
+  "completion_tokens": 632,
+  "prompt_tokens": 4195,
+  "total_tokens": 4827,
+  "completion_tokens_details": {
+   "reasoning_tokens": 388
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nANEXO N° 1: ESTRUCTURA DE FINANCIAMIENTO ESTIMADA\n\nÍtem | Descripción | Trimestre 1 (UF) | Trimestre 2 (UF) | Trimestre.. (UF) | Total (UF)\n |  |  |  |  | \n1.1 | Desembolsos de Créditos |  |  |  | \n1.2 | Aportes de Capital |  |  |  | \n |  |  |  |  | \n2.1 | Saldos Deuda |  |  |  | \n2.2 | Capital (Acumulado) |  |  |  | \n2.3 | Relación Saldo Deuda / Patrimonio |  |  |  | \n |  |  |  |  | \n3.1 | Amortizaciones |  |  |  | \n3.2 | Pago de Intereses |  |  |  | \n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 215"
+}

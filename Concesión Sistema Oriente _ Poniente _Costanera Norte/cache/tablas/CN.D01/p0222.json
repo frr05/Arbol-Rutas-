@@ -1,0 +1,117 @@
+{
+ "documento": "CN.D01",
+ "pagina": 222,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Item",
+    "Descripción",
+    "Unidad",
+    "Cantidad",
+    "Valor UF",
+    "Total UF"
+   ],
+   "filas": [
+    [
+     "1",
+     "Proyecto Vial",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Proyecto de Gestión de Tráfico y Seguridad Vial",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.1",
+     "Gestión de Tráfico",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.2",
+     "Seguridad Vial",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Proyecto de Saneamiento, Drenaje y Plantas Elev.",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Proyecto de Estructuras",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Proyecto de Paisajismo",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6",
+     "Proyecto de Desvíos de Tránsito",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "7",
+     "Proyecto de Iluminación",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "8",
+     "Proyecto de Semaforización",
+     "Gl",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "Subtotal 3.3.1 (UF)",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

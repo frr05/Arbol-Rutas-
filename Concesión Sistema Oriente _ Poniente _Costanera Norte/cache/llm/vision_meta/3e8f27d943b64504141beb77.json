@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.000581,
+ "usage": {
+  "completion_tokens": 809,
+  "prompt_tokens": 4195,
+  "total_tokens": 5004,
+  "completion_tokens_details": {
+   "reasoning_tokens": 192
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nii) Central de Teléfonos de Emergencia\n\nSe instalará un teléfono de emergencia aproximadamente cada 50 m, en el interior del túnel, más uno a proximidad de cada boca, teniendo en claro que estos son parte del sistema de telefonía de emergencia que controla y administra el Sistema de Gestión de Tráfico.\n\nLos teléfonos de emergencia se instalarán en armarios o casetas, junto con los extintores mencionados anteriormente. Habrá una señal de alarma asociada a la apertura de las casetas.\n\nLos elementos integrantes del poste de auxilio exterior serán las siguientes:\n\n• Carcasa en poliester y/o fibra de vidrio de color llamativo.\n• Pedestal.\n• Detector apertura puerta.\n• Cableado interno.\n\nEn su parte frontal tendrá los siguientes dispositivos:\n\n• Altavoz y micrófono.\n• Un único pulsador estanco.\n• Información escrita en español, inglés y portugués para facilitar su manejo.\n\nLos postes SOS podrán trabajar en la modalidad de maestro-esclavo. Para este efecto, los postes maestros deberán tener como mínimo:\n\n• Electrónica contenida en un módulo monoplaca de fácil sustitución a efectos de mantenimiento, basada en microprocesador y lógica CMOS de bajo consumo.\n• Baterías de larga duración.\n• Circuito especializado para control de carga y descarga de la batería.\n\nLa diferencia entre los postes de auxilio de interior del túnel con respecto a los de exterior serán las siguientes:\n\n• Armario de chapa galvanizada.\n• Compartimento para extintor.\n• Señalización luminosa de presencia SOS con simbología y luz roja intermitente de activación sobre poste.\n\nTodos los teléfonos de emergencia se unirán en una red única gobernada por una Central de Postes de Auxilio, que es el órgano de gobierno y control de la red de postes de auxilio, y desarrolla las siguientes funciones:\n\n• Supervisión de la red.\n• Comunicación con los postes de auxilio.\n• Interface con el operador.\n• Interface con el computador de Control.\n\nLos teléfonos de emergencia tendrán capacidad de autochequeo. Este chequeo comprobará tanto el estado de la electrónica propia del teléfono de emergencia como el nivel de tensión de la batería y el estado de altavoces y micrófono. Cada uno de los teléfonos de emergencia se chequeará automáticamente, al menos una vez al día, reportando el resultado de la prueba al centro de control.\n\nAl tratarse de un sistema de emergencia, deberán funcionar aún en el caso de falta de energía, por lo que cada uno de los teléfonos de emergencia contará con batería recargable con autonomía para al menos 12 horas.\n\nTodas las llamadas recibidas en el centro de control se registrarán en el archivo histórico de eventos, reflejándose los siguientes datos:\n\n• Nº de teléfono de emergencia.\n• Fecha y hora de llamada.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 122"
+}

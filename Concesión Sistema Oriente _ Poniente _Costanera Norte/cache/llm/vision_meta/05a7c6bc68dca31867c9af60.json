@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:10",
+ "costo": 0.000608,
+ "usage": {
+  "completion_tokens": 943,
+  "prompt_tokens": 4196,
+  "total_tokens": 5139,
+  "completion_tokens_details": {
+   "reasoning_tokens": 69
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PUBLICAS\nCOORDINACION GENERAL DE CONCESIONES\n\nanterior en los casos que se estime conveniente se podrá adicionar una o más imágenes que contengan\nmayor información del vehículo, siempre y cuando ésta se ajuste al ordenamiento jurídico vigente.\n\nAdicionalmente las transacciones electrónicas generadas y verificadas en algún o algunos puntos de\ncobro con el objeto de realizar el cobro electrónico de tarifas o peaje, podrán ser utilizadas como medios\nde prueba para el control del incumplimiento de los pagos tarifarios a que se alude en el artículo 42 de la\nLey de Concesiones, en los casos en que un usuario, teniendo contratos vigentes y tag o transponder\nhabilitados al momento de circular por la vía concesionada, incumplan posteriormente el pago de la\ntarifa o peaje.\n\nTranscurridos 180 días desde la fecha en que se haya capturado la información aludida, el concesionario\ndeberá borrarla desde sus registros, salvo que el usuario se encuentre en mora respecto del pago de la tarifa\ny/ o existan acciones legales pendientes en su contra.\"\n\n• Numeral vi), se reemplaza el texto por el siguiente:\n\n\"Si un vehículo es detectado circulando a través de alguna de las pistas electrónicas de cobro instaladas en\nla concesión con el transponder desactivado, defectuoso o mal instalado, el concesionario deberá informar\ndel hecho al dueño del vehículo o al obligado al pago, si éste fuere distinto de aquél, a través del envío de\nuna carta certificada a su domicilio, señalándose la forma y el plazo en que dicha situación deberá ser\nregularizada o corregida. En estos casos, el usuario no se entenderá eximido de la obligación de pago de las\nrespectivas tarifas, durante el tiempo que transcurra entre la fecha de la comunicación a que se ha hecho\nreferencia y la reactivación del equipo.\"\n\n20. En 1.14.3.5 CAMBIOS EN EL SISTEMA DE COBRO, se agrega al final del artículo el siguiente párrafo:\n\n\"El concesionario, podrá solicitar la aceptación de un nuevo integrador, proveedor y/o empresa en el sistema\nelectrónico de cobro, distinto al propuesto en su Oferta Técnica, que no implique un cambio en la tecnología\nde acuerdo al punto 1.14.3.2, para esto las nuevas empresas deberán acreditar una experiencia y perfil igual\no superior a la original. Siendo de exclusivo cargo del concesionario, cualquier sobrecosto que resulte\nproducto de esta modificación.\"\n\n1.2 BASES TECNICAS:\n\n21. En 2.2.2.5.5 SERVICIOS modificado por la Circular Aclaratoria Nº 2, se modifica el artículo de la siguiente\nmanera:\n\n• En numeral v), punto a.1) \"medición de monóxido de carbono CO\",\n\nDonde dice:\n\nLos detectores de monóxido de carbono más utilizados actualmente se pueden clasificar en tres clases, según el\ntipo de análisis que realizan:\n• Absorción de la radiación infrarroja.\n• Combustión catalítica.\n• Oxidación electrolítica.\n\nPara conseguir un perfil detallado de la concentración de CO en el interior del túnel no se permitirán tramos de\nmás de 200 m sin toma de medida. Teniendo en cuenta que las bocas del túnel son el punto de mayor\nconcentración, deberá haber una toma de medida a 50 m de las bocas.\n\nDebe decir:\n\nLos detectores de monóxido de carbono que se utilicen podrán ser:\n\n• De absorción a la radiación infrarroja.\n• De combustión catalítica.\n• De oxidación electrolítica.\n• Y cualquier otra tecnología que permita medir en forma eficiente y en tiempo real los niveles\nrequeridos para la operación del Túnel\n\nEl proyecto deberá considerar obtener de acuerdo a la tecnología utilizada, sensibilidad y área de medición,\nun perfil de la concentración de CO en el interior del túnel. El perfil deberá ser iniciado a los 50 metros de la\n\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE\n11"
+}

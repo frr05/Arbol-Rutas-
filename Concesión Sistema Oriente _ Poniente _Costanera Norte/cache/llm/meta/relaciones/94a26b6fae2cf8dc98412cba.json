@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:06",
+ "costo": 0.000722,
+ "usage": {
+  "completion_tokens": 1446,
+  "prompt_tokens": 4324,
+  "total_tokens": 5770,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1266
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P14\"], \"donde_dice\": \"en aquellos sectores indicados en la Tabla 1-11, para Costanera Norte,\", \"debe_decir\": \"en aquellos sectores indicados en la tabla 1-11, para Costanera Norte,\"}, {\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P13\"], \"texto_nuevo\": [2277, 2287]}, {\"articulo\": \"1.13.2\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P13\"], \"texto_nuevo\": [2289, 2301]}]}"
+}

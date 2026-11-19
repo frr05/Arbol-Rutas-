@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000759,
+ "usage": {
+  "completion_tokens": 1590,
+  "prompt_tokens": 4413,
+  "total_tokens": 6003,
+  "completion_tokens_details": {
+   "reasoning_tokens": 249
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCION\", \"UNI\", \"P. U. (UF)\"], \"filas\": [[\"21129\", \"Sr-27-40\", \"U\", \"129,2623\"], [\"61100\", \"Poste Gancho Doble (12m)\", \"U\", \"26,6093\"], [\"61101\", \"Poste Gancho Simple (12m)\", \"U\", \"24,7180\"], [\"61102\", \"Poste Gancho Doble (6m)\", \"U\", \"11,2542\"], [\"61103\", \"Reubicación De Postes\", \"U\", \"14,9161\"], [\"61104\", \"Luminarias H/Srp-684\", \"U\", \"9,4031\"], [\"61104B\", \"Luminarias Xrx-001\", \"U\", \"28,1676\"], [\"61105\", \"Luminarias Xrx-002/103\", \"U\", \"44,7594\"], [\"61106\", \"Lampara Na Ap 400 W\", \"U\", \"0,2123\"], [\"61107\", \"Lampara Na Bp 35 W\", \"U\", \"0,2123\"], [\"61107B\", \"Lampara Na Bp 90 W\", \"U\", \"0,2123\"], [\"61107C\", \"Lampara Na Bp 180 W\", \"U\", \"0,2123\"], [\"61108\", \"Excavacion\", \"M3\", \"1,5583\"], [\"61109\", \"Hormigon Pobre\", \"M3\", \"4,6075\"], [\"61110\", \"Cama De Arena\", \"M3\", \"1,1450\"], [\"61111\", \"Plastico Rojo\", \"M2\", \"0,0096\"], [\"61112\", \"Relleno Natural\", \"M3\", \"0,6385\"], [\"61113\", \"Pavimento\", \"M3\", \"6,0468\"], [\"61114\", \"Retiro De Escombros\", \"M3\", \"0,8121\"], [\"61115\", \"Obras Civiles De Canalización\", \"MI\", \"0,1463\"], [\"61116\", \"Ducto Pvc Schedule 40 De 1 1/4\\\"\", \"MI\", \"0,1206\"], [\"61117\", \"Cañerias De Acero Galvanizado De 1 1/4\\\"\", \"MI\", \"0,5854\"], [\"61117A\", \"Cañerias de Acero Galvanizado de 1\\\"\", \"MI\", \"0,5790\"], [\"61117B\", \"Cañerias De Acero Galvanizado De 1 1/2\\\"\", \"MI\", \"0,6256\"], [\"61117C\", \"Cañerias De Acero Galvanizado De 2\\\"\", \"MI\", \"0,7462\"], [\"61118\", \"Conductor 12 Awg Thwn\", \"MI\", \"0,0177\"], [\"61119\", \"Conductor 10 Awg Thwn\", \"MI\", \"0,0225\"], [\"61120\", \"Conductor 8 Awg Thwn\", \"MI\", \"0,0338\"], [\"61121\", \"Conductor 6 Awg Thwn\", \"MI\", \"0,0418\"], [\"61122\", \"Conductor 4 Awg Thwn\", \"MI\", \"0,0611\"], [\"61123\", \"Conductor 3 Awg Thwn\", \"MI\", \"0,0933\"], [\"61124\", \"Conductor 1 Awg Thwn\", \"MI\", \"0,1367\"], [\"61125\", \"Desnudo 2/0 Awg\", \"MI\", \"0,1335\"], [\"61126\", \"Tableros\", \"U\", \"50,8786\"], [\"61126C\", \"TABLEROS CENTRO\", \"u\", \"43,6787\"], [\"61127\", \"Sr-18-25\", \"U\", \"130,4218\"], [\"61128\", \"Sr-27-30\", \"U\", \"129,2623\"], [\"61130\", \"Sr-48-60\", \"U\", \"153,9273\"], [\"61131\", \"Equipos Autónomos De Emergencia\", \"GI\", \"3.664,3407\"], [\"61132\", \"Ups 5kva\", \"U\", \"360,7441\"], [\"61133\", \"Ups 7.5kva\", \"U\", \"514,8565\"], [\"61134\", \"Ups 10kva\", \"U\", \"900,1783\"], [\"61135\", \"Ups 12.5kva\", \"U\", \"903,7251\"], [\"61200\", \"Provisión De Fotocelda\", \"Un\", \"0,7253\"], [\"61201\", \"Provision De Cable Instrumentacion 1 Par\", \"M\", \"0,0327\"], [\"61202\", \"Suministro De T A G 1.5 \\\"\", \"M\", \"0,2873\"], [\"61203\", \"Suministro De T A G 2\\\"\", \"M\", \"0,3830\"], [\"61204\", \"Suministro De T A G 2.5\\\"\", \"M\", \"0,4788\"], [\"61205\", \"Suministro De T A G 3\\\"\", \"M\", \"0,5746\"], [\"61206\", \"Suministro De T A G 4\\\"\", \"M\", \"0,7661\"], [\"61207\", \"Provision De Cable T M 3 A W G 16\", \"M\", \"0,0342\"], [\"61208\", \"Provision De Cable T M 7 A W G 16\", \"M\", \"0,0677\"], [\"61209\", \"Provision De Cable T M 8 A W G 16\", \"M\", \"0,0760\"], [\"61210\", \"Provision De Cable T M 10 A W G 16\", \"M\", \"0,0921\"], [\"61211\", \"Provision De Cable T M 12 A W G 16\", \"M\", \"0,1034\"]], \"notas\": null}]}"
+}

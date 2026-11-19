@@ -1,0 +1,179 @@
+{
+ "documento": "CN.D36",
+ "pagina": 54,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:07",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-1 Tramificación Eje Costanera Norte",
+   "encabezados": [
+    "Tramo",
+    "Zona",
+    "Comuna",
+    "Subtramo",
+    "Longitud (km) Proyecto"
+   ],
+   "filas": [
+    [
+     "1",
+     "Oriente",
+     "Lo Barnechea",
+     "Puente Padre Arteaga – Puente La Dehesa",
+     "0,7"
+    ],
+    [
+     "1",
+     "Oriente",
+     "Lo Barnechea",
+     "Puente La Dehesa – Puente Nuevo",
+     "1,2"
+    ],
+    [
+     "1",
+     "Oriente",
+     "Vitacura",
+     "Puente Nuevo – Puente Tabancura",
+     "1,8"
+    ],
+    [
+     "2",
+     "Oriente",
+     "Vitacura",
+     "Puente Tabancura – Lo Curro",
+     "3.2"
+    ],
+    [
+     "2",
+     "Oriente",
+     "Vitacura",
+     "Lo Curro – Puente Centenario",
+     "3,2"
+    ],
+    [
+     "3ª",
+     "Oriente",
+     "Vitacura",
+     "Puente Centenario – Lo Saldes (Excluido)",
+     "1,45"
+    ],
+    [
+     "3b",
+     "Centro",
+     "Providencia Providencia / Las Condes",
+     "Lo Saldes (Incluido)– Bellavista Norte Lo Saldes – Bellavista Tajamar Sur",
+     "3,02"
+    ],
+    [
+     "3c",
+     "Centro",
+     "Providencia Providencia / Las Condes",
+     "Lo Saldes (Incluido)– Bellavista Norte Lo Saldes – Bellavista Tajamar Sur",
+     "3,02"
+    ],
+    [
+     "4ª",
+     "Centro",
+     "Providencia / Recoleta / Santiago",
+     "Bellavista Norte – Purísima",
+     "2,04"
+    ],
+    [
+     "4b",
+     "Centro",
+     "Recoleta / Santiago",
+     "Purísima – Independencia",
+     "1,36"
+    ],
+    [
+     "5",
+     "Centro",
+     "Independencia / Santiago",
+     "Independencia – Vivaceta (Fin túnel)",
+     "0,38"
+    ],
+    [
+     "6",
+     "Centro",
+     "Independencia",
+     "Vivaceta – Puente Bulnes",
+     "1,56"
+    ],
+    [
+     "6",
+     "Poniente",
+     "Renca",
+     "Puente Bulnes – Walker Martínez",
+     "2,4"
+    ],
+    [
+     "7",
+     "Poniente",
+     "Renca",
+     "Walker Martínez – Avenida Dorsal",
+     "1,76"
+    ],
+    [
+     "7",
+     "Poniente",
+     "Renca",
+     "Avenida Dorsal – Carrascal",
+     "1,8"
+    ],
+    [
+     "7",
+     "Poniente",
+     "Renca",
+     "Avenida Carrascal – Petersen",
+     "2.07"
+    ],
+    [
+     "8",
+     "Poniente",
+     "Renca",
+     "Petersen – A. Vespucio",
+     "3.30"
+    ],
+    [
+     "9",
+     "Extensión Ruta 68",
+     "Pudahuel",
+     "Américo Vespucio – Ruta 68",
+     "4.72"
+    ],
+    [
+     "Longitud Total",
+     "",
+     "",
+     "",
+     "35,96"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla 1-11 Tramos Costanera Norte Afectos a Tarifa",
+   "encabezados": [
+    "Sector",
+    "Tramo",
+    "Descripción",
+    "Longitud (Km.)"
+   ],
+   "filas": [
+    [
+     "1",
+     "Tramo 0",
+     "Puente Padre Arteaga – Puente La Dehesa",
+     "0,70"
+    ],
+    [
+     "1",
+     "Tramo 1",
+     "Puente La Dehesa – Puente San Francisco",
+     "0,70"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

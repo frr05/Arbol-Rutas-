@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000554,
+ "usage": {
+  "completion_tokens": 671,
+  "prompt_tokens": 4199,
+  "total_tokens": 4870,
+  "completion_tokens_details": {
+   "reasoning_tokens": 348
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY\nY PASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: PRESUPUESTOS DE OBRAS NUEVAS\n3 q. GASTOS DE ADMINISTRACIÓN DE CONSTRUCCIÓN\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\nNUEVO PROYECTO ESTORIL | GL | 1,00 | 663.983,5100 |\nOBRAS PRID QUE SE ELIMINAN | GL | 1,00 | -180.934,1600 |\nCONSTRUCCIÓN COLECTOR DE AGUAS DE LLUVIA | GL | 1,00 | 80.891,7000 |\n1 GASTOS DE ADMINISTRACIÓN DE CONSTRUCCIÓN | % | 0,72% | 563.941,0500 | 4.060,38\nSUBTOTAL | 4.060,38\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES\n1 de 1"
+}

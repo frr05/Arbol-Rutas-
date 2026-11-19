@@ -1,0 +1,31 @@
+{
+ "documento": "CN.D56",
+ "pagina": 12,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:15",
+ "tablas": [
+  {
+   "titulo": "Cuadro Nº 1 Hitos de avance",
+   "encabezados": [
+    "Porcentaje de avance físico de la obra",
+    "Plazo máximo"
+   ],
+   "filas": [
+    [
+     "5%",
+     "2 meses"
+    ],
+    [
+     "25%",
+     "5 meses"
+    ],
+    [
+     "75%",
+     "9 meses"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

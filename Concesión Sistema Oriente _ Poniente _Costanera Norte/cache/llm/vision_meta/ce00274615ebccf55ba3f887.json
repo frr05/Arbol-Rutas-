@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:10",
+ "costo": 0.000736,
+ "usage": {
+  "completion_tokens": 1583,
+  "prompt_tokens": 4196,
+  "total_tokens": 5779,
+  "completion_tokens_details": {
+   "reasoning_tokens": 787
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PUBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\nentrada y terminado a los 50 metros de la salida en ambas direcciones. De cualquier forma la distancia entre\npuntos de medición no podrá exceder los 250 metros.\n\n• En numeral v), punto a.2) “medición de la opacidad”, se reemplaza el texto por el siguiente:\n\nLos instrumentos que se consideren para la medición de opacidad deberán haber sido diseñados\nespecíficamente para la medición en túneles, utilizando como unidad de medida el llamado factor de\nExtinción (K).\n\nLa instrumentación deberá ser proyectada de manera de obtener un perfil que refleje el nivel de opacidad a lo\nlargo de túnel en ambas direcciones, sin perjuicio de lo anterior la cantidad mínima a instalar es de tres\nequipos por dirección.\n\n• En numeral v), punto a.4) “medición de iluminación”, se reemplaza el texto por el siguiente:\n\nSe deberá considerar la medición de luminancia en cada boca del túnel y al interior de este en ambas\ndirecciones, con el objetivo de establecer un control automático de los niveles de iluminación al ingreso,\nsalida e interior del túnel.\n\n• En numeral viii) “Sistema de Alumbrado”, se reemplaza el texto por el siguiente:\n\na) proyectores y lámparas.\n\nSe deberán considerar luminarias con una eficiencia superior al 85%, realizadas con carcasa de\naluminio inyectado de alta presión, cierre de vidrio templado de alta resistencia térmica y mecánica, con\nun grado de protección mínimo IP65 o similar.\n\nb) condiciones de diseño\n\nSe deberá realizar el proyecto de acuerdo a las normas y recomendaciones nacionales e internacionales\nentregadas por la Comisión Internacional de Iluminación (CIE) en su publicación CIE-88 para\niluminación en túneles y pasos bajo nivel.\n\nc) alumbrado de emergencia.\n\nSe deberá considerar un alumbrado que permita la circulación de los vehículos con un nivel mínimo del\n10% del alumbrado nocturno, con un mínimo de 0,2 cd/m2.\n\nd) Alumbrado de Emergencia Ante Incendio.\n\nSe deberá considerar que la iluminación frente a condiciones de incendio sea llevada a su máximo nivel\ncon el objetivo de compensar la reducción por efectos del humo.\n\nAdicionalmente se deberá considerar un alumbrado que permita un guiado visual frente a condiciones de\nincendio, este alumbrado deberá estar a un máximo de 0,5 metros del piso terminado. Con una distancia\nmáxima de 50 metros entre equipos.\n\ne) control de la iluminación\n\nSe deberá considerar que los equipos de iluminación sean gobernados automáticamente o manualmente\nde acuerdo a las mediciones, condiciones ambientales y de operación.\n\n• En numeral ix) “Sistema de Ventilación”, se reemplaza todo el texto por el siguiente:\n\nEl sistema de ventilación a desarrollar por el concesionario deberá cumplir con las exigencias establecidas\npor la COREMA R.M. a través de la Resolución Ambiental, y las condiciones que a continuación se detallan:\n\nEl proyecto del sistema de ventilación deberá incluir dimensionamiento de ventiladores y ductos, salas de\nequipos, conducción del aire, especificaciones técnicas especiales, planos y memorias de cálculo.\n\nEl sistema de ventilación deberá:\n\n• Mantener las condiciones de seguridad ambiental en un nivel óptimo, independientemente de la\ndensidad de tráfico existente.\n• Ofrecer ventilación adecuada de evacuación de humos en caso de incendio.\n• Optimizar el consumo de energía.\n• Disminuir el número de horas de marcha por equipo, haciendo una distribución homogénea.\n• Considerar un sistema de filtros para el control del material particulado (PM10 y PM2.5)\n\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE"
+}

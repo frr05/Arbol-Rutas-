@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:01",
+ "costo": 0.000718,
+ "usage": {
+  "completion_tokens": 1386,
+  "prompt_tokens": 4409,
+  "total_tokens": 5795,
+  "completion_tokens_details": {
+   "reasoning_tokens": 513
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 2-1 Proyectos y Estudios Referenciales / Eje Costanera Norte\", \"encabezados\": [\"N°\", \"Descripción\", \"Proyecto\", \"Anteproyecto\"], \"filas\": [[\"1\", \"Proyecto Vial\", \"X\", \"\"], [\"2\", \"Proyecto de Gestión de Tráfico y Seguridad Vial\", \"\", \"\"], [\"2.1\", \"Gestión de Tráfico\", \"\", \"X\"], [\"2.2\", \"Seguridad Vial\", \"X\", \"\"], [\"3\", \"Proyecto de Saneamiento, Drenaje y Plantas Elev.\", \"\", \"\"], [\"3.1\", \"Zona Oriente y Poniente\", \"X\", \"\"], [\"3.2\", \"Zona Centro\", \"\", \"X\"], [\"4\", \"Proyecto de Estructuras\", \"\", \"X\"], [\"5\", \"Proyecto de Defensas Fluviales (1)\", \"X\", \"\"], [\"6\", \"Proyecto Túnel de Trinchera Cubierta\", \"\", \"X\"], [\"7\", \"Proyecto de Paisajismo\", \"X\", \"\"], [\"8\", \"Proyecto de Desvíos de Tránsito\", \"X\", \"\"], [\"9\", \"Proyecto de Puentes Sobre Río Mapocho (1)\", \"X\", \"\"], [\"10\", \"Proyecto de Cambios de Servicios Públicos (1)\", \"\", \"X\"], [\"11\", \"Proyecto de Iluminación\", \"X\", \"\"], [\"12\", \"Proyecto de Semaforización\", \"X\", \"\"], [\"13\", \"Proyectos Especiales\", \"X\", \"\"]], \"notas\": null}, {\"titulo\": \"Eje Kennedy\", \"encabezados\": [\"N°\", \"Descripción\", \"Proyecto\", \"Anteproyecto\"], \"filas\": [[\"14\", \"Proyecto Vial\", \"\", \"\"], [\"14.1\", \"Diseño Geométrico\", \"X\", \"\"], [\"14.2\", \"Paisajismo\", \"X\", \"\"], [\"14.3\", \"Demarcación y Señalización\", \"X\", \"\"], [\"14.4\", \"Semaforización\", \"X\", \"\"], [\"14.5\", \"Firmes y Pavimentos\", \"X\", \"\"], [\"15\", \"Obras Conexas\", \"\", \"\"], [\"15.1\", \"Estructuras\", \"\", \"X\"], [\"15.2\", \"Planta Elevadora Aguas Lluvias\", \"X\", \"\"], [\"16\", \"Modificación de Servicios y Alumbrado Público(2)\", \"\", \"\"], [\"16.1\", \"Alcantarillado Aguas Lluvias y Aguas Servidas\", \"X\", \"\"], [\"16.2\", \"Agua Potable\", \"X\", \"\"], [\"16.3\", \"Alumbrado Público\", \"\", \"X\"], [\"17\", \"Desvíos de Tránsito\", \"X\", \"\"]], \"notas\": null}, {\"titulo\": \"Otros Estudios\", \"encabezados\": [\"N°\", \"Nombre\"], \"filas\": [[\"18\", \"Provisión de Información de Tráfico Pontificia Universidad Católica de Chile.\"], [\"19\", \"Impactos Viales de la Operación de la Vía Concesionada Costanera Norte. (3)\"], [\"20\", \"Evaluación Técnica, Diseño y Plan de Conservación Avenida Presidente Kennedy.\"], [\"21\", \"Rediseño Nudo Vial Estoril – Tabancura – Las Condes. (4)\"], [\"22\", \"Delimitación Area de Concesión.\"], [\"23\", \"Implementación de Control Dinámico en las Redes Adyacentes a los Accesos y Salidas del Sistema Oriente Poniente. (5)\"], [\"24\", \"Mejoramiento Eje Tabancura entre Vitacura y Estoril.\"]], \"notas\": \"(1) Estos proyectos se entregan en carácter de informativos, ya que serán construidos por el MOP. (2) Estos proyectos se entregan en carácter de informativos, ya que serán construidos por el MOP, a excepción de las modificaciones correspondientes a los canales.\"}]}"
+}

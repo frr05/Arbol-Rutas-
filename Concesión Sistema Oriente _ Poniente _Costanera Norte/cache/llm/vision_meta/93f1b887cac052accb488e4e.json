@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 888,
+  "prompt_tokens": 4248,
+  "total_tokens": 5136,
+  "completion_tokens_details": {
+   "reasoning_tokens": 289
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "17\n5 | DESCRIPCIÓN DEL SECTOR / ACTIVIDADES Y NEGOCIOS DE LA SOCIEDAD\nLO BARNECHEA\nEnlace Tabancura\nEnlace San Francisco\nRaul Labbé\nEnlace La Dehesa\nPORTAL LA DEHESA\nSanta Teresa de los Andes\nEnlace Gran Vía\nGran Vía\nEnlace Lo Curro\nLuis Pasteur\nSanta María\nEnlace Centenario\nAutopista Nororiente\nAmérico Vespucio\nCIUDAD EMPRESARIAL\nHUECHURABA\nTúnel San Cristóbal\nEnlace Lo Saldes\nAv. Vitacura\nEnlace Vespucio Oriente\nLuis Pasteur\nVITACURA\nEnlace Manquehue\nAv. Kennedy\nEnlace G. de Alderete\nMons. Escrivá de Balaguer\nEnlace P. Hurtado\nRío Mapocho\nLas Hualtatas\nEnlace Estoril\nAv. Las Condes\nCONCHALÍ\nPEDRO DE VALDIVIA NORTE\nLos Conquistadores\nAv. Santa María\nEntrada Los Conquistadores\nEntrada Los Leones\nSalida Bellavista\nSalida La Concepción\nAv. Andrés Bello\nAv. Providencia\nBELLAVISTA\nAv. Bellavista\nAv. Santa María\nSalida Purísima\nEntrada Purísima\nPATRONATO\nRECOLETA\nSalida Recoleta\nAv. Cardenal Caro\nPARQUE FORESTAL\nSANTIAGO\nAv. Libertador B. O'Higgins\nEntrada Baquedano\nAv. Vic. Mackenna\nEntrada Huelén\nAv. Andrés Bello\nAv. Manuel Montt\nLa Concepción\nPedro de Valdivia\nNva. de Lyon\nSuecia\nAv. Los Leones\nPROVIDENCIA\nAv. Tobalaba\nAmérico Vespucio\nManquehue\nGerónimo de Alderete\nPadre Hurtado\nAv. Las Condes\nEstoril\nAv. Apoquindo\nLAS CONDES\nAUTOPISTAS DE SANTIAGO\nAcceso Vial AMB\nCostanera Norte\nNororiente\nRuta 5\nT. San Cristóbal\nVespucio Sur\nVespucio Norte\nSENTIDO PONIENTE - ORIENTE | AUTOPISTA EN TÚNEL\nSENTIDO ORIENTE - PONIENTE | AUTOPISTA EN TRINCHERA\nPÓRTICO | CENTRO DE ATENCIÓN AL USUARIO\nENLACE | ESTACIÓN DE SERVICIO\nPUENTE | AEROPUERTO / AERÓDROMO\nSALIDA | HOSPITAL / CLÍNICA\nENTRADA | CENTRO COMERCIAL"
+}

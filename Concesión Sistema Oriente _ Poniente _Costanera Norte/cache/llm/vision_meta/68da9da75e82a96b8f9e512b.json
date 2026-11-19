@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:33",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 1005,
+  "prompt_tokens": 4199,
+  "total_tokens": 5204,
+  "completion_tokens_details": {
+   "reasoning_tokens": 500
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "forma tal que permitan registrar en forma continua las siguientes variables\nde cada vehículo:\n\nPista n (n = 1 a 4)\n\ni. Cantidad de ejes;\nii. Longitud total del vehículo;\niii. Distancia entre ejes;\niv. Velocidad; Tiempo (hora, minutos, segundos, décima de\nsegundo).\n\nEl Inspector Fiscal deberá verificar la correcta instalación del I.C.C.\n\nSe deberá graficar por pista la cantidad de veh/hr en la ordenada, y el\ntiempo acumulado en la abscisa, de forma tal que se pueda deducir\nclaramente en forma diaria las horas punta mañana y punta tarde.\n\nSi producto de la graficación diaria por pista se verifica que se ha superado\nla condición base, como mínimo en bloques de media hora móvil\ndesplazada cada 15 minutos durante el día, entre los días martes y jueves,\nambos inclusive, en condiciones normales de operación, al menos dos días\ndurante cuatro semanas seguidas, se deberá proceder a la construcción de\nlas terceras pistas.\n\nSi las terceras pistas no estuvieran en operación al vencimiento de los\nplazos indicados anteriormente, se aplicará una multa de 40 UTM por cada\ndía de atraso.\n\n2.1.8 Las partes declaran expresamente que la obra caminera adicional que se\ncontrata en los numerales anteriores de la presente Cláusula Segunda, es\ndiferente de la obra regulada en los artículos 2.3.6 y 1.7.21 de las Bases de\nLicitación y explicitan que, para todos los efectos del contrato, no se\naplicará la garantía de construcción que al artículo 1.7.2 de las Bases de\nLicitación se agregó mediante Circular Aclaratoria Nº 4, Rectificación Nº 6,\npor ser suficiente la Garantía general de la construcción que estará vigente\ndurante la construcción de la obra del contrato de concesión, conforme se\nha estipulado.\n\nNo obstante lo anterior, y en el evento de cumplirse las condiciones que\ndeterminan la construcción de terceras pistas, la Sociedad Concesionaria\ndeberá constituir una garantía de UF 10.000 para cada uno de los sectores\nindicados en el numeral 2.1.7 anterior, por los plazos que para esos efectos\nfija el artículo 1.7.2 de las Bases de Licitación.\n\n9"
+}

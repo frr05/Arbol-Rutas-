@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:13",
+ "costo": 0.000469,
+ "usage": {
+  "completion_tokens": 249,
+  "prompt_tokens": 4195,
+  "total_tokens": 4444,
+  "completion_tokens_details": {
+   "reasoning_tokens": 234
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "E 3 JUL 200"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 0.000645,
+ "usage": {
+  "completion_tokens": 1018,
+  "prompt_tokens": 4413,
+  "total_tokens": 5431,
+  "completion_tokens_details": {
+   "reasoning_tokens": 414
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Zona Centro - Exterior t\\u00fanel\", \"encabezados\": [\"ITEM N\\u00b0\", \"KM\", \"SECTOR\", \"TIPO\"], \"filas\": [[\"1\", \"11.630\", \"Sur\", \"PMV 3Lx16+1G\"], [\"2\", \"17.700\", \"Norte\", \"PMV 3Lx16+1G\"], [\"3\", \"7.350\", \"Norte\", \"PMV 3Lx16+2G\"], [\"4\", \"17.690\", \"Sur\", \"PMV 3Lx16+2G\"], [\"5\", \"13.575\", \"Norte\", \"PMV 3Lx16+2G\"], [\"6\", \"13.660\", \"Sur\", \"PMV 3Lx16+2G\"], [\"7\", \"Entrada Baquedano\", \"\", \"PMV 3Lx12+1G\"], [\"8\", \"Acceso Oriente Enlace Vivaceta\", \"\", \"PMV 3Lx12+1G\"], [\"9\", \"Entrada Pur\\u00edsima\", \"\", \"PMV 3Lx12+1G\"]], \"notas\": null}, {\"titulo\": \"Zona Poniente\", \"encabezados\": [\"ITEM N\\u00b0\", \"KM\", \"SECTOR\", \"TIPO\"], \"filas\": [[\"1\", \"19.100\", \"Sur\", \"PMV 3Lx16+1G\"], [\"2\", \"28.300\", \"Norte\", \"PMV 3Lx16+1G\"], [\"3\", \"28.300\", \"Sur\", \"PMV 3Lx16+1G\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM N\\u00b0\", \"KM\", \"SECTOR\", \"TIPO\"], \"filas\": [[\"1\", \"31.800\", \"Sur\", \"PMV 3Lx16+1G\"]], \"notas\": null}, {\"titulo\": \"Zona Centro - Interior T\\u00fanel\", \"encabezados\": [\"ITEM N\\u00b0\", \"TUBO\", \"KM\"], \"filas\": [[\"1\", \"NORTE\", \"11.520\"], [\"2\", \"NORTE\", \"12.410\"], [\"3\", \"SUR\", \"12.630\"], [\"4\", \"NORTE\", \"12.850\"], [\"5\", \"NORTE\", \"13.870\"], [\"6\", \"SUR\", \"14.105\"], [\"7\", \"NORTE\", \"14.480\"], [\"8\", \"SUR\", \"14.656\"], [\"9\", \"NORTE\", \"15.130\"]], \"notas\": null}]}"
+}

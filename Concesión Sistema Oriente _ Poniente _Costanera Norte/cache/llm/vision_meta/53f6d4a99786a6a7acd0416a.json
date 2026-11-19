@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:48",
+ "costo": 0.000557,
+ "usage": {
+  "completion_tokens": 685,
+  "prompt_tokens": 4196,
+  "total_tokens": 4881,
+  "completion_tokens_details": {
+   "reasoning_tokens": 257
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "CONTRALORIA GENERAL\nTOMA DE RAZON\nNUEVA RECEPCION\nCon Oficio Nº\n| DEPART. JURIDICO |  |  |\n| DEP. T. R. Y REGISTRO |  |  |\n| DEPART. CONTABIL. |  |  |\n| SUB. DEP. C. CENTRAL |  |  |\n| SUB. DEP. E. CUENTAS |  |  |\n| SUB. DEP. C. P. Y BIENES NAC. |  |  |\n| DEPART. AUDITORIA |  |  |\n| DEPART. V. O. P., U y T. |  |  |\n| SUB. DEP. MUNICIP. |  |  |\n|  |  |  |\nREFRENDACION\nREF. POR $ __________\nIMPUTAC. __________\nANOT. POR $ __________\nIMPUTAC. __________\n______________________________\nDEDUC DTO. __________\n|  |  |  |\nCRISTIAN MELERO ABAROA\nJefe División Jurídica\nCoordinación de Concesiones\nde Obras Públicas\nEMILIO PELLEGRINI MUNITA\nCoordinador de Concesiones\nde Obras Públicas\nCARLOS PLASS WAHLING\nJefe División de Explotación\nde Obras Concesionadas\n9 NOV. 2012\nUNIDAD DE ANALISIS DE\nCONTRATOS DE CONCESION\nCoord. de Concesiones de Obras Públicas\nJuan Vasconcellos Ibarra\nJEFE UNIDAD DE OBRAS VIALES URBANAS\nDIVISIÓN DE EXPLOTACIÓN\nDE OBRAS CONCESIONADAS\nSusana Cáceres Araya\nAbogado\nDepto. Fiscalización de Contratos\nDGOP\nLuis Varela Zabala\nIng. Civil\nDepto. Fiscalización de Contratos\nDGOP\nMARCELO ROBLES MERY\nContralor DGOP\nPágina 10 de 10"
+}

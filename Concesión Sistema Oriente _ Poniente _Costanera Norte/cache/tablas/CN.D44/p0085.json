@@ -1,0 +1,309 @@
+{
+ "documento": "CN.D44",
+ "pagina": 85,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": "ANEXO N° 8 Programa de Ingenieria Convenio Complementario N°2",
+   "encabezados": [
+    "Activity ID",
+    "Activity Description",
+    "Orig Dur",
+    "Early Start",
+    "Early Finish"
+   ],
+   "filas": [
+    [
+     "PV0125",
+     "Correcciones",
+     "170",
+     "11MAR02",
+     "27AUG02"
+    ],
+    [
+     "PV0135",
+     "Aprobacion I.F.",
+     "180",
+     "31MAR02",
+     "26SEP02"
+    ],
+    [
+     "",
+     "Proyecto Gestion Trafico Anteproyecto",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PG0005",
+     "",
+     "60",
+     "01OCT01",
+     "29NOV01"
+    ],
+    [
+     "PG0010",
+     "Revision y Comentarios Organ. Correspondientes",
+     "60",
+     "31OCT01",
+     "29DEC01"
+    ],
+    [
+     "PG0015",
+     "Revision y Comentarios I.F.",
+     "60",
+     "31OCT01",
+     "29DEC01"
+    ],
+    [
+     "PG0025",
+     "Proyecto Definitivo",
+     "150",
+     "30NOV01",
+     "28APR02"
+    ],
+    [
+     "PG0030",
+     "Aprobacion Organismos Correspondientes",
+     "150",
+     "30DEC01",
+     "28MAY02"
+    ],
+    [
+     "PG0035",
+     "Aprobacion I.F.",
+     "160",
+     "29JAN02",
+     "07JUL02"
+    ],
+    [
+     "PG0045",
+     "Correcciones",
+     "140",
+     "10MAR02",
+     "27JUL02"
+    ],
+    [
+     "PG0055",
+     "Aprobacion I.F.",
+     "150",
+     "30MAR02",
+     "26AUG02"
+    ],
+    [
+     "",
+     "Proyecto de Saneamiento y Drenaje (superfice) Anteproyecto",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PSD005",
+     "",
+     "120",
+     "01OCT01",
+     "28JAN02"
+    ],
+    [
+     "PSD010",
+     "Revision y Comentarios O.C.",
+     "120",
+     "01NOV01",
+     "26FEB02"
+    ],
+    [
+     "PSD015",
+     "Revision y Comentarios I.F.",
+     "120",
+     "01NOV01",
+     "28FEB02"
+    ],
+    [
+     "PSD020",
+     "Proyecto Definitivo",
+     "200",
+     "02DEC01",
+     "19JUN02"
+    ],
+    [
+     "PSD025",
+     "Aprobacion Organismo Correspondientes",
+     "185",
+     "16JAN02",
+     "19JUL02"
+    ],
+    [
+     "PSD030",
+     "Aprobacion I.F.",
+     "195",
+     "15FEB02",
+     "28AUG02"
+    ],
+    [
+     "PSD035",
+     "Correcciones",
+     "175",
+     "27MAR02",
+     "17SEP02"
+    ],
+    [
+     "PSD040",
+     "Aprobacion I.F.",
+     "185",
+     "16APR02",
+     "17OCT02"
+    ],
+    [
+     "",
+     "Proyecto de Semaforizacion Anteproyecto",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PS0005",
+     "",
+     "60",
+     "30DEC01",
+     "27FEB02"
+    ],
+    [
+     "PS0010",
+     "Revision y Comentarios O.C.",
+     "60",
+     "29JAN02",
+     "29MAR02"
+    ],
+    [
+     "PS0015",
+     "Revision y Comentarios I.F.",
+     "60",
+     "29JAN02",
+     "29MAR02"
+    ],
+    [
+     "PS0020",
+     "Proyecto Definitivo",
+     "120",
+     "28FEB02",
+     "27JUN02"
+    ],
+    [
+     "PS0025",
+     "Aprobacion Organismo Correspondientes",
+     "105",
+     "14APR02",
+     "27JUL02"
+    ],
+    [
+     "PS0035",
+     "Aprobacion I.F.",
+     "115",
+     "14MAY02",
+     "05SEP02"
+    ],
+    [
+     "PS0045",
+     "Correcciones",
+     "95",
+     "23JUN02",
+     "25SEP02"
+    ],
+    [
+     "PS0050",
+     "Aprobacion I.F.",
+     "105",
+     "13JUL02",
+     "25OCT02"
+    ],
+    [
+     "",
+     "Proyecto de Seguridad Vial (señal.,demarc, etc.) Anteproyecto",
+     "",
+     "",
+     ""
+    ],
+    [
+     "PSN005",
+     "",
+     "110",
+     "01NOV01",
+     "18FEB02"
+    ],
+    [
+     "PSN010",
+     "Revision y Comentarios O.C.",
+     "110",
+     "01DEC01",
+     "20MAR02"
+    ],
+    [
+     "PSN015",
+     "Revision y Comentarios I.F.",
+     "110",
+     "01DEC01",
+     "20MAR02"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Start Date",
+     "01APR00"
+    ],
+    [
+     "Finish Date",
+     "25AUG04"
+    ],
+    [
+     "Data Date",
+     "18MAY00"
+    ],
+    [
+     "Run Date",
+     "31AUG01 17:41"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Date",
+    "Revision",
+    "Checked",
+    "Approved"
+   ],
+   "filas": [
+    [
+     "25SEP00",
+     "Revision 1",
+     "",
+     ""
+    ],
+    [
+     "14MAY01",
+     "Revision 2 Incluye Tunel Bajo Rio Mapocho",
+     "",
+     ""
+    ],
+    [
+     "30JUL01",
+     "Revision 3 (no incluye fecha inicio Construc",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

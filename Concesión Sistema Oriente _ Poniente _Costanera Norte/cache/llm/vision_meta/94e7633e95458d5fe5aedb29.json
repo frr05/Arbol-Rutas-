@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:38",
+ "costo": 0.000839,
+ "usage": {
+  "completion_tokens": 2097,
+  "prompt_tokens": 4199,
+  "total_tokens": 6296,
+  "completion_tokens_details": {
+   "reasoning_tokens": 418
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 17.2,
+ "truncado": false,
+ "texto": "ANEXO N° 2\nNUEVAS INVERSIONES EN OBRAS ADICIONALES\nÍTEM 2: b) PRESUPUESTO DE OBRAS CUYA CONSERVACIÓN Y OPERACIÓN ES RESPONSABILIDAD DE ORGANISMOS PÚBLICOS\n2.2 CALETERA SECTOR EL CREPÚSCULO\nDESIGNACIÓN | UNI | CANT. | P.U. | TOTAL UF\n1 DESVÍO DE TRÁNSITO | | | | \n1.1 Desvío de Tránsito | GL | 1,00 | 173,0361 | 173,04\n2 PREPARACIÓN DE LA FAJA | | | | \n2.1 Demolición de Construcciones (Muro) | M2 | 90,00 | 0,3493 | 31,44\n2.2 Remoción de Pavimento de Hormigón | M2 | 280,00 | 0,3116 | 87,25\n2.3 Remoción de Soleras | ML | 85,00 | 0,1256 | 10,68\n2.4 Remoción de Cercos | ML | 168,00 | 0,0956 | 16,06\n2.5 Remoción de Árboles | C/U | 20,00 | 1,5275 | 30,55\n3 CONSTRUCCIÓN MURO DE CONTENCIÓN | | | | \n3.1 Excavación para Construcción de Estructuras, Terreno Común | M3 | 995,00 | 0,6177 | 614,61\n3.2 Retiro y Transporte de Excedentes | M2 | 995,00 | 0,5173 | 514,71\n3.3 Relleno de Excavación en torno a Estructuras | M3 | 369,80 | 0,9857 | 364,51\n3.4 261 Acero A63-42h | KG | 48.361,00 | 0,0342 | 1.653,95\n3.5 276 Hormigón H30/40/10 (e = 0,45*1,25) | M3 | 697,13 | 4,6380 | 3.233,27\n3.6 271 Hormigón H-5 | M3 | 47,40 | 3,7170 | 176,19\n3.7 251 Moldajes Infra | M2 | 847,13 | 1,1423 | 967,68\n3.8 Juntas de Dilatación | ML | 58,00 | 8,9371 | 518,35\n3.9 Shotcrete con Malla e = 10 cm | M2 | 774,72 | 2,6530 | 2.055,33\n3.10 Tirantes de Anclaje 45 Ton | C/U | 174,00 | 30,5221 | 5.310,85\n4 MOVIMIENTO DE TIERRA | | | | \n4.1 Roce; Despeje y Limpieza de la Faja (Principal y Enlaces) | KM | 0,23 | 48,2190 | 10,95\n4.2 Excavación de Corte en Terreno Común | M3 | 3.485,00 | 0,3379 | 1.177,58\n4.3 Retiro y Transporte de Excedentes | M3 | 3.485,00 | 0,5173 | 1.802,79\n5 PAVIMENTACIÓN | | | | \n5.1 Preparación de la Subrasante | M2 | 1.844,00 | 0,0211 | 38,91\n5.2 5.401.A Subbase Granular CBR>50% | M3 | 224,00 | 1,0116 | 226,60\n5.3 5.402 Base Ganular Chancada CBR>80% | M3 | 242,00 | 0,8399 | 203,26\n5.4 5.501 Imprimacion Bituminosa | M2 | 1.492,00 | 0,0148 | 22,08\n5.5 5.510.B Mezcla Asfaltica Tipo Binder | M3 | 74,60 | 3,2665 | 243,68\n5.6 5.502 Riego de Liga | M2 | 1.492,00 | 0,0032 | 4,77\n5.7 5.510.A Concreto Asfáltico de Rodado | M3 | 74,60 | 3,7236 | 277,78\n5.8 Suministro y Colocación Soleras Tipo A | ML | 476,00 | 0,8167 | 388,75\n5.9 Maicillo (Berma) | M2 | 252,00 | 0,0636 | 16,03\n5.10 5.605 Construcción de Aceras | M2 | 580,00 | 0,3082 | 178,76\n6 ELEMENTOS DE CONTROL Y SEGURIDAD | | | | \n6.1 2.1.1 Línea Continua (Acrílica) | M2 | 45,40 | 0,1335 | 6,06\n6.2 2.2.2 Flechas Direccionales (T) | M2 | 16,00 | 0,7336 | 11,74\n6.3 2.3.2 Diagonal | M2 | 12,00 | 0,1673 | 2,01\n6.4 1.1.2 Señal Pare (Señales) | C/U | 9,00 | 3,4626 | 31,16\n6.5 3.1.2 Tachas Tipo \"B\" | C/U | 252,00 | 0,1806 | 45,51\n6.6 Defensas de Hormigón | ML | 227,00 | 3,8594 | 876,08\n6.7 Lomo de Toro | | | | \n6.7.1 5.511.A Pavimento de Hormigón | M3 | 0,75 | 4,2076 | 3,16\n6.7.2 2.3.2 Pintura Diagonal | M2 | 31,50 | 0,1673 | 5,27\n7 RESTITUCIÓN ÁREA DE TRABAJO | | | | \n7.1 Paisajismo | M2 | 450,00 | 1,2717 | 572,27\n7.2 Muro Cierre ( 2 mts altura + arq) | M2 | 330,00 | 1,0400 | 343,20\n8 PROYECTO DE INGENIERÍA | | | | \n7.1 Proyecto Estructural y Vial | GL | 1,00 | 316,8450 | 316,85\n7.2 Proyecto Estructural Especial | GL | 1,00 | 452,2500 | 452,25\n | | | SUBTOTAL | 23.015,97\nNOTAS: 1.- No se considera ningún Cambio de Servicio\nFRANCISCO ROMERO BETTON\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO DE\nCONCESIONES\n1 de 1"
+}

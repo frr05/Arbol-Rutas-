@@ -1,0 +1,78 @@
+{
+ "documento": "CN.D01",
+ "pagina": 43,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:01",
+ "tablas": [
+  {
+   "titulo": "Tabla 1-4 Infracciones y Multas a) Relacionadas con las Obligaciones de Información y Otras",
+   "encabezados": [
+    "Artículo Bases",
+    "Monto (UTM)",
+    "Tipo de Infracción",
+    "Criterio de Aplicación",
+    "Otros"
+   ],
+   "filas": [
+    [
+     "1.4.5, N°7 y 8",
+     "1.000",
+     "No entregar los documentos que contienen el detalle de los Planes señalados en los respectivos números al Inspector Fiscal, en los plazos y forma establecidos.",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.6.1",
+     "1.000",
+     "Incumplimiento en lo establecido en ese punto.",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.6.4.3",
+     "450",
+     "No tener el capital invertido en la obra o en instrumentos con liquidez suficiente",
+     "Cada Semana",
+     ""
+    ],
+    [
+     "1.6.4.3",
+     "450",
+     "Reducción del Capital de la Sociedad Concesionaria sin autorización del MOP.",
+     "Cada vez",
+     "Sin perjuicio del Cobro de las garantías establecidas en 1.7.1."
+    ],
+    [
+     "1.7.2 y 1.7.3",
+     "500",
+     "No renovar o restutuir las Boletas de Grantía en el plazo indicado.",
+     "Cada Semana",
+     ""
+    ],
+    [
+     "1.7.7.4",
+     "100",
+     "No otorgar acceso a la información solicitada.",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.7.8",
+     "20",
+     "Atraso en el cumplimiento de las obligaciones de información",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.7.8",
+     "200",
+     "Entregar la Información requerida, al Inspector Fiscal, con errores atribuibles a negligencia de la Sociedad Concesionaria.",
+     "Cada vez",
+     "Si se comprobare, con posterioridad a la aplicación de esta multa, que los errores se debían a actuaciones maliciosas del concesionario, se aplicara además una multa adicional de 4.800 UTM"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

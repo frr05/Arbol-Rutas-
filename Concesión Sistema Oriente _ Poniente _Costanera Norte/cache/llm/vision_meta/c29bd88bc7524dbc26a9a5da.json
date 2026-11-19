@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000691,
+ "usage": {
+  "completion_tokens": 1358,
+  "prompt_tokens": 4199,
+  "total_tokens": 5557,
+  "completion_tokens_details": {
+   "reasoning_tokens": 970
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.8,
+ "truncado": false,
+ "texto": "CONVENIO COMPLEMENTARIO N° 5\nANEXO N° 1 - CONSTRUCCIÓN DEL NUDO ESTORIL - TABANCURA - AVENIDA KENNEDY\nÍTEM N° 4: CRONOGRAMA DE EJECUCIÓN DE OBRAS NUEVAS\nDESCRIPCIÓN | MESES | JUL.03 | AGO.03 | SEP.03 | OCT.03 | NOV.03 | DIC.03 | ENE.04 | FEB.04 | MAR.04 | ABR.04 | MAY.04 | JUN.04 | JUL.04 | AGO.04 | SEP.04 | OCT.04 | NOV.04 | DIC.04 | ENE.05 | FEB.05 | MAR.05 | ABR.05 | MAY.05 | JUN.05 | JUL.05 | AGO.05 | SEP.05 | OCT.05 | NOV.05 | DIC.05 | ENE.06 | FEB.06 | MAR.06 | ABR.06\nIngeniería Proyecto Nuevo Estoril | 24,0\nCambios de Servicios | 21,0\nTransferencia Cambios de Servicios | 13,0\nRampa Oriente | 6,0\nEstructura Oriente | 13,4\nZona Central | 9,0\nEstructura Poniente | 20,6\nRampa Poniente | 13,0\nPaisajismo | 3,0\nColector Aguas Lluvias | 13,0\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES"
+}

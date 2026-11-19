@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000514,
+ "usage": {
+  "completion_tokens": 471,
+  "prompt_tokens": 4199,
+  "total_tokens": 4670,
+  "completion_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "5 | 11,50 | Norte\n6 | 11,55 | Norte\n7 | 11,60 | Norte\n8 | 11,65 | Norte\n9 | 11,70 | Norte\n10 | 11,75 | Norte\n11 | 11,80 | Norte\n12 | 11,84 | Sur\n13 | 11,84 | Norte\n14 | 11,90 | Sur\n15 | 11,90 | Norte\n16 | 11,95 | Sur\n17 | 11,95 | Norte\n18 | 12,00 | Sur\n19 | 12,00 | Norte\n20 | 12,05 | Sur\n21 | 12,05 | Norte\n22 | 12,10 | Sur\n23 | 12,10 | Norte\n24 | 12,14 | Sur\n25 | 12,15 | Norte\n26 | 12,20 | Sur\n27 | 12,20 | Norte\n28 | 12,25 | Sur\n29 | 12,25 | Norte\n30 | 12,30 | Sur\n31 | 12,30 | Norte\n32 | 12,35 | Sur\n33 | 12,35 | Norte\n34 | 12,40 | Sur\n35 | 12,40 | Norte\n36 | 12,45 | Sur\n37 | 12,45 | Norte\n38 | 12,50 | Sur\n39 | 12,50 | Norte\n40 | 12,55 | Sur\n41 | 12,55 | Norte\n42 | 12,60 | Sur\n43 | 12,60 | Norte\n44 | 12,65 | Sur\n. 49 ."
+}

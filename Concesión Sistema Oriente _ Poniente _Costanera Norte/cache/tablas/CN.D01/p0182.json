@@ -1,0 +1,79 @@
+{
+ "documento": "CN.D01",
+ "pagina": 182,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-13 Equipamiento Comunitario",
+   "encabezados": [
+    "Ítem",
+    "Descripción",
+    "Unidad",
+    "Cantidad Comuna de Recoleta",
+    "Cantidad Comuna De Independencia",
+    "Cantidad Comuna de Renca"
+   ],
+   "filas": [
+    [
+     "1",
+     "Bancos o Escaños",
+     "Un",
+     "-",
+     "20",
+     "30"
+    ],
+    [
+     "2",
+     "Basureros",
+     "Un",
+     "20",
+     "10",
+     "50"
+    ],
+    [
+     "3",
+     "Faroles Ornamentales",
+     "Un",
+     "-",
+     "30",
+     "50"
+    ],
+    [
+     "4",
+     "Quioscos",
+     "Un",
+     "-",
+     "4",
+     "8"
+    ],
+    [
+     "5",
+     "Vallas Peatonales",
+     "Ml",
+     "-",
+     "800",
+     "1200"
+    ],
+    [
+     "6",
+     "Módulos Juegos Infantiles",
+     "Un",
+     "3",
+     "2",
+     "8"
+    ],
+    [
+     "7",
+     "Salas de Uso Múltiple",
+     "Un",
+     "-",
+     "2",
+     "2"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

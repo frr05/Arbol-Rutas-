@@ -1,0 +1,23 @@
+{
+ "tarea": "relaciones",
+ "modelo": "deepseek/deepseek-v4-flash",
+ "fecha": "2026-11-19 00:13",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "2.5.3.2",
+    "operacion": "agrega_texto",
+    "parrafos": [
+     "P11"
+    ],
+    "texto_nuevo": [
+     4651,
+     4651
+    ],
+    "donde_dice": "",
+    "debe_decir": "No más de un 15% de las losas de un grupo de 40, podrán presentar grietas angostas de cualquier tipo.",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

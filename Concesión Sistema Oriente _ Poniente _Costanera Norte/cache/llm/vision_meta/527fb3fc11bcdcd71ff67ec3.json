@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:10",
+ "costo": 0.000666,
+ "usage": {
+  "completion_tokens": 1231,
+  "prompt_tokens": 4196,
+  "total_tokens": 5427,
+  "completion_tokens_details": {
+   "reasoning_tokens": 387
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nPara esto se deberá proyectar el equipamiento necesario para proporcionar el caudal de aire que permita la\nrenovación de éste, manteniendo los niveles de CO y opacidad por debajo de los niveles máximos permitidos,\nrespondiendo a los requerimientos de visibilidad y calidad del aire, de acuerdo a lo que se establece en las\npresentes bases y en los requerimientos de la Resolución Ambiental.\n\nEn caso de requerir uno ó más ductos adicionales a los indicados, o eliminar uno o más de ellos, su\nlocalización y diseño deberá contar con la aprobación de CONAMA R.M. y del Inspector Fiscal.\n\nEl sistema de ventilación deberá ser capaz de operar en forma automática y manual de acuerdo a las\nmediciones de:\n\n• CO.\n• opacidad.\n• velocidad del viento, en el interior y exterior del túnel.\n• velocidad media de circulación\n\nDeberá tener la capacidad de operación autónoma frente a situaciones de falla del centro de control.\nAdicionalmente deberá contener la lógica para realizar el tratamiento de reversibilidad (caso de la\nventilación longitudinal), caídas de tensión y comportamiento especial contra incendios.\n\nEl sistema de control del túnel deberá considerar a lo menos 4 niveles de concentración de CO y 4 niveles de\nopacidad para la operación de los ventiladores. El operador deberá poder modificar los niveles de\nconcentración de CO y de opacidad con los cuales se desencadene el arranque de los diversos niveles de\nventilación.\n\nSe deberán considerar las actuales recomendaciones internaciones y/o las que establezcan los organismos\ncompetentes en el momento del diseño. A modo de ejemplo, algunas recomendaciones internacionales\nestablecen que los valores máximos admisibles de CO con relación a la velocidad de los vehículos son de 250\nppm para velocidades por debajo de 15 Km/h y de 150 ppm para velocidades por encima de este nivel.\nParámetros como estos deberán ser tomados en cuenta por el sistema a la hora de desencadenar una\nsecuencia de cierre del túnel por una concentración excesiva de CO.\n\nEn los cuadros siguientes, se presentan valores de operación habituales para sistemas de ventilación en\ntúneles para la concentración de CO y de opacidad:\n\nConcentración de CO\nConcentración de CO | Niveles de Ventilación\n50 ppm | Ventilación al 25%.\n75 ppm | Ventilación al 50%.\n100 ppm | Ventilación al 75%.\n125 ppm | Ventilación al 100%.\n150 ó 250 ppm | Cierre de túnel (la ventilación sigue al 100%)\n\nOpacidad\nOpacidad | Niveles de Ventilación\nK > 0,0025 m⁻¹ | Ventilación al 25%.\nK > 0,0045 m⁻¹ | Ventilación al 50%.\nK > 0,0065 m⁻¹ | Ventilación al 75%.\nK > 0,0075 m⁻¹ | Ventilación al 100%.\nK > 0,012 m⁻¹ | Cierre de túnel (la ventilación sigue al 100%)\n\nSin perjuicio de lo anterior el concesionario podrá proponer al inspector fiscal para su aprobación una\ndistribución igual o distinta de los niveles y rangos de operación, pudiendo por iniciativa propia incluir\nmediciones de otros parámetros ambientales.\n\n22. En 2.2.2.13.2.4 CONDICIONES DE DISEÑO FUNCIONAL Y ARQUITECTURA, se rectifica el artículo de la\nsiguiente manera:\n\nDonde dice:\n\nEl sistema electrónico de cobro se deberá basar en un protocolo de comunicaciones de corto alcance (DSRC)\nde acuerdo a los sistemas aceptados en estas bases técnicas. La tecnología de Identificación Automática de\nVehículos que cumpla con estas normas deberá operar a una frecuencia de 5.8 Ghz o 915Mhz de acuerdo a las\nfrecuencias otorgadas al Ministerio de Obras Publicas para su utilización en el sistema de concesiones. Sin"
+}

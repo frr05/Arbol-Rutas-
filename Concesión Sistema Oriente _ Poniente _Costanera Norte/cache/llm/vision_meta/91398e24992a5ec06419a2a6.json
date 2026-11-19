@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000587,
+ "usage": {
+  "completion_tokens": 838,
+  "prompt_tokens": 4195,
+  "total_tokens": 5033,
+  "completion_tokens_details": {
+   "reasoning_tokens": 47
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\na) ESTUDIOS DE GABINETE\n\nSe deberá recopilar al menos los siguientes antecedentes:\n\n• Reportes relacionados con obras similares\n• Fotos aéreas de la zona de influencia del proyecto\n• Boletines técnicos y publicaciones\n\nb) ANTECEDENTES DE TERRENO\n\n• Sondajes\n• Estratigrafías\n• Morfología (pendiente, sectores de riesgos, etc.)\n• Existencia de napas subterraneas.\n\nc) MUESTREOS Y ENSAYOS\n\n• Ensayos y muestreos in situ que permitan la obtención de los parámetros requeridos para suelos y rocas.\n• Test y ensayos específicos\nSondajes: Ensayo de dilatación, bombeo, prueba de Lugeon, etc.\n\nd) ENSAYOS DE LABORATORIO\n\nEsfuerzo de compresión, esfuerzo de corte, Módulo de Young, densidad, humedad natural, límites de Atterberg, composición mineralógica, hinchamiento, química del agua, abrasión, tensión, etc.\n\nLos estudios indicados no son excluyentes y el concesionario deberá realizar los que considere necesario para establecer los modelos geotécnicos y modelos de soportes y secuencias constructivas, que asegure la estabilidad durante el proceso constructivo y definitivo tanto de las obras propias del túnel como de la edificación del área vecina o de influencia que puedan verse afectadas.\n\n2.2.2.2 DISEÑO GEOMÉTRICO\n\nLos Proyectos y Anteproyectos Referenciales entregados por el MOP para el eje Costanera Norte, han considerado una velocidad de diseño de 100 km/hr, con restricciones puntuales en algunos sectores. Para el eje Kennedy se ha establecido una velocidad de diseño de 80 km/hr, con algunas restricciones menores de velocidad. En consecuencia, el concesionario debe considerar como mínimo las velocidades de diseño y los perfiles tipo, contenidos en los proyectos y anteproyectos referenciales proporcionados por el MOP para los diseños de ingeniería a desarrollar.\n\nLos elementos que definirán la geometría vial serán los ejes de replanteo de calles, ramales e intersecciones. Estos deberán describirse analíticamente, de acuerdo a lo indicado en el Manual de Carreteras de la Dirección de Vialidad MOP y Manual de Vialidad Urbana (Volumen 3) del MINVU.\n\nTal descripción se concretará mediante la singularización de puntos cada 20 m. de dichos ejes, representables en el terreno a partir del sistema geodésico definido en los Proyectos Referenciales. Además, para efectos de definición de la morfología del eje, se debe singularizar aquellos puntos principales de los ejes que correspondan a sus empalmes con otros ejes existentes o proyectados (inicio y fin); aquellos de contacto entre los distintos elementos que lo configuran, sean ellos rectas, arcos circulares o clotoides, dato útil para el replanteo de las obras o para la coordinación especial que debe existir entre todas ellas (inicio y fin de muros, puentes, cruces de ejes, etc.).\n\nDe estos últimos puntos del eje se entregará un listado que contenga, al menos, las coordenadas en planta, los azimutes, las distancias al origen, los parámetros que definen el tipo de alineamiento que dichos puntos acotan (A o R), las coordenadas de los centros de las circunferencias utilizadas y las de los vértices de las poligonales que se hubiesen utilizado como base del eje en planta.\n\nDe los puntos cada 20 m se debe entregar, como mínimo, los mismos datos que presenta el proyecto referencial.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 112"
+}

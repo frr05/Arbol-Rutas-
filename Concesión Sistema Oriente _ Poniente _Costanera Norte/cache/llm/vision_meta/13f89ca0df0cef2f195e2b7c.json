@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:17",
+ "costo": 0.000603,
+ "usage": {
+  "completion_tokens": 905,
+  "prompt_tokens": 4223,
+  "total_tokens": 5128,
+  "completion_tokens_details": {
+   "reasoning_tokens": 472
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "4. ESTABLÉCESE que las modificaciones de obras y servicios de que trata la presente\nresolución corresponden a los proyectos que ha aprobado la Inspección Fiscal y a las\ndemás condiciones particulares derivadas de la presente resolución, las que serán\nmateria de un Convenio Complementario que para el efecto suscribirán las partes del\ncontrato de concesión.\n\n5. ESTABLÉCESE que dentro del plazo de 10 días hábiles contados desde la fecha de la\ntotal tramitación de la presente Resolución, tres transcripciones de ésta deberán ser\nsuscritas ante Notario por “Sociedad Concesionaria Costanera Norte S.A.” en señal de\naceptación de su contenido, debiendo protocolizar ante el mismo uno de los\nejemplares. Dentro de los cinco días hábiles siguientes, dos de las transcripciones\ndebidamente suscritas deberán entregarse, una en la Oficina de Partes de la Dirección\nGeneral de Obras Públicas y otra en la Coordinación de Concesiones de Obras\nPúblicas, ambas con una copia autorizada de la protocolización efectuada.\n\n6. COMUNÍQUESE la presente Resolución a “Sociedad Concesionaria Costanera Norte\nS.A.”, a la Dirección General de Obras Públicas, a la Coordinación de Concesiones de\nObras Públicas, a la División de Construcción de Obras Concesionadas, al Inspector\nFiscal de la obra y demás servicios que corresponda.\n\nANÓTESE Y COMUNÍQUESE.\n\nVICENTE PARDO DIAZ\nINGENIERO CIVIL\nDIRECTOR GENERAL DE OBRAS PUBLICAS\n\nREPUBLICA DE CHILE\nMINISTRO\nMINISTERIO DE HACIENDA\n\nVº Bº Sr. Ministro de Obras Públicas Vº Bº Sr. Ministro de Hacienda.\n\nEDUARDO BITRAN COLODRO\nMinistro de Obras Publicas\n\nFRANCISCO [ilegible] SANHUEZA\nABOGADO - DGOP.\n\n4"
+}

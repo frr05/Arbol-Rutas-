@@ -1,0 +1,168 @@
+{
+ "documento": "CN.D01",
+ "pagina": 109,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-1 Tramificación Eje Costanera Norte",
+   "encabezados": [
+    "Tramo",
+    "Zona",
+    "Comuna",
+    "Subtramo",
+    "Longitud (km)"
+   ],
+   "filas": [
+    [
+     "1",
+     "Oriente",
+     "Lo Barnechea",
+     "Pte. La Dehesa - Pte. Nuevo",
+     "0,70"
+    ],
+    [
+     "1",
+     "Oriente",
+     "Vitacura",
+     "Pte. Nuevo – Pte. Tabancura",
+     "1,98"
+    ],
+    [
+     "2",
+     "Oriente",
+     "Vitacura",
+     "Pte. Tabancura - Lo Curro",
+     "3,02"
+    ],
+    [
+     "2",
+     "Oriente",
+     "Vitacura",
+     "Lo Curro – Pte. Centenario",
+     "3,18"
+    ],
+    [
+     "3",
+     "Oriente",
+     "Vitacura",
+     "Pte. Centenario - Lo Saldes",
+     "2,47"
+    ],
+    [
+     "3",
+     "Oriente",
+     "Providencia",
+     "Lo Saldes – Bifurcación Bellavista/Sta.María",
+     "2,15"
+    ],
+    [
+     "4",
+     "Centro",
+     "Providencia",
+     "Bifurcación Bellavista/Sta.María – Pío IX",
+     "2,03"
+    ],
+    [
+     "4",
+     "Centro",
+     "Recoleta-Independencia",
+     "Pío IX – Independencia",
+     "1,72"
+    ],
+    [
+     "5",
+     "Centro",
+     "Independencia",
+     "Independencia– Vivaceta",
+     "0,71"
+    ],
+    [
+     "6",
+     "Centro",
+     "Independencia",
+     "Vivaceta– Puente Bulnes",
+     "1,08"
+    ],
+    [
+     "6",
+     "Poniente",
+     "Renca",
+     "Puente Bulnes – Walker Martínez",
+     "2,01"
+    ],
+    [
+     "7",
+     "Poniente",
+     "Renca",
+     "Walker Martínez – Av. Dorsal",
+     "1,81"
+    ],
+    [
+     "7",
+     "Poniente",
+     "Renca",
+     "Av. Dorsal – Carrascal",
+     "1,79"
+    ],
+    [
+     "7",
+     "Poniente",
+     "Renca",
+     "Av. Carrascal – Petersen",
+     "2,24"
+    ],
+    [
+     "8",
+     "Poniente",
+     "Renca",
+     "Petersen – A. Vespucio",
+     "3,41"
+    ],
+    [
+     "Longitud total",
+     "",
+     "",
+     "",
+     "30,30"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla 2-2 Tramificación Eje Kennedy",
+   "encabezados": [
+    "Tramo",
+    "Zona",
+    "Comuna",
+    "Subtramo",
+    "Longitud (km)"
+   ],
+   "filas": [
+    [
+     "1",
+     "Oriente",
+     "Vitacura-LasCondes",
+     "Estoril – A. Vespucio",
+     "5,60"
+    ],
+    [
+     "1",
+     "Oriente",
+     "Vitacura-LasCondes",
+     "A. Vespucio - Lo Saldes",
+     "1,80"
+    ],
+    [
+     "Longitud Total",
+     "",
+     "",
+     "",
+     "7,40"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

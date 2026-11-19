@@ -1,0 +1,90 @@
+{
+ "documento": "CN.D45",
+ "pagina": 26,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Tramo",
+    "Sector",
+    "Fecha Límite de Entrega"
+   ],
+   "filas": [
+    [
+     "1",
+     "Puente La Dehesa – Puente Tabancura",
+     "01/07/2003"
+    ],
+    [
+     "2",
+     "Puente Tabancura – Puente Centenario",
+     "01/04/2003"
+    ],
+    [
+     "3a",
+     "Puente Centenario – Puente Lo Saldes",
+     "01/04/2003"
+    ],
+    [
+     "3b",
+     "Lo Saldes – Bellavista Norte",
+     "entregado"
+    ],
+    [
+     "3c",
+     "Lo Saldes – Bellavista Sur",
+     "entregado"
+    ],
+    [
+     "4a",
+     "Bellavista Norte – Purisima",
+     "entregado"
+    ],
+    [
+     "4b",
+     "Purísima – Independencia",
+     "entregado"
+    ],
+    [
+     "5",
+     "Independencia – Vivaceta",
+     "entregado"
+    ],
+    [
+     "6",
+     "Vivaceta – Walker Martínez",
+     "01/07/2003"
+    ],
+    [
+     "7",
+     "Walker Martínez – Petersen",
+     "01/07/2003"
+    ],
+    [
+     "8",
+     "Petersen – Américo Vespucio",
+     "01/07/2003"
+    ],
+    [
+     "9",
+     "Estoril – Puente Lo Saldes",
+     "01/07/2003"
+    ],
+    [
+     "9",
+     "Nudo Kennedy – Estoril – Tabancura",
+     "01/01/2003"
+    ],
+    [
+     "10",
+     "Américo Vespucio – Ruta 68",
+     "01/10/2003"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

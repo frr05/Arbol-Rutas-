@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000693,
+ "usage": {
+  "completion_tokens": 1258,
+  "prompt_tokens": 4410,
+  "total_tokens": 5668,
+  "completion_tokens_details": {
+   "reasoning_tokens": 832
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 2-13b:Contenidos m\\u00ednimos de los Informes Ambientales\", \"encabezados\": [\"1. INTRODUCCI\\u00d3N\", \"1. INTRODUCCI\\u00d3N\", \"1. INTRODUCCI\\u00d3N\"], \"filas\": [[\"1.1\", \"Aspectos Generales\", \"Nombre de la Concesionaria, periodo que comprende (trimestre), N\\u00b0 de informes ambientales entregados, observaciones relevantes relacionadas con el trimestre que finaliza y el que comienza, y cronograma general, indicaci\\u00f3n de la etapa actual\"], [\"1.2\", \"Breve descripci\\u00f3n de la obra\", \"Localizaci\\u00f3n geogr\\u00e1fica, principales caracter\\u00edsticas, obras comprometidas y realizadas en el trimestre, etc.\"], [\"1.3\", \"Actividades Realizadas\", \"Terrenos, inspecciones, entrega de informes o documentos, descripci\\u00f3n de nuevas obras\"], [\"1.4\", \"Aspectos Ambientales\", \"Descripci\\u00f3n de los principales problemas ambientales del trimestre y cumplimiento de observaciones realizadas al informe ambiental anterior\"], [\"2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\", \"2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\", \"2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\"], [\"2.1\", \"Construcci\\u00f3n Vial\", \"Breve descripci\\u00f3n de \\u00e1reas con frente de trabajo actual, indican avances y actividades por realizar (ej. caminos de acceso construid cierre de frentes de trabajo, etc.)\"]], \"notas\": null}]}"
+}

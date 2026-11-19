@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:08",
+ "costo": 0.000693,
+ "usage": {
+  "completion_tokens": 1260,
+  "prompt_tokens": 4410,
+  "total_tokens": 5670,
+  "completion_tokens_details": {
+   "reasoning_tokens": 749
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\"], \"filas\": [[\"Tasa de Inter\\u00e9s Anual (Ta)\", \"5,3%\"], [\"Tasa de inter\\u00e9s Diaria (Td)\", \"0,0141%\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Aprobaci\\u00f3n\", \"Total UF\"], \"filas\": [[\"31/10/2013\", \"2.557,96\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Pago\", \"Total a Pagar UF\"], \"filas\": [[\"31/12/2013\", \"2.580,13\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Pago\", \"Total a Pagar UF\"], \"filas\": [[\"31/03/2014\", \"2.613,20\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Pago\", \"Total a Pagar UF\"], \"filas\": [[\"30/04/2014\", \"2.628,77\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Aprobaci\\u00f3n\", \"Total UF\"], \"filas\": [[\"10/02/2014\", \"2.557,96\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Pago\", \"Total a Pagar UF\"], \"filas\": [[\"31/03/2014\", \"2.575,76\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Pago\", \"Total a Pagar UF\"], \"filas\": [[\"11/04/2014\", \"2.579,77\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Fecha de Pago\", \"Total a Pagar UF\"], \"filas\": [[\"30/04/2014\", \"2.589,49\"]], \"notas\": \"Nota: El c\\u00e1lculo de la Tasa de Inter\\u00e9s Diaria considera en su c\\u00e1lculo todos los decimales.\"}]}"
+}

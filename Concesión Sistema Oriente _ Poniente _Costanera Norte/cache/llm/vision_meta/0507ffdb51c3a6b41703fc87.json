@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 533,
+  "prompt_tokens": 4409,
+  "total_tokens": 4942,
+  "completion_tokens_details": {
+   "reasoning_tokens": 271
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 2-4 Ubicaci\\u00f3n c\\u00e1maras de V\\u00eddeo\", \"encabezados\": [\"Eje Costanera Norte\", \"Eje Kennedy\"], \"filas\": [[\"Nudo Tabancura\", \"Nudo Estoril\"], [\"Nudo Gran V\\u00eda\", \"Nudo Manquehue\"], [\"Nudo Centenario\", \"Nudo Am\\u00e9rico Vespucio Oriente\"], [\"Nudo Lo Saldes\", \"Rotonda P\\u00e9rez Zujovic\"], [\"Bifurcaci\\u00f3n Bellavista \\u2013 Santa Mar\\u00eda\", \"\"], [\"Salida Pur\\u00edsima (vialidad superior)\", \"\"], [\"Salida Recoleta (vialidad superior)\", \"\"], [\"Nudo Vivaceta - Norte-Sur\", \"\"], [\"Sector Puente Bulnes\", \"\"], [\"Nudo W. Mart\\u00ednez\", \"\"], [\"Nudo Petersen\", \"\"], [\"Nudo Am\\u00e9rico Vespucio Poniente\", \"\"]], \"notas\": null}]}"
+}

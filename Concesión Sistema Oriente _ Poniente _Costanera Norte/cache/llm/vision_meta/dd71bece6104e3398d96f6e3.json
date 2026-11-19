@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:35",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 1005,
+  "prompt_tokens": 4199,
+  "total_tokens": 5204,
+  "completion_tokens_details": {
+   "reasoning_tokens": 183
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "Cuando se trate de créditos bancarios, de organismos multilaterales, fondos de inversión u otros\na) Moneda en que se otorga el crédito | Característica N° 4 del Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nb) Tasa de interés del crédito | Característica N° 6 del Formulario N° 1 (tasa fija) \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nc) Tasa de interés nominal base del crédito | Característica N° 6 del Formulario N° 1 (tasa variable sigla) \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nd) Spread o diferencial sobre tasa de interés nominal base | Característica N° 6 del Formulario N° 1 (tasa variable spread) \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\ne) Descripción de intereses, comisiones, seguros y otros | Característica N° 12 del Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nf) Descripción de las condiciones de pago o reembolso | Característica N° 13 del Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\ng) Perfil de deuda | Formulario N° 3 \"Desembolso y Plan de Pagos\" del Capítulo XIV Título I del Banco Central de Chile\nh) Fecha estimada de la primera liquidación | Característica N° 6 del Formulario N° 3 (es solo fecha estimada, contrastar con fecha de desembolso)\ni) Valores de la tasa swap | ☐\nm) Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" .... Del Banco Central | ☐\nn) Formulario N° 3 \"Desembolso y Plan de Pago\" .... Del Banco Central | ☐\no) Formulario N° 4 \"Modificación del Plan de Pago\" .... Del Banco Central | ☐\nj) Descripción del destino del crédito | Característica N° 11 del Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nk) Nombre del aval o garante del crédito | Característica N° 14 del Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nl) Razón social del beneficiario del crédito | Característica N° 18 del Formulario N° 1 \"Solicitud de Inscripción de Créditos Externos\" del Capítulo XIV Título I del Banco Central de Chile\nCuando se trate de financiamiento a través de Bonos\np) Estimación de la tasa de interés de colocación | Escritura de Emisión A.6.8\nq) Perfil Estimado de la Deuda | Escritura de Emisión A.6 ó Prospecto de Emisión numeral 5.2\nr) Fecha Estimada de la Primera liquidación | Escritura de Emisión A.6.5 ó Prospecto de Emisión numeral 12.4 (es solo fecha estimada, contrastar con fecha de colocación)\ns) Formularios exigidos por la Superintendencia de Valores y Seguros | ☐\nt) Declaración Jurada | ☐\nRazon Social:\nFirma Revisión\nEsta hoja \"Lista para revisión\", es complementaria a la hoja \"Lista para el Chequeo\". Una no es reemplazo de la otra.\nGERMAN MILLAN\nInspector Fiscal"
+}

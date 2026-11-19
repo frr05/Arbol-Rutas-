@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:06",
+ "costo": 0.000599,
+ "usage": {
+  "completion_tokens": 900,
+  "prompt_tokens": 4195,
+  "total_tokens": 5095,
+  "completion_tokens_details": {
+   "reasoning_tokens": 251
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n2.3.2.3 PASARELAS PEATONALES\n\nLas pasarelas peatonales deben ser del tipo rampa continua que permita adicionalmente el paso de minusválidos y\nbicicletas, o en su defecto una combinación de escaleras y ascensores.\n\nLa geometría de las pasarelas, será el siguiente:\n\n- Gálibo horizontal mínimo = 2 m.\n- Gálibo vertical libre entre calzada inferior y fondo tablero = 5 m.\n- Pendientes mínimas según REDEVU.\n- Diseño estructural : Normas AASHTO.\n\nLa Tabla 2-12 indica los lugares en que al menos deben ubicarse las pasarelas peatonales en los ejes de\nproyecto.\n\nTabla 2-12\nUbicación de Pasarelas Peatonales\nEje Vial | Ubicación | Cantidad\nCostanera Norte | Sector W. Martinez – Dorsal | 1\n | Sector Dorsal – Carrascal | 1\n | Sector Carrascal – Petersen | 1\n\n2.3.3 TÚNEL\n\n2.3.3.1 TRINCHERA CUBIERTA\n\nEl túnel a construir tiene una longitud aproximada de 4,0 km., iniciándose en el sector Oriente en el Km.\n13,43 en la Bifurcación Bellavista/Santa María, pasando luego a la transición de calzadas contiguas a calzadas\nsuperpuestas, para conformar una trinchera cubierta en doble piso que se prolongará a través de todo el paso\npor la zona centro de Santiago, finalizando en el Km. 17,48 en el sector de Vivaceta.\n\nEl trazado propuesto viene bajo la faja de uso público reservada por el Plan Regulador Metropolitano de\nSantiago por calle Bellavista, Artesanos y Gral Borgoño a una profundidad aproximada de –12 m.\n\nSe ha optado por la sección de un solo túnel que contiene ambas calzadas superpuestas, de tres pistas cada una, con un\ngálibo horizontal interior de 12 m., separadas por una estructura en base a vigas y losa continua.\n\n2.3.4 OBRAS COMPLEMENTARIAS\n\n2.3.4.1 ILUMINACIÓN\n\nEl concesionario implementará a lo largo del Sistema Oriente - Poniente, la iluminación incluida en el proyecto\nreferencial, la cual se extenderá a todos los puentes que se indican en el punto 2.3.2.1, en todas las estructuras\ndesniveladas, nudos y enlaces que se indican en el punto 2.3.2.2, en las zonas de pasarelas de peatones que se\nindican en el punto 2.3.2.3, de manera de garantizar la visibilidad y seguridad de peatones y flujo vehicular,\nestablecida por las normas y recomendaciones vigentes.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 180"
+}

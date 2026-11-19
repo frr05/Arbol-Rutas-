@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000649,
+ "usage": {
+  "completion_tokens": 1042,
+  "prompt_tokens": 4409,
+  "total_tokens": 5451,
+  "completion_tokens_details": {
+   "reasoning_tokens": 200
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"2.3.5\", \"20\", \"No prestaci\\u00f3n de los servicios b\\u00e1sicos especiales.\", \"Cada vez\", \"\"], [\"2.4\", \"100\", \"El Inspector Fiscal compruebe que haya incumplido alguna norma y/o condici\\u00f3n establecida para la construcci\\u00f3n de las obras.\", \"Cada vez\", \"\"], [\"2.4.2\", \"20\", \"Incumplimiento de la normativa vigente, en relaci\\u00f3n con emisiones de material particulado, durante la operaci\\u00f3n de plantas de hormig\\u00f3n y asfalto.\", \"Cada vez\", \"\"], [\"2.4.2\", \"20\", \"Incumplimiento de exigencia de medici\\u00f3n de emisiones contaminantes atmosf\\u00e9ricos de equipos y maquinarias en plantas de hormig\\u00f3n y asfaltos.\", \"Cada vez\", \"\"], [\"2.4.2\", \"20\", \"Incumplimiento de exigencia de declaraci\\u00f3n de emisiones de plantas de hormig\\u00f3n y asfaltos.\", \"Cada vez\", \"\"], [\"2.4.4\", \"20\", \"Disposici\\u00f3n de residuos en lugares no autorizados.\", \"Cada vez\", \"\"], [\"2.4.6\", \"20\", \"Incumplimiento del programa de mantenci\\u00f3n de veh\\u00edculos en faena, para evitar emisiones por mal funcionamiento de los motores.\", \"Cada vez\", \"\"], [\"2.4.11\", \"20\", \"Incumplimiento de medidas de mitigaci\\u00f3n, reparaci\\u00f3n, compensaci\\u00f3n, planes de prevenci\\u00f3n de riesgo, control de accidentes y seguimiento incluidas en la Resoluci\\u00f3n Ambiental no especificada en los puntos anteriores.\", \"Cada vez\", \"\"], [\"2.4.11\", \"20\", \"Incumplimiento de cualquiera de las exigencias establecida en la Resoluci\\u00f3n Ambiental no especificada en los puntos anteriores.\", \"Cada vez\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"1.9.3\", \"20\", \"Incumplimiento de la obligaci\\u00f3n de tener disponible un Libro de Explotaci\\u00f3n de la Obra o incumplimiento de las instrucciones impartidas en \\u00e9l.\", \"Cada d\\u00eda\", \"\"], [\"1.9.5\", \"200\", \"Incumplimiento del Programa de Conservaci\\u00f3n de Obras aprobado por el Inspector Fiscal.\", \"Cada vez\", \"\"], [\"1.9.6\", \"200\", \"Interrupci\\u00f3n parcial o total del servicio prestado sin previa autorizaci\\u00f3n del Inspector Fiscal o la no adopci\\u00f3n por parte de la Sociedad Concesionaria de las medidas conducentes a ocasionar las m\\u00ednimas alteraciones en el uso normal de la obra.\", \"Cada vez\", \"\"], [\"1.9.7\", \"1000\", \"Proporcionar al Inspector Fiscal informaci\\u00f3n err\\u00f3nea atribuible a actos negligentes de la Sociedad Concesionaria o antecedentes maliciosamente falsos para los efectos de realizar las mediciones y controles establecidas en 2.5.7\", \"Cada vez\", \"\"], [\"1.9.10\", \"10\", \"Atraso en la entrega de las instalaciones y equipamiento al Inspector Fiscal.\", \"Cada d\\u00eda\", \"\"]], \"notas\": null}]}"
+}

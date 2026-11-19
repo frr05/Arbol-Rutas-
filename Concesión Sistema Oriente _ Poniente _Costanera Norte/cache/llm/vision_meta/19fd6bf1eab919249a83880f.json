@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000974,
+ "usage": {
+  "completion_tokens": 2664,
+  "prompt_tokens": 4413,
+  "total_tokens": 7077,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1433
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 19.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACI\\u00d3N\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"ANEXO N\\u00b0 2\", \"ANEXO N\\u00b0 2\", \"ANEXO N\\u00b0 2\", \"ANEXO N\\u00b0 2\", \"ANEXO N\\u00b0 2\"], [\"NUEVAS INVERSIONES EN OBRAS ADICIONALES\", \"NUEVAS INVERSIONES EN OBRAS ADICIONALES\", \"NUEVAS INVERSIONES EN OBRAS ADICIONALES\", \"NUEVAS INVERSIONES EN OBRAS ADICIONALES\", \"NUEVAS INVERSIONES EN OBRAS ADICIONALES\"], [\"\\u00cdTEM 2: a) PRESUPUESTO DE OBRAS CUYA CONSERVACI\\u00d3N, MANTENCI\\u00d3N, OPERACI\\u00d3N Y EXPLOTACI\\u00d3N ES RESPONSABILIDAD DE LA SOCIEDAD CONCESIONARIA\", \"\\u00cdTEM 2: a) PRESUPUESTO DE OBRAS CUYA CONSERVACI\\u00d3N, MANTENCI\\u00d3N, OPERACI\\u00d3N Y EXPLOTACI\\u00d3N ES RESPONSABILIDAD DE LA SOCIEDAD CONCESIONARIA\", \"\\u00cdTEM 2: a) PRESUPUESTO DE OBRAS CUYA CONSERVACI\\u00d3N, MANTENCI\\u00d3N, OPERACI\\u00d3N Y EXPLOTACI\\u00d3N ES RESPONSABILIDAD DE LA SOCIEDAD CONCESIONARIA\", \"\\u00cdTEM 2: a) PRESUPUESTO DE OBRAS CUYA CONSERVACI\\u00d3N, MANTENCI\\u00d3N, OPERACI\\u00d3N Y EXPLOTACI\\u00d3N ES RESPONSABILIDAD DE LA SOCIEDAD CONCESIONARIA\", \"\\u00cdTEM 2: a) PRESUPUESTO DE OBRAS CUYA CONSERVACI\\u00d3N, MANTENCI\\u00d3N, OPERACI\\u00d3N Y EXPLOTACI\\u00d3N ES RESPONSABILIDAD DE LA SOCIEDAD CONCESIONARIA\"], [\"1  MEJORAMIENTO DE SEGURIDAD DE AVENIDA KENNEDY\", \"1  MEJORAMIENTO DE SEGURIDAD DE AVENIDA KENNEDY\", \"1  MEJORAMIENTO DE SEGURIDAD DE AVENIDA KENNEDY\", \"1  MEJORAMIENTO DE SEGURIDAD DE AVENIDA KENNEDY\", \"1  MEJORAMIENTO DE SEGURIDAD DE AVENIDA KENNEDY\"], [\"1       DEFENSA TIPO CASS TRINITY\", \"\", \"\", \"\", \"\"], [\"1.1     Suministro e Instalaci\\u00f3n de Postes y Cables\", \"ML\", \"6.901,27\", \"2,2000\", \"15.182,79\"], [\"2       PINTADO DE POSTES\", \"\", \"\", \"\", \"\"], [\"2.1     Pintura sobre Galvanizado\", \"C/U\", \"2.948,00\", \"0,1050\", \"309,54\"], [\"3       MANTENCI\\u00d3N DEFENSA CASS TRINITY (Ver Nota 1)\", \"\", \"\", \"\", \"\"], [\"3.1     Reposici\\u00f3n de Postes en 30 A\\u00f1os\", \"C/U\", \"\", \"1,6800\", \"\"], [\"4       DEFENSAS DE HORMIG\\u00d3N (TIPO F - NEW JERSEY)\", \"\", \"\", \"\", \"\"], [\"4.1     Suministro e Instalaci\\u00f3n\", \"ML\", \"3.103,00\", \"3,8594\", \"11.975,72\"], [\"5       MODIFICACI\\u00d3N BANDEJ\\u00d3N CENTRAL\", \"\", \"\", \"\", \"\"], [\"5.1     Remoci\\u00f3n de Soleras\", \"ML\", \"1.640,00\", \"0,1256\", \"205,98\"], [\"5.2     Excavaci\\u00f3n de Corte en Terreno Com\\u00fan\", \"M3\", \"660,00\", \"0,1725\", \"113,85\"], [\"5.3     5.401.A Subbase Granular CBR>50%\", \"M3\", \"262,40\", \"0,6945\", \"182,24\"], [\"5.4     Base Chancada CBR>80%\", \"M3\", \"262,40\", \"0,8399\", \"220,39\"], [\"5.5     Imprimaci\\u00f3n Asf\\u00e1ltica\", \"M2\", \"1.312,00\", \"0,0148\", \"19,42\"], [\"5.6     5.502 Riego de Liga\", \"M2\", \"1.312,00\", \"0,0032\", \"4,20\"], [\"5.7     5.510.A Concreto Asf\\u00e1ltico de Rodado\", \"M3\", \"91,84\", \"3,7236\", \"341,98\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"28.556,10\"]], \"notas\": \"NOTAS: 1.- No se considera ning\\u00fan Cambio de Servicio\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000639,
+ "usage": {
+  "completion_tokens": 1096,
+  "prompt_tokens": 4199,
+  "total_tokens": 5295,
+  "completion_tokens_details": {
+   "reasoning_tokens": 306
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.6,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY Y\nPASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: OBRAS QUE SE ELIMINAN\n3 d. PASO INFERIOR TABANCURA\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n1 INFRAESTRUCTURA | | | | \n1.1 156 Relleno Estructural | M3 | 2.740,00 | 0,5800 | 1.589,20\n1.2 202 Excavación | M3 | 1.046,00 | 0,1772 | 185,35\n1.3 251 Moldajes Infra | M2 | 1.597,00 | 1,1422 | 1.824,09\n1.4 261 Acero A63-42h Infra | KG | 74.642,00 | 0,0341 | 2.545,29\n1.5 271 Hormigón H-5 | M3 | 40,30 | 3,7169 | 149,79\n1.6 276 Hormigón H30/40/10 Infra | M3 | 830,00 | 4,6380 | 3.849,54\n2 SUPERESTRUCTURA | | | | \n2.1 Viga Pretensada L=14.9 (G) Tabancura | C/U | 24,00 | 188,1404 | 4.515,37\n2.2 251 Moldajes Súper | M2 | 885,00 | 1,1422 | 1.010,85\n2.3 261 Acero A63-42h Súper | KG | 29.280,00 | 0,0341 | 998,45\n2.4 276 Hormigón H30/40/10 Súper | M3 | 244,00 | 4,6380 | 1.131,67\n2.5 282 Losas De Aproximación | M3 | 42,00 | 8,3879 | 352,29\n2.6 281 Hormigón Para Pavimento | M3 | 32,00 | 5,3338 | 170,68\n2.7 Juntas De Dilatación | ML | 58,10 | 8,9369 | 519,23\n2.8 355 Baranda Mixta | ML | 92,00 | 6,9732 | 641,53\n2.9 357 Elem. De Apoyo Y Anclaje A >= 10 | TR | 2,00 | 155,0960 | 310,19\n3 VARIOS | | | | \n3.1 541 Postes Señalizadores | C/U | 4,00 | 2,3351 | 9,34\n3.2 551 Señalización | GL | 1,00 | 88,5568 | 88,56\n| | | SUBTOTAL | 19.891,44\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA [ilegible] - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES"
+}

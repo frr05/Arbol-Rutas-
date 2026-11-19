@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 654,
+  "prompt_tokens": 4413,
+  "total_tokens": 5067,
+  "completion_tokens_details": {
+   "reasoning_tokens": 409
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACION\", \"CONTRATO [UF]\", \"OBRAS TOTAL Y PARCIALMENTE EJECUTADAS AL 31.12.2003 (*) [UF]\"], \"filas\": [[\"1 Puentes Nuevos\", \"234.319,00\", \"224.391,79\"], [\"2 Accesos Provisorios y Definitivos\", \"17.519,85\", \"15.003,43\"], [\"3 Conservaci\\u00f3n y Mantenci\\u00f3n\", \"10.698,00\", \"1.406,61\"], [\"4 Proyectos de Ingenier\\u00eda\", \"25.071,72\", \"23.455,72\"], [\"SUBTOTAL\", \"287.608,57\", \"264.257,55\"]], \"notas\": \"NOTAS: 1.- No se considera ning\\u00fan Cambio de Servicio (*) Incluye Puente y accesos del Puente Tabancura en conformidad a lo dispuesto en el numeral 6.9 del convenio Complementario N\\u00b01.\"}]}"
+}

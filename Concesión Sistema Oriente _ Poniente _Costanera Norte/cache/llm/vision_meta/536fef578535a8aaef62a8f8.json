@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:05",
+ "costo": 0.000622,
+ "usage": {
+  "completion_tokens": 1012,
+  "prompt_tokens": 4195,
+  "total_tokens": 5207,
+  "completion_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n• En el tramo A. Vespucio- Rotonda Pérez Zujovic, se construirá un ensanche de la calzada norte, de forma tal que permita un perfil tipo de 2 calzadas de 10,5 m y un bandejón de 1 m.\n• En el tramo Rotonda Pérez Zujovic- Puente Lo Saldes, se deberá ensanchar en una longitud de 200 m las calzadas expresas existentes en una suma total de 2 m, de forma tal de lograr un perfil de proyecto de 10,5 m. de ancho para la calzada norte, 7 m de ancho para la calzada sur y una mediana de 0,7 m.\nTabla 2-7\nCalzadas Nuevas Eje Kennedy\nTramo Estoril-Puente Lo Saldes | Vía Expresa | Calle Local\n | Longitud (Km) | Ancho (m) | (Km) | Ancho (m)\nEstoril – Puente P. Hurtado | 0,8 | 10,5+10,5 | 0,7 | 7,0+7,0\nPuente P. Hurtado - Av. Las Tranqueras | - | - | - | -\nAv. Las Tranqueras - Pte. Gerónimo de Alderete | - | - | - | -\nPte. Gerónimo de Alderete – Manquehue | - | - | - | -\nManquehue - Av. Américo Vespucio | 0,3 | 10,5 | - | -\nAv. Américo Vespucio - Rot. Pérez Zujovic | 0,7 | 1,0 | - | -\nRot. Pérez Zujovic - Puente Lo Saldes | 0,2 | 2,0 | *0,2 | 7,0\n* Estas obras se refieren a los enlaces necesarios para las conexiones entre la Rotonda Pérez Zujovic y Av. Kennedy\n2.3.1.2 MEJORAMIENTO DE CALZADAS\nPara el Eje Costanera Norte,en los tramos comprendidos entre el Puente Tabancura - Gran Vía y Puente Centenario - Puente Lo Saldes, se consideran las obras de conservación indicadas en el proyecto referencial, que corresponden básicamente a recapados asfálticos que tienen por finalidad mantener los estándares indicados en las Bases Técnicas.\nEl recapado asfáltico y las obras de conservación correspondiente deberán ser ejecutadas al inicio de la concesión para el primer tramo indicado anteriormente, y para el segundo tramo, en el período que sea necesario según el programa de conservación y lo establecido en las Bases Técnicas.\nAdicionalmente, el concesionario deberá pavimentar, con un tratamiento superficial simple o doble, el sobreancho de compactación (s.a.c) a lo largo de todo el trazado, emplazando éste en calzadas existentes o nuevas, con un ancho mínimo de 0,5 mts.\nEn el eje Kennedy, desde el nudo Estoril hasta el Puente Lo Saldes, exceptuando el Nudo Estoril, se contempla un recapado asfáltico al inicio de la concesión, con el objeto de mantener los estándares exigidos en las Bases Técnicas. Además, se consideran mejoramientos de la alineación geométrica - operacional en algunos sectores de los ramales y caleteras existentes, consignadas en el proyecto referencial del MOP, tales como:\n• Nudo Estoril\n• Paso Inferior Padre Hurtado\n• Intersección Av. Kennedy - Av. Las Tranqueras\n• Nudo Manquehue\n• Paso Inferior Américo Vespucio\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 176"
+}

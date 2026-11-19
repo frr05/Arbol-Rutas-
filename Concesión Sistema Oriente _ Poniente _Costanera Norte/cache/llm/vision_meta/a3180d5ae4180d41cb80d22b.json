@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000659,
+ "usage": {
+  "completion_tokens": 1089,
+  "prompt_tokens": 4413,
+  "total_tokens": 5502,
+  "completion_tokens_details": {
+   "reasoning_tokens": 764
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"ANEXO N\\u00b05 DIFERENCIA DE VALOR ENTRE LAS NUEVAS INVERSIONES Y LAS QUE SE ELIMINAN\", \"encabezados\": [\"\", \"CONCEPTO\", \"VALOR UF\"], \"filas\": [[\"ANEXO 1 ITEM 1\", \"PRESUPUESTO OBRAS NUEVAS\", \"9.421.162\"], [\"ANEXO 1 ITEM 1\", \"TRAMO 3 B\", \"1.958.673\"], [\"ANEXO 1 ITEM 1\", \"TRAMO 3 C\", \"376.670\"], [\"ANEXO 1 ITEM 1\", \"TRAMO 4 A\", \"1.289.764\"], [\"ANEXO 1 ITEM 1\", \"TRAMO 4 B\", \"2.332.910\"], [\"ANEXO 1 ITEM 1\", \"TRAMO 5\", \"3.463.145\"], [\"ANEXO 2\", \"PRESUPUESTO INVERSIONES QUE SE ELIMINAN\", \"6.660.812\"], [\"ANEXO 2\", \"OBRAS EXCLUIDAS EN TRAMO 3 DEL PRID\", \"586.344\"], [\"ANEXO 2\", \"OBRAS EXCLUIDAS EN TRAMOS 4 Y 5 DEL PRID\", \"6.074.468\"], [\"\", \"DIFERENCIA\", \"2.760.350\"]], \"notas\": null}]}"
+}

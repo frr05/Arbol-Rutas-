@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 147,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 845,
+ "segundos": 11.6,
+ "fecha": "2026-11-18 22:05",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 543,
+ "frac_rara_vlm": 0.026,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nSistema de Peaje ■ El sistema electrónico de cobro deberá tener una confiabilidad y\ndisponibilidad a nivel de punto de cobro superior al 99,9% medido\nsemestralmente.\n\nPuntos de Cobro ■ Todas las unidades que componen el punto de cobro deberán tener un\nMTBF de 10.000 horas y un MTTR de 30 minutos.\n■ Las unidades de almacenamiento deberán tener un MTBF de 40.000\nhoras y un MTTR de 30 minutos.\n■ El punto de cobro deberá tener una vida útil mínima de 10 años.\n■ El punto de cobro deberá tener la capacidad de procesar un mínimo de\n2500 vehículos por pista en cobro dinámico no canalizado.\n■ Se deberá considerar la prueba de eficiencia para una lista de transponder\nvalidos y una lista de transponder inválidos de un 1.000.000 de tag.\n\nSubsistema de Pago o de ■ La precisión medida del subsistema deberá ser superior al 99.9%,\nIdentificación Automática de independientemente de las condiciones de tráfico. Deberá estar diseñado\nVehículos (AVI) para funcionar con alta densidad de tráfico, con tráfico lento de vehículos\ncasi tocándose los parachoques, en escenarios en que los vehículos se\nencuentren muy próximos unos de otros y la circulación a alta velocidad.\n■ Los transponder deberán tener un MTBF de 340.000 horas y una vida útil\nmínima de 5 años.\n\nSubsistema Automático de ■ El subsistema de clasificación deberá tener una exactitud igual o superior\nClasificación al 90% para situaciones independientes de las condiciones de trafico y\nvelocidades superiores a los 160Km/hora. Para aplicaciones de una sola\npista o de varias pistas, tanto para configuraciones Abiertas como\nCerradas.\n■ Deberán indicarse las condiciones de rendimiento especificadas bajo\ntodas las condiciones ambientales que puedan existir en la pista de peaje,\ntales como nieve, lluvia, neblina, humo y pleno sol. En todo el\nsubsistema deberá estar diseñado para operación bajos las condiciones\nclimáticas de Santiago de Chile.\n■ Detección de Vehículos: Deberá tener una precisión de detección superior\nal 99,9%.\n■ Resolución de Espaciado: Deberá distinguir entre dos vehículos que\nviajan hasta a 100 km por hora con el segundo vehículo 0.6 metros detrás\ndel primero, con un mínimo de 25 cm a 40 km/hr\n■ Detección de Barra de Remolque: Deberá ser capaz de detectar una barra\nde remolque de 5 cm. de ancho entre un vehículo y un remolque\nseparados por un mínimo de 61 cm. para velocidades de hasta 160 km\npor hora.\n■ Espaciado Paralelo de los Vehículos: Deberá distinguir entre vehículos\nque viajan paralelos con una separación mínima de 50 cm a 60 km/hr y\nde 1mt para 100 km/hr\n■ Detección bajo cruce: Deberá ser capaz de detectar correctamente\nvehículos que se muevan con un ángulo de +/- 40° de su eje central a 60\nkm/hr y de +/- 10° para 160km/hr\n■ Detección de Fin del Vehículo: Deberá proporcionar un disparador de\ndetección del parachoques trasero para obtener automáticamente una\nimagen de la placa de patente del vehículo.\n■ Detección de Altura Mínima: Deberá omitir los objetos detectados con\naltura inferior a 0.5 m.\n■ Posición en la Pista: Deberá propionar datos de la posición del vehículo.\n■ Velocidad Vehicular: Deberá proporciona la velocidad del vehículo con\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 146"
+}

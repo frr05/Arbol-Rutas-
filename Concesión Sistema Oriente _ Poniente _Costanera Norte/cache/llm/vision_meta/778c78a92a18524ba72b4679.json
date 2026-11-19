@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:09",
+ "costo": 0.000608,
+ "usage": {
+  "completion_tokens": 941,
+  "prompt_tokens": 4196,
+  "total_tokens": 5137,
+  "completion_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n“Se entenderá por tipo de cambio implícito en la cotización del swap en cada período semestral o anual, al cuociente entre las cantidades en dólares y las cantidades en la moneda del financiamiento que constan en la cotización y que se intercambiarían en el contrato de cobertura”\n\nDebe decir:\n\n“Se entenderá por tipo de cambio implícito en la cotización del swap en cada período semestral o anual, al cuociente, con dos decimales, entre las cantidades en dólares y las cantidades en la moneda del financiamiento que constan en la cotización y que se intercambiarían en el contrato de cobertura”\n\n55. En 1.11.7.3.6 OBLIGACIONES QUE IMPONE EL MECANISMO DE COBERTURA CAMBIARIA A LA SOCIEDAD CONCESIONARIA, se rectifica letra b) de acuerdo a lo siguiente:\n\ndonde dice:\n\n“....., el pago del MOP al concesionario (PCCt), si correspondiere, se calculará considerando el menor valor entre el pago efectivo y el monto St correspondiente. De igual modo, si fuera procedente un pago de la sociedad concesionaria al MOP, se utilizará el mayor valor entre el pago efectivo y el valor de St respectivo”.\n\nDebe decir:\n\n“....., el pago del MOP al concesionario (PCCt), si correspondiere, se calculará considerando el menor valor entre el pago efectivo de la deuda y el monto St correspondiente. De igual modo, si fuera procedente un pago de la sociedad concesionaria al MOP, se utilizará el mayor valor entre el pago efectivo de la deuda y el valor de St respectivo”.\n\n56. En 1.11.7.3.7 OTRAS DISPOSICIONES DEL MECANISMO DE COBERTURA CAMBIARIA se rectifica el artículo de la siguiente manera:\n\n• Letra b), donde dice:\n\n- “El promedio ponderado de los nuevos servicios de deuda, tanto en el caso de refinanciamiento como de repactación, deberá ser superior a 3 años o 6 semestres, a menos que el plazo que reste de la concesión sea inferior, en cuyo caso el plazo mínimo corresponderá a este último”.\n\nDebe decir:\n\n- “El plazo promedio ponderado de los nuevos servicios de deuda, tanto en el caso de refinanciamiento como de repactación, deberá ser superior a 3 años o 6 semestres, a menos que el plazo que reste de la concesión sea inferior, en cuyo caso el plazo mínimo corresponderá a este último”.\n\n57. En 1.12.1. NIVEL DE SERVICIO EN PUNTOS DE COBRO, se reemplaza el cuarto párrafo por el siguiente:\n\n“No obstante lo señalado precedentemente, durante el período que transcurra entre la fecha de puesta en servicio provisoria del primer sector en entrar en operación, de acuerdo a lo indicado en 1.8.2.4, y la fecha de autorización de la puesta en servicio definitiva de toda la concesión, el concesionario estará autorizado para rebajar los niveles de servicio en los puntos de cobro, de modo de implementar mecanismos que permitan facilitar el cobro de las tarifas a los usuarios. Entre dichas medidas se consideran: instalación de semáforos, segregaciones físicas entre pistas de cobro, etc.”\n\n58. En 1.13.2.2 TARIFAS MÁXIMAS SISTEMA DE COBRO ABIERTO, letra b) primer punto se rectifica de la siguiente manera:\n\nDonde dice:\n\n“La distancia entre puntos de cobro no podrá ser superior a 5 Km”\n\nCIRCULAR ACLARATORIA Nº2 SISTEMA ORIENTE - PONIENTE\n21"
+}

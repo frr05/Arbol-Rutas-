@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:39",
+ "costo": 0.000458,
+ "usage": {
+  "completion_tokens": 189,
+  "prompt_tokens": 4199,
+  "total_tokens": 4388,
+  "completion_tokens_details": {
+   "reasoning_tokens": 96
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "truncado": false,
+ "texto": "ANEXO N° 4\n\n“OBRAS DEL CONVENIO COMPLEMENTARIO N° 1”\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES"
+}

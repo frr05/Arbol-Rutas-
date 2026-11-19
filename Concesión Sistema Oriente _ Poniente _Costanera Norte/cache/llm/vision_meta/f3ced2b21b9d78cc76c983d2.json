@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:29",
+ "costo": 0.000528,
+ "usage": {
+  "completion_tokens": 541,
+  "prompt_tokens": 4199,
+  "total_tokens": 4740,
+  "completion_tokens_details": {
+   "reasoning_tokens": 339
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.2,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nPRESUPUESTO DE INVERSION\nRESUMEN\nITEM | CONCEPTO | VALOR UF\n1 | PUENTES NUEVOS ART 1.7.9.2.1 BALI | 234.319,00\n2 | OBRAS ADICIONALES (valores estimados) | \n2.a | Accesos definitivos (precios unitarios según BALI) | 8.328,15\n2.b | Accesos provisorios (precios unitarios según BALI) | 9.191,70\n3 | CONSERVACION Y MANTENCIÓN | 10.698,00\n4 | INGENIERIA | 25.071,72\n5 | SEGUROS Y GARANTIAS | 1.043,38\nTOTAL ESTIMADO | 288.651,95\nGERMAN MILLAN\nInspector Fiscal"
+}

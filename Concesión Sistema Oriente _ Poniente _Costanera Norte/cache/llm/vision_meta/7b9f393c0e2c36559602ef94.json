@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.001032,
+ "usage": {
+  "completion_tokens": 2951,
+  "prompt_tokens": 4413,
+  "total_tokens": 7364,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2279
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 26.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Concepto\", \"Elemento considerados\", \"Unidad\", \"Costo Unitario\", \"Cantidad\", \"Costo Total\", \"Ponderaci\\u00f3n Mensual\"], \"filas\": [[\"Mantenimiento El\\u00e9ctrico (incluye movilidad y herramientas) Cuadrilla El\\u00e9ctrica Alquiler de hidrogr\\u00faa Materiales fungible y repuestos para iluminaci\\u00f3n y semaforizaci\\u00f3n\", \"Sem\\u00e1foros y Sistema de Iluminaci\\u00f3n\", \"mes hr a\\u00f1o\", \"389 5 502\", \"0,25 10 1\", \"97 50 502\", \"97 50 42\"], [\"Mantenimiento Infraestructura (incluye movilidad y herramientas) Cuadrilla de Tareas Varias Equipo de Apoyo (1 cami\\u00f3n y equipo adicional eventual) Se\\u00f1alizaci\\u00f3n vertical de recambio Barandas de Puentes de recambio Barandas tipo Guard-rail de recambio\", \"Defensas Fluviales, Sistema de Drenaje, Se\\u00f1alizaci\\u00f3n vertical, Barandas de puentes y Camineras\", \"mes hr a\\u00f1o\", \"426 1 251 100 251\", \"0,25 60 1 1 1\", \"106 45 251 100 251\", \"106 45 21 8 21\"], [\"Mantenimiento Pavimentos Subcontrato\", \"\", \"a\\u00f1o\", \"502\", \"1\", \"502\", \"42\"], [\"Mantenimiento \\u00c1reas Verdes Subcontrato Agua para riego\", \"\", \"m2 lts\", \"0,0433 0,0075\", \"800 91.250\", \"35 687\", \"35 57\"], [\"Limpieza calzadas Cuadrilla (incluye herramientas y elementos)\", \"\", \"mes\", \"253\", \"0,25\", \"63\", \"63\"], [\"Consumo el\\u00e9ctrico\", \"\", \"mes\", \"0,0100\", \"24.831\", \"249\", \"249\"], [\"\", \"TOTAL\", \"\", \"\", \"\", \"\", \"837\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Prorrateo en cada uno de los puentes\", \"Longitud Aproximada[m]\", \"Prorrateo Mensual por Puente UF\"], \"filas\": [[\"Item 3 a 1 - Puente San Francisco 1\\u00aa Etapa\", \"100\", \"212\"], [\"Item 3 a 2 - Puente Tabancura y Accesos\", \"150\", \"318\"], [\"Item 3 a 3 - Puente Av. La Paz y Accesos\", \"45\", \"95\"], [\"Item 3 a 4 - Puente Petersen 1\\u00aa Etapa y Accesos\", \"100\", \"212\"]], \"notas\": null}]}"
+}

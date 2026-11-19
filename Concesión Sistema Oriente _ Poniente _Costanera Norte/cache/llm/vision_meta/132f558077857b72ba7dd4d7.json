@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:07",
+ "costo": 0.000539,
+ "usage": {
+  "completion_tokens": 492,
+  "prompt_tokens": 4410,
+  "total_tokens": 4902,
+  "completion_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 1: Boletas Bancarias de Garantía de Fiel Cumplimiento\", \"encabezados\": [\"Obra\", \"Monto Total Boletas Bancarias de Garantía\"], \"filas\": [[\"“Mejoramiento LS – RPZ”\", \"1,0428% “Precio a Suma Alzada Total Licitado LS-RPZ, CS y TK” (Indicado en Sección 1.1.11 (a) del presente Decreto Supremo)\"], [\"“Obra CS y sus Conexiones”\", \"1,0977% “Precio a Suma Alzada Total Licitado LS-RPZ, CS y TK” (Indicado en Sección 1.1.11 (a) del presente Decreto Supremo)\"], [\"“Obra TK”\", \"2,8594% “Precio a Suma Alzada Total Licitado LS-RPZ, CS y TK” (Indicado en Sección 1.1.11 (a) del presente Decreto Supremo)\"], [\"“Obra PLD – PA”\", \"5% “Precio a Suma Alzada Total Licitado Obra PLD – PA” (Indicado en Sección 1.1.11 (a) del presente Decreto Supremo)\"], [\"Equipamiento Electromecánico del “Mejoramiento LS-RPZ”\", \"UF 12.639,65\"], [\"Equipamiento Electromecánico de la “Obra CS y Sus Conexiones”\", \"UF 11.004,00\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,369 @@
+{
+ "documento": "CN.D44",
+ "pagina": 70,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:10",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ITEM",
+    "DESCRIPCION",
+    "UNI",
+    "P. U. (UF)"
+   ],
+   "filas": [
+    [
+     "61273",
+     "Controlador 10 Etapas S/Det.",
+     "Un",
+     "381,5102"
+    ],
+    [
+     "61275",
+     "Tarjeta Detectora Ampolletas Fundidas T M L A4",
+     "Un",
+     "20,6328"
+    ],
+    [
+     "61276",
+     "Mediciones Continuas De Flujo Vehicular",
+     "Int",
+     "60,6908"
+    ],
+    [
+     "61277",
+     "Mediciones Periodicas De Flujo Vehicular",
+     "I/H",
+     "1,7079"
+    ],
+    [
+     "61278",
+     "Periodizacion",
+     "Int",
+     "13,4666"
+    ],
+    [
+     "61279",
+     "Semaforizacion",
+     "Int",
+     "9,2472"
+    ],
+    [
+     "61280",
+     "Modelizacion Y Optimizacion De Programaciones",
+     "I/P",
+     "2,6933"
+    ],
+    [
+     "61281",
+     "Instalacion Electrica Controlador",
+     "Un",
+     "4,6236"
+    ],
+    [
+     "61282",
+     "Instalacion Unidad De Com.Independiente En Controlador",
+     "Un",
+     "5,7794"
+    ],
+    [
+     "61283",
+     "Configuracion Controladores Norma Uoct",
+     "Un",
+     "19,5202"
+    ],
+    [
+     "61284",
+     "Integracion Al Sistema Scat Cruce Nuevo",
+     "Un",
+     "10,3200"
+    ],
+    [
+     "61285",
+     "Sintonia Fina",
+     "I/P",
+     "3,3667"
+    ],
+    [
+     "61286",
+     "Detector 1 Canal Instal.En Controlador Y/O Otu",
+     "Un",
+     "20,7089"
+    ],
+    [
+     "61287",
+     "Detector 2 Canales Instal.En Controlador Y/O Otu",
+     "Un",
+     "20,7089"
+    ],
+    [
+     "61288",
+     "Detector 4 Canales Instal.En Controlador Y/O Otu",
+     "Un",
+     "21,8834"
+    ],
+    [
+     "61289",
+     "Detector 8 Canales Instal.En Controlador Y/O Otu",
+     "Un",
+     "43,7666"
+    ],
+    [
+     "61290",
+     "Tarjeta Adaptadora Detectores Control A4f",
+     "Un",
+     "7,7919"
+    ],
+    [
+     "61291",
+     "Soporte En L P/Montar Back Plane De Detectores",
+     "Un",
+     "1,1010"
+    ],
+    [
+     "61292",
+     "Back Plane Doble P/Mont.Detectores Scoot",
+     "Un",
+     "3,0680"
+    ],
+    [
+     "61293",
+     "Cable P/Conexion Detectores Scoot A Otu",
+     "Un",
+     "14,4459"
+    ],
+    [
+     "61294",
+     "Suministro Gabinete Detectores E Instalacion",
+     "Un",
+     "51,3402"
+    ],
+    [
+     "61295",
+     "Suministro P V C 2\"",
+     "Ml",
+     "0,0586"
+    ],
+    [
+     "61296",
+     "Provision Cable Instrumentacion 1 Par",
+     "Ml",
+     "0,0366"
+    ],
+    [
+     "61297",
+     "Provision Cable Instrumentacion 2 Par",
+     "Ml",
+     "0,0927"
+    ],
+    [
+     "61298",
+     "Provision Cable T M 5 A W G 16",
+     "Ml",
+     "0,0449"
+    ],
+    [
+     "61300",
+     "Instalacion Cable Instrumentacion 2 Par",
+     "Ml",
+     "0,0354"
+    ],
+    [
+     "61308",
+     "Construccion E Instalacion De Espiras C/Cable P T R A W",
+     "Ml",
+     "0,4300"
+    ],
+    [
+     "61310",
+     "Reconfiguración Y Readecuacion Cruce Exist.",
+     "Un",
+     "27,6695"
+    ],
+    [
+     "61311",
+     "Integracion Espira Scoot En Sistema",
+     "Un",
+     "12,1302"
+    ],
+    [
+     "61340",
+     "Ventiladores",
+     "Gl",
+     "46.306,3602"
+    ],
+    [
+     "61351",
+     "Instalación De Agua P/Red De Incendio",
+     "Gl",
+     "61.281,9615"
+    ],
+    [
+     "61352",
+     "Gabinetes De Incendio",
+     "Gl",
+     "6.593,0412"
+    ],
+    [
+     "61353",
+     "Sistema Detección De Incendio",
+     "Gl",
+     "43.377,5916"
+    ],
+    [
+     "62400",
+     "Instalaciones Y Trabajos Preliminares",
+     "Gl",
+     "16.498,4152"
+    ],
+    [
+     "62401",
+     "Acacia De Tres Espinas",
+     "Un",
+     "0,7709"
+    ],
+    [
+     "62402",
+     "Alianto",
+     "Un",
+     "0,6485"
+    ],
+    [
+     "62403",
+     "Alcanforero",
+     "Un",
+     "1,3211"
+    ],
+    [
+     "62404",
+     "Alcornoque",
+     "Un",
+     "1,3211"
+    ],
+    [
+     "62405",
+     "Algarrobo",
+     "Un",
+     "0,5263"
+    ],
+    [
+     "62406",
+     "Belloto",
+     "Un",
+     "0,7709"
+    ],
+    [
+     "62407",
+     "Boldo",
+     "Un",
+     "0,7709"
+    ],
+    [
+     "62408",
+     "Cipres Calvo",
+     "Un",
+     "3,2774"
+    ],
+    [
+     "62409",
+     "Espino",
+     "Un",
+     "0,4041"
+    ],
+    [
+     "62410",
+     "Falsa Acacia",
+     "Un",
+     "0,6485"
+    ],
+    [
+     "62411",
+     "Jacarandá",
+     "Un",
+     "2,1769"
+    ],
+    [
+     "62412",
+     "Ligustro",
+     "Un",
+     "0,5263"
+    ],
+    [
+     "62413",
+     "Liquidambar",
+     "Un",
+     "0,8931"
+    ],
+    [
+     "62414",
+     "Magnólio",
+     "Un",
+     "3,6442"
+    ],
+    [
+     "62415",
+     "Palma Chilena",
+     "Un",
+     "4,5000"
+    ],
+    [
+     "62416",
+     "Palmera China",
+     "Un",
+     "3,2774"
+    ],
+    [
+     "62417",
+     "Palmera De Las Canarias",
+     "Un",
+     "3,2774"
+    ],
+    [
+     "62418",
+     "Patagua",
+     "Un",
+     "0,7709"
+    ],
+    [
+     "62419",
+     "Peumo",
+     "Un",
+     "1,0765"
+    ],
+    [
+     "62420",
+     "Pimiento",
+     "Un",
+     "0,4652"
+    ],
+    [
+     "62421",
+     "Quercus Palastris",
+     "Un",
+     "1,3211"
+    ],
+    [
+     "62422",
+     "Quillay",
+     "Un",
+     "0,7709"
+    ],
+    [
+     "62423",
+     "Sauce",
+     "Un",
+     "0,5263"
+    ],
+    [
+     "62424",
+     "Abelia",
+     "Un",
+     "0,4940"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

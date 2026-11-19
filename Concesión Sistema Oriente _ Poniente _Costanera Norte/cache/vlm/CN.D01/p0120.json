@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 120,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 610,
+ "segundos": 10.6,
+ "fecha": "2026-11-18 22:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 412,
+ "frac_rara_vlm": 0.025,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\nelectrógenos etc.), ofreciendo al explotador de tráfico la operación única y sencilla de su carretera desde el mismo terminal. Además, será amigable para el operador y se configurará como abierto, lo que permite su fácil expansión y la rápida reprogramación de los parámetros de tráfico.\n\na) centro de control\n\nEl Centro de Control deberá integrar todos los sistemas, y debe permitir al operador:\n\n• Visualización y control de todos los sistemas, de forma integrada, intuitiva y visual, por medio de sinópticos gráficos.\n• Tratamiento integrado de todas las alarmas generadas por el sistema\n• Implementar un sistema de “back-up” de informaciones y datos, por medio de cinta DAT o CD-R.\n• Archivar todos los eventos generados en el sistema, y permitir su visualización e impresión.\n• Administrar los turnos de operadores\n• Administrar conjuntamente la fecha y hora de todos los equipos\n\nEl Centro de Control estará constituido básicamente por lo siguiente:\n\n• PC Pentium o superior con monitor color 21\", dotada de teclado alfanumérico extendido 102 teclas como mínimo, mouse Microsoft serie, sistema operativo, unidad de cinta, CD-ROM y disco duro de gran capacidad.\n• Impresora laser para partes periódicos y gestión.\n• Impresora de chorro de tinta como event-logger (alarmas).\n• Central telefónica tipo EPABX (Electronic Private Automatic Branch Exchange), con control por programa almacenado, de última generación.\n• Monitores para CCTV, 21” y/o proyector.\n• Teclado para telemando de vídeo.\n• Conmutador matricial para vídeo.\n• Videograbador.\n\nSobre los equipos informáticos se incluirá el siguiente software:\n\n• De base:\n- Sistema Operativo WINDOWS 95, 98, NT o Unix\n- Lenguaje C-ANSI\n- Base de Datos estándar de mercado\n\n• De aplicación:\n\n- Comunicaciones con estaciones.\n- Gestión de datos.\n- Gestión de históricos.\n- Función SCADA (telecontrol)\n- Event logger (alarmas e incidentes)\n- Gestión de documentos por impresora.\n- Interface de operador Windows en \"entorno amigable\".\n- Sistema de gestión.\n\nEl sistema de control dispondrá de un subsistema de gestión del túnel, que ayude a la explotación del mismo.\n\nEste sistema de gestión dispondrá de las siguientes funcionalidades:\n\n◆ Gestión de eventos del Sistema de control obtenidos del servidor de datos de tiempo real:\n\nSe realizarán consultas de los eventos por día, mes, operador durante el evento y consulta por descriptor de eventos prefijados (alarma, fin poste, niebla, panel, etc.). Todas las consultas podrán ser impresas desde la misma ventana de resultados.\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE\n119"
+}

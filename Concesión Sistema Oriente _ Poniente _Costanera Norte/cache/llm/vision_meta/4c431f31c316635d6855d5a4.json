@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:16",
+ "costo": 0.000598,
+ "usage": {
+  "completion_tokens": 785,
+  "prompt_tokens": 4410,
+  "total_tokens": 5195,
+  "completion_tokens_details": {
+   "reasoning_tokens": 769
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "{\"tablas\": []}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:02",
+ "costo": 0.000397,
+ "usage": {
+  "completion_tokens": 862,
+  "prompt_tokens": 2244,
+  "total_tokens": 3106,
+  "completion_tokens_details": {
+   "reasoning_tokens": 639
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P1\"], \"texto_nuevo\": [413, 413]}, {\"articulo\": \"1.6.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"No obstante el Licitante precalificado deber\\u00e1 prometer suscribir y\", \"debe_decir\": \"No obstante el Licitante adjudicatario deber\\u00e1 prometer suscribir y\"}, {\"articulo\": \"1.6.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"$35.600.000.000.- (treinta y cinco mil seiscientos millones de pesos)\", \"debe_decir\": \"$35.600.000.000.- (treinta y cinco mil seiscientos millones de pesos)\"}]}"
+}

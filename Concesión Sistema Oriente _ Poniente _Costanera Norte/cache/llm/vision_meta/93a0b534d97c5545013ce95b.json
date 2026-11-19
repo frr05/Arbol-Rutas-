@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.000582,
+ "usage": {
+  "completion_tokens": 813,
+  "prompt_tokens": 4195,
+  "total_tokens": 5008,
+  "completion_tokens_details": {
+   "reasoning_tokens": 200
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nLos informes de alarmas de los eventos se podrán solicitar por elementos del sistema: teléfonos de\nemergencia, paneles, detectores, comunicaciones, etc.\n\n◆ Gestión de Partes de Incidente y Actuación propias a la operación del Centro de Control:\n\nUn parte de incidente puede ser abierto en cualquier momento por el operador.\nLa apertura de un incidente implica anotar automáticamente la fecha - hora de inicio, el turno en el que\nocurre, su identificador y su estado como abierto.\nEl operador puede abrir tantos incidentes como necesite.\nUn incidente permanece abierto mientras un operador no lo cierre expresamente.\nLa operación de cerrado anota la fecha - hora de finalización del incidente, el turno en que se cierra y el\nestado del incidente como cerrado.\nEl operador debe completar la información referente a:\n\n• Localización del incidente.\n• Vía de notificación (teléfonos de emergencia, radio, teléfono).\n• Inspector que lo atiende en campo (en la pista).\n• Tipo de incidente.\n• Víctimas implicadas.\n\nEstos datos son imprescindibles para poder cerrar el incidente.\nOtras informaciones son optativas a criterio del operador o según el tipo de incidente:\n\n• Tipo de atención dada al incidente.\n• Medios empleados en la atención del incidente.\n• Observaciones a criterio del operador.\n\nEl administrador dispondrá de una serie de informes de referencias cruzadas, totales y porcentajes\norientados al análisis del comportamiento de la vía. Se presentarán tablas resumen y gráficos para este\nfin.\n\nLos informes se generan en función de rango de fechas y de: tipo de incidente, tipo de atención, medios\nempleados, duración de los incidentes, localización y víctimas.\n\nSe generará automáticamente un informe diario y semanal por tipo de incidente.\n\n◆ Gestión de Cambios de Turno y Partes de Operador.\n\nEsta funcionalidad obligará a dar por concluido un turno, previamente a la entrada al sistema, a todos\nlos operadores, teniendo abierto un turno para acceder a los módulos del sistema.\nSolo habrá un turno abierto, teniendo que ser cerrado por el mismo operador antes de comenzar con\notro turno. Todo turno tendrá relacionado un Parte de Operador. Se podrá generar informes que\nindiquen:\n\n• Duración acumulada y media de los turnos por operador.\n• Duración media en los cambios de turno.\n• Número de turnos por operador en un rango de fechas.\n• Resumen de asignación de turnos por rango de fechas.\n\n◆ Gestión de Actuaciones de Mantenimiento del sistema instalado.\n\nEste módulo será de uso para los mantenedores del sistema, en el cual se registrarán las intervenciones\nejecutadas, con las siguientes anotaciones:\n\n• Estado de la Actuación (abierta, cerrada)\n• Fecha/hora de comunicación de avería.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 120"
+}

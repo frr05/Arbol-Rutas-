@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:01",
+ "costo": 0.00059,
+ "usage": {
+  "completion_tokens": 854,
+  "prompt_tokens": 4195,
+  "total_tokens": 5049,
+  "completion_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n2.5.6.2 | 20 | No mantenimiento del tránsito en zona de faenas en relación al programa pactado por el concesionario y aprobado por el Inspector Fiscal | Cada vez | \n2.5.6.3 | 20 | Ausencia de señalización para prevenir a los usuarios sobre la realización de labores de mantenimientoy conservación | Cada vez | \n1.7.13.2 PROCEDIMIENTO Y PAGO DE LAS MULTAS\nCuando el concesionario no cumpla sus obligaciones o incurra en alguna de las infracciones establecidas en las bases de licitación, el inspector fiscal propondrá al Director respectivo la multa que corresponda. Una vez aprobada ésta, el inspector fiscal notificará por escrito al concesionario de:\na) Tipo de infracción en que ha incurrido;\nb) Características de la infracción, tales como el número de días de incumplimiento de la obligación a la fecha de la notificación, u otros elementos señalados en las bases de licitación;\nc) Monto de la multa.\nLas multas o sanciones aplicadas por el MOP deberán ser pagadas por el concesionario dentro de los 30 días siguientes a la fecha de su notificación por escrito. Si el concesionario no diere cumplimiento a la sanción impuesta, dentro del plazo fijado, el MOP hará efectivas las garantías, sin perjuicio de las demás acciones que procedan.\nLa expresión notificación por escrito, comprende entre otras, anotaciones en el libro de obras, carta certificada, telegrama, o cualquier otro medio que permita dejar constancia fehaciente de la notificación.\n1.7.14 PESOS MÁXIMOS Y DIMENSIONES DE LOS VEHÍCULOS\nEn la vía concesionada regirán las normas de pesos máximos y dimensiones máximas de los vehículos establecidas para los caminos públicos y contenidas respectivamente en el Decreto MOP Nº 158 del 29 de Enero de 1980 y en la Resolución Nº 1 del 3 de Enero de 1995 del Ministerio de Transportes y Telecomunicaciones.\nPara verificar el peso de los vehículos el concesionario deberá instalar equipos de pesaje dinámicos de tecnología WIN (Weight in Motion) tales como sensores piezometricos clase I, de manera de no alterar el normal funcionamiento de la vía concesionada, en cuanto a fluidez, velocidad, continuidad y seguridad en el flujo vehicular.\n1.7.15 OCUPACIÓN, CIERRE, OBSTRUCCIÓN O DESVÍO DE LA VÍA CONCESIONADA\nEn el caso que la Dirección de Vialidad otorgue permisos a municipalidades, organismos fiscales, empresas o particulares que necesiten hacer en la vía obras que exijan su ocupación o rotura, la Dirección de Vialidad comunicará esta situación al concesionario para que éste se pronuncie, en el plazo de 30 días, acerca de cual es la mejor oportunidad para realizar los trabajos. La autorización será otorgada por la Dirección de Vialidad, que deberá tener en cuenta las recomendaciones del concesionario a este respecto. No obstante, el MOP podrá autorizar directamente los casos que califique como urgentes.\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 48"
+}

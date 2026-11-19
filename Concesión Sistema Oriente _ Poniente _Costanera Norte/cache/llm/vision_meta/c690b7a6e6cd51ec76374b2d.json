@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:12",
+ "costo": 0.000736,
+ "usage": {
+  "completion_tokens": 1474,
+  "prompt_tokens": 4413,
+  "total_tokens": 5887,
+  "completion_tokens_details": {
+   "reasoning_tokens": 562
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cuando se trate de créditos bancarios, de organismos multilaterales, fondos de inversión u otros\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"a) Moneda en que se otorga el crédito\", \"Característica N° 4 del Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"b) Tasa de interés del crédito\", \"Característica N° 6 del Formulario N° 1 (tasa fija) \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"c) Tasa de interés nominal base del crédito\", \"Característica N° 6 del Formulario N° 1 (tasa variable sigla) \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"d) Spread o diferencial sobre tasa de interés nominal base\", \"Característica N° 6 del Formulario N° 1 (tasa variable spread) \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"e) Descripción de intereses, comisiones, seguros y otros\", \"Característica N° 12 del Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"f) Descripción de las condiciones de pago o reembolso\", \"Característica N° 13 del Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"g) Perfil de deuda\", \"Formulario N° 3 \\\"Desembolso y Plan de Pagos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"h) Fecha estimada de la primera liquidación\", \"Característica N° 6 del Formulario N° 3 (es solo fecha estimada, contrastar con fecha de desembolso)\"], [\"i) Valores de la tasa swap\", \"☐\"], [\"m) Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" .... Del Banco Central\", \"☐\"], [\"n) Formulario N° 3 \\\"Desembolso y Plan de Pago\\\" .... Del Banco Central\", \"☐\"], [\"o) Formulario N° 4 \\\"Modificación del Plan de Pago\\\" .... Del Banco Central\", \"☐\"], [\"j) Descripción del destino del crédito\", \"Característica N° 11 del Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"k) Nombre del aval o garantía del crédito\", \"Característica N° 14 del Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"], [\"l) Razón social del beneficiario del crédito\", \"Característica N° 18 del Formulario N° 1 \\\"Solicitud de Inscripción de Créditos Externos\\\" del Capítulo XIV Título I del Banco Central de Chile\"]], \"notas\": null}, {\"titulo\": \"Cuando se trate de financiamiento a través de Bonos\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"p) Estimación de la tasa de interés de colocación\", \"Escritura de Emisión A.6.8\"], [\"q) Perfil Estimado de la Deuda\", \"Escritura de Emisión A.6 ó Prospecto de Emisión numeral 5.2\"], [\"r) Fecha Estimada de la Primera liquidación\", \"Escritura de Emisión A.6.5 ó Prospecto de Emisión numeral 12.4 (es solo fecha estimada, contrastar con fecha de colocación)\"], [\"s) Formularios exigidos por la Superintendencia de Valores y Seguros\", \"☐\"], [\"t) Declaración Jurada\", \"☐\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Razon Social:\", \"\"]], \"notas\": null}]}"
+}

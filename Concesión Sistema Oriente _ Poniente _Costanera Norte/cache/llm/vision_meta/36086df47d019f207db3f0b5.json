@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:08",
+ "costo": 0.000669,
+ "usage": {
+  "completion_tokens": 1140,
+  "prompt_tokens": 4413,
+  "total_tokens": 5553,
+  "completion_tokens_details": {
+   "reasoning_tokens": 748
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Tasa de Inter\\u00e9s Anual (r_a)\", \"4,60%\"], \"filas\": [[\"Tasa de Inter\\u00e9s Diaria (r_d)\", \"0,0123%\"]], \"notas\": \"(r_d) (r_d)=(1+r_a)^(1/365)-1\"}, {\"titulo\": null, \"encabezados\": [\"Total UF seg\\u00fan Decreto Supremo MOP N\\u00b0 271\", \"6.296,55\"], \"filas\": [[\"Fecha de aprobaci\\u00f3n de la totalidad de los proyectos definitivos de las obras\", \"28-05-2014\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"D\\u00edas transcurridos entre el trig\\u00e9simo d\\u00eda siguiente a la fecha de aprobaci\\u00f3n de los proyectos y el 31-12-2014\", \"187\"], \"filas\": [[\"Intereses entre el trig\\u00e9simo d\\u00eda siguiente a la fecha de aprobaci\\u00f3n de los proyectos y el 31-12-2014\", \"146,76\"], [\"Total UF actualizado al 31-12-2014\", \"6.443,31\"]], \"notas\": \"= redondear (6.296,55 * (1+r_d)^(187), 2)-6.296,55 = redondear (6.296,55 * (1+r_d)^(187), 2) Notas: - El c\\u00e1lculo de la Tasa de Inter\\u00e9s Diaria considera en su c\\u00e1lculo todos los decimales\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.000721,
+ "usage": {
+  "completion_tokens": 1399,
+  "prompt_tokens": 4413,
+  "total_tokens": 5812,
+  "completion_tokens_details": {
+   "reasoning_tokens": 244
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"PUENTE SAN FRANCISCO DE ASIS PRIMERA ETAPA\", \"encabezados\": [\"CODIGO\", \"DESCRIPCION\", \"TOTAL UF\"], \"filas\": [[\"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\"], [\"T72411\", \"Pilotes Preexcavados D=1.5\", \"7.819,2\"], [\"T71560\", \"Relleno Estructural\", \"139,2\"], [\"T7251I\", \"Moldajes Infra\", \"628,3\"], [\"T7261I\", \"Acero A63-42h Infra\", \"1.285,6\"], [\"T72710\", \"Hormig\\u00f3n H-5\", \"22,3\"], [\"T72750\", \"Hormig\\u00f3n H-25/40/6\", \"1.363,1\"], [\"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\"], [\"T73374\", \"Viga Postensada L=33.2 Mts Pte. San Francisco\", \"4.036,5\"], [\"T7251S\", \"Moldajes Super\", \"1.122,9\"], [\"T7261S\", \"Acero A63-42h Super\", \"1.237,8\"], [\"T7276S\", \"Hormig\\u00f3n H30/40/10 Super\", \"1.349,7\"], [\"T73570\", \"Elem. De Apoyo Y Anclaje A >= 10\", \"310,2\"], [\"T73533\", \"Baranda Especial Estimada\", \"3.131,4\"], [\"T73517\", \"Juntas De Dilataci\\u00f3n Estimada\", \"1.112,4\"], [\"T72820\", \"Carpeta Rodado Asfalt.\", \"190,0\"], [\"VARIOS\", \"VARIOS\", \"VARIOS\"], [\"T72830\", \"Losas De Aproximacion\", \"176,2\"], [\"T75410\", \"Postes Senalizadores\", \"9,3\"], [\"T75510\", \"Senalizacion\", \"389,7\"], [\"T75015\", \"Instalacion De Faenas\", \"5.858,0\"], [\"\", \"Proyecto de Arquitectura\", \"5.107,7\"], [\"TOTAL PUENTE SAN FRANCISCO DE ASIS PRIMERA ETAPA\", \"TOTAL PUENTE SAN FRANCISCO DE ASIS PRIMERA ETAPA\", \"35.289\"]], \"notas\": null}, {\"titulo\": \"PUENTE TABANCURA\", \"encabezados\": [\"CODIGO\", \"DESCRIPCI\\u00d3N\", \"TOTAL UF\"], \"filas\": [[\"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\"], [\"T71560\", \"Relleno Estructural\", \"696,0\"], [\"T71565\", \"Mamposteria De Piedra\", \"3.116,4\"], [\"T72011\", \"Excavacion A Maquina\", \"898,4\"], [\"T72411\", \"Pilotes Preexcavados D=1.5\", \"11.045,7\"], [\"T7251I\", \"Moldajes Infra\", \"2.523,3\"], [\"T7261I\", \"Acero A63-42h Infra\", \"3.478,2\"], [\"T72710\", \"Hormig\\u00f3n H-5\", \"126,4\"], [\"T72750\", \"Hormig\\u00f3n H-25/40/6\", \"7.903,4\"], [\"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\"], [\"T7335B\", \"Viga Postensada L=37.5 M. (G)\", \"28.346,8\"], [\"T7251S\", \"Moldajes Super\", \"4.736,0\"], [\"T7261S\", \"Acero A63-42h Super\", \"4.784,2\"], [\"T7276S\", \"Hormig\\u00f3n H30/40/10 Super\", \"5.755,8\"], [\"T73570\", \"Elem. De Apoyo Y Anclaje A >= 10\", \"1.240,8\"], [\"T73533\", \"Baranda Especial Estimada\", \"6.750,8\"], [\"T73517\", \"Juntas De Dilataci\\u00f3n Estimada\", \"2.188,9\"], [\"T72820\", \"Carpeta Rodado Asfalt.\", \"847,3\"], [\"VARIOS\", \"VARIOS\", \"VARIOS\"], [\"T72830\", \"Losas De Aproximacion\", \"369,1\"], [\"T75410\", \"Postes Senalizadores\", \"9,3\"], [\"T75510\", \"Senalizacion\", \"389,7\"], [\"T73540\", \"Defensas Camineras\", \"60,1\"], [\"T75015\", \"Instalacion De Faenas\", \"5.858,0\"], [\"\", \"Proyecto de Arquitectura\", \"7.500,2\"], [\"TOTAL PUENTE TABANCURA\", \"TOTAL PUENTE TABANCURA\", \"98.625\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:41",
+ "costo": 0.000761,
+ "usage": {
+  "completion_tokens": 1704,
+  "prompt_tokens": 4199,
+  "total_tokens": 5903,
+  "completion_tokens_details": {
+   "reasoning_tokens": 866
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.5,
+ "truncado": false,
+ "texto": "Concesión: Sistema Oriente Poniente\nANEXO N°1, ITEM 3: CRONOGRAMA DE OBRAS\nCONVENIO COMPLEMENTARIO N_6\nN° Descripción Fecha Inicio Fecha Término Enero 07 Febrero 07 Marzo 07 Abril 07 Mayo 07 Junio 07 Julio 07 Agosto 07 Septiembre 07 Octubre 07 Noviembre 07 Diciembre 07 Enero 08 Febrero 08 Marzo 08 Abril 08\n1 COSTO DE CONSTRUCCIÓN OBRAS NUEVAS O ADICIONALES\n1.1. OBRAS VIALES, ESTRUCTURAS Y OBRAS ADICIONALES\n1.1. Tramo 1 - Modificación Enlace Tabancura Norte 19-01-2007 29-02-2008\n1.2 Tramo 1 - Modificación Enlace San Francisco 19-01-2007 29-02-2008\n1.3 Tramo 1 - Modificación Enlace La Dehesa 19-01-2007 29-02-2008\n1.4 Mejora del Eje San Francisco (1) 19-01-2007 29-02-2008\n1.5. Tramo 8 - Mejoramiento Estructuras y Seguridad Vial Puente Lo Saldes 01-06-2007 30-04-2008\n1.6. Caletera Sur Cerro Navia (Calle Ventisqueros - Américo Vespucio) 19-01-2007 29-02-2008\n1.16. Tramo 8 - Paisajismo adicional Estoril y pérgola 01-07-2007 29-02-2008\n1.17 Obras Adicionales Estacionamientos Borde Río (1) 01-07-2007 29-02-2008\n1.18. Empalme Proyecto Nollagán Camino Turístico 01-07-2007 29-02-2008\n2. DEFENSAS FLUVIALES - SANEAMIENTO - COLECTORES DE AGUAS DE LLUVIA\n2.1. Limpieza del cauce del Río Mapocho Tramo 1 19-01-2007 29-02-2008\n2.3. Defensas Fluviales Puente San Enrique 19-01-2007 29-02-2008\n2.4. Modificación Defensas Fluviales Tramo 1 Sector Nissen 14-05-2007 29-02-2008\n2.5. Enrocados La Dehesa Ribera Norte 01-10-2007 29-02-2008\n2.6. Enrocados La Dehesa Ribera Sur 01-10-2007 29-02-2008\n2.7. Defensas Fluviales Lado Sur Sector Poniente entre km fluvial 30,629 a 30,419. 01-10-2007 30-04-2008\n2.8. Bocatoma Canal Lo Gallo 19-01-2007 29-02-2008\n2.9. Tramo 8 - Modificación Defensas Fluviales sector Walker Martínez Ribera Norte 01-10-2007 30-04-2008\n(1) Estas obras se iniciarán cuando se tenga la disponibilidad de los terrenos para construirlas, la Sociedad Concesionaria las ejecutará a los valores establecidos en los Convenios Complementarios sin solicitar ulteriores compensaciones.\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO DE CONCESIONES"
+}

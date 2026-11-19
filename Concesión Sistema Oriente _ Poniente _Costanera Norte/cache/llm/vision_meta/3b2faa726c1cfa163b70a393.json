@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000593,
+ "usage": {
+  "completion_tokens": 866,
+  "prompt_tokens": 4195,
+  "total_tokens": 5061,
+  "completion_tokens_details": {
+   "reasoning_tokens": 142
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n1.14 SISTEMA ELECTRONICO DE COBRO DE TARIFAS\n\n1.14.1 REQUERIMIENTOS GENERALES\n\nDe acuerdo con las características del proyecto a concesionar, inserto dentro de una red vial urbana, con restricciones de espacio y con volúmenes de tránsito vehicular concentrados en determinadas horas del día, producto del desarrollo de las actividades propias de la ciudad, ha sido necesario considerar la implementación de un sistema de cobro de tarifas que sea eficiente y, al mismo tiempo, que no cause un deterioro en los niveles de servicio exigidos a la concesión.\n\nEsto quiere decir que:\n\n1. La velocidad de circulación vehicular por los distintos puntos de cobro que se instalen en la vía concesionada sólo debe estar determinada por las condiciones de operación de la misma, según su diseño, y no por las características del sistema de cobro de tarifas utilizado.\n\n2. Teniendo en cuenta el estado actual del arte, el MOP ha determinado que la tecnología a utilizar para el cobro de las tarifas por el uso de la vía concesionada debe ser electrónica, entendiéndose por tal aquélla que permita detectar el paso de todo vehículo por los puntos de cobro instalados en la concesión, sin necesidad de detención de éste, para los efectos de proceder al cargo de la tarifa correspondiente. El licitante deberá considerar que los automóviles que circulen por la vía concesionada estarán provistos de un dispositivo denominado tag o transponder, el cual se comunicará con las antenas interrogadoras ubicadas en los puntos de cobro para proceder a la transacción. La adopción de esta tecnología le permitirá al Concesionario cobrar las tarifas previstas en 1.13.\n\n3. Adicionalmente, el licitante podrá ofrecer algún sistema complementario, y en ningún caso sustitutivo a la tecnología del punto anterior, destinado al cobro de tarifas a aquellos usuarios poco frecuentes o que no deseen utilizar un tag de las características señaladas en este artículo, debiendo en todo caso asumir todos los costos que genere la implementación del sistema y cumplir con los niveles de servicio exigidos en estas Bases para el sistema de cobro electrónico de tarifas. En caso que el concesionario hubiese propuesto en su oferta la utilización de un sistema de cobro complementario, podrá aplicar a la tarifa que se cobre a los usuarios sin tag, un cargo fijo máximo de $ 300 (trescientos pesos), que se reajustará según el mecanismo indicado en 1.13.4. El cargo fijo máximo referido anteriormente se aplicará una vez por cada viaje, entendiéndose por viaje el recorrido completo que efectúa el usuario desde que ingresa a la vía concesionada hasta que la abandona.\n\n4. La tecnología de cobro adoptada deberá cumplir con lo indicado en 2.2.2.13 de las presentes Bases y deberá garantizar el más alto grado de rendición de cuentas y auditabilidad.\n\n5. La tecnología de cobro adoptada deberá cumplir con las especificaciones de calidad y rendimiento declaradas en el punto 2.2.2.13 de las presentes Bases, para velocidades desde valores cercanas a 0 km/h hasta 160 km/h.\n\n6. Las condiciones de uso y operación de cualquier sistema de cobro de tarifas propuesto por el concesionario o que pueda implementarse en el futuro, deberán ajustarse al ordenamiento jurídico vigente.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE\n97"
+}

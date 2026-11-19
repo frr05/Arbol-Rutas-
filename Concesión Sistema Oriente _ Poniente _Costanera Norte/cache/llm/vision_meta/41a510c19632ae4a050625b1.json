@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000742,
+ "usage": {
+  "completion_tokens": 1504,
+  "prompt_tokens": 4413,
+  "total_tokens": 5917,
+  "completion_tokens_details": {
+   "reasoning_tokens": 597
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"ITEM : F321.1, Proyecto Vial\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"31.786\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.2.1, Gesti\\u00f3n De Tr\\u00e1fico\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"111.795\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.2.2, Seguridad Vial\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"14.715\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.3, Proyecto De Saneamiento,Drenaje Y Plantas Elevadoras\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"39.878\"]], \"notas\": null}, {\"titulo\": \"ITEM : PTA.EL.TB, Plantas Elevadoras Adicionales\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"15.738\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.4.O, Proyecto De Estructuras (Altern)\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"-\"]], \"notas\": null}, {\"titulo\": \"ITEM : T51502.N, Muros De Contenci\\u00f3n Centro (Altern)\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"-\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.7, Proyecto De Desvios De Tr\\u00e1nsito\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"12.192\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.8, Proyecto De Iluminaci\\u00f3n (C)\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"97.952\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.9, Proyecto De Semaforizaci\\u00f3n (C)\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"4.750\"]], \"notas\": null}, {\"titulo\": \"ITEM : F321.10, Proyecto De Modificaci\\u00f3n De Canales\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"22.892\"]], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.7, Tramo Bellavista - Vivaceta Secci\\u00f3n \\\"P\\\"\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"322.329\"]], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.2, Tramo Bellavista - Vivaceta Secci\\u00f3n \\\"D\\\"\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"1.089.022\"]], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.3, Tramo Bellavista - Vivaceta Secci\\u00f3n \\\"E\\\" Y \\\"F\\\"\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"466.093\"]], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.4, Tramo Bellavista - Vivaceta Secci\\u00f3n \\\"G\\\"\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"-\"]], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.5, Tramo Bellavista - Vivaceta Secci\\u00f3n Bajo Puentes\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"TOTAL\", \"84.570\"]], \"notas\": null}]}"
+}

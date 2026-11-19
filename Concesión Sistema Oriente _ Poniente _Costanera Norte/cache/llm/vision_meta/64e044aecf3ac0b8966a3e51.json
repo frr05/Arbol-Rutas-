@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:39",
+ "costo": 0.000635,
+ "usage": {
+  "completion_tokens": 1077,
+  "prompt_tokens": 4199,
+  "total_tokens": 5276,
+  "completion_tokens_details": {
+   "reasoning_tokens": 781
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "truncado": false,
+ "texto": "ANEXO N° 2\nNUEVAS INVERSIONES EN OBRAS ADICIONALES\nÍTEM 2: b) PRESUPUESTO DE OBRAS CUYA CONSERVACIÓN Y OPERACIÓN ES RESPONSABILIDAD DE ORGANISMOS PÚBLICOS\n5.2 SECTOR CERRO SAN CRISTÓBAL\nDESIGNACIÓN | UNI | CANT. | P.U. | TOTAL UF\n1 PRESUPUESTO POR PANTALLA PARAPIEDRA. UF = 17.190,78 Pantalla Parapiedra Galvanizada y Pintada Tipo TSB 6 de 3 m. de altura, con Postes Tipo HA 140 con Placa Base Soldada y una Distancia entre si de 10 m. | ML | 200,00 | 21,5232 | 4.304,63\n2 Gs Ge Y Uts. 2.1 Gs Ge Y Uts. (35%) | GL | 0,35 | 4.304,6331 | 1.506,62\nSUBTOTAL | 5.811,25\nNOTAS: 1.- No se considera ningún Cambio de Servicio\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE CONCESIONES\n1 de 1"
+}

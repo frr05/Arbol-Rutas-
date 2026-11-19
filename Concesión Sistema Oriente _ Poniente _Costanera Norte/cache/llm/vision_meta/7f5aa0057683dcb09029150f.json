@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000704,
+ "usage": {
+  "completion_tokens": 1314,
+  "prompt_tokens": 4410,
+  "total_tokens": 5724,
+  "completion_tokens_details": {
+   "reasoning_tokens": 599
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Identificaci\\u00f3n del Licitante:\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"N\\u00ba\", \"Proyectos Referenciales\", \"Acepta\"], \"filas\": [[\"Eje Costanera Norte\", \"Eje Costanera Norte\", \"Eje Costanera Norte\"], [\"1\", \"Proyecto Vial\", \"\"], [\"2\", \"Proyecto de Gesti\\u00f3n de Tr\\u00e1fico y Seguridad Vial\", \"\"], [\"2.1\", \"- Gesti\\u00f3n de Tr\\u00e1fico\", \"\"], [\"2.2\", \"- Seguridad Vial\", \"\"], [\"3\", \"Proyecto de Saneamiento, Drenaje y Plantas Elev.\", \"\"], [\"3.1\", \"- Zona Oriente y Poniente\", \"\"], [\"3.2\", \"- Zona Centro\", \"\"], [\"4\", \"Proyecto de Estructuras\", \"\"], [\"5\", \"Proyecto T\\u00fanel Trinchera Cubierta\", \"\"], [\"6\", \"Proyecto de Paisajismo\", \"\"], [\"7\", \"Proyecto de Desv\\u00edos de Tr\\u00e1nsito\", \"\"], [\"8\", \"Proyecto de Iluminaci\\u00f3n\", \"\"], [\"9\", \"Proyecto de Semaforizaci\\u00f3n\", \"\"], [\"10\", \"Impactos Viales de la Op de la V\\u00eda Concesionada Costanera Norte\", \"\"], [\"Eje Kennedy\", \"Eje Kennedy\", \"Eje Kennedy\"], [\"N\\u00ba\", \"Proyectos Referenciales\", \"Acepta\"], [\"11\", \"Proyecto Vial\", \"\"], [\"11.1\", \"- Dise\\u00f1o Geom\\u00e9trico\", \"\"], [\"11.2\", \"- Paisajismo\", \"\"], [\"11.3\", \"- Demarcaci\\u00f3n y Se\\u00f1alizaci\\u00f3n\", \"\"], [\"11.4\", \"- Semaforizaci\\u00f3n\", \"\"], [\"11.5\", \"- Firmes y Pavimentos\", \"\"], [\"12\", \"Obras Conexas\", \"\"], [\"12.1\", \"- Estructuras\", \"\"], [\"12.2\", \"- Planta Elevadora de Aguas Lluvias\", \"\"], [\"13\", \"Desv\\u00edos de Tr\\u00e1nsito\", \"\"], [\"14\", \"Anteproyecto A. Eje Kennedy. Nudo Estoril \\u2013Tabancura- Las Condes\", \"\"], [\"Otros Estudios\", \"Otros Estudios\", \"Otros Estudios\"], [\"N\\u00ba\", \"Nombre\", \"Acepta\"], [\"15\", \"Evaluaci\\u00f3n T\\u00e9cnica, Dise\\u00f1o y Plan de Conservaci\\u00f3n Avenida Presidente Kennedy.\", \"\"], [\"16\", \"Redise\\u00f1o Nudo Vial Estoril \\u2013 Tabancura \\u2013 Las Condes.\", \"\"], [\"17\", \"Mejoramiento Eje Tabancura entre Vitacura y Estoril.\", \"\"]], \"notas\": null}]}"
+}

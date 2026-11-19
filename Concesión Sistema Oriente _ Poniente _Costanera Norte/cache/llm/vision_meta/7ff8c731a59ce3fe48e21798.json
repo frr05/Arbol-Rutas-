@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.000519,
+ "usage": {
+  "completion_tokens": 390,
+  "prompt_tokens": 4413,
+  "total_tokens": 4803,
+  "completion_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"CUADRO N\\u00ba 1\", \"encabezados\": [\"\\u00cdtem\", \"Designaci\\u00f3n del \\u00cdtem\", \"Valor UF\"], \"filas\": [[\"1\", \"Obras Viales, estructuras y obras adicionales.\", \"308.866,62\"], [\"2\", \"Defensas Fluviales, saneamiento y colectores de agua de lluvia\", \"354.579,22\"], [\"3\", \"Costo de Otras Obras.\", \"250.454,80\"], [\"\", \"TOTAL Costo de Construcci\\u00f3n Obras Nuevas o Adicionales\", \"913.902,64\"]], \"notas\": null}]}"
+}

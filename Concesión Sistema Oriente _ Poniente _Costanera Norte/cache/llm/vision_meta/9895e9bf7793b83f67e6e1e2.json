@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000634,
+ "usage": {
+  "completion_tokens": 962,
+  "prompt_tokens": 4413,
+  "total_tokens": 5375,
+  "completion_tokens_details": {
+   "reasoning_tokens": 408
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"2.4 ROTONDA LO CURRO. VIALIDAD LOCAL\", \"encabezados\": [\"DESIGNACIÓN\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1 PREPARACIÓN DE LA FAJA\", \"\", \"\", \"\", \"\"], [\"1.1 Preparación de la Subrasante\", \"M2\", \"695,75\", \"0,0206\", \"14,33\"], [\"1.2 Roce, Despeje y Limpieza de la Faja (Principal y Enlaces)\", \"KM\", \"0,15\", \"48,2190\", \"7,23\"], [\"1.3 Terminación y Limpieza de la Plataforma\", \"KM\", \"0,15\", \"23,1629\", \"3,47\"], [\"2 CAPAS GRANULARES\", \"\", \"\", \"\", \"\"], [\"2.1 Base Granular CBR \\u2265 80%\", \"M3\", \"6,58\", \"0,6380\", \"4,20\"], [\"3 REVESTIMIENTO Y PAVIMENTO\", \"\", \"\", \"\", \"\"], [\"3.1 Imprimación Asfáltica\", \"M2\", \"559,75\", \"0,0148\", \"8,28\"], [\"3.2 Riego de Liga\", \"M2\", \"559,75\", \"0,0032\", \"1,79\"], [\"3.3 Tratamiento Superficial Doble\", \"M2\", \"-120,00\", \"0,0784\", \"-9,41\"], [\"3.4 Concreto Asfáltico de Superficie\", \"M3\", \"27,99\", \"3,6101\", \"101,04\"], [\"3.5 Mezcla Asfáltica Tipo Binder\", \"M3\", \"53,14\", \"3,1404\", \"166,89\"], [\"3.6 Soleras Tipo \\\"A\\\"\", \"ML\", \"195,00\", \"0,8167\", \"159,26\"], [\"4 PROYECTO DE INGENIERÍA\", \"\", \"\", \"\", \"\"], [\"4.1 Ingeniería Vialidad Local\", \"GL\", \"1,00\", \"58,2429\", \"58,24\"], [\"4.2 Gs Gs y Uts. (35%)\", \"GL\", \"0,35\", \"58,2429\", \"20,39\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"535,72\"]], \"notas\": \"NOTAS: 1.- No se considera ningún Cambio de Servicio\"}]}"
+}

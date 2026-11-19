@@ -1,0 +1,201 @@
+{
+ "documento": "CN.D70",
+ "pagina": 61,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:17",
+ "tablas": [
+  {
+   "titulo": "Zona Oriente",
+   "encabezados": [
+    "ITEM N°",
+    "TUBO",
+    "TIPO",
+    "KM"
+   ],
+   "filas": [
+    [
+     "1",
+     "N / A",
+     "Móvil",
+     "3,10"
+    ],
+    [
+     "2",
+     "N / A",
+     "Móvil",
+     "4,70"
+    ],
+    [
+     "3",
+     "N / A",
+     "Móvil",
+     "5,85"
+    ],
+    [
+     "4",
+     "N / A",
+     "Móvil",
+     "7,60"
+    ],
+    [
+     "5",
+     "N / A",
+     "Móvil",
+     "9,00"
+    ],
+    [
+     "6",
+     "N / A",
+     "Móvil",
+     "10,00"
+    ],
+    [
+     "7",
+     "N / A",
+     "Móvil",
+     "Nudo Lo Saldes"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Zona Centro - Exterior túnel",
+   "encabezados": [
+    "ITEM N°",
+    "TUBO",
+    "TIPO",
+    "KM"
+   ],
+   "filas": [
+    [
+     "1",
+     "N / A",
+     "Móvil",
+     "Lo Saldes"
+    ],
+    [
+     "2",
+     "N / A",
+     "Móvil",
+     "Lo Saldes"
+    ],
+    [
+     "3",
+     "N / A",
+     "Móvil",
+     "Lo Saldes"
+    ],
+    [
+     "4",
+     "N / A",
+     "Móvil",
+     ""
+    ],
+    [
+     "5",
+     "N / A",
+     "Móvil",
+     ""
+    ],
+    [
+     "6",
+     "N / A",
+     "Móvil",
+     "Entrada Baquedano"
+    ],
+    [
+     "7",
+     "N / A",
+     "Móvil",
+     "Entrada y Salida Purísima"
+    ],
+    [
+     "8",
+     "N / A",
+     "Móvil",
+     "Salida Mercado Central"
+    ],
+    [
+     "9",
+     "N / A",
+     "Móvil",
+     "Salida Recoleta"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Zona Centro - Interior Túnel",
+   "encabezados": [
+    "ITEM N°",
+    "TUBO",
+    "TIPO",
+    "KM"
+   ],
+   "filas": [
+    [
+     "1",
+     "Norte",
+     "Fija",
+     "11,38"
+    ],
+    [
+     "2",
+     "Norte",
+     "Fija",
+     "11,54"
+    ],
+    [
+     "3",
+     "Norte",
+     "Fija",
+     "11,68"
+    ],
+    [
+     "4",
+     "Los Conquistadores",
+     "Fija",
+     "0,11"
+    ],
+    [
+     "5",
+     "Norte",
+     "Fija",
+     "13,30"
+    ],
+    [
+     "6",
+     "Norte",
+     "Fija",
+     "11,83"
+    ],
+    [
+     "7",
+     "Sur",
+     "Fija",
+     "12,83"
+    ],
+    [
+     "8",
+     "Norte",
+     "Fija",
+     "11,99"
+    ],
+    [
+     "9",
+     "Sur",
+     "Fija",
+     "12,04"
+    ],
+    [
+     "10",
+     "Sur",
+     "Fija",
+     "12,13"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

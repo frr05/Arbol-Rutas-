@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000472,
+ "usage": {
+  "completion_tokens": 154,
+  "prompt_tokens": 4409,
+  "total_tokens": 4563,
+  "completion_tokens_details": {
+   "reasoning_tokens": 49
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Niveles de CO M\\u00e1ximos (Partes por mill\\u00f3n de CO)\", \"Tiempo de Exposici\\u00f3n\"], \"filas\": [[\"100 ppm\", \"15 minutos\"], [\"50 ppm\", \"30 minutos\"], [\"35 ppm\", \"1 hora\"], [\"10 ppm\", \"8 horas\"]], \"notas\": null}]}"
+}

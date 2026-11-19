@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.000592,
+ "usage": {
+  "completion_tokens": 752,
+  "prompt_tokens": 4413,
+  "total_tokens": 5165,
+  "completion_tokens_details": {
+   "reasoning_tokens": 351
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Tramo\", \"Sector\", \"Fecha L\\u00edmite de Entrega\"], \"filas\": [[\"1\", \"Puente La Dehesa \\u2013 Puente Tabancura\", \"01/07/2003\"], [\"2\", \"Puente Tabancura \\u2013 Puente Centenario\", \"01/04/2003\"], [\"3a\", \"Puente Centenario \\u2013 Puente Lo Saldes\", \"01/04/2003\"], [\"3b\", \"Lo Saldes \\u2013 Bellavista Norte\", \"entregado\"], [\"3c\", \"Lo Saldes \\u2013 Bellavista Sur\", \"entregado\"], [\"4a\", \"Bellavista Norte \\u2013 Purisima\", \"entregado\"], [\"4b\", \"Pur\\u00edsima \\u2013 Independencia\", \"entregado\"], [\"5\", \"Independencia \\u2013 Vivaceta\", \"entregado\"], [\"6\", \"Vivaceta \\u2013 Walker Mart\\u00ednez\", \"01/07/2003\"], [\"7\", \"Walker Mart\\u00ednez \\u2013 Petersen\", \"01/07/2003\"], [\"8\", \"Petersen \\u2013 Am\\u00e9rico Vespucio\", \"01/07/2003\"], [\"9\", \"Estoril \\u2013 Puente Lo Saldes\", \"01/07/2003\"], [\"9\", \"Nudo Kennedy \\u2013 Estoril \\u2013 Tabancura\", \"01/01/2003\"], [\"10\", \"Am\\u00e9rico Vespucio \\u2013 Ruta 68\", \"01/10/2003\"]], \"notas\": null}]}"
+}

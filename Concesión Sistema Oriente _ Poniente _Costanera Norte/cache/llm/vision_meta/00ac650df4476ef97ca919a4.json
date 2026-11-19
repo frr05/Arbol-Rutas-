@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 0.000576,
+ "usage": {
+  "completion_tokens": 675,
+  "prompt_tokens": 4413,
+  "total_tokens": 5088,
+  "completion_tokens_details": {
+   "reasoning_tokens": 274
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Zona Poniente\", \"encabezados\": [\"ITEM N°\", \"TUBO\", \"TIPO\", \"KM\"], \"filas\": [[\"1\", \"N / A\", \"Móvil\", \"19,00\"], [\"2\", \"N / A\", \"Móvil\", \"20,40\"], [\"3\", \"N / A\", \"Móvil\", \"21,20\"], [\"4\", \"N / A\", \"Móvil\", \"22,80\"], [\"5\", \"N / A\", \"Móvil\", \"24,60\"], [\"6\", \"N / A\", \"Móvil\", \"26,75\"], [\"7\", \"N / A\", \"Móvil\", \"28,95\"], [\"8\", \"N / A\", \"Móvil\", \"30,20\"]], \"notas\": null}, {\"titulo\": \"EJE KENNEDY\", \"encabezados\": [\"ITEM N°\", \"TUBO\", \"TIPO\", \"CRUCE\"], \"filas\": [[\"1\", \"N / A\", \"Móvil\", \"Estoril\"], [\"2\", \"N / A\", \"Móvil\", \"Las Condes\"], [\"3\", \"N / A\", \"Móvil\", \"Padre Hurtado\"], [\"4\", \"N / A\", \"Móvil\", \"Gerónimo de Alderete\"], [\"5\", \"N / A\", \"Móvil\", \"Manquehue Norte\"], [\"6\", \"N / A\", \"Móvil\", \"Américo Vespucio\"], [\"7\", \"N / A\", \"Móvil\", \"Rotonda Pérez Zujovic\"], [\"8\", \"N / A\", \"Móvil\", \"Rotonda Pérez Zujovic\"]], \"notas\": null}]}"
+}

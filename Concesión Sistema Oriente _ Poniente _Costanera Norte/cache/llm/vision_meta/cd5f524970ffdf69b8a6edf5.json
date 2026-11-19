@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000493,
+ "usage": {
+  "completion_tokens": 366,
+  "prompt_tokens": 4199,
+  "total_tokens": 4565,
+  "completion_tokens_details": {
+   "reasoning_tokens": 102
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY Y\nPASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: OBRAS QUE SE ELIMINAN\n3 b. MOVIMIENTO DE TIERRAS\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n1.1 Excavación De Corte En Terreno Común | M3 | 90.220,70 | 0,1725 | 15.563,07\n1.2 Terraplenes | M3 | 38.854,56 | 0,2322 | 9.022,03\n | | | SUBTOTAL | 24.585,10\nFRANCISCO ROMERO DETTON\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES"
+}

@@ -39,6 +39,8 @@ _RE_FECHA_PROSA = re.compile(r"\b\d{1,2}\s+de\s+[a-záéíóú]+\s+(?:de|del)\s+
 _RE_REFERENCIA = re.compile(r"\bN\s?[º°o*]?\.?\s*\d[\d.]*|\bLey\s+(?:N\s?[º°]?\s*)?\d[\d.]*|\bart[íi]culos?\s+\d[\d.]*"
                             r"|\bnumerales?\s+\d[\d.]*|\b\d{1,2}(?:\.\d{1,2}){1,5}(?![\d.,])", re.I)
 _RE_MONTO = re.compile(r"\b\d{1,3}(?:\.\d{3})+(?:,\d+)?\b|\b\d+,\d+\b")
+# "2.000 Kg", "L= 2.000 ml", "Km 2,0": cifras con unidad, no montos
+_RE_UNIDAD = re.compile(r"\bkm\.?\s*\d[\d.,]*|\d[\d.,]*\s*(?:kg|ml|mts?|m2|m3|m²|m³|km|mm|cm|ton|lts?|m)\b", re.I)
 _RE_CITA_TABLA = re.compile(r",\s*(?:incluid|indicad|señalad|contenid|establecid)", re.I)
 
 
@@ -125,12 +127,13 @@ def detectar(p: Proyecto) -> list[dict]:
                 por_pag.setdefault(ln["pag"], []).append(ln)
         for pag, ls in sorted(por_pag.items()):
             textos = [ln["texto"] for ln in ls]
-            md = sum(es_fila(t) and _celdas_utiles(t) >= 2 for t in textos)
+            md = sum(es_fila(t) and _celdas_utiles(t) >= 2 and not _RE_TIMBRE.search(t) for t in textos)
             numericas = [k for k, t in enumerate(textos) if len(_numeros(t)) >= 3 and len(t) < 160]
             num = len(numericas)
-            bordes = sum(1 for t in textos if "|" in t and not es_fila(t) and _celdas_utiles(t) >= 2)
+            bordes = sum(1 for t in textos if "|" in t and not es_fila(t) and _celdas_utiles(t) >= 2
+                         and not _RE_TIMBRE.search(t))
             encabezados = sum(1 for t in textos if len(t) < 45 and _RE_ENCABEZADO.search(t))
-            montos = sum(1 for t in textos if _RE_MONTO.search(t))
+            montos = sum(1 for t in textos if _RE_MONTO.search(_RE_UNIDAD.sub(" ", t)))
             # "Tabla N° 3: …" con filas numéricas debajo; "Tabla 2-12, incluida en 2.3.2.3." es una cita
             titulo = any(_RE_TITULO.match(t) and not t.rstrip().endswith(".") and not _RE_CITA_TABLA.search(t)
                          and sum(1 for n in numericas if k < n <= k + 15) >= 3 for k, t in enumerate(textos))
@@ -321,8 +324,10 @@ def tablas_json(p: Proyecto) -> list[dict]:
                 vistas[firma] = pag
                 titulo = _titulo_literal(t.get("titulo"), textos.get(pag, []))
                 previa = salida[-1] if salida else None
+                sin_encabezados = not any(h.strip() for h in t["encabezados"])
                 if (k == 0 and previa and previa["documento"] == d.id and previa["paginas"][-1] == pag - 1
-                        and t["encabezados"] == previa["encabezados"]):
+                        and (t["encabezados"] == previa["encabezados"]
+                             or (sin_encabezados and len(t["encabezados"]) == len(previa["encabezados"])))):
                     previa["filas"] += t["filas"]
                     previa["paginas"].append(pag)
                     continue
@@ -343,9 +348,11 @@ def _descartable(t: dict) -> bool:
     """Timbre de oficina (Contraloría, Oficina de Partes…) con casilleros vacíos, o tabla casi vacía (formulario en
     blanco, bloque suelto "TOTAL → -"). Su texto sigue en el árbol: solo no va a TABLAS_<ID>."""
     celdas = [c for f in t["filas"] for c in f]
-    todo = " ".join(t["encabezados"] + celdas)
     vacias = sum(_vacia(c) for c in celdas) / max(1, len(celdas))
-    if len(_RE_TIMBRE.findall(todo)) >= 2 and vacias >= 0.6:
+    con_texto = [c for c in t["encabezados"] + celdas if not _vacia(c)]
+    oficina = sum(bool(_RE_TIMBRE.search(c)) for c in con_texto)
+    # timbre: la mayoría de lo escrito son rótulos de oficina (un cronograma con "Municipalidad" en dos filas no)
+    if oficina >= 2 and oficina >= 0.4 * len(con_texto) and vacias >= 0.6:
         return True
     primera = [f[0] for f in t["filas"] if f]
     return bool(celdas) and vacias > 0.9 and sum(_vacia(c) for c in primera) >= 0.5 * max(1, len(primera))

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:08",
+ "costo": 0.00056,
+ "usage": {
+  "completion_tokens": 700,
+  "prompt_tokens": 4196,
+  "total_tokens": 4896,
+  "completion_tokens_details": {
+   "reasoning_tokens": 48
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n3. En 1.6.4.2. TRANSFORMACION, FUSION Y CAMBIOS EN LA ADMINISTRACION DE LA SOCIEDAD\nCONCESIONARIA, se rectifica el artículo, de la siguiente manera:\n\ndonde dice:\n\nc) Todo acto jurídico y contrato regulado por el artículo 15º del DS MOP Nº900 de 1996, en cuyo caso,\nademás, se requerirá el consentimiento del MOP para su autorización.\n\ndebe decir:\n\nc) Todo acto jurídico y contrato regulado por el artículo 15º del DS MOP Nº900 de 1996, en cuyo caso,\nademás, se requerirá el consentimiento del Ministro de Obras Públicas para su autorización.\n\n4. En 1.7.4. DEL INSPECTOR FISCAL, se rectifica el artículo, de acuerdo a lo siguiente:\n\n• segundo párrafo\n\ndonde dice:\n\n“Del mismo modo, la misma Resolución que nombre al Inspector Fiscal Titular, nombrará un Inspector Fiscal\nAdjunto para cada uno de ellos, quienes actuarán como subrogantes en caso de impedimento del titular sin tener\nque acreditar esta condición ante terceros.”\n\ndebe decir:\n\n“Del mismo modo, la misma Resolución que nombre al Inspector Fiscal Titular, nombrará un Inspector Fiscal\nSuplente para cada uno de ellos, quienes actuarán como subrogantes en caso de impedimento del titular sin tener\nque acreditar esta condición ante terceros.”\n\n5. En 1.7.13.1 TIPOS DE INFRACCIONES Y SANCIONES, tabla 1-4 letra c) “Durante la Etapa de Explotación:\n\ndonde dice:\n\n1.13 | 1000 | Cobro de tarifas superiores a las máximas autorizadas y/o incumplimiento de las condiciones dispuestas para su cobro. | Cada vez | Sin perjuicio del cobro de las garantías establecidas en 1.7.1 y/o de la extinción del contrato de concesión por incumplimiento grave de las obligaciones de la sociedad concesionaria de acuerdo a lo señalado en 1.10.3.2\n1.13.1 |  |  |  | \n1.13.2 |  |  |  | \n1.13.2.1 |  |  |  | \n\ndebe decir:\n\n1.13 | 1000 | Cobro de tarifas superiores a las máximas autorizadas y/o incumplimiento de las condiciones dispuestas para su cobro. | Cada vez | Sin perjuicio del cobro de las garantías establecidas en 1.7.1 y/o de la extinción del contrato de concesión por incumplimiento grave de las obligaciones de la sociedad concesionaria de acuerdo a lo señalado en 1.10.4.2\n1.13.1 |  |  |  | \n1.13.2 |  |  |  | \n1.13.2.1 |  |  |  | \n\nCIRCULAR ACLARATORIA Nº1 SISTEMA ORIENTE - PONIENTE\n2"
+}

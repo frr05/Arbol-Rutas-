@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:43",
+ "costo": 0.000606,
+ "usage": {
+  "completion_tokens": 934,
+  "prompt_tokens": 4196,
+  "total_tokens": 5130,
+  "completion_tokens_details": {
+   "reasoning_tokens": 165
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "iii. Los vehículos se clasificarán de la siguiente forma:\n\n- Vehículos Livianos: Categorías 1 y 4\n- Vehículos Pesados: Categorías 2 y 3\n\nDonde:\n\n- Categoría 1: Autos y Camionetas / Autos y Camionetas con remolque.\n- Categoría 2: Camiones y buses.\n- Categoría 3: Camiones y buses con remolque.\n- Categoría 4: Motos y Motonetas.\n\niv. Las Sociedades Concesionarias de las obras públicas fiscales citadas en el N°1 del\npresente acto administrativo, deberán validar los tránsitos y enviar la información de\ncobro al portal web denominado www.pasediario.cl, el que informará los respectivos\ncobros al portal www.pasastesintag.cl, y/o aquel que el MOP designe al efecto, en un\nplazo máximo de 10 días contado desde el día del respectivo tránsito. A su vez, todos\nlos usuarios que ingresen al portal www.pasediario.cl, serán redireccionados al portal\nwww.pasastesintag.cl. No obstante, una vez iniciada la operación de la funcionalidad de\nconsulta y pago de cobros para tránsitos efectuados por usuarios poco frecuentes, a la\nque se refiere el numeral 11) del artículo 19 del Decreto Supremo MOP N°262, de fecha\n29 de diciembre de 2023; las Sociedades Concesionarias deberán enviar la información\nde cobro al Sitio Electrónico Unificado de Tarifas y Peajes establecido en la Ley 21.547\ny/o aquel que el MOP designe al efecto, en un plazo máximo de 10 días contado desde\nel día del respectivo tránsito.\n\nv. Para tránsitos que se realicen hasta el 30 de junio de 2025, los usuarios podrán adquirir\nel PDUI entre los días 11 y 30, contados desde el día del respectivo tránsito, en los\nsiguientes canales de ventas:\n\na. Portal web denominado www.pasastesintag.cl, o en el Sitio Electrónico\nUnificado de Tarifas y Peajes, cuando se encuentre disponible la funcionalidad\nde cobro para usuarios poco frecuentes.\nb. Puntos de ventas que se dispongan para ello.\n\nvi. Aquellos usuarios que suscriban un Contrato de Arrendamiento de TAG con cualquiera\nde las Sociedades Concesionarias mencionadas, los tránsitos del (los) vehículo(s)\nasociado(s) que haya(n) circulado por alguna de las autopistas con Sistema Electrónico\nde Cobro de tarifas hasta 3 (tres) días previos a la firma de dicho Contrato, sin haber\nadquirido un Pase Diario Único Interoperable, serán reconocidos como tránsitos\namparados bajo el Contrato, y por ende, se les considerará en los 3 (tres) días corridos\nanteriores a la firma como si hubiesen circulado con un medio de pago habilitado a valor\npórtico. Esta situación se hará extensible tanto a los vehículos nuevos como usados que\ncirculen con su placa patente única y siempre que el vehículo no tenga un contrato\nvigente durante dicho plazo.\n\nvii. Los valores del Pase Diario Único Interoperable que podrán cobrar las Sociedades\nConcesionarias, durante el año 2025, serán los siguientes:\n\na. Vehículos livianos (Categorías 1 y 4) corresponderá a $ 12.720 (doce mil\nsetecientos veinte pesos).\n\nPágina 16 de 26"
+}

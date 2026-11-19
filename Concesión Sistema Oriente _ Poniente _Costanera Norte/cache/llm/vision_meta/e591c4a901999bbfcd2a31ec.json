@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.00064,
+ "usage": {
+  "completion_tokens": 994,
+  "prompt_tokens": 4413,
+  "total_tokens": 5407,
+  "completion_tokens_details": {
+   "reasoning_tokens": 402
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"2.2 MODIFICACION MUROS A LA PASO SUPERIOR SANTA MARÍA.\", \"encabezados\": [\"DESIGNACIÓN\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1 COMPLEMENTO MUROS ALA NOR - ORIENTE Y SUR - ORIENTE\", \"\", \"\", \"\", \"\"], [\"1.1 Suministro y Montaje Muro Sierra\", \"M2\", \"300,00\", \"1,8000\", \"540,00\"], [\"1.2 Relleno Compacto sobre Refuerzos\", \"M3\", \"1.050,00\", \"0,4600\", \"483,00\"], [\"1.3 Relleno Compacto detrás Refuerzos\", \"M3\", \"450,00\", \"0,4600\", \"207,00\"], [\"1.4 Corte y Transporte\", \"M3\", \"1.155,00\", \"0,2000\", \"231,00\"], [\"2 Gs Gs Y Uts.\", \"\", \"\", \"\", \"\"], [\"2.1 Gs Gs Y Uts. (35%)\", \"GL\", \"0,35\", \"1.461,0000\", \"511,35\"], [\"3 COMPLEMENTO MURO EN ALA SUR - PONIENTE\", \"\", \"\", \"\", \"\"], [\"3.1 Excavación para Construcción de Estructuras, Terreno Común\", \"M3\", \"20,00\", \"0,6177\", \"12,35\"], [\"3.2 271 Hormigón H-5\", \"M3\", \"1,40\", \"3,7170\", \"5,20\"], [\"3.3 276 Hormigón H30/40/10\", \"M3\", \"26,00\", \"4,6380\", \"120,59\"], [\"3.4 251 Moldajes Infra\", \"M2\", \"45,60\", \"1,1423\", \"52,09\"], [\"3.5 Acero A44-28 H\", \"KG\", \"2.591,00\", \"0,0395\", \"102,34\"], [\"3.6 Relleno\", \"M3\", \"200,00\", \"0,9857\", \"197,14\"], [\"3.7 Retiro y Transporte de Excedentes\", \"M3\", \"10,00\", \"0,8121\", \"8,12\"], [\"3.8 Impermeabilización\", \"M2\", \"33,30\", \"0,2746\", \"9,14\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"2.479,33\"]], \"notas\": \"NOTAS: 1.- No se considera ningún Cambio de Servicio\"}]}"
+}

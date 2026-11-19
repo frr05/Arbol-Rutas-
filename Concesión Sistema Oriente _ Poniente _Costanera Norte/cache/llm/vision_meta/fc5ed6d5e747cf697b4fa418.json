@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:16",
+ "costo": 0.000811,
+ "usage": {
+  "completion_tokens": 1958,
+  "prompt_tokens": 4196,
+  "total_tokens": 6154,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1070
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.9,
+ "truncado": false,
+ "texto": "de comunicación que se definen en el presente decreto supremo y, también, aquellos\nque posea el Concesionario y/o el proveedor del servicio de ventas del Pase Diario\nÚnico Interoperable.\n\nvii. El Pase Diario Único Interoperable, en sus modalidades de pre pago y post pago, será\nhabilitado para su uso, desde las 22:01 horas del día anterior y hasta las 01:59 horas\ndel día posterior al informado para su uso por el usuario, sólo si existen tránsitos para\nese día. Sin perjuicio de lo anterior, la comunicación a los usuarios indicará vigencia\ndesde las 00:00 horas hasta las 23:59:59 horas del día de uso. No obstante lo anterior,\npara el caso de la modalidad de post pago, el beneficio que comienza desde las 22:01\nhoras del día anterior al día informado para su uso, no será aplicable a los tránsitos\ncon un plazo mayor a 20 (veinte) días corridos, contados hacia atrás desde la fecha de\ncompra.\n\nEn el evento que no exista un tránsito para el día informado para el uso del Pase\nDiario Único Interoperable, tanto en las modalidades pre pago y post pago, se\nrealizará la búsqueda de tránsitos en forma progresiva, iniciando en el día informado\npor el usuario para su uso menos un día, después en el día informado para uso más\nuno, luego en el día informado para su uso menos dos días, después en el día\ninformado para su uso más dos días y así sucesivamente hasta completar la búsqueda\nen los días correspondientes hasta un máximo de 5 (cinco) días antes o después del\ndía informado para su uso por el usuario. De esta forma, el primer tránsito encontrado\nmediante este procedimiento, determinará el día de uso efectivo que se debe\ncompensar. Sin perjuicio de lo anterior, conforme a la segunda viñeta del numeral iv.\ndel presente N° 2, en ningún caso cubrirá tránsitos con un plazo mayor a 20 (veinte)\ndías corridos, contados desde la fecha de compra, para el caso del PDUI como\nmodalidad de post pago.\n\nviii. Adicionalmente, para aquellos usuarios que suscriban un Contrato de Arrendamiento\nde TAG con cualquiera de las Sociedades Concesionarias mencionadas, los tránsitos\ndel (los) vehículo(s) asociado(s) que haya(n) circulado por alguna de las autopistas\ncon Sistema Electrónico de Cobro de tarifas hasta 3 (tres) días previos a la firma de\ndicho Contrato, sin haber adquirido un Pase Diario Único Interoperable, serán\nreconocidos como tránsitos amparados bajo el Contrato, y por ende, se les\nconsiderará en los 3 (tres) días corridos anteriores a la firma como si hubiesen\ncirculado con un medio de pago habilitado a valor pórtico. Esta situación se hará\nextensible tanto a los vehículos nuevos como usados que circulen con su placa\npatente única.\n\nix. El valor del Pase Diario Único Interoperable que podrán cobrar las Sociedades\nConcesionarias como modalidad de pre pago corresponderá a $7.000 (siete mil pesos)\npara vehículos livianos (Categorías 1 y 4) y $14.900 (catorce mil novecientos pesos)\npara vehículos pesados (Categorías 2 y 3).\n\nx. Los usuarios poco frecuentes que ingresen a las vías concesionadas mencionadas, sin\nhaber adquirido antes un Pase Diario Único Interoperable en su modalidad de pre\npago, tendrán la obligación de adquirir el PDUI como modalidad de post pago, en un\nplazo máximo de 20 (veinte) días corridos, contados desde el día siguiente de la\nrespectiva circulación.\n\nxi. El valor que podrán cobrar las Sociedades Concesionarias por el Pase Diario Único\nInteroperable como modalidad de post pago, será el siguiente:\n\nTOMADO RAZÓN\nFecha : 04/06/2020\nJorge Andres Bermudez Soto\nContralor General"
+}

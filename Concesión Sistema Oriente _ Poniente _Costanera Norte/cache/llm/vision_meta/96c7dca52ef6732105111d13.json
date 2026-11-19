@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000815,
+ "usage": {
+  "completion_tokens": 1975,
+  "prompt_tokens": 4199,
+  "total_tokens": 6174,
+  "completion_tokens_details": {
+   "reasoning_tokens": 202
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.3,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY\nY PASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: PRESUPUESTOS DE OBRAS NUEVAS\n3 g. ESTRUCTURA PONIENTE\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n3 CRUCE TUBERÍA DE ACERO | | | | \n3.1 ESTRUCTURA CRUCE TUBERÍA DE ACERO | | | | \n3.1.1 251 Moldajes Infra | M2 | 456,92 | 1,1423 | 521,94\n3.1.2 261 Acero A63-42h Infra | KG | 17.120,42 | 0,0341 | 583,81\n3.1.3 276 Hormigón H30/40/10 Infra | M3 | 102,04 | 4,6380 | 473,25\n3.2 MOVIMIENTO DE TIERRAS | | | | \n3.2.1 Excavación De Corte En Terreno Común | M3 | 15.227,00 | 0,1725 | 2.626,66\n3.2.2 Terraplenes | M3 | 54,74 | 0,2322 | 12,71\n4 PAVIMENTO Las Condes O-P (Salida Estoril) | | | | \n4.1 Preparación De La Subrasante | M2 | 1.102,60 | 0,0204 | 22,49\n4.2 5.402 Base Granular Chancada Cbr>80% (K.) | M3 | 138,33 | 0,6680 | 92,40\n4.3 Imprimación Asfáltica | M2 | 1.023,25 | 0,0148 | 15,14\n4.4 Riego de Liga | M2 | 1.078,00 | 0,0032 | 3,45\n4.5 Concreto Asfáltico de Superficie | M3 | 54,61 | 3,5785 | 195,41\n4.6 Mezcla Asfáltica tipo Binder | M3 | 98,48 | 3,0108 | 296,51\n4.7 5.605 Construcción De Aceras | M2 | 392,95 | 0,3082 | 121,11\n5 PAVIMENTO Las Condes O-P Pista Retorno (Eje 16 - 1) | | | | \n5.1 Preparación De La Subrasante | M2 | 733,08 | 0,0204 | 14,95\n5.2 5.402 Base Granular Chancada Cbr>80% (K.) | M3 | 106,33 | 0,6680 | 71,03\n5.3 Imprimación Asfáltica | M2 | 680,33 | 0,0148 | 10,07\n5.4 Riego de Liga | M2 | 667,74 | 0,0032 | 2,14\n5.5 Concreto Asfáltico de Superficie | M3 | 34,13 | 3,5785 | 122,13\n5.6 Mezcla Asfáltica tipo Binder | M3 | 61,67 | 3,0108 | 185,67\n5.7 5.605 Construcción De Aceras | M2 | 64,95 | 0,3082 | 20,02\n6 PAVIMENTO Las Condes P-O (Eje 9A Entrada Las Condes 1) | | | | \n6.1 Preparación De La Subrasante | M2 | 1.089,72 | 0,0204 | 22,23\n6.2 5.402 Base Granular Chancada Cbr>80% (K.) | M3 | 151,75 | 0,6680 | 101,37\n6.3 Imprimación Asfáltica | M2 | 1.011,29 | 0,0148 | 14,97\n6.4 Riego de Liga | M2 | 869,51 | 0,0032 | 2,78\n6.5 Concreto Asfáltico de Superficie | M3 | 43,88 | 3,5785 | 157,03\n6.6 Mezcla Asfáltica tipo Binder | M3 | 79,15 | 3,0108 | 238,32\n6.7 5.605 Construcción De Aceras | M2 | 27,06 | 0,3082 | 8,34\n7 PAVIMENTO CALLE RETORNO (Eje 16 - 2) | | | | \n7.1 Preparación De La Subrasante | M2 | 146,62 | 0,0204 | 2,99\n7.2 5.402 Base Granular Chancada Cbr>80% (K.) | M3 | 177,56 | 0,6680 | 118,61\n7.3 Imprimación Asfáltica | M2 | 136,07 | 0,0148 | 2,01\n7.4 Riego de Liga | M2 | 133,55 | 0,0032 | 0,43\n7.5 Concreto Asfáltico de Superficie | M3 | 6,83 | 3,5785 | 24,43\n7.6 Mezcla Asfáltica tipo Binder | M3 | 11,97 | 3,0108 | 36,02\n8 MURO SUR PONIENTE Y ORIENTE (EC-9 Y EC-10) | | | | \n8.1 EXCAVACIÓN PREVIA Y MUROS GUÍA | | | | \n8.1.1 156 Relleno Estructural | M3 | 1.423,80 | 0,5800 | 825,80\n8.1.2 202 Excavación | M3 | 1.455,00 | 0,1772 | 257,83\n8.1.3 251 Moldajes Infra | M2 | 432,24 | 1,1423 | 493,75\n8.2 MUROS PANTALLA | | | | \n8.2.1 Excavación Muro Pantalla tipo esp. 60cm | M2 | 462,00 | 7,7675 | 3.588,59\n8.2.2 Excavación Extra Muro Pantalla 70 cm. | M2 | 77,00 | 7,7675 | 598,10\n8.2.3 261 Acero A63-42h Infra | KG | 34.493,74 | 0,0341 | 1.176,24\n8.2.4 276 Hormigón H30/40/10 Infra | M3 | 556,25 | 4,6380 | 2.579,89\n8.2.5 271 Hormigón H-5 | M3 | 5,75 | 3,7170 | 21,37\n8.2.6 Water Stop | ML | 380,20 | 1,5261 | 580,22\n8.2.7 Tirantes de anclaje 45 Ton | C/U | 18,40 | 30,5221 | 561,61\n| | | SUBTOTAL | 156.917,70\nFRANCISCO ROMERO [ilegible]\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n3 de 3"
+}

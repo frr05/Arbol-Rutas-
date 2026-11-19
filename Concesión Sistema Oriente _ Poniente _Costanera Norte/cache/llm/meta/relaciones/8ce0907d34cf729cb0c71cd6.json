@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:01",
+ "costo": 0.000421,
+ "usage": {
+  "completion_tokens": 554,
+  "prompt_tokens": 3103,
+  "total_tokens": 3657,
+  "completion_tokens_details": {
+   "reasoning_tokens": 437
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.9.9.3\", \"operacion\": \"elimina_texto\", \"parrafos\": [\"P36\"], \"donde_dice\": \"-Otros a proponer por el concesionario, conforme al procedimiento se\\u00f1alado en letra h) del presente art\\u00edculo.\"}, {\"articulo\": \"1.9.9.3\", \"operacion\": \"elimina\", \"parrafos\": [\"P37\", \"P38\"]}]}"
+}

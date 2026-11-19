@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:08",
+ "costo": 0.000715,
+ "usage": {
+  "completion_tokens": 1475,
+  "prompt_tokens": 4196,
+  "total_tokens": 5671,
+  "completion_tokens_details": {
+   "reasoning_tokens": 848
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n11. En 1.10.3 SUSPENSION DE LA CONCESION, se reemplaza el primer párrafo por el siguiente:\n\n“En caso de guerra externa, conmoción interior o fuerza mayor ocurrida por catástrofes naturales, que impidan\nla prestación del servicio, la Concesión quedará temporalmente suspendida y se aplicará lo dispuesto en el\nartículo 74 del D.S. MOP Nº 956 de 1997.”\n\n12. En 1.11.3.3 COMPENSACIÓN O INDEMNIZACIÓN POR NUEVAS INVERSIONES se reemplaza el primer\npárrafo por el siguiente:\n\n“ Toda nueva inversión que se realice en vitud de los artículos señalados precedentemente, y que no tenga un\ntratamiento especial en estas bases, será compensada al concesionario mediante un pago en dinero por parte del\nMOP, según las pautas que se señalan a continuación\"\n\n13. En 1.13.1. CLASIFICACION DE LOS TIPOS DE VEHICULOS, se elimina el último párrafo.\n\n14. En 1.13.2. TARIFAS MAXIMAS POR TIPO DE VEHICULO Y TRAMO, se rectifica el artículo de acuerdo a lo\nsiguiente:\n\n• Segundo punto\n\ndonde dice:\n\nTabla 2-11\nTramos Costanera Norte Afectos a Tarifa\n\ndebe decir:\n\nTabla 1-11\nTramos Costanera Norte Afectos a Tarifa\n\n• Letra a) se reemplaza por la siguiente:\n\na) “En Costanera Norte, todos los tramos que pertenezcan a un mismo sector señalado en la Tabla 1-11,\ndeberán tener la misma tarifa Tt por período y sentido.”\n\n• Letra h) se reemplaza por la siguiente:\n\n“h) Durante cada período temporal de 180 días, se realizarán mediciones que permitan determinar las nuevas\ntarifas máximas a cobrar para el siguiente período temporal de 180 días.”\n\n15. En 1.13.4 FÓRMULA DE AJUSTE TARIFARIO Y DE SU REVISIÓN, se rectifica el artículo de acuerdo a\nlo siguiente:\n\n• Segundo párrafo, donde dice:\n\nTt:Es la tarifa reajustada para el año t de explotación de la Concesión en pesos por kilómetro recorrido\n($/km)\n\nDebe decir:\n\nTt: Es la tarifa reajustada para el año t de explotación de la Concesión en pesos por kilómetro recorrido\n($/km), redondeada al entero más próximo.\n\n16. En 1.14.3 REQUERIMIENTOS ESPECIFICOS DEL SISTEMA DE COBRO, se reemplaza el segundo párrafo\npor el siguiente:\n\nCIRCULAR ACLARATORIA Nº1 SISTEMA ORIENTE - PONIENTE\n4"
+}

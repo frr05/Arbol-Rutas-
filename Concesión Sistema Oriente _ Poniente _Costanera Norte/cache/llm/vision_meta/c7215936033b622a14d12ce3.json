@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:05",
+ "costo": 0.000594,
+ "usage": {
+  "completion_tokens": 767,
+  "prompt_tokens": 4410,
+  "total_tokens": 5177,
+  "completion_tokens_details": {
+   "reasoning_tokens": 407
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Sector\", \"N°\", \"Tramos\"], \"filas\": [[\"Puente Tabancura – Lo Saldes\", \"2\", \"Tramo 2: Puente Tabancura – Puente Centenario (inclusive)\"], [\"Puente Tabancura – Lo Saldes\", \"2\", \"Tramo 3A: Puente Centenario – Lo Saldes (inclusive)\"], [\"Puente Lo Saldes - Vivaceta\", \"3\", \"Tramo 3B: Lo Saldes – Bellavista Norte (inclusive)\"], [\"Puente Lo Saldes - Vivaceta\", \"3\", \"Tramo 3C: Lo Saldes – Bellavista Sur (inclusive)\"], [\"Puente Lo Saldes - Vivaceta\", \"3\", \"Tramo 4B: Purisima – Independencia\"], [\"Puente Lo Saldes - Vivaceta\", \"3\", \"Tramo 5: Independencia – Vivaceta (inclusive)\"], [\"Vivaceta – A Vespucio\", \"4\", \"Tramo 6: Vivaceta – Walker Martínez (inclusive)\"], [\"Vivaceta – A Vespucio\", \"4\", \"Tramo 7: Walker Martínez – Petersen (inclusive)\"], [\"Vivaceta – A Vespucio\", \"4\", \"Tramo 8: Petersen – Américo Vespucio (inclusive)\"], [\"A Vespucio Poniente – Ruta 68\", \"6\", \"Tramo 10: A. Vespucio Poniente – Ruta 68\"]], \"notas\": null}]}"
+}

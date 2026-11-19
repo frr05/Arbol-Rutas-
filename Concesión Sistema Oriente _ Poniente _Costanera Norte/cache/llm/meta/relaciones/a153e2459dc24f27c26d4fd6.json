@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:03",
+ "costo": 0.000464,
+ "usage": {
+  "completion_tokens": 450,
+  "prompt_tokens": 3744,
+  "total_tokens": 4194,
+  "completion_tokens_details": {
+   "reasoning_tokens": 185
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.11.7.3.7\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P9\"], \"texto_nuevo\": [], \"donde_dice\": \"El promedio ponderado de los nuevos servicios de deuda, tanto en el caso de refinanciamiento como de repactaci\\u00f3n, deber\\u00e1 ser superior a 3 a\\u00f1os o 6 semestres, a menos que el plazo que reste de la concesi\\u00f3n sea inferior, en cuyo caso el plazo m\\u00ednimo corresponder\\u00e1 a este \\u00faltimo\", \"debe_decir\": \"El plazo promedio ponderado de los nuevos servicios de deuda, tanto en el caso de refinanciamiento como de repactaci\\u00f3n, deber\\u00e1 ser superior a 3 a\\u00f1os o 6 semestres, a menos que el plazo que reste de la concesi\\u00f3n sea inferior, en cuyo caso el plazo m\\u00ednimo corresponder\\u00e1 a este \\u00faltimo\", \"numero_nuevo\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "actos_meta",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 9.8e-05,
+ "usage": {
+  "completion_tokens": 283,
+  "prompt_tokens": 416,
+  "total_tokens": 699,
+  "completion_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "texto": "{\"tipo\": \"decreto\", \"numero\": null, \"fecha\": null}"
+}

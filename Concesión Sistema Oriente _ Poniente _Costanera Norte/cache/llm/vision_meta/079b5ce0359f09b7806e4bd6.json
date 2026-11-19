@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:12",
+ "costo": 0.000757,
+ "usage": {
+  "completion_tokens": 1689,
+  "prompt_tokens": 4195,
+  "total_tokens": 5884,
+  "completion_tokens_details": {
+   "reasoning_tokens": 841
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.6,
+ "truncado": false,
+ "texto": "7.- El MOP se hará cargo de la ejecución y financiamiento de los proyectos de ingeniería, y de las obras\nrelacionadas con todos los cambios de los servicios públicos existentes (húmedos y no húmedos) que\nse vean afectados por la ejecución de las obras de la concesión, de acuerdo con lo establecido en el\nproyecto referencial entregado por el MOP y según lo dispuesto en 1.7.9.2.3 de las Bases de\nLicitación.\n\nLos Puentes sobre el Río Mapocho indicados en la Tabla 1-3 del artículo 1.7.9.2.1 de las Bases de\nLicitación y las Defensas Fluviales para las riberas norte y sur del Río Mapocho, detalladas en el\nProyecto de Ingeniería Referencial aprobado por el Departamento de Obras Fluviales del MOP,\npodrán ser ejecutadas por el Ministerio de Obras Públicas o la Sociedad Concesionaria según\ncorresponda, en la forma, plazos y condiciones señaladas en los artículos 1.7.9.2.1 y 1.7.9.2.2. de las\nBases de Licitación.\n\n8.- El MOP entregará a la Sociedad Concesionaria la infraestructura preexistente en el estado en que se\nencuentre. Dicha entrega se hará, mediante la anotación que realice el Inspector Fiscal en el Libro de\nObras de Construcción a que alude el artículo 1.8.2.1.\n\nLa Sociedad Concesionaria tendrá la responsabilidad de efectuar la mantención y conservación de esta\ninfraestructura a partir de las fechas indicadas en la Tabla 1-2 del artículo 1.7.9.1 de las Bases de\nLicitación y, de acuerdo con los estándares para la concesión, indicados en las Bases Técnicas de las\nBases de Licitación.\n\nLa infraestructura existente que se entregará al concesionario será:\n• Av. Kennedy, desde 500 mts. al oriente de la intersección con Av. Tabancura, en el límite de las\nComunas de Las Condes y Vitacura, hasta su término en el puente Lo Saldes, en el límite de las\nmismas comunas, incluyendo las obras de los desniveles de esta vía con Av. Las Condes, Av. Padre\nHurtado, Av. Gerónimo de Alderete, Av. Manquehue, Américo Vespucio y rotonda Pérez Zujovic,\nademás del puente Lo Saldes.\n• Avenida Comodoro Arturo Merino Benítez, desde su inicio en el puente Centenario, en la comuna\nde Vitacura, hasta su término en la intersección con el puente Lo Saldes en el límite de las comunas\nde Vitacura y Providencia.\n• Puente La Dehesa, sobre el Río Mapocho, en la comuna de Lo Barnechea.\n• Av. Sor Teresa de Los Andes, desde Tabancura hasta 600 mts. al oriente de La Gran Vía.\n\nFecha de Entrega de la Infraestructura Existente\nInfraestructura existente | Fecha de entrega\nAv. Kennedy (1) | El día de inicio del plazo de concesión indicado en 1.10.1 de las Bases de Licitación\nAv. Comodoro Arturo Merino Benítez | El día de inicio del plazo de concesión indicado en 1.10.1 de las Bases de Licitación.\nAv. Sor Teresa de Los Andes | El día de inicio del plazo de concesión indicado en 1.10.1 de las Bases de Licitación.\nDesnivel Padre Hurtado | 01 de Octubre de 2001\nDesnivel Gerónimo de Alderete | 31 de Diciembre de 2002\nPuente La Dehesa | 31 de Agosto de 2002\n\n(1) Considera toda la Av. Kennedy, a excepción de los desniveles de Padre Hurtado y Gerónimo de\nAlderete."
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.0008,
+ "usage": {
+  "completion_tokens": 1793,
+  "prompt_tokens": 4413,
+  "total_tokens": 6206,
+  "completion_tokens_details": {
+   "reasoning_tokens": 589
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"PUENTE LA PAZ\", \"encabezados\": [\"CÓDIGO\", \"DESCRIPCIÓN\", \"TOTAL UF\"], \"filas\": [[\"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\"], [\"T71560\", \"Relleno Estructural\", \"808,5\"], [\"T72012\", \"Excavacion A Maquina Pte La Paz\", \"331,5\"], [\"T72016\", \"Anclajes De Hormigón A Tajamar\", \"206,1\"], [\"T7251I\", \"Moldajes Infra\", \"335,8\"], [\"T7261I\", \"Acero A63-42h Infra\", \"1.418,6\"], [\"T72715\", \"Hormigón H-5 C/ 20% Bolon\", \"676,5\"], [\"T72750\", \"Hormigón H-25/40/6\", \"3.345,4\"], [\"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\"], [\"T73353\", \"Viga Postensada L=43.6 Mts\", \"28.802,2\"], [\"T7251S\", \"Moldajes Super\", \"428,4\"], [\"T7261S\", \"Acero A63-42h Super\", \"511,5\"], [\"T7276S\", \"Hormigón H30/40/10 Super\", \"728,2\"], [\"T72820\", \"Carpeta Rodado Asfalt.\", \"169,5\"], [\"T73533\", \"Baranda Especial Estimada\", \"2.175,7\"], [\"T73517\", \"Juntas De Dilatación Estimada\", \"1.830,0\"], [\"T73575\", \"Elem. De Apoyo Y Anclaje La Paz\", \"155,1\"], [\"VARIOS\", \"VARIOS\", \"VARIOS\"], [\"T75410\", \"Postes Senalizadores\", \"9,3\"], [\"T75510\", \"Senalizacion\", \"1.549,8\"], [\"T72015\", \"Entibación Puente La Paz\", \"1.273,5\"], [\"T70644\", \"Traslado De Hitos Del Calicanto\", \"1.600,5\"], [\"T70643\", \"Demolición De Tajamares Y Pavimentos De Hormigón\", \"2.993,6\"], [\"T72810\", \"Hormigón Para Pavimento\", \"1.066,8\"], [\"T75015\", \"Instalacion De Faenas\", \"5.858,0\"], [\"\", \"Proyecto De Arquitectura\", \"2.445,7\"], [\"TOTAL PUENTE LA PAZ\", \"TOTAL PUENTE LA PAZ\", \"58.720\"]], \"notas\": null}, {\"titulo\": \"PUENTE PETERSEN PRIMERA ETAPA\", \"encabezados\": [\"CÓDIGO\", \"DESCRIPCIÓN\", \"TOTAL UF\"], \"filas\": [[\"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\", \"INFRAESTRUCTURA\"], [\"T71560\", \"Relleno Estructural\", \"101,5\"], [\"T72011\", \"Excavacion A Maquina\", \"45,2\"], [\"T72411\", \"Pilotes Preexcavados D=1.5\", \"12.235,0\"], [\"T7251I\", \"Moldajes Infra\", \"723,1\"], [\"T7261I\", \"Acero A63-42h Infra\", \"754,2\"], [\"T72710\", \"Hormigón H-5\", \"18,6\"], [\"T7276I\", \"Hormigón H30/40/10 Infra\", \"1.089,9\"], [\"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\", \"SUPERESTRUCTURA\"], [\"T7251S\", \"Moldajes Super\", \"1.496,4\"], [\"T7261S\", \"Acero A63-42h Super\", \"978,7\"], [\"T7276S\", \"Hormigón H30/40/10 Super\", \"1.451,7\"], [\"T73375\", \"Viga Postensada L=33.0 Mts Pte. Petersen\", \"6.054,6\"], [\"T73570\", \"Elem. De Apoyo Y Anclaje A >= 10\", \"465,3\"], [\"T72820\", \"Carpeta Rodado Asfalt.\", \"195,1\"], [\"T73533\", \"Baranda Especial Estimada\", \"4.473,4\"], [\"T73517\", \"Juntas De Dilatación Estimada\", \"861,2\"], [\"VARIOS\", \"VARIOS\", \"VARIOS\"], [\"T72830\", \"Losas De Aproximacion\", \"151,0\"], [\"T75410\", \"Postes Senalizadores\", \"9,3\"], [\"T75510\", \"Senalizacion\", \"1.169,0\"], [\"T73540\", \"Defensas Camineras\", \"60,1\"], [\"T75015\", \"Instalacion De Faenas\", \"5.858,0\"], [\"\", \"Proyecto de Arquitectura\", \"3.493,8\"], [\"TOTAL PUENTE PETERSEN PRIMERA ETAPA\", \"TOTAL PUENTE PETERSEN PRIMERA ETAPA\", \"41.685\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\"], \"filas\": [[\"TOTAL ITEM 1\", \"234.319\"]], \"notas\": null}]}"
+}

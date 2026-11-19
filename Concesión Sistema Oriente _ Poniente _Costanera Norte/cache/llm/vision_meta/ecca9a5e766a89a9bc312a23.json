@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000668,
+ "usage": {
+  "completion_tokens": 1136,
+  "prompt_tokens": 4410,
+  "total_tokens": 5546,
+  "completion_tokens_details": {
+   "reasoning_tokens": 529
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"\", \"\", \"Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación Implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.2\", \"Plantas de Producción de Materiales\", \"Breve descripción de plantas instaladas, su tecnología y localización\"], [\"2.2\", \"Plantas de Producción de Materiales\", \"Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación Implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.3\", \"Botaderos y Escombreras\", \"Breve descripción de botaderos habilitados o cerrados, sus características y localización\"], [\"2.3\", \"Botaderos y Escombreras\", \"Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación Implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.4\", \"Faenas o Campamentos\", \"Breve descripción de faenas o campamentos habilitados o cerrados para las distintas obras, sus características y localización Avances y estado del Plan de Manejo\"], [\"2.4\", \"Faenas o Campamentos\", \"Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación Implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"2.4\", \"Faenas o Campamentos\", \"Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación Implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\"], [\"3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACIÓN)\", \"3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACIÓN)\", \"3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACIÓN)\"], [\"ANEXO\", \"ANEXO\", \"ANEXO\"], [\"Fotos, planos, mapas, etc.\", \"Fotos, planos, mapas, etc.\", \"Fotos, planos, mapas, etc.\"], [\"Matrices de seguimiento ambiental\", \"Matrices de seguimiento ambiental\", \"Matrices de seguimiento ambiental\"], [\"Certificados, permisos, etc.\", \"Certificados, permisos, etc.\", \"Certificados, permisos, etc.\"]], \"notas\": null}]}"
+}

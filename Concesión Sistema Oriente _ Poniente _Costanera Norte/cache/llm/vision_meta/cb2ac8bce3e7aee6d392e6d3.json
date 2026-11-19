@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:29",
+ "costo": 0.000642,
+ "usage": {
+  "completion_tokens": 1111,
+  "prompt_tokens": 4199,
+  "total_tokens": 5310,
+  "completion_tokens_details": {
+   "reasoning_tokens": 176
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "PUENTE LA PAZ\nCÓDIGO | DESCRIPCIÓN | TOTAL UF\nINFRAESTRUCTURA\nT71560 | Relleno Estructural | 808,5\nT72012 | Excavacion A Maquina Pte La Paz | 331,5\nT72016 | Anclajes De Hormigón A Tajamar | 206,1\nT7251I | Moldajes Infra | 335,8\nT7261I | Acero A63-42h Infra | 1.418,6\nT72715 | Hormigón H-5 C/ 20% Bolon | 676,5\nT72750 | Hormigón H-25/40/6 | 3.345,4\nSUPERESTRUCTURA\nT73353 | Viga Postensada L=43.6 Mts | 28.802,2\nT7251S | Moldajes Super | 428,4\nT7261S | Acero A63-42h Super | 511,5\nT7276S | Hormigón H30/40/10 Super | 728,2\nT72820 | Carpeta Rodado Asfalt. | 169,5\nT73533 | Baranda Especial Estimada | 2.175,7\nT73517 | Juntas De Dilatación Estimada | 1.830,0\nT73575 | Elem. De Apoyo Y Anclaje La Paz | 155,1\nVARIOS\nT75410 | Postes Senalizadores | 9,3\nT75510 | Senalizacion | 1.549,8\nT72015 | Entibación Puente La Paz | 1.273,5\nT70644 | Traslado De Hitos Del Calicanto | 1.600,5\nT70643 | Demolición De Tajamares Y Pavimentos De Hormigón | 2.993,6\nT72810 | Hormigón Para Pavimento | 1.066,8\nT75015 | Instalacion De Faenas | 5.858,0\n | Proyecto De Arquitectura | 2.445,7\nTOTAL PUENTE LA PAZ | 58.720\n\nPUENTE PETERSEN PRIMERA ETAPA\nCÓDIGO | DESCRIPCIÓN | TOTAL UF\nINFRAESTRUCTURA\nT71560 | Relleno Estructural | 101,5\nT72011 | Excavacion A Maquina | 45,2\nT72411 | Pilotes Preexcavados D=1.5 | 12.235,0\nT7251I | Moldajes Infra | 723,1\nT7261I | Acero A63-42h Infra | 754,2\nT72710 | Hormigón H-5 | 18,6\nT7276I | Hormigón H30/40/10 Infra | 1.089,9\nSUPERESTRUCTURA\nT7251S | Moldajes Super | 1.496,4\nT7261S | Acero A63-42h Super | 978,7\nT7276S | Hormigón H30/40/10 Super | 1.451,7\nT73375 | Viga Postensada L=33.0 Mts Pte. Petersen | 6.054,6\nT73570 | Elem. De Apoyo Y Anclaje A >= 10 | 465,3\nT72820 | Carpeta Rodado Asfalt. | 195,1\nT73533 | Baranda Especial Estimada | 4.473,4\nT73517 | Juntas De Dilatación Estimada | 861,2\nVARIOS\nT72830 | Losas De Aproximacion | 151,0\nT75410 | Postes Senalizadores | 9,3\nT75510 | Senalizacion | 1.169,0\nT73540 | Defensas Camineras | 60,1\nT75015 | Instalacion De Faenas | 5.858,0\n | Proyecto de Arquitectura | 3.493,8\nTOTAL PUENTE PETERSEN PRIMERA ETAPA | 41.685\n\nTOTAL ITEM 1 | 234.319\nGERMAN MILLAN\nInspector Fiscal"
+}

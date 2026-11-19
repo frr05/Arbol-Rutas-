@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:22",
+ "costo": 0.001509,
+ "usage": {
+  "completion_tokens": 1199,
+  "prompt_tokens": 12697,
+  "total_tokens": 13896,
+  "completion_tokens_details": {
+   "reasoning_tokens": 528
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10225
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D47.F0163\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0164\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0165\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0166\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0167\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0168\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0169\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0170\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0171\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0172\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0173\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0174\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0175\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0176\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0177\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0178\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0179\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0180\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0181\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0182\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0183\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0184\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0185\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0186\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D47.F0187\", \"destino\": \"TEMA:regimen_economico\"}]}"
+}

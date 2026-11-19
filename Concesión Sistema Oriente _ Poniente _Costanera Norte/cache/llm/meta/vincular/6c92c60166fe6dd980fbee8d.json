@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:21",
+ "costo": 0.001345,
+ "usage": {
+  "completion_tokens": 835,
+  "prompt_tokens": 11777,
+  "total_tokens": 12612,
+  "completion_tokens_details": {
+   "reasoning_tokens": 195
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D47.F0063\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0064\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0065\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0066\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0067\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0068\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0069\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0070\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0071\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0072\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0073\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0074\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0075\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0076\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0077\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0078\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0079\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0080\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0081\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0082\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0083\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0084\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0085\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0086\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"CN.D47.F0087\", \"destino\": \"BL:1.11.3\"}]}"
+}

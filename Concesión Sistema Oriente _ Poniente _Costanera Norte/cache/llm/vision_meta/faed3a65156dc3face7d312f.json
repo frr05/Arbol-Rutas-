@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:54",
+ "costo": 0.000496,
+ "usage": {
+  "completion_tokens": 381,
+  "prompt_tokens": 4199,
+  "total_tokens": 4580,
+  "completion_tokens_details": {
+   "reasoning_tokens": 245
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.2,
+ "truncado": false,
+ "texto": "27\n6 | ACTIVIDADES DE LA EXPLOTACIÓN Y CONSERVACIÓN DE LA OBRA\nMOTIVO DE LA ATENCIÓN EN RUTA\n4.000\n3.500\n3.558\n3.492\n3.000\n2.500\n2.000\n1.500\n1.488\n1.527\n1.108\n1.082\n1.000\n619\n600\n500\n349\n313\nMecánico\nCombustible\nNeumático\nEléctrico\nOtros\nTotal 2012 7.142 2013 6.974"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:35",
+ "costo": 0.000584,
+ "usage": {
+  "completion_tokens": 821,
+  "prompt_tokens": 4199,
+  "total_tokens": 5020,
+  "completion_tokens_details": {
+   "reasoning_tokens": 497
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\nFormulario para Optar al Mecanismo de Cobertura Cambiaria\nResumen Ejecutivo\nRazón Social:\nDirección : | Rut:\na) Moneda | b) Tipo Financiamiento | c) Comisiones y seguros\n| Crédito □ Bonos □ |\nd) Tasa de interés anual del crédito | Fija | Variable |\n| | Base | Spread |\ne) Plazo y período de gracia\nf) Swap Seguro | g) Nombre del aval o garante del crédito\n| □ □ |\nh) Descripción del destino del crédito\nFormularios del Banco Central | i) Razón Social del Beneficiario del crédito\nj) Solicitud de Inscripción de Créditos Externos | ☑ |\nk) Desembolsos y Plan de Pagos | □ |\nl) Modificación del Plan de Pago | □ | n) Tasa de interés de colocación\nFormularios de la Superintendencia de Valores y Seguros |\nm) Formularios exigidos por SVS | □ |\nr) Declaración Jurada | o) Monto total que postula | p) Fecha estimada liquidación de divisas\nDeclaro bajo juramento que los antecedentes proporcionados son los más cercanos a las condiciones finales de la emisión | q) Servicios de deuda\n| □ Anual | □ Semestral\nFirma del representante\nNombre:\nRut:\nTeléfono: Rep\nGERMAN MILLAN\nInspector Fiscal\nFirma Revisión"
+}

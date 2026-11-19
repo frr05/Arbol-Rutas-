@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:54",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 641,
+  "prompt_tokens": 4199,
+  "total_tokens": 4840,
+  "completion_tokens_details": {
+   "reasoning_tokens": 357
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "29\n6 | ACTIVIDADES DE LA EXPLOTACIÓN Y CONSERVACIÓN DE LA OBRA\nFACTURACIÓN Y COBRANZA\nDurante el presente ejercicio la Sociedad emitió\na sus usuarios un total de 8.671.646 documentos\nde cobro, que corresponde a un 11% más respec-\nto al ejercicio anterior. El promedio de consumo\nmensual por usuario el año 2013 fue de $9.558.\nNº DE DOCUMENTOS EMITIDOS\n800.000\n750.000\n700.000\n650.000\n600.000\n628.476 | 702.496\n628.203 | 690.519\n622.234 | 693.638\n638.421 | 710.487\n645.191 | 714.429\n637.733 | 709.919\n640.928 | 718.339\n650.598 | 735.492\n662.102 | 735.311\n660.373 | 724.883\n674.657 | 741.970\n700.329 | 794.163\nEne | Feb | Mar | Abr | May | Jun | Jul | Ago | Sep | Oct | Nov | Dic\nTotal 2012 7.789.245 2013 8.671.646"
+}

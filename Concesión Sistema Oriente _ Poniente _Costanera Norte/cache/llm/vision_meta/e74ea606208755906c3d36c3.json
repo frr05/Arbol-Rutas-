@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:03",
+ "costo": 0.000738,
+ "usage": {
+  "completion_tokens": 1486,
+  "prompt_tokens": 4409,
+  "total_tokens": 5895,
+  "completion_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"\", \"Estanques de concreto armado\", \"\", \"\"], [\"\", \"Volumen (m3) = 10\", \"Un\", \"279,650\"], [\"\", \"Volumen (m3) = 12\", \"Un\", \"308,820\"], [\"\", \"Volumen (m3) = 15\", \"Un\", \"352,580\"], [\"\", \"Volumen (m3) = 20\", \"Un\", \"425,510\"], [\"\", \"Volumen (m3) = 30\", \"Un\", \"571,370\"], [\"\", \"Volumen (m3) = 40\", \"Un\", \"717,230\"], [\"\", \"Volumen (m3) = 50\", \"Un\", \"863,090\"], [\"\", \"Volumen (m3) = 60\", \"Un\", \"1.008,950\"], [\"\", \"Volumen (m3) = 70\", \"Un\", \"1.154,810\"], [\"\", \"Volumen (m3) = 80\", \"Un\", \"1.300,670\"], [\"\", \"Pozo extracci\\u00f3n\", \"M\", \"25,550\"], [\"\", \"Bombas Centr\\u00edfugas de eje\", \"\", \"\"], [\"\", \"Horizontal para A.P. Trif\\u00e1sicas\", \"Un\", \"29,200\"], [\"\", \"Bomba de Pozo Profundo para A.P.\", \"Un\", \"474,450\"], [\"\", \"Estanques Hidropack\", \"\", \"\"], [\"\", \"Estanque Hidropack con entrada de 2\\\" Vest. >50 m3\", \"Un\", \"54,740\"], [\"\", \"Estanque Hidropack con entrada de 2\\\" Vest. <=50 m3\", \"Un\", \"18,250\"], [\"\", \"Aspersores\", \"\", \"\"], [\"\", \"Aspersor de Impacto con deflector\", \"Un\", \"0,940\"], [\"\", \"Aspersor Tipo POP UP Radio = 5 m\", \"Un\", \"0,090\"], [\"\", \"Aspersor Tipo Boquilla Regulable Radio = 3 m\", \"Un\", \"0,080\"], [\"PROYECTO DE SANEAMIENTO\", \"PROYECTO DE SANEAMIENTO\", \"PROYECTO DE SANEAMIENTO\", \"PROYECTO DE SANEAMIENTO\"], [\"7.1\", \"Excavaciones\", \"\", \"\"], [\"7.1.1\", \"Excavaciones para drenajes\", \"M3\", \"0,320\"], [\"7.1.2\", \"Excavaci\\u00f3n especial en Roca\", \"M3\", \"0,800\"], [\"7.2\", \"Relleno Estructural\", \"M3\", \"0,750\"], [\"7.3\", \"Hormig\\u00f3n Estructural H - 20\", \"M3\", \"5,000\"], [\"7.4\", \"Muro de Mamposter\\u00eda de Piedra\", \"M3\", \"3,140\"], [\"7.5\", \"Tubos de Hormig\\u00f3n Base Plana\", \"\", \"\"], [\"7.5.1\", \"D=0.4 m\", \"Ml\", \"2,600\"], [\"7.5.2\", \"D=0.6 m\", \"Ml\", \"3,500\"], [\"7.5.3\", \"D=0.8 m\", \"Ml\", \"4,600\"], [\"7.5.4\", \"D=1.0 m\", \"Ml\", \"5,200\"], [\"7.6\", \"Tubos Cemento Comprimido\", \"\", \"\"], [\"7.6.1\", \"D = 0.20 m\", \"Ml\", \"0,800\"], [\"7.6.2\", \"D = 0.25 m\", \"Ml\", \"0,950\"], [\"7.7\", \"Bajadas de Agua\", \"\", \"\"], [\"7.7.1\", \"Embudos para Bajadas de Agua\", \"Un\", \"5,040\"], [\"7.7.2\", \"Tubo Corrugado media Ca\\u00f1a D=0.6 m\", \"Ml\", \"2,000\"], [\"7.7.3\", \"Tubo Corrugado media Ca\\u00f1a D=0.8 m\", \"Ml\", \"2,500\"], [\"7.8\", \"Sumideros Tipo R1 y RS1\", \"\", \"\"], [\"7.8.1\", \"Sumidero Tipo R1\", \"Un\", \"19,240\"], [\"7.8.2\", \"Sumidero Tipo RS1\", \"Un\", \"38,120\"], [\"7.9\", \"Suministro y Colocaci\\u00f3n Soleras tipo A\", \"Ml\", \"0,405\"], [\"7.10\", \"Rejilla Tipo 60-R\", \"Un\", \"3,360\"], [\"7.11\", \"Fosos y Contrafosos\", \"\", \"\"], [\"7.11.1\", \"Fosos y Contrafosos S/Revestir, Ancho basal=0.6 m.\", \"Ml\", \"0,290\"], [\"7.11.2\", \"Fosos y Contrafosos Revestidos, Ancho basal=0.6 m.\", \"Ml\", \"1,040\"], [\"7.12\", \"C\\u00e1mara Inspec. H=2.5 m D= 1.8 m\", \"Un\", \"12,060\"]], \"notas\": null}]}"
+}

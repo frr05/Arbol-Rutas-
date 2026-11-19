@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.000609,
+ "usage": {
+  "completion_tokens": 837,
+  "prompt_tokens": 4413,
+  "total_tokens": 5250,
+  "completion_tokens_details": {
+   "reasoning_tokens": 591
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACIÓN\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1 PROYECTO DE ARQUITECTURA\", \"\", \"\", \"\", \"\"], [\"1.1 Honorarios\", \"GL\", \"1,00\", \"3.100,0000\", \"3.100,00\"], [\"2 PROYECTO DE ESPECIALIDADES\", \"\", \"\", \"\", \"\"], [\"2.1 Mecánica de Suelos\", \"GL\", \"1,00\", \"70,0000\", \"70,00\"], [\"2.2 Instalaciones Sanitarias\", \"GL\", \"1,00\", \"70,0000\", \"70,00\"], [\"2.3 Iluminación\", \"GL\", \"1,00\", \"50,0000\", \"50,00\"], [\"2.4 Electricidad y Corrientes Débiles\", \"GL\", \"1,00\", \"70,0000\", \"70,00\"], [\"\", \"\", \"\", \"\", \"3.360,00\"]], \"notas\": null}]}"
+}

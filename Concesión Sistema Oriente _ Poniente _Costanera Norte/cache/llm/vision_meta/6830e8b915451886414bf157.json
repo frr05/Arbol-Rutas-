@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.000629,
+ "usage": {
+  "completion_tokens": 1045,
+  "prompt_tokens": 4195,
+  "total_tokens": 5240,
+  "completion_tokens_details": {
+   "reasoning_tokens": 225
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nÍTEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\nPROYECTO DE ESTRUCTURAS\n | FUNDACIONES, MUROS, ESTRIBOS, MARCOS, CEPAS |  | \n105 | Excavación | M3 | 0,215\n156 | Relleno Estructural | M3 | 0,319\n241 | Pilotes D=1.00 m | Un | 175,000\n241 | Pilotes D=1.00 m L=6.00 m | Un | 106,000\n241 | Pilotes D=1.00 m L=22.00 m | Un | 388,667\n251 | Moldaje | M2 | 0,514\n261 | Acero A 63-42H | Kg | 0,029\n272 | Hormigón H5 | M3 | 1,928\n276 | Hormigón H30 | M3 | 2,987\n | TABLERO |  | \n330 | Viga Pretensada L=3.60 m | Un | 31,689\n330 | Viga Pretensada L=7.00 m | Un | 59,989\n330 | Viga Pretensada L=8.00 m | Un | 60,202\n330 | Viga Pretensada L=11.00 m | Un | 96,122\n330 | Viga Pretensada L=11.96 m | Un | 102,476\n330 | Viga Pretensada L=14.36 m | Un | 123,797\n330 | Viga Pretensada L=14.5 m | Un | 127,013\n331 | Viga Pretensada L=15.05 m | Un | 124,451\n331 | Viga Pretensada L=16.80m | Un | 136,127\n331 | Viga Pretensada L=18 m | Un | 146,407\n331 | Viga Postensada L=18 m | Un | 238,138\n331 | Viga Postensada L=19 m | Un | 250,831\n331 | Viga Postensada L=19.5 m | Un | 257,107\n332 | Viga Postensada L=22.6 m | Un | 303,521\n333 | Viga Postensada L=20 m | Un | 266,329\n333 | Viga Postensada L=24 m | Un | 329,872\n333 | Viga Postensada L=26.8 m | Un | 379,856\n333 | Viga Postensada L=27 m | Un | 385,734\n333 | Viga Postensada L=28 m | Un | 398,979\n334 | Viga Postensada L=33 m | Un | 507,569\n334 | Viga Postensada L=33.8 m | Un | 528,096\n337 | Travesaños | M3 | 5,410\n590 | Losa Postensada | M3 | 5,410\n630 | Acero de Alta Resistencia | Kg | 0,079\n | ANCLAJES |  | \n820.a | Anclajes L=6.0 m | Un | 24,000\n820.b | Anclajes L=8.0 m | Un | 33,400\n820.c | Anclajes L=10.0 m | Un | 44,000\n820.d | Anclajes L=12.0 m | Un | 55,200\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 235"
+}

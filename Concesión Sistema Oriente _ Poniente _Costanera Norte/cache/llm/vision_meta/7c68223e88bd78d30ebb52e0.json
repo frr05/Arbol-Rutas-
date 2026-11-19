@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:01",
+ "costo": 0.000582,
+ "usage": {
+  "completion_tokens": 813,
+  "prompt_tokens": 4195,
+  "total_tokens": 5008,
+  "completion_tokens_details": {
+   "reasoning_tokens": 126
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nTambién serán de cargo exclusivo del concesionario los costos a que asciendan las adquisiciones y/o\nexpropiaciones de bienes necesarios para la instalación de los puntos de cobro de tarifas que éste proponga, de\nacuerdo con lo señalado en 1.14, como asimismo las adquisiciones necesarias para la instalación de los servicios\ncomerciales señalados en 1.9.9.3.\n\nLas cartas certificadas enviadas por el Inspector Fiscal requiriendo los pagos mencionados quedarán registradas\nen el Libro de Obra indicado en 1.8.2.1.\n\n1.7.13 INFRACCIONES Y MULTAS\n\nEl incumplimiento o infracción, por parte del concesionario, de cualquiera de las obligaciones del contrato de\nconcesión, será causal de sanciones y multas.\n\nEl concesionario no estará exento de responsabilidad ni aún en los casos en que los incumplimientos sean\nconsecuencia de contratos que celebre con terceras personas.\n\n1.7.13.1 TIPOS DE INFRACCIONES Y SANCIONES\n\nEn caso de incumplimiento de las obligaciones del concesionario, el Inspector Fiscal notificará la infracción\ndetectada al concesionario y propondrá la aplicación, si es el caso, de las multas que se estipulan a continuación:\n\nTabla 1-4\nInfracciones y Multas\na) Relacionadas con las Obligaciones de Información y Otras\nArtículo Bases | Monto (UTM) | Tipo de Infracción | Criterio de Aplicación | Otros\n1.4.5, N°7 y 8 | 1.000 | No entregar los documentos que contienen el detalle de los Planes señalados en los respectivos números al Inspector Fiscal, en los plazos y forma establecidos. | Cada día | \n1.6.1 | 1.000 | Incumplimiento en lo establecido en ese punto. | Cada día | \n1.6.4.3 | 450 | No tener el capital invertido en la obra o en instrumentos con liquidez suficiente | Cada Semana | \n1.6.4.3 | 450 | Reducción del Capital de la Sociedad Concesionaria sin autorización del MOP. | Cada vez | Sin perjuicio del Cobro de las garantías establecidas en 1.7.1.\n1.7.2 y 1.7.3 | 500 | No renovar o restutuir las Boletas de Grantía en el plazo indicado. | Cada Semana | \n1.7.7.4 | 100 | No otorgar acceso a la información solicitada. | Cada día | \n1.7.8 | 20 | Atraso en el cumplimiento de las obligaciones de información | Cada día | \n1.7.8 | 200 | Entregar la Información requerida, al Inspector Fiscal, con errores atribuibles a negligencia de la Sociedad Concesionaria. | Cada vez | Si se comprobare, con posterioridad a la aplicación de esta multa, que los errores se debían a actuaciones maliciosas del concesionario, se aplicara además una multa adicional de 4.800 UTM\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 42"
+}

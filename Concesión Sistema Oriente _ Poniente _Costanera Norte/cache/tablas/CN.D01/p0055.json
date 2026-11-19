@@ -1,0 +1,65 @@
+{
+ "documento": "CN.D01",
+ "pagina": 55,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Cuadro Nº 2",
+   "encabezados": [
+    "PUNTO",
+    "ACTIVIDAD",
+    "PLAZO"
+   ],
+   "filas": [
+    [
+     "1",
+     "El concesionario deberá entrega la ingeniería de diseño referente al software, hardware e integración del sistema de cobro y los procedimientos administrativos de la gestión de cobro de acuerdo a lo señalado en 2.2.2.13.",
+     "Día 180"
+    ],
+    [
+     "2",
+     "Respuesta del Inspector Fiscal a lo solicitado en el punto 1",
+     "Días 181-240"
+    ],
+    [
+     "3",
+     "El concesionario responde a las observaciones del Inspector Fiscal realizadas en el punto 2, efectuando las correcciones correspondientes. Adicionalmente a lo anterior, deberá hacer entrega de la ingeniería de detalle para la instalación del primer punto de cobro en ambos sentidos sobre la Avenida Kennedy, de acuerdo a lo definido en 2.2.2.13.4 5 y la ingeniería de detalle del centro de operaciones definido en 2.2.2.13.4.3.",
+     "Días 241-330"
+    ],
+    [
+     "4",
+     "El concesionario deberá entregar una proposición que incluya toda la documentación referente a los procedimientos con los cuales certificará el cumplimiento de los requerimientos del proyecto, los cuales podrán uno a uno ser aprobados, rechazados o devueltos con observaciones por el Inspector Fiscal.",
+     "Días 330-420"
+    ],
+    [
+     "5",
+     "Respuesta del Inspector Fiscal a lo solicitado en el Punto 4.",
+     "Días 421-480"
+    ],
+    [
+     "6",
+     "El concesionario deberá enviar la respuesta que incluya todas las modificaciones producto de las observaciones del Inspector Fiscal, indicadas en el punto 5.",
+     "Días 481-540"
+    ],
+    [
+     "7",
+     "El concesionario deberá entregar el software de operación. Dicho software, deberá contemplar en su diseño, todo lo relacionado con las transacciones del punto de cobro, hasta el nivel de captura y ordenamiento, dicha exigencia está relacionada con las pruebas que se realizaran al primer punto de cobro. Requisito imprescindible para la aceptación del sistema de cobro.",
+     "Al Día 541"
+    ],
+    [
+     "8",
+     "Instalación del primer punto de cobro e instalación del centro de operaciones, incluido el servidor de puntos de cobro definido en 2.2.2.13.4.4.",
+     "Días 542-608"
+    ],
+    [
+     "9",
+     "Pruebas al sistema, correspondientes al punto de cobro",
+     "Días 609-730"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

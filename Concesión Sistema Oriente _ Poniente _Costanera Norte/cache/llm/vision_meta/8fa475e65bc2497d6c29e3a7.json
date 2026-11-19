@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:34",
+ "costo": 0.000511,
+ "usage": {
+  "completion_tokens": 454,
+  "prompt_tokens": 4199,
+  "total_tokens": 4653,
+  "completion_tokens_details": {
+   "reasoning_tokens": 183
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "■ Sus instalaciones de soporte a la gestión de tráfico serán de avanzada tecnología y permitirán un control sobre los eventos de la autopista, señalizando y advirtiendo mediante señales luminosas y letreros de escritura variable, además de pórticos para el cobro de peaje.\n\n■ El camino proyectado contará también con la construcción propia de alcantarillas para el saneamiento de las aguas lluvias, en conjunto con un sistema de saneamiento superficial de acuerdo a los actuales estándares para este tipo de proyectos.\n\nRESUMEN\nInversión Extensión Eje Costanera Norte\nDescripción | UF\n1.- Calzadas | 248.876,32\n2.- Nudos, Estructuras y Obras Conexas | 145.653,80\n3.- Drenaje y Protección de la Plataforma | 27.710,07\n4.- Elementos de Control y Seguridad | 43.882,88\n5.- Otras Partidas no cubicadas | 1.425,57\n6.- Iluminación | 17.469,96\n7.- Electromecánicas y Sistema de Cobro | 63.574,00\nGran Total | 548.593,60\nGERMAN MILLAN\nInspector Fiscal\n\n2 de 2"
+}

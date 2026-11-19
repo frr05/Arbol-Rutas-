@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:10",
+ "costo": 0.000753,
+ "usage": {
+  "completion_tokens": 1668,
+  "prompt_tokens": 4196,
+  "total_tokens": 5864,
+  "completion_tokens_details": {
+   "reasoning_tokens": 836
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n16. En 1.13.3 TARIFAS MÁXIMAS PARA EL PERIODO DE PUESTA EN SERVICIO PROVISORIA DE LA OBRA\nCONCESIONADA, se reemplaza el último párrafo por el siguiente:\n\nSólo una vez vencido el período de transición, regirá lo dispuesto en las letras c) y d) de 1.13.2, para lo cual la\ncondición indicada en la letra e), para el primero de los períodos indicados en la letra h) de 1.13.2, se\ncuantificará a partir de la séptima semana desde el inicio de la Puesta en Servicio Definitiva hasta el fin del\nperiodo de transición.\n\n17. En 1.13.4 FÓRMULA DE AJUSTE TARIFARIO Y DE SU REVISIÓN modificado por la Circular Aclaratoria Nº\n1, se rectifica el artículo de la siguiente manera,\n\n• Donde dice:\n\nRRt-1: Es el reajuste real anual de las tarifas, aplicable sólo cada 10 de Enero, de acuerdo a lo siguiente:\n\nRRt-1 = { 0 para t = 1\n0,035 para t > 1\n\n• Debe decir:\n\nRRt-1: Es el reajuste máximo real anual de las tarifas, que podrá aplicar la sociedad concesionaria, sólo\ncada 10 de Enero, de acuerdo a lo siguiente:\n\nRRt-1 = { 0 para t = 1\nentre 0 y 0,035 para t > 1\n\nPara estos efectos, la sociedad concesionaria a más tardar el día 10 de enero de cada año calendario de\noperación, informará al MOP mediante carta ingresada a la oficina de partes de la DGOP el reajuste\nreal anual (RRt-1) que aplicará en dicho período.\n\n18. En 1.14.3.3 REQUERIMIENTOS RESPECTO A LOS TAGS O TRANSPONDER modificado por la Circular\nAclaratoria Nº 1, se rectifica el artículo de la siguiente manera, punto vi) se reemplaza el texto por el siguiente:\n\n“vi) Sólo se podrá entregar un tag por vehículo. El transponder deberá quedar instalado en forma fija al\nvehículo, de manera que al ser desmontado quede inhabilitado de modo de prevenir robos y usos\nmaliciosos. En caso que sea desmontado, el tag o transponder se deberá desprogramar automáticamente o\ncontar con algún otro sistema que permita identificar que ha sido desmontado. La instalación podrá ser\nrealizada directamente por el usuario de acuerdo a instrucciones entregadas por el concesionario y/o\npor entidades, empresas, personas o personal autorizado por el mismo.”\n\n19. En 1.14.3.4 REQUERIMIENTOS RESPECTO A LA RELACIÓN CONCESIONARIO - USUARIO DE LA VIA\nmodificado por las Circulares Aclaratorias Nºs 1, 2 y 3, se rectifica el artículo de la siguiente manera:\n\n• Numeral i) en \" Obligaciones y derechos del propietario del vehículo o del obligado al pago de las tarifas, si\néste fuere diferente de aquél\". Se adiciona el siguiente párrafo:\n\n• Obligación de cumplir con la forma y en el plazo estipulado por el concesionario de acuerdo al\npunto vi) de este mismo artículo.\n\n• Numeral i)\n\nDonde dice:\n\n• Obligaciones del concesionario. Se deberá establecer al menos, las siguientes:\n\nDebe decir:\n\n• Obligaciones y derechos del concesionario. Se deberá establecer al menos, las siguientes:\n\n• Numeral i) en \" Obligaciones y derechos del concesionario \". Se adiciona el siguiente párrafo:\n\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE 9"
+}

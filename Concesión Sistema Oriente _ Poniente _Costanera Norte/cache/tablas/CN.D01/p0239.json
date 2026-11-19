@@ -1,0 +1,309 @@
+{
+ "documento": "CN.D01",
+ "pagina": 239,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:03",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ITEM",
+    "DESCRIPCIÓN",
+    "UNIDAD",
+    "P. U. (U.F.)"
+   ],
+   "filas": [
+    [
+     "1.11",
+     "Pare",
+     "Un",
+     "1,050"
+    ],
+    [
+     "1.12",
+     "Direcc. oblig.",
+     "Un",
+     "2,140"
+    ],
+    [
+     "1.13",
+     "Próx. Semáforo",
+     "Un",
+     "1,150"
+    ],
+    [
+     "1.14",
+     "Peligro a",
+     "Un",
+     "2,140"
+    ],
+    [
+     "1.15",
+     "Angostamiento",
+     "Un",
+     "1,150"
+    ],
+    [
+     "1.16",
+     "No Adelantar",
+     "Un",
+     "1,910"
+    ],
+    [
+     "1.17",
+     "No Estacionar",
+     "Un",
+     "1,910"
+    ],
+    [
+     "1.18",
+     "No Virar",
+     "Un",
+     "1,910"
+    ],
+    [
+     "1.19",
+     "No Entrar",
+     "Un",
+     "1,910"
+    ],
+    [
+     "1.2",
+     "Sólo Tránsito local",
+     "Un",
+     "2,140"
+    ],
+    [
+     "1.21",
+     "Una Vía a 50 m",
+     "Un",
+     "2,140"
+    ],
+    [
+     "1.22",
+     "Una Vía a 100 m",
+     "Un",
+     "2,140"
+    ],
+    [
+     "1.23",
+     "Una Vía a 200 m",
+     "Un",
+     "2,140"
+    ],
+    [
+     "1.24",
+     "Fin Restricción",
+     "Un",
+     "1,910"
+    ],
+    [
+     "1.25",
+     "Informativa",
+     "Un",
+     "2,990"
+    ],
+    [
+     "1.26",
+     "Pre Señal Pare",
+     "Un",
+     "1,150"
+    ],
+    [
+     "1.27",
+     "Paso Obligado",
+     "Un",
+     "1,150"
+    ],
+    [
+     "2",
+     "Canalizadoras",
+     "",
+     ""
+    ],
+    [
+     "2.1",
+     "Barrera Delineadora",
+     "Ml",
+     "1,120"
+    ],
+    [
+     "2.2",
+     "Cilindro Delineador",
+     "Un",
+     "0,370"
+    ],
+    [
+     "3",
+     "Semáforo de Desvíos",
+     "",
+     ""
+    ],
+    [
+     "3.1",
+     "Tres Lámparas + Adicional",
+     "Un",
+     "4,490"
+    ],
+    [
+     "3.2",
+     "Tres Lámparas",
+     "Un",
+     "2,990"
+    ],
+    [
+     "3.3",
+     "Lámparas en Barreras",
+     "Un",
+     "1,470"
+    ],
+    [
+     "4",
+     "OBRAS",
+     "",
+     ""
+    ],
+    [
+     "4.1",
+     "Pav. Asfáltico Provis.",
+     "M2",
+     "0,300"
+    ],
+    [
+     "4.2",
+     "Levantar Pav. Provis.",
+     "M2",
+     "0,030"
+    ],
+    [
+     "4.3",
+     "Levantar Pav. Actual",
+     "M2",
+     "0,030"
+    ],
+    [
+     "4.4",
+     "Solerillas de Islas",
+     "Ml",
+     "0,090"
+    ],
+    [
+     "4.5",
+     "Malla de Señalización",
+     "Ml",
+     "0,020"
+    ],
+    [
+     "4.6",
+     "Pintura",
+     "M2",
+     "0,090"
+    ],
+    [
+     "4.7",
+     "Gaviones 3x1x1 m",
+     "Un",
+     "0,810"
+    ],
+    [
+     "5",
+     "DEFENSAS",
+     "",
+     ""
+    ],
+    [
+     "5.1",
+     "Def. Camineras tipo \"W\"",
+     "Ml",
+     "4,479"
+    ],
+    [
+     "5.2",
+     "Tambores Plásticos c/agua",
+     "Un",
+     "0,882"
+    ],
+    [
+     "PROYECTO DE CAMBIOS DE SERVICIOS PÚBLICOS CAMBIO DE SERVICIO AGUA POTABLE",
+     "PROYECTO DE CAMBIOS DE SERVICIOS PÚBLICOS CAMBIO DE SERVICIO AGUA POTABLE",
+     "PROYECTO DE CAMBIOS DE SERVICIOS PÚBLICOS CAMBIO DE SERVICIO AGUA POTABLE",
+     "PROYECTO DE CAMBIOS DE SERVICIOS PÚBLICOS CAMBIO DE SERVICIO AGUA POTABLE"
+    ],
+    [
+     "",
+     "1.- MOVIMIENTO DE TIERRAS",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Excavación en zanja en terreno semiduro",
+     "",
+     ""
+    ],
+    [
+     "1.1",
+     "Excavación en zanja de 0-2 m de profundidad",
+     "M3",
+     "0,250"
+    ],
+    [
+     "1.2",
+     "Excavación en zanja de 2-4 m de profundidad",
+     "M3",
+     "0,347"
+    ],
+    [
+     "1.3",
+     "Excavación en zanja de profundidad > de 4 m.",
+     "M3",
+     "0,406"
+    ],
+    [
+     "",
+     "Relleno de excavación en zanja",
+     "",
+     ""
+    ],
+    [
+     "1.4",
+     "Relleno de excavación en zanja compactado a mano con pisón",
+     "M3",
+     "0,114"
+    ],
+    [
+     "1.5",
+     "Relleno de excavación en zanja compactado a máquina",
+     "M3",
+     "0,130"
+    ],
+    [
+     "1.6",
+     "Relleno con cama de arena",
+     "M3",
+     "0,823"
+    ],
+    [
+     "1.7",
+     "Cama de apoyo",
+     "M3",
+     "0,823"
+    ],
+    [
+     "1.8",
+     "Relleno con material seleccionado",
+     "M3",
+     "0,764"
+    ],
+    [
+     "1.9",
+     "Relleno con material común",
+     "M3",
+     "0,360"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

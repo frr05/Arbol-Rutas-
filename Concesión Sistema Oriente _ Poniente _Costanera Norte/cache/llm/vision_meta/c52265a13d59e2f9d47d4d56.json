@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.000964,
+ "usage": {
+  "completion_tokens": 2613,
+  "prompt_tokens": 4413,
+  "total_tokens": 7026,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1778
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 20.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Activity ID\", \"Activity Description\", \"Orig Dur\", \"Early Start\", \"Early Finish\"], \"filas\": [[\"\", \"Modificacion Canal El Carmen\", \"\", \"\", \"\"], [\"PCA060\", \"Anteproyecto\", \"60\", \"07FEB02\", \"07APR02\"], [\"PCA065\", \"Revision y Control Organ. Correspondientes\", \"60\", \"09MAR02\", \"07MAY02\"], [\"PCA070\", \"Revision y Control I.F.\", \"60\", \"09MAR02\", \"07MAY02\"], [\"PCA075\", \"Proyecto Definitivo\", \"75\", \"08APR02\", \"21JUN02\"], [\"PCA080\", \"Aprobacion Organismos Corespondientes\", \"60\", \"08MAY02\", \"06JUL02\"], [\"PCA085\", \"Aprobacion I.F.\", \"65\", \"07JUN02\", \"10AUG02\"], [\"PCA090\", \"Correciones\", \"55\", \"17JUL02\", \"09SEP02\"], [\"PCA095\", \"Aprobacion I.F.\", \"60\", \"06AUG02\", \"04OCT02\"], [\"\", \"Modificacion Canal La Polvora\", \"\", \"\", \"\"], [\"PCA100\", \"Anteproyecto\", \"60\", \"08APR02\", \"06JUN02\"], [\"PCA105\", \"Revision y Control Organ. Correspondientes\", \"60\", \"08MAY02\", \"06JUL02\"], [\"PCA110\", \"Revision y Control I.F.\", \"60\", \"08MAY02\", \"06JUL02\"], [\"PCA115\", \"Proyecto Definitivo\", \"75\", \"07JUL02\", \"19SEP02\"], [\"PCA120\", \"Aprobacion Organismos Corespondientes\", \"60\", \"06AUG02\", \"04OCT02\"], [\"PCA125\", \"Aprobacion I.F.\", \"65\", \"05SEP02\", \"08NOV02\"], [\"PCA130\", \"Correciones\", \"55\", \"15OCT02\", \"08DEC02\"], [\"PCA135\", \"Aprobacion I.F.\", \"60\", \"04NOV02\", \"02JAN03\"], [\"\", \"Modificacion Canal La Punta\", \"\", \"\", \"\"], [\"PCA150\", \"Anteproyecto\", \"60\", \"07JUN02\", \"05AUG02\"], [\"PCA155\", \"Revision y Control Organ. Correspondientes\", \"60\", \"07JUL02\", \"04SEP02\"], [\"PCA160\", \"Revision y Control I.F.\", \"60\", \"07JUL02\", \"04SEP02\"], [\"PCA165\", \"Proyecto Definitivo\", \"75\", \"05SEP02\", \"18NOV02\"], [\"PCA170\", \"Aprobacion Organismos Corespondientes\", \"60\", \"05OCT02\", \"03DEC02\"], [\"PCA175\", \"Aprobacion I.F.\", \"65\", \"04NOV02\", \"07JAN03\"], [\"PCA180\", \"Correciones\", \"55\", \"14DEC02\", \"06FEB03\"], [\"PCA185\", \"Aprobacion I.F.\", \"60\", \"03JAN03\", \"03MAR03\"], [\"\", \"Modificacion Canal San Carlos\", \"\", \"\", \"\"], [\"PCA200\", \"Anteproyecto\", \"60\", \"15AUG01*\", \"13OCT01\"], [\"PCA205\", \"Revision y Control Organ. Correspondientes\", \"60\", \"14SEP01\", \"12NOV01\"], [\"PCA210\", \"Revision y Control I.F.\", \"60\", \"14SEP01\", \"12NOV01\"], [\"PCA215\", \"Proyecto Definitivo\", \"75\", \"14OCT01\", \"27DEC01\"], [\"PCA220\", \"Aprobacion Organismos Corespondientes\", \"60\", \"13DEC01\", \"10FEB02\"]], \"notas\": null}]}"
+}

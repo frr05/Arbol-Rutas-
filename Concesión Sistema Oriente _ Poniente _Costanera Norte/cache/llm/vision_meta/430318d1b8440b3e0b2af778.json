@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:07",
+ "costo": 0.000501,
+ "usage": {
+  "completion_tokens": 302,
+  "prompt_tokens": 4410,
+  "total_tokens": 4712,
+  "completion_tokens_details": {
+   "reasoning_tokens": 132
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 2: Pórticos “Equipamiento Electromecánico Etapa 2”\", \"encabezados\": [\"Denominación\", \"Sentido\", \"Km/ubicación aproximada\", \"Eje / Ramal\"], \"filas\": [[\"P0\", \"O-P\", \"1,033\", \"CN\"], [\"P0\", \"P-O\", \"1,067\", \"CN\"], [\"P8.0\", \"O-P\", \"0,895\", \"KN-CN\"], [\"P8.0\", \"P-O\", \"0,640\", \"C6K\"], [\"P8.1\", \"O-P\", \"0,895\", \"KN-CN\"]], \"notas\": null}]}"
+}

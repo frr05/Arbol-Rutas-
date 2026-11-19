@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:10",
+ "costo": 0.00041,
+ "usage": {
+  "completion_tokens": 643,
+  "prompt_tokens": 2814,
+  "total_tokens": 3457,
+  "completion_tokens_details": {
+   "reasoning_tokens": 529
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\", \"P8\"], \"donde_dice\": \"y pagarse la suma de $7.500.000.000.- (siete mil quinientos millones de pesos)\", \"debe_decir\": \"y pagarse al menos la suma de $7.500.000.000.- (siete mil quinientos millones de pesos)\"}]}"
+}

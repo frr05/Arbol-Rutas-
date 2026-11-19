@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000606,
+ "usage": {
+  "completion_tokens": 824,
+  "prompt_tokens": 4413,
+  "total_tokens": 5237,
+  "completion_tokens_details": {
+   "reasoning_tokens": 485
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACION\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"3 q. GASTOS DE ADMINISTRACI\\u00d3N DE CONSTRUCCI\\u00d3N\", \"3 q. GASTOS DE ADMINISTRACI\\u00d3N DE CONSTRUCCI\\u00d3N\", \"3 q. GASTOS DE ADMINISTRACI\\u00d3N DE CONSTRUCCI\\u00d3N\", \"3 q. GASTOS DE ADMINISTRACI\\u00d3N DE CONSTRUCCI\\u00d3N\", \"3 q. GASTOS DE ADMINISTRACI\\u00d3N DE CONSTRUCCI\\u00d3N\"], [\"NUEVO PROYECTO ESTORIL\", \"GL\", \"1,00\", \"663.983,5100\", \"\"], [\"OBRAS PRID QUE SE ELIMINAN\", \"GL\", \"1,00\", \"-180.934,1600\", \"\"], [\"CONSTRUCCI\\u00d3N COLECTOR DE AGUAS DE LLUVIA\", \"GL\", \"1,00\", \"80.891,7000\", \"\"], [\"1       GASTOS DE ADMINISTRACI\\u00d3N DE CONSTRUCCI\\u00d3N\", \"%\", \"0,72%\", \"563.941,0500\", \"4.060,38\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"4.060,38\"]], \"notas\": null}]}"
+}

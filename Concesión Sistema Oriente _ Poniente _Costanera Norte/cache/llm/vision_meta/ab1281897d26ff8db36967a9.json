@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:12",
+ "costo": 0.00069,
+ "usage": {
+  "completion_tokens": 1354,
+  "prompt_tokens": 4196,
+  "total_tokens": 5550,
+  "completion_tokens_details": {
+   "reasoning_tokens": 229
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PUBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\nITEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\n22 | Provisión de lámparas de semáforos peatonales | Un | 5,200\n23 | Provisión de placa de respaldo para lámpara de 3 cuerpos | Un | 1,820\n24 | Provisión de placa de respaldo para lámpara de 4 cuerpos | Un | 2,260\n25 | Traslado de ubicación de empalme, incluyendo pagos a servicios eléctricos | Un | 9,780\n26 | Instalación de interruptor automático de 10 A en caja de empalme | Un | 0,430\n27 | Prov. e inst. cable NYA D=4 mm, uniendo postes, controlador y empalme | M | 0,030\n28 | Prov. e inst. cable NYA D=16 mm, uniendo postes, controlador y empalme | M | 0,030\n29 | Instalación de fotocelda solar | Un | 0,430\n30 | Montaje de control, segun norma U.O.C.T. | Un | 26,940\n31 | Provisión e instalación de cable TM 2 * 14 AWG acometida empalme-cont. | M | 0,070\n32 | Provisión e instalación de cable TM 3 * 16 AWG entre controlador y lámp. | M | 0,120\n33 | Provisión e instalación de cable TM 4 * 16 AWG entre controlador y lámp. | M | 0,110\n34 | Provisión e instalación de cable TM 10 * 16 AWG entre controlador y lámp. | M | 0,260\n35 | Provisión e instalación de cable TM 12 * 16 AWG entre controlador y lámp. | M | 0,330\n36 | Provisión e instalación de cable TM 15 * 16 AWG entre controlador y lámp. | M | 0,540\n37 | Provisión e instalación de cable TM 7 * 16 AWG entre controlador y lámp. | M | 0,190\n38 | Construcción e instalación de espira de detención | Un | 5,200\n39 | Provisión e instalación cable de instrumentación entre controlador y espira | M | 0,080\n40 | Provisión y montaje de unidad de comunicación O.T.U. | Un | 156,080\n41 | Demarcación cruce | Gl | 11,530\nPROYECTO DE ILUMINACIÓN\nIL-1. | Provisión y colocación de postes |  | \nIL-1.1 | Poste gancho doble (12m) | Un | 19,630\nIL-1.2 | Poste gancho simple (12m) | Un | 17,420\nIL-1.3 | Poste gancho doble (6m) | Un | 13,740\nIL-1.4 | Reubicación de postes | Un | 4,620\nIL-2. | Provisión y colocación de luminarias |  | \nIL-2.1 | Luminarias H/SRP-684 | Un | 6,230\nIL-2.2 | Luminarias HLF-405 | Un | 3,650\nIL-2.3 | Luminarias XRX-001 | Un | 18,600\nIL-2.4 | Luminarias XRX-002/103 | Un | 15,170\nIL-3. | Provisión y colocación de lámparas |  | \nIL-3.1 | Lámpara NA AP 400 W | Un | 0,520\nIL-3.2 | Lámpara NA BP 35 W | Un | 0,840\nIL-3.3 | Lámpara NA BP 90 W | Un | 1,190\nIL-3.4 | Lámpara NA BP 180 W | Un | 0,450\nIL-4.1. | Canalización Subterranea |  | \nIL-4.1.1 | Obras civiles de canalización | M | 0,090\nIL-4.1.2 | Ducto PVC Schedule 40 de 1\" | M | 0,120\nIL-4.1.3 | Ducto PVC Schedule 40 de 1 1/4\" | M | 0,190\nIL-4.2. | Canalización a la vista |  | \nIL-4.2.1 | Obras civiles de canalización | M | 0,070\nIL-4.2.2 | Cañerías de Acero Galvanizado de 1\" | M | 0,110\nIL-4.2.3 | Cañerías de Acero Galvanizado de 1 1/4\" | M | 0,170\nIL-4.2.4 | Cañería de Acero Galvanizado de 1 1/2\" | M | 0,220\n\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE 56"
+}

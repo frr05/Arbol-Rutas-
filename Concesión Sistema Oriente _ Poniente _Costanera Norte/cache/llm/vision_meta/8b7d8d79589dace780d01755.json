@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:17",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 747,
+  "prompt_tokens": 4223,
+  "total_tokens": 4970,
+  "completion_tokens_details": {
+   "reasoning_tokens": 570
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "6. COMUNÍQUESE la presente Resolución a \"Sociedad Concesionaria Costanera Norte\nS.A.\", a la Dirección General de Obras Públicas, a la Coordinación de Concesiones de\nObras Públicas a la División de Explotación de Obras Viales, al Inspector Fiscal de la\nobra y demás servicios que corresponda.\n\nANÓTESE Y COMUNÍQUESE\n\nPATRICIO AGUILERA POBLETE\nINGENIERO CIVIL\nDirector General de Obras Públicas\n\nREPUBLICA DE CHILE\nMINISTERIO DE OBRAS PUBLICAS\nMINISTRO\nV° B° Sr. Ministro de Obras Públicas\n\nREPUBLICA DE CHILE\nMINISTRO\nMINISTERIO DE HACIENDA\nV° B° Sr. Ministro de Hacienda.\n\n4"
+}

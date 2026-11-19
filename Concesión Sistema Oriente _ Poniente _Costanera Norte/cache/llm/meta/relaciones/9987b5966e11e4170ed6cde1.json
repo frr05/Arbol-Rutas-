@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:42",
+ "costo": 0.000189,
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 1342,
+  "total_tokens": 1617,
+  "completion_tokens_details": {
+   "reasoning_tokens": 172
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"3.2.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"El Puntaje en este tramo se calcular\\u00e1 como sigue: P = - S\", \"debe_decir\": \"El Puntaje en este tramo se calcular\\u00e1 como sigue: P = - S - 96\"}]}"
+}

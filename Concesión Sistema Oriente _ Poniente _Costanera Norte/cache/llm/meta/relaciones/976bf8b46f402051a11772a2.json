@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:47",
+ "costo": 0.000975,
+ "usage": {
+  "completion_tokens": 1773,
+  "prompt_tokens": 6199,
+  "total_tokens": 7972,
+  "completion_tokens_details": {
+   "reasoning_tokens": 921
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.5,
+ "texto": "{\"operaciones\": [{\"operacion\": \"agrega_texto\", \"articulo\": \"1.14.3.4\", \"parrafos\": [\"P8\"], \"donde_dice\": \"\", \"debe_decir\": \"Obligaci\\u00f3n de establecer los costos m\\u00e1ximos por gastos de cobranza en el caso de morosidad dentro del marco de la legislaci\\u00f3n vigente, en el momento de producirse dicha morosidad.\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.14.3.4\", \"parrafos\": [\"P12\"], \"donde_dice\": \"un dep\\u00f3sito de hasta UTM 0,25 al momento de\", \"debe_decir\": \"un dep\\u00f3sito de hasta UTM 0,75 al momento de\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.14.3.4\", \"parrafos\": [\"P20\"], \"donde_dice\": \"\\u2022 El concesionario deber\\u00e1 llevar el control de todas las cuentas activas con los cargos vigentes y los que se encuentran vencidos a 30, 60 y 90 d\\u00edas y el total adeudado. El concesionario podr\\u00e1 realizar cargos por morosidad, que pueden devengar hasta el inter\\u00e9s m\\u00e1ximo convencional para operaciones financieras, seg\\u00fan la tasa fijada por la Superintendencia de Bancos e Instituciones Financieras o el organismo que lo reemplace. Tambi\\u00e9n quedar\\u00e1 facultado en el caso que alg\\u00fan usuario de tag incumpla, en al menos dos oportunidades consecutivas, el pago oportuno de la cuenta indicada en el n\\u00famero precedente, de dar aviso por carta certificada de la inhabilitaci\\u00f3n de su o sus tags al moroso y aplicarle el art\\u00edculo 42\\u00b0 de la Ley de Concesiones por evasi\\u00f3n de pago de peaje.\", \"debe_decir\": \"El concesionario deber\\u00e1 llevar el control de todas las cuentas activas con los cargos vigentes y los que se encuentran vencidos a 30, 60 y 90 d\\u00edas y el total adeudado. El concesionario podr\\u00e1 realizar la cobranza por morosidad, con sus respectivos reajuste y podr\\u00e1 aplicar el inter\\u00e9s m\\u00e1ximo convencional para operaciones financieras, seg\\u00fan la tasa vigente fijada por la Superintendencia de Bancos e Instituciones Financieras o el organismo que lo reemplace. El concesionario podr\\u00e1 recargar los gastos de cobranza, sea esta judicial o extrajudicial, siempre que se establezca claramente en el contrato celebrado con el usuario, y/o publicado en el diario oficial, notificando paralelamente en el estado de cuenta m\\u00e1s pr\\u00f3xima u otro medio escrito antes de la aplicaci\\u00f3n de dicho cargo. Tambi\\u00e9n quedar\\u00e1 facultado en el caso de que alg\\u00fan usuario de tag incumpla, en al menos dos oportunidades consecutivas, el pago oportuno de la cuenta indicada en el n\\u00famero precedente, para dar aviso por carta certificada de la inhabilitaci\\u00f3n de su o sus tags al moroso y aplicarle el art\\u00edculo 42\\u00b0 de la Ley de Concesiones por evasi\\u00f3n de pago de peaje. Sin perjuicio de lo anterior, cualquier acci\\u00f3n o cargo que aplique o ejercite el concesionario sobre el usuario, deber\\u00e1 estar dentro del marco de la legalidad vigente al momento de acaecido el hecho.\"}]}"
+}

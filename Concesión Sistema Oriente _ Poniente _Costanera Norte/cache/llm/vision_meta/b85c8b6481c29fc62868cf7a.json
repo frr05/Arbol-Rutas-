@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.00073,
+ "usage": {
+  "completion_tokens": 1550,
+  "prompt_tokens": 4199,
+  "total_tokens": 5749,
+  "completion_tokens_details": {
+   "reasoning_tokens": 109
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.2,
+ "truncado": false,
+ "texto": "ITEM | DESCRIPCION | UNI | P. U. (UF)\nT60102 | 1.1.2 Señal Pare | Un | 3,4626\nT60103 | 1.1.3 Señal Ceda El Paso | Un | 3,0812\nT60104 | 1.1.4 Señal Circular | Un | 2,8366\nT60105 | 1.1.5 Señal Gran Dimension (3 X 2m) | Un | 29,1485\nT60106 | 1.2.1 Señal Preventiva De Salida | Un | 13,8896\nT60107 | 1.2.2 Señal Preventiva De Acceso | Un | 13,8896\nT60108 | 1.2.3 Señal Reduccion De Pistas | Un | 13,8896\nT60109 | 1.2.4 Señal Aumento De Pistas | Un | 13,8896\nT60110 | 1.3.1 Señal Kilometreadora | Un | 2,3181\nT60111 | 1.3.2 Señal Numeracion De Salida | Un | 5,8688\nT60112 | 1.3.3 Señal Informativa 2 Lecturas | Un | 5,6243\nT60113 | 1.3.4 Señal Informativa 3 Lecturas | Un | 6,7980\nT60114 | 1.3.5 Señal Informativa Especial | Un | 29,1485\nT60115 | 1.3.6 Letrero Tipo Bandera | Un | 45,1898\nT60116 | 1.3.7 Letrero Marco 2 Pistas | Un | 43,2335\nT60117 | 1.3.8 Letrero Marco 1 Pista | Un | 22,0081\nT60118 | 1.3.9 Estructura Bandera | Un | 199,3810\nT60119 | 1.3.10 Estructura Marco | Un | 390,9372\nT60201 | 2.1.1 Linea Continua (Acrilica) | M2 | 0,1335\nT60202 | 2.1.2 Linea Segmentada (Term) | M2 | 0,6740\nT60203 | 2.1.3 Demarcacion Lineas 1 X 1 \"D\" | M2 | 0,1335\nT60204 | 2.2.1 Flechas Fin De Pista (T) | M2 | 0,7336\nT60205 | 2.2.2 Flechas Direccionales (T) | M2 | 0,7336\nT60206 | 2.3.1 En \" V \" (Acrilica) | M2 | 0,1673\nT60207 | 2.3.2 Diagonal | M2 | 0,1673\nT60208 | 2.4.1 Linea De Bermas | M2 | 1,5651\nT60301 | 3.1.1 Tachas Tipo \"A\" | Un | 0,1620\nT60302 | 3.1.2 Tachas Tipo \"B\" | Un | 0,1806\nT60303 | 3.1.3 Tachones | Un | 0,9943\nT60304 | 3.1.4 Delineadores Franqueables | Un | 1,7471\nT60305 | 3.1.5 Delineadores Laterales | Un | 0,2637\nT60306 | 3.2.1 Hitos De Arista | Un | 1,0564\nT60307 | 3.2.2 Hitos De Vertice | Un | 5,7515\nT60308 | 3.2.3 Hitos Tubulares | Un | 0,9586\nT60309 | 3.3.1 Delineadores Direccionales | Un | 1,8807\nT60310 | 3.3.2 Delineadores Verticales | Un | 1,7341\nT60311 | 3.3.3 Delineadores De Barrera | Un | 1,6057\nT60401 | 4.1.1 Defensa Tipo 1 A (44 Kn) | MI | 1,0607\nT60402 | 4.1.2 Defensa Tipo 1 B (82 Kn) | MI | 1,6659\nT60403 | 4.1.3 Defensa Tipo 2 (463 Kn) | MI | 6,2422\nT60404 | 4.1.4 Piezas De Transicion | Un | 35,8798\nT60405 | 4.2.1 Valla Peatonal | MI | 1,9012\nT60406 | 4.2.3 Valla Segregatoria | MI | 4,1454\nT60407 | 4.2.3 Rejas | MI | 1,1731\nT60501 | Señal De Limitación Velocidad En Led | Un | 390,6318\nT60502 | Señal Aspa Flecha Led | Un | 390,6318\nT60503 | Señal De Velocidad Anormal | Un | 384,5934\nT60504V | 5.2.2 Panel De Tres Lecturas (Led) | Un | 5.970,8094\nT60505 | Panel Alfanumérico 1 Lectura Led | Un | 2.400,2312\nT60506 | Portico Panel | Un | 1.405,4174\nT60507 | Semáforo Rav S/Columna | Un | 53,5112\nT60508 | Semáforo M Doble En Bocas S/Báculo | Un | 44,6217\nT60601 | Detectores De C O | Un | 59,2291\nT60602 | Opacímetro | Un | 730,0222\nT60603 | Anemómetro Interior Hélice | Un | 88,0234\nT60604 | Anemómetro Exterior Cazoteta | Un | 169,7797\nT60605 | Célula Fotoeléctrica | Un | 30,7937\nT60606 | Gálibo Electrónico | Un | 1.534,5205\nGERMAN MILLAN\nInspector Fiscal"
+}

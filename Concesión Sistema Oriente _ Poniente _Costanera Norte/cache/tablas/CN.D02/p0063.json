@@ -1,0 +1,124 @@
+{
+ "documento": "CN.D02",
+ "pagina": 63,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:04",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "col1",
+    "col2",
+    "col3",
+    "col4",
+    "col5"
+   ],
+   "filas": [
+    [
+     "1.11.3.2",
+     "100",
+     "No entrega de la Boleta Bancaria de Garantía para la realización de nuevas inversiones.",
+     "Cada Día",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "col1",
+    "col2",
+    "col3",
+    "col4",
+    "col5"
+   ],
+   "filas": [
+    [
+     "1.11.3.3",
+     "100",
+     "No entrega de la Boleta Bancaria de Garantía para la realización de nuevas inversiones.",
+     "Cada Día",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "col1",
+    "col2",
+    "col3",
+    "col4",
+    "col5"
+   ],
+   "filas": [
+    [
+     "1.7.9.2.3",
+     "40",
+     "Incumplimiento en el nombramiento del profesional representante del concesionario.",
+     "Cada día",
+     "A contar del décimo día hábil de la notificación por parte del Inspector Fiscal para su nombramiento."
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "col1",
+    "col2",
+    "col3",
+    "col4",
+    "col5"
+   ],
+   "filas": [
+    [
+     "1.4.5, Nº7; 2.4.1",
+     "200",
+     "No implementación o incumplimiento del Plan de Autocontrol por parte de la Sociedad Concesionaria.",
+     "Cada vez",
+     "En caso de aplicación reiterada de esta multa (tres veces) el MOP hará efectiva la garantía establecida en 1.7.2"
+    ],
+    [
+     "1.4.5, Nº 10",
+     "1.000",
+     "Atraso en el plazo ofrecido más las prórrogas autorizadas para la puesta en servicio provisoria de cada tramo",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.8.1.4",
+     "100",
+     "No presentación del Plan de Promoción del Proyecto.",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.8.1.4",
+     "100",
+     "No cumplimiento del Plan de Promoción del Proyecto.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.8.2.1",
+     "20",
+     "Incumplimiento de las instrucciones impartidas por el Inspector Fiscal, a través del Libro de Obras",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.8.2.3",
+     "150",
+     "Atraso en el avance del 4% de la obra",
+     "Cada día",
+     "En dichos avances no se incluirán los pagos que la Sociedad Concesionaria tenga que realizar al MOP. Las Obras que se considerarán en el cálculo de las declaraciones de avance serán las incluidas en el Anexo 9."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

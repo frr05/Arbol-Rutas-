@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:18",
+ "costo": 0.000565,
+ "usage": {
+  "completion_tokens": 734,
+  "prompt_tokens": 4185,
+  "total_tokens": 4919,
+  "completion_tokens_details": {
+   "reasoning_tokens": 496
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "Costanera Norte S.A.\" en señal de aceptación de su contenido, debiendo protocolizar ante el mismo\nuno de los ejemplares. Dentro de los cinco días hábiles siguientes, dos de las transcripciones\ndebidamente suscritas deberán entregarse, una en la Oficina de Partes de la Dirección General de\nObras Públicas y otra en la Coordinación de Concesiones de Obras Públicas, ambas con una copia\nautorizada de la protocolización efectuada.\n\n9. COMUNÍQUESE la presente Resolución a \"Sociedad Concesionaria Costanera Norte S.A.\", a la\nCoordinación de Concesiones de Obras Públicas, a la División de Explotaciónde Obras\nConcesionadas, al Inspector Fiscal y demás servicios que corresponda.\n\nANÓTESE Y COMUNÍQUESE\n[ilegible]\nALBERTO UNDURRAGA VICUÑA\nMINISTRO DE OBRAS PÚBLICAS\nVº Bº Sr. Ministro de Obras Públicas\nVº Bº Sr. Ministro de Hacienda\n\nPágina 5 de 6"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:11",
+ "costo": 0.000855,
+ "usage": {
+  "completion_tokens": 2177,
+  "prompt_tokens": 4196,
+  "total_tokens": 6373,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1157
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 17.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PUBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nSe determinará las distintas alternativas para satisfacer los requerimientos analizados en la etapa de la Ingeniería\nBásica y se definirá los recursos materiales para el óptimo desarrollo de las obras desde un punto de vista técnico y\neconómico.\n\nEn este proyecto se entregará, como mínimo, lo siguiente:\n\n• Informe con antecedentes recopilados\n• Diagramas de planta, fuerza, control e iluminación\n• Diagramas unilineales\n• Diagramas elementales de control\n• Diagramas de detalles\n• Memoria de cálculo\n\nLas instalaciones eléctricas de iluminación, deberán ser canalizadas en forma subterránea o cubiertas en el caso\nde estructuras y túnel.\n\n26. En 2.3.1.1 VIAS NUEVAS , se modifica el artículo de la siguiente manera:\n\n• Se reemplaza la tabla 2-5 por la siguiente:\n\nTabla 2-5\nCalzadas Nuevas eje Costanera Norte\n\nTramo | Vía Expresa | Calle Local\n| Longitud (Km) | Ancho (m) | Longitud (Km) | Ancho (m)\nPuente La Dehesa -- Puente Tabancura | 2,68 | 7,0+7,0 | - | -\nPuente Tabancura -- Puente Centenario | 4,99 | 7,0+7,0 | 0,4 | 7,0\nPuente Centenario -- Bifurcación Bellavista / Sta. María | 2,99 | 10,5+10,5 | - | -\nBifurcación Bellavista / Santa María -- Independencia | 3,75 | 10,5+10,5 | 3,75 | 10,5**\nIndependencia -- Vivaceta | 0,71 | 10,5+10,5 | 0,71 | 12,0**\nVivaceta -- Walker Martínez | 3,09 | 7,0+7,0 | 1,4 | 5,0 *\nWalker Martínez -- Petersen | 5,84 | 7,0+7,0 | 3,57 | 7,0\nPetersen -- Américo Vespucio | 3,41 | 7,0+7,0 | 3,0 | 4,0**--\n(*) ancho de media calzada cuyo perfil final será de 7m.\n(**) ancho promedio de calzada a construir.\n\n• Se agrega el siguiente párrafo despues de la tabla 2-5:\n\n“El Concesionario deberá reponer a su entero costo los pavimentos del eje Bellavista, Artesanos y Gral.\nBorgoño producto de la construcción del túnel, en conjunto con los pavimentos del eje Santa María en el\ntramo comprendido entre Pío Nono y Av. Independencia en una longitud de 1,7 km con un ancho promedio\nde calzada de 10,5 m.”\n\n27. En 2.3.4.1 ILUMINACIÓN se reemplaza el artículo por el siguiente:\n\nEl concesionario implementará a lo largo del Sistema Oriente - Poniente, la iluminación incluida en el proyecto\nreferencial, la cual se extenderá a todos los puentes que se indican en el punto 2.2.2.1, en todas las estructuras\ndesniveladas, nudos y enlaces que se indican en el punto 2.3.2.2, en las zonas de pasarelas de peatones que se\nindican en el punto 2.3.2.3, de manera de garantizar la visibilidad y seguridad de peatones y flujo vehicular,\nestablecida por las normas y recomendaciones vigentes internacionales y/o nacionales en cuantos a todos los\nparámetros de la luminotecnia.\n\n28. En 2.3.5.1 SERVICIOS DE CONTROL Y GESTIÓN DE TRÁFICO modificado por la Circular Aclaratoria N°3,\nse rectifica el artículo de la siguiente manera, letra a) se reemplaza por el siguiente:\n\na) Áreas de atención de Emergencias\n\nEl concesionario debe construir y operar al menos dos áreas para la atención de emergencias, definidas en el\nanteproyecto referencial. La primera para atender la zona oriente - centro emplazada en el portal Bellavista, la\nsegunda para atender la zona poniente - centro emplazada en el portal Vivaceta. Estarán provistas de zonas de\nestacionamiento pavimentadas con un pavimento de iguales características que el de las calles de servicio\ndefinidas en el proyecto, cada una con capacidad para estacionar los vehículos del personal que labore en las\nCIRCULAR ACLARATORIA N°5 SISTEMA ORIENTE - PONIENTE 16"
+}

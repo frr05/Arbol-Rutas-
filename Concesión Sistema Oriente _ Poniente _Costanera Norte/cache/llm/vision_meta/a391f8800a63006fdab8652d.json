@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.00058,
+ "usage": {
+  "completion_tokens": 801,
+  "prompt_tokens": 4195,
+  "total_tokens": 4996,
+  "completion_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nEl sistema de altavoces deberá estar diseñado de modo de generar al interior del túnel al menos seis (6) zonas diferentes, pudiendo transmitirse a cada una de dichas zonas información diferente o la misma información en forma simultánea.\n\nv) Sistema de Adquisición de Datos\n\na) informaciones ambientales\n\nSe deberán instalar a lo largo del túnel instrumentación de campo que incluye sensores de opacidad, detectores ambientales de CO, termómetros ambientales, anemómetros, detectores de presión ambiental.\n\nTodos los instrumentos citados deberán funcionar sobre la base de una técnica ampliamente probada.\n\nLa transmisión de la información se realizará a través de la red de comunicación. Por medio de la instrumentación de campo, el centro de control tendrá:\n\n• Visualización de mediciones en tiempo real\n• Configuración de los parámetros de alarma\n• Representación gráfica de las medidas en tiempo real\n• Visualización en tiempo real de curvas de evolución en el tiempo de las distintas mediciones.\n\nEl tipo de representación gráfica de las curvas (PLOT, AREA, BAR, STACKING BAR, PIE) es también configurable por el operador.\n\na.1) medición de monóxido de carbono CO.\n\nLos niveles de CO máximos permitidos, en función del tiempo de exposición son:\n\nNiveles de CO Máximos (Partes por millón de CO) | Tiempo de Exposición\n100 ppm | 15 minutos\n50 ppm | 30 minutos\n35 ppm | 1 hora\n10 ppm | 8 horas\n\nLos detectores de monóxido de carbono más utilizados actualmente se pueden clasificar en tres clases, según el tipo de análisis que realizan:\n\n• Absorción de la radiación infrarroja.\n• Combustión catalítica.\n• Oxidación electrolítica.\n\nPara conseguir un perfil detallado de la concentración de CO en el interior del túnel no se permitirán tramos de más de 200 m sin toma de medida. Teniendo en cuenta que las bocas del túnel son el punto de mayor concentración, deberá haber una toma de medida a 50 m de las bocas.\n\na.2) medición de la opacidad.\n\nEl parámetro medido por los opacímetros es el llamado factor de Extinción (K).\n\nSe usarán preferentemente opacímetros (o medidores de visibilidad/opacidad) de medición directa, basados en un par de elementos con una separación de entre 20 y 60 m. Estos equipos poseen en un punto un emisor de luz y en el otro un receptor. Comparando el nivel de iluminación recibido en el receptor, con el valor obtenido en condiciones óptimas se calcula la opacidad en el interior del túnel. Con equipos dotados de doble emisor/receptor y controlados por microprocesador se consiguen equipos con autoajuste y gran fiabilidad. Estos aparatos se sitúan aproximadamente una altura de 2,4 m sobre el suelo y una distancia de 400 metros.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 124"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:33",
+ "costo": 0.000541,
+ "usage": {
+  "completion_tokens": 608,
+  "prompt_tokens": 4199,
+  "total_tokens": 4807,
+  "completion_tokens_details": {
+   "reasoning_tokens": 352
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "ANEXO N° 8\nPrograma de Ingenieria\nConvenio Complementario N° 2\nActivity ID | Activity Description | Org Dur | Early Start | Early Finish\nPCA225 | Aprobacion I.F. | 65 | 12JAN02 | 17MAR02\nPCA230 | Correciones | 55 | 21FEB02 | 16APR02\nPCA235 | Aprobacion I.F. | 60 | 13MAR02 | 11MAY02\nStart Date | 01APR00 | CNN4 | AUTOPISTA COSTANERA NORTE\nFinish Date | 25AUG04 | Concesionaria Costanera\nData Date | 18MAY00 | PROGRAMA DE INGENIERIA\nRun Date | 31AUG01 17:41 © Primavera Systems, Inc. | Convenio Complementario N° 2\nSheet 9 of 9\nDate | Revision | Checked | Approved\n25SEP00 | Revision 1 | |\n14MAY01 | Revision 2 (incluye Tunel Bajo Rio Mapocho | |\n30JUL01 | Revision 3 (no incluye fecha inicio Construc | |"
+}

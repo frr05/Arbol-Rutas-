@@ -1,0 +1,290 @@
+{
+ "documento": "CN.D43",
+ "pagina": 60,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:10",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Código",
+    "Descripción",
+    "Dur",
+    "Inicio",
+    "Fin"
+   ],
+   "filas": [
+    [
+     "CONTR0220",
+     "Presentacion Proyecto Definitivo Puentes",
+     "50",
+     "21FEB01A",
+     "18JUL01"
+    ],
+    [
+     "CONTR0230",
+     "Aprobacion Proyecto Definitivo Puentes I.F.",
+     "30",
+     "19JUL01",
+     "22AUG01"
+    ],
+    [
+     "CONSTRUCCION",
+     "CONSTRUCCION",
+     "CONSTRUCCION",
+     "CONSTRUCCION",
+     "CONSTRUCCION"
+    ],
+    [
+     "San Francisco (1a Etapa)",
+     "San Francisco (1a Etapa)",
+     "San Francisco (1a Etapa)",
+     "San Francisco (1a Etapa)",
+     "San Francisco (1a Etapa)"
+    ],
+    [
+     "SANF0005",
+     "Accesos a la obra",
+     "13",
+     "02JUL01*",
+     "16JUL01"
+    ],
+    [
+     "SANF0020",
+     "Fundacion",
+     "65",
+     "17JUL01",
+     "29SEP01"
+    ],
+    [
+     "SANF0030",
+     "Pilas y estribos",
+     "65",
+     "01AUG01",
+     "15OCT01"
+    ],
+    [
+     "SANF0040",
+     "Superestructura",
+     "91",
+     "01OCT01",
+     "14JAN02"
+    ],
+    [
+     "SANF0050",
+     "Iluminacion y Ornamentacion",
+     "78",
+     "15JAN02",
+     "15APR02"
+    ],
+    [
+     "SANF0060",
+     "Accesos provisorios al Puente",
+     "52",
+     "15JAN02",
+     "15MAR02"
+    ],
+    [
+     "SANF0070",
+     "Accesos definitivos al Puente",
+     "143",
+     "15JAN02",
+     "29JUN02"
+    ],
+    [
+     "Puente Tabancura",
+     "Puente Tabancura",
+     "Puente Tabancura",
+     "Puente Tabancura",
+     "Puente Tabancura"
+    ],
+    [
+     "TABAN0090",
+     "Accesos a la obra",
+     "13",
+     "23AUG01",
+     "06SEP01"
+    ],
+    [
+     "TABAN0100",
+     "Fundacion",
+     "104",
+     "07SEP01",
+     "05JAN02"
+    ],
+    [
+     "TABAN0110",
+     "Pilas y estribos",
+     "104",
+     "22SEP01",
+     "21JAN02"
+    ],
+    [
+     "TABAN0120",
+     "Superestructura",
+     "156",
+     "22NOV01",
+     "22MAY02"
+    ],
+    [
+     "TABAN0130",
+     "Iluminacion y Ornamentacion",
+     "78",
+     "23MAY02",
+     "21AUG02"
+    ],
+    [
+     "TABAN0140",
+     "Accesos provisorios al Puente",
+     "52",
+     "23APR02",
+     "21JUN02"
+    ],
+    [
+     "TABAN0150",
+     "Accesos definitivos al Puente",
+     "156",
+     "23APR02",
+     "21OCT02"
+    ],
+    [
+     "Puente Av. La Paz",
+     "Puente Av. La Paz",
+     "Puente Av. La Paz",
+     "Puente Av. La Paz",
+     "Puente Av. La Paz"
+    ],
+    [
+     "LAPAZ0200",
+     "Fundacion",
+     "104",
+     "07SEP01",
+     "05JAN02"
+    ],
+    [
+     "LAPAZ0220",
+     "Superestructura",
+     "78",
+     "07JAN02",
+     "06APR02"
+    ],
+    [
+     "LAPAZ0230",
+     "Iluminacion y Ornamentacion",
+     "78",
+     "08APR02",
+     "06JUL02"
+    ],
+    [
+     "LAPAZ0240",
+     "Accesos definitivos al Puente",
+     "78",
+     "08APR02",
+     "06JUL02"
+    ],
+    [
+     "Puente Petersen (1a Etapa)",
+     "Puente Petersen (1a Etapa)",
+     "Puente Petersen (1a Etapa)",
+     "Puente Petersen (1a Etapa)",
+     "Puente Petersen (1a Etapa)"
+    ],
+    [
+     "PETER0290",
+     "Accesos a la obra",
+     "13",
+     "07SEP01",
+     "21SEP01"
+    ],
+    [
+     "PETER0300",
+     "Fundacion",
+     "104",
+     "22SEP01",
+     "21JAN02"
+    ],
+    [
+     "PETER0310",
+     "Pilas y estribos",
+     "104",
+     "08OCT01",
+     "05FEB02"
+    ],
+    [
+     "PETER0320",
+     "Superestructura",
+     "104",
+     "07DEC01",
+     "06APR02"
+    ],
+    [
+     "PETER0330",
+     "Iluminacion y Ornamentacion",
+     "78",
+     "08APR02",
+     "06JUL02"
+    ],
+    [
+     "PETER0340",
+     "Accesos provisorios al Puente",
+     "52",
+     "08MAR02",
+     "07MAY02"
+    ],
+    [
+     "PETER0350",
+     "Accesos definitivos al Puente",
+     "156",
+     "08MAR02",
+     "05SEP02"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Date",
+    "Revision",
+    "Checked",
+    "Approved"
+   ],
+   "filas": [
+    [
+     "08JUN01",
+     "Revision 2",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Start Date",
+     "01JAN01"
+    ],
+    [
+     "Finish Date",
+     "21OCT02"
+    ],
+    [
+     "Data Date",
+     "01JUN01"
+    ],
+    [
+     "Run Date",
+     "20JUN01 09:02"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

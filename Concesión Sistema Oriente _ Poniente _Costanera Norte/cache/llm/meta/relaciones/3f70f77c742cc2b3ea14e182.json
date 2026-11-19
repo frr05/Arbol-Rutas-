@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:58",
+ "costo": 0.000614,
+ "usage": {
+  "completion_tokens": 551,
+  "prompt_tokens": 5037,
+  "total_tokens": 5588,
+  "completion_tokens_details": {
+   "reasoning_tokens": 296
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P11\"], \"texto_nuevo\": [1937, 1937]}, {\"articulo\": \"1.13.2\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P6\"], \"texto_nuevo\": [1939, 1939]}, {\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P13\"], \"texto_nuevo\": [1941, 1951]}, {\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P15\"], \"texto_nuevo\": [1953, 1953]}, {\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P16\"], \"texto_nuevo\": [1955, 1955]}, {\"articulo\": \"1.13.2\", \"operacion\": \"elimina\", \"parrafos\": [\"P20\"]}]}"
+}

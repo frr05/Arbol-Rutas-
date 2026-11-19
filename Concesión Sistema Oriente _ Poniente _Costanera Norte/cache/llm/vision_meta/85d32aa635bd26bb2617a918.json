@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000716,
+ "usage": {
+  "completion_tokens": 1480,
+  "prompt_tokens": 4199,
+  "total_tokens": 5679,
+  "completion_tokens_details": {
+   "reasoning_tokens": 754
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "• Normas de la Dirección de Vialidad emitidas según DFL MOP N° 850 de 1997, texto refundido,\ncoordinado y sistematizado de la Ley N° 15.840 de 1964, Orgánica del MOP y del DFL MOP N° 206 de\n1960, Ley de Caminos.\n• Ley de Concesiones de Obras Públicas DFL MOP N° 164 de 1991, cuyo texto actual fija el DS MOP\nN° 900 de 1996.\n• DS MOP N° 956 de 1997, Reglamento de la Ley de Concesiones\n\nEn especial serán aplicables las normas legales que regulan:\n\n• Peso máximo por eje.\n• Dimensiones máximas de vehículos autorizadas.\n• Transportes especiales.\n• Velocidades máximas y mínimas de circulación.\n• Tipos de vehículos que pueden circular por la obra vial.\n• Otros aspectos relacionados con la circulación en la obra vial concesionada.\n• Normas particulares relativas a la circulación dentro de túneles.\n\n2.5.5 CIRCULACIÓN DE VEHÍCULOS ESPECIALES.\n\n2.5.5.1 VEHÍCULOS CON SOBREPESO.\n\nLos vehículos con sobrepeso no podrán transitar por la vía concesionada, salvo en casos de excepción debidamente\ncalificados y tratándose de cargas indivisibles, siempre y cuando cuenten con una autorización previa otorgada por\nla Dirección de Vialidad del MOP y comunicación anticipada por escrito del Usuario a la Concesionaria, acompañan-\ndo copia de la autorización respectiva y sólo cuando sea autorizada por la Concesionaria en horario nocturno o días\ndomingos o festivos, siempre fuera de horario de punta. La restricción señalada será advertida al Usuario mediante\nel uso de señalética reglamentaria.\n\n2.5.5.2 VEHÍCULOS CON SOBRETAMAÑO.\n\nLos vehículos con sobre tamaño no podrán transitar por la vía concesionada, salvo en casos de excepción debida-\nmente calificados y tratándose de cargas indivisibles, siempre y cuando cuenten con una autorización previa otor-\ngada por la Dirección de Vialidad del MOP y comunicación anticipada por escrito del Usuario a la Concesionaria,\nacompañando copia de la autorización respectiva y sólo cuando sea autorizada por la Concesionaria en horario\nnocturno, o días domingos o festivos, siempre fuera de horario de punta. La restricción señalada será advertida al\nUsuario mediante el uso de señalética reglamentaria.\n\n2.5.5.3 VEHÍCULOS DE TRANSPORTE DE SUSTANCIAS PELIGROSAS.\n\nNo serán admitidos a circular en los túneles de la obra en concesión, bajo ninguna circunstancia.\n\nLos vehículos que transporten sustancias peligrosas podrán circular en los tramos de la obra en concesión que no\ntenga túnel, sólo en casos de excepción debidamente calificados por la Sociedad Concesionaria cuando cuenten\ncon una autorización previa y escrita, otorgada por comunicación anticipada por escrito del Usuario o empresa que\nefectúe el flete, el Ministerio de Transporte y Telecomunicaciones o autoridad competente en esta materia. En es-\ntos casos deberán circular en horario nocturno, en días domingos o festivos, siempre, fuera de horario de punta. La\nrestricción señalada será advertida al Usuario mediante el uso de señalética reglamentaria.\n\n. 22 ."
+}

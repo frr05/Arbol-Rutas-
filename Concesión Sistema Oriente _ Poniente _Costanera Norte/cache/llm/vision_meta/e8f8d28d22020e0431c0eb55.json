@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000538,
+ "usage": {
+  "completion_tokens": 590,
+  "prompt_tokens": 4195,
+  "total_tokens": 4785,
+  "completion_tokens_details": {
+   "reasoning_tokens": 193
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n1.14.3.5 CAMBIOS EN EL SISTEMA DE COBRO\n\nCon anterioridad a la Autorización de Puesta en Servicio Provisoria correspondiente al primer tramo de la obra que entre en operación, el concesionario podrá someter a la aprobación del MOP, la utilización de un sistema de cobro de tarifas distinto al propuesto en su Oferta Técnica, fundando su petición en el avance o evolución que haya experimentado la tecnología de cobro a esa época. De ser aprobada la nueva proposición, para la puesta en operación de la tecnología alternativa se exigirá igualmente el cumplimiento de las condiciones de servicio mínimas establecidas en este artículo, siendo el costo de su implementación de exclusivo cargo del concesionario. En ningún caso se autorizará el uso de un sistema de cobro de tarifas que permita constituir un monopolio en la provisión de los equipos o elementos necesarios para su implementación.\n\nSi a futuro, y sin perjuicio de lo señalado con anterioridad en este punto de las Bases, uno o varios concesionarios de obras públicas propusieran al MOP un cambio tecnológico del sistema de cobro de tarifas incompatible con el que se estuviese utilizando hasta ese momento, y su proposición fuese aceptada, el costo de su implementación será de exclusivo cargo del o los concesionarios que lo propusieron. Este cambio tecnológico debe abarcar a todos aquellos usuarios o dueños de vehículos que posean tags o transponders, ya sea que les hayan sido entregados tanto por él o los concesionarios que proponen el cambio de tecnología, como por cualquier otro concesionario, organismo o institución y, también, deberá considerar a todas las instalaciones viales de cobro de tarifas compatibles que hayan sido autorizadas por el MOP u otro organismo competente del Estado.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 106"
+}

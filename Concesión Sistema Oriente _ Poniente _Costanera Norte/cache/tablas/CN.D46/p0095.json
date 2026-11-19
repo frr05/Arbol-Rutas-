@@ -1,0 +1,302 @@
+{
+ "documento": "CN.D46",
+ "pagina": 95,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:13",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "DESIGNACIÓN",
+    "UNI",
+    "CANT.",
+    "P.U.",
+    "TOTAL UF"
+   ],
+   "filas": [
+    [
+     "1.2 OBRA DE ESTACIONAMIENTO BORDE RÍO",
+     "1.2 OBRA DE ESTACIONAMIENTO BORDE RÍO",
+     "1.2 OBRA DE ESTACIONAMIENTO BORDE RÍO",
+     "1.2 OBRA DE ESTACIONAMIENTO BORDE RÍO",
+     "1.2 OBRA DE ESTACIONAMIENTO BORDE RÍO"
+    ],
+    [
+     "1 PREPARACIÓN DE LA FAJA",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1.1 Remoción de Cercos",
+     "ML",
+     "109,00",
+     "0,0956",
+     "10,42"
+    ],
+    [
+     "1.2 Remoción de Árboles",
+     "C/U",
+     "12,00",
+     "1,5275",
+     "18,33"
+    ],
+    [
+     "2 MOVIMIENTO DE TIERRA",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.1 Roce, Despeje y Limpieza de la Faja",
+     "KM",
+     "0,20",
+     "48,2190",
+     "9,64"
+    ],
+    [
+     "2.2 Terminación y Limpieza de la Plataforma",
+     "KM",
+     "0,20",
+     "23,1629",
+     "4,63"
+    ],
+    [
+     "2.3 Excavacion de Corte en Terreno Común",
+     "M3",
+     "800,00",
+     "0,3379",
+     "270,32"
+    ],
+    [
+     "2.4 Retiro y Transporte de Excedentes (TCN)",
+     "M3",
+     "800,00",
+     "0,5173",
+     "413,84"
+    ],
+    [
+     "2.5 Terraplenes",
+     "M3",
+     "4.000,00",
+     "0,2322",
+     "928,80"
+    ],
+    [
+     "2.6 Escarpe",
+     "M3",
+     "413,00",
+     "0,2262",
+     "93,42"
+    ],
+    [
+     "2.7 Retiro y Transporte de Excedentes (Escarpe)",
+     "M3",
+     "413,00",
+     "0,5173",
+     "213,64"
+    ],
+    [
+     "3 PAVIMENTACIÓN",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.1 Preparación de la Subrasante",
+     "M2",
+     "4.044,00",
+     "0,0211",
+     "85,33"
+    ],
+    [
+     "3.2 5.402 Base Ganular Chancada CBR > 80%",
+     "M3",
+     "593,00",
+     "0,8399",
+     "498,06"
+    ],
+    [
+     "3.3 5.501 Imprimación Bituminosa",
+     "M2",
+     "3.910,00",
+     "0,0148",
+     "57,87"
+    ],
+    [
+     "3.4 5.507 Tratamiento Superficial Doble",
+     "M2",
+     "3.910,00",
+     "0,0784",
+     "306,54"
+    ],
+    [
+     "3.5 Suministro Y Colocación Soleras Tipo A",
+     "ML",
+     "604,00",
+     "0,8167",
+     "493,29"
+    ],
+    [
+     "3.6 Maicillo (Berma)",
+     "M2",
+     "638,00",
+     "0,0636",
+     "40,58"
+    ],
+    [
+     "3.7 5.605 Construcción de Aceras",
+     "M2",
+     "137,00",
+     "0,3082",
+     "42,22"
+    ],
+    [
+     "4 ELEMENTOS DE CONTROL Y SEGURIDAD",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.1 2.1.1 Línea Contínua (Acrílica)",
+     "M2",
+     "160,00",
+     "0,1335",
+     "21,36"
+    ],
+    [
+     "4.2 2.2.2 Flechas Direccionales (T) (Demarcación y Flechas)",
+     "M2",
+     "20,00",
+     "0,7336",
+     "14,67"
+    ],
+    [
+     "4.3 1.1.2 Señal Pare (Señales)",
+     "C/U",
+     "2,00",
+     "3,4626",
+     "6,93"
+    ],
+    [
+     "4.4 4.2.1 Valla Peatonal (Cerco Lado Río)",
+     "ML",
+     "205,00",
+     "1,9012",
+     "389,75"
+    ],
+    [
+     "4.5 Lomo de Toro",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.5.1 5.511.A Pavimento de Hormigón",
+     "M3",
+     "0,75",
+     "4,2076",
+     "3,16"
+    ],
+    [
+     "4.5.2 2.3.2 Pintura Diagonal",
+     "M2",
+     "31,50",
+     "0,1673",
+     "5,27"
+    ],
+    [
+     "5 OBRAS DE DRENAJE",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5.1 Embudos para Bajadas de Agua",
+     "C/U",
+     "3,00",
+     "9,4967",
+     "28,49"
+    ],
+    [
+     "5.2 Tubo Corrugado Media Caña D=0,8 m",
+     "ML",
+     "45,00",
+     "3,1616",
+     "142,27"
+    ],
+    [
+     "6 RESTITUCIÓN ÁREA DE TRABAJO",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Paisajismo Estacionamientos (No Incluye Plazoleta Bifurcación)",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6.1 Pasto",
+     "M2",
+     "638,00",
+     "0,1712",
+     "109,23"
+    ],
+    [
+     "6.2 Peumo (Árboles)",
+     "C/U",
+     "15,00",
+     "1,0765",
+     "16,15"
+    ],
+    [
+     "6.3 Tierra De Hoja",
+     "M3",
+     "15,00",
+     "0,8803",
+     "13,20"
+    ],
+    [
+     "6.4 Tierra Vegetal",
+     "M3",
+     "128,00",
+     "0,4890",
+     "62,59"
+    ],
+    [
+     "7 PROYECTO DE INGENIERÍA",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "7.1 Proyecto Estructutal y Vial",
+     "GL",
+     "1,00",
+     "200,0000",
+     "200,00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "SUBTOTAL",
+     "4.500,00"
+    ]
+   ],
+   "notas": "NOTAS: 1.- No se considera ningún Cambio de Servicio"
+  }
+ ]
+}

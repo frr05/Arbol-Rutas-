@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 1008,
+  "prompt_tokens": 4195,
+  "total_tokens": 5203,
+  "completion_tokens_details": {
+   "reasoning_tokens": 140
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n | 3.- OBRAS DE HORMIGÓN |  | \n | Muros de contención pozos |  | \n3.1 | Muros de contención | Gl | 714,286\n | Construcción de tubo de hormigón armado de diámetro 1,75 m. |  | \n3.2 | Tubo hormigón armado D=1,75 m | Ml | 21,770\n | 4.- CÁMARAS DE INSPECCIÓN |  | \n | Cámaras especiales |  | \n4.1 | Cámaras hormigón | Nº | 200,000\n4.2 | Tapa hormigón | Nº | 4,085\n4.3 | Chimenea prefabricada (D=600 mm h=0,6 m) | Nº | 1,426\n4.4 | Escalines (3/4\") | Nº | 0,229\n | Rotura y reposición de pavimentos |  | \n4.5 | Rotura y reposición de pavimentos | M2 | 1,564\n | Losetas de hormigón |  | \n4.6 | Losetas de hormigón | Nº | 6,019\n | Machones de anclaje |  | \n4.7 | Machones de hormigón | Nº | 1,950\n | Tapas para cámaras |  | \n4.8 | Tapas para cámaras | Nº | 10,972\n | Afianzamiento de grifos |  | \n4.9 | Afianzamiento de grifos | Nº | 2,469\nCAMBIO DE SERVICIO ALCANTARILLADO\n | 1.- MOVIMIENTO DE TIERRAS |  | \n | Excavación en zanja en terreno semiduro |  | \n1.1 | Excavación en zanja de 0-2 m de profundidad | M3 | 0,250\n1.2 | Excavación en zanja de 2-4 m de profundidad | M3 | 0,347\n1.3 | Excavación en zanja de 4-7 m de profundidad | M3 | 0,406\n | Relleno de excavación en zanja |  | \n1.4 | Relleno de excavación en zanja compactado a mano con pisón | M3 | 0,114\n1.5 | Relleno de excavación en zanja compactado a máquina | M3 | 0,130\n1.6 | Relleno con cama de arena | M3 | 0,823\n | Retiro y transporte de excedentes |  | \n1.7 | Retiro y transporte de excedentes | M3 | 0,187\n | 2.- CONSTRUCCIÓN COLECTOR |  | \n | Construcción de cajón de hormigón armado |  | \n2.1 | Hormigón H30 | M3 | 5,550\n2.2 | Fierro A-44-28H | M3 | 0,053\n2.3 | Emplantillado e=0,05 m. Hormigón H5 | M3 | 1,559\n2.4 | Moldaje | M2 | 0,471\n | 3.- SUMINISTRO PIEZAS ESPECIALES |  | \n | Tapón Gibault |  | \n3.1 | Tapón Gibault D=100 mm | Nº | 1,715\n | Uniones Gibault |  | \n3.2 | D=100 mm | Nº | 1,141\n | Transporte interno, colocación y prueba |  | \n | de piezas especiales |  | \n | Uniones Gibault completas |  | \n3.3 | D=100 mm | Nº | 0,302\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 241"
+}

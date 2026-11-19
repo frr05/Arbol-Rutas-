@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 168,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 764,
+ "segundos": 12.0,
+ "fecha": "2026-11-18 22:05",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 564,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n• Informe de estado de cuenta por cliente.\n• Estadística del tiempo de disponibilidad y procesamiento de transacciones.\n• Estadística del tiempo de procesamiento de imágenes de infractores.\n• Informe sobre el estado de los transponders.\n• Informe diario sobre morosidad.\n• Informe de datos de clientes y cuentas.\n• Informe de administración de inventario.\n• Y todos los informes que sean necesarios para el buen cumplimiento de la gestión de atención a clientes.\n\n2.2.2.13.5.5 RECAUDACIÓN\n\n2.2.2.13.5.5.1 PROCEDIMIENTO\nEl concesionario podrá tener sistemas que acepten pagos con tarjetas de débito y crédito, para lo cual sistema deberá sustentar autorizaciones en línea. Las autorizaciones en línea deberán ser recibidas y procesadas a través de terminales de puntos de venta con la capacidad de comunicarse con el centro de atención a clientes.\n\nTodas las transacciones de pago u otras transacciones financieras se registrarán en la base de datos junto con información sobre la identificación del empleado receptor y un timbre de fecha y hora.\n\n2.2.2.13.5.5.2 CUENTAS DE CLIENTES\nEl concesionario deberá considerar que el sistema atención a clientes, permita cambiar información del cliente en línea, como por ejemplo: dirección comercial y particular. Manteniendo una historia de todos los cambios realizados. Adicionalmente, se deberán poder generar reportes (en pantalla y/o impresos) para mostrar la historia financiera de la cuenta o el uso histórico de un transponder específico o de todos los transponders asignados a una cuenta. Todos los pagos y cargos sobre una cuenta deberán ser registrados y debidamente acreditados. El sistema deberá también permitir el manejo eficaz de reclamos o solicitudes de clientes a través del sistema de respuesta por voz, internet o de un representante del sistema de atención a clientes. Todas las consultas y reclamos de clientes deberán quedar documentadas, para fines de auditoría y seguimiento.\n\nLas cuentas podrán ser abiertas, suspendidas o cerradas. Cuando se cierre una cuenta, la información relacionada con la cuenta no se podrá borrar del sistema hasta que un auditor del MOP lo autorice. Luego un proceso de purga borrará los registros relacionados con las cuentas cerradas y los grabará en una cinta de archivo o medio de respaldo.\n\nEl concesionario deberá conservar toda la correspondencia escrita, registros financieros y registros de transacciones relevantes para cada cuenta establecida, durante un período de a lo menos seis años. El sistema deberá contar con controles internos para facilitar la correcta emisión de reportes y conservación de transacciones financieras, garantizándole así al MOP que todos los registros son adecuadamente manejados y mantenidos.\n\n2.2.2.13.5.3 CONTROL DEL ESTADO DE LAS CUENTAS\nEl concesionario deberá considerar que el sistema tendrá a lo menos que controlar tres típicos tipos de cuentas, como las son:\n\n• Pago Anticipado o Prepago\n• Pago Diferido o Postpago\n• Cuentas que no generan Ingresos por transacciones.\n\nEl concesionario deberá considerar que a lo menos cada tres meses se deberá realizar un informe automático de cada cuenta. En dicho informe se detallará la historia cronológica completa de todas las transacciones relacionadas con esa cuenta para el período de información precedente. El informe mostrará el saldo inicial y final de la cuenta. También mostrará las transacciones, los pagos, etc. en el orden en que ocurrieron.\n\nEl concesionario deberá permitir a los clientes que tengan acceso por medio automáticos a sus cuentas todas las veces que desee.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 167"
+}

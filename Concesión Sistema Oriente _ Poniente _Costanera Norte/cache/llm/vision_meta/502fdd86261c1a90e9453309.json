@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:16",
+ "costo": 0.000681,
+ "usage": {
+  "completion_tokens": 1295,
+  "prompt_tokens": 4223,
+  "total_tokens": 5518,
+  "completion_tokens_details": {
+   "reasoning_tokens": 681
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.7,
+ "truncado": false,
+ "texto": "- La Resolución DGOP Nº 927 (Exenta), de fecha 12 de abril de 2005, modifica por\nrazones de interés público y urgencia, obras y servicios que indica en la obra pública\nfiscal denominada \"Sistema Oriente - Poniente\".\n\n- La Resolución DGOP Nº 3709 (Exenta), de fecha 30 de noviembre de 2005, que\nmodifica sistema complementario transitorio del sistema electrónico de cobro de peajes\ndel contrato de concesión de la obra pública fiscal denominada \"Sistema Oriente --\nPoniente\".\n\n- Las Bases de Licitación del Contrato de Concesión \"Sistema Oriente - Poniente\".\n\n- La Resolución Nº 520 de 1996, de la Contraloría General de la República que fijó el\ntexto refundido, coordinado y sistematizado de la Resolución Nº 55 de 1992.\n\n\nCONSIDERANDO:\n\n- Que mediante Resolución DGOP Nº 927 (Exenta), de fecha 12 de abril de 2005, se\nmodificó por razones de interés público y urgencia, obras y servicios que indican en la\nobra pública fiscal denominada \"Sistema Oriente -- Poniente\".\n\n- Que el artículo 1.14.1, punto 3 de las Bases de Licitación señala que la sociedad\nconcesionaria podrá ofrecer un sistema complementario, en ningún caso sustitutivo a la\ntecnología electrónica de cobro de peajes, destinado al cobro de tarifas a aquellos\nusuarios poco frecuentes o que no deseen utilizar el tag, pudiendo optar por aplicar un\ncobro fijo por día denominado \"Pase Diario\".\n\n- Que se encuentran en etapa de operación las obras públicas fiscales denominadas\n\"Sistema Norte-Sur\" y \"Sistema Américo Vespucio Sur, Ruta 78 - Av. Grecia\" y en\netapa de construcción la obra pública concesionada denominada \"Sistema Américo\nVespucio Nor-Poniente, Av. El Salto - Ruta 78\", todas ellas vías urbanas en las cuales se\nutilizará un sistema electrónico de cobro de peajes interoperable, mediante la utilización\ndel dispositivo tag o transponder.\n\n- Que el Protocolo de Acuerdo mencionado en los vistos, las sociedades concesionarias\nacordaron la necesidad de la existencia de un pase diario único para las cuatro\nconcesiones urbanas, la regulación necesaria para repartir los fondos recaudados y la\nforma de ajustar el precio del Pase Diario Único.\n\n- Que existe interés público comprometido en la existencia de un Pase Diario Único\nInteroperable, el cual requiere ser implementado con urgencia, atendido el estado de\nejecución de las concesiones urbanas mencionadas precedentemente.\n\n- Que, existe urgencia en la tramitación de esta Resolución, debido a que; la suscripción\nde un Convenio Complementario involucra tiempos mayores a los necesarios para el\nprocedimiento que se acoge en este acto administrativo."
+}

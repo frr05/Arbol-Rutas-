@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:54",
+ "costo": 0.000611,
+ "usage": {
+  "completion_tokens": 957,
+  "prompt_tokens": 4199,
+  "total_tokens": 5156,
+  "completion_tokens_details": {
+   "reasoning_tokens": 412
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "32\n6 | ACTIVIDADES DE LA EXPLOTACIÓN Y CONSERVACIÓN DE LA OBRA\n\nAtención al usuario\nDurante el 2013, se registró un total de 727.482\ncontactos con usuarios a través de los distin-\ntos canales. Respecto de la atención de público\npresencial, en su gran mayoría motivado por el\narriendo de un Televía, significó un incremento\nde un 52% respecto al año anterior. (derecha)\n\nCANAL DE COMUNICACIÓN (Nº DE CONTACTOS)\n430.000\n400.000\n370.000\n340.000\n310.000\n280.000\n250.000\n220.000\n190.000\n160.000\n130.000\n100.000\n70.000\n40.000\n296.884\n278.927\n257.936\n406.057\n36.606\n42.498\nCall Center\nPresencial\nCorreo Electrónico\nTotal 2012 601.426 2013 727.482\n\nVÍA DE RECLAMOS\n |  |  | Vía de reclamos |  | \nMes | Nº de documentos de cobro | Nº de reclamos | Libro reclamos | Centro Atención al Usuario (CAC) | Web\nEnero | 702.496 | 569 | 35 | 513 | 21\nFebrero | 690.519 | 452 | 27 | 411 | 14\nMarzo | 693.638 | 482 | 22 | 430 | 30\nAbril | 710.487 | 675 | 17 | 608 | 50\nMayo | 714.429 | 624 | 10 | 576 | 38\nJunio | 709.919 | 597 | 11 | 558 | 28\nJulio | 718.339 | 642 | 16 | 575 | 51\nAgosto | 735.492 | 598 | 21 | 543 | 34\nSeptiembre | 735.311 | 469 | 11 | 415 | 43\nOctubre | 724.883 | 666 | 20 | 608 | 38\nNoviembre | 741.970 | 449 | 14 | 379 | 56\nDiciembre | 794.163 | 584 | 26 | 476 | 82\nTotal | 8.671.646 | 6.807 | 230 | 6.092 | 485"
+}

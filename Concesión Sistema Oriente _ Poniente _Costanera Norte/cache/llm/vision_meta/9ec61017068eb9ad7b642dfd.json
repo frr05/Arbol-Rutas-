@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.000884,
+ "usage": {
+  "completion_tokens": 2213,
+  "prompt_tokens": 4413,
+  "total_tokens": 6626,
+  "completion_tokens_details": {
+   "reasoning_tokens": 714
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCION\", \"UNI\", \"P. U. (UF)\"], \"filas\": [[\"T10340\", \"Estructuras Soportantes\", \"M2\", \"2,0541\"], [\"T10350\", \"Estructuras De Cubierta\", \"M2\", \"0,5478\"], [\"T10360\", \"Cubierta\", \"M2\", \"0,7474\"], [\"T10370\", \"Base De Radier\", \"M2\", \"0,0826\"], [\"T10380\", \"Radier\", \"M2\", \"0,3918\"], [\"T10400\", \"Remocion Pavimento Asfáltico\", \"M2\", \"0,0866\"], [\"T10410\", \"Escarpe\", \"M3\", \"0,3893\"], [\"T10420\", \"Corte En Terreno Común\", \"M3\", \"0,2908\"], [\"T10430\", \"Terraplén\", \"M3\", \"0,2670\"], [\"T10440\", \"Preparación Subrasante\", \"M2\", \"0,0206\"], [\"T10450\", \"Base Chancada C B R > 80%\", \"M3\", \"0,7855\"], [\"T10460\", \"Imprimación Asfáltica\", \"M2\", \"0,0148\"], [\"T10470\", \"Concreto Asfáltico\", \"M3\", \"3,7230\"], [\"T10480\", \"Demarcación De Pavimento\", \"Gl\", \"39,1255\"], [\"T11.1\", \"Escarpe\", \"M3\", \"0,2262\"], [\"T11.2\", \"Excavacion De Corte En Tcn\", \"M3\", \"0,1725\"], [\"T11.3\", \"Terraplenes\", \"M3\", \"0,2322\"], [\"T11.4\", \"Preparacion De La Subrasante\", \"M2\", \"0,0211\"], [\"T11.5\", \"Saneamiento Superficial\", \"Ml\", \"8,8033\"], [\"T11110\", \"Excavación\", \"M3\", \"0,3665\"], [\"T11120\", \"Hormigón H-20\", \"M3\", \"12,2597\"], [\"T12.1\", \"Demolicion De Losas\", \"M2\", \"0,3116\"], [\"T12.2\", \"Excavacion Para Drenaje\", \"M3\", \"0,5522\"], [\"T12.3\", \"Relleno Estructural\", \"M3\", \"0,9857\"], [\"T12110\", \"Pilares De Fe 100x50x3mm\", \"Un\", \"2,7240\"], [\"T12120\", \"Grampas Soldadas\", \"Un\", \"0,0316\"], [\"T13110\", \"Malla H=1.5m\", \"Ml\", \"0,1689\"], [\"T5.201.A\", \"Remocion De Pavimento De Hormigon\", \"M2\", \"0,3116\"], [\"T5.201.B\", \"Remocion De Pavimento Asfaltico\", \"M2\", \"0,2506\"], [\"T5.201.C\", \"Remocion De Soleras\", \"Ml\", \"0,1256\"], [\"T5.201.D\", \"Remocion De Caseta De Paradero De Buses\", \"Un\", \"6,9752\"], [\"T5.201.E\", \"Remocion De Defensas Camineras\", \"Ml\", \"0,2095\"], [\"T5.201.F\", \"Remocion De Señales Camineras\", \"Un\", \"0,2126\"], [\"T5.201.G\", \"Remocion De Cercos\", \"Ml\", \"0,0956\"], [\"T5.201.I\", \"Remocion De Camaras\", \"Un\", \"3,7117\"], [\"T5.201.J\", \"Remocion De Cunetas De Hormigon\", \"Ml\", \"0,1373\"], [\"T5.201.K\", \"Remocion De Arboles\", \"Un\", \"1,5275\"], [\"T5.201.L\", \"Demolicion De Construcciones\", \"M2\", \"0,3493\"], [\"T5.201.M\", \"Remocion De Aceras\", \"M2\", \"0,0374\"], [\"T5.201.N\", \"Remocion De Puentes\", \"Gl\", \"781,3035\"], [\"T5.202\", \"Roce, Despeje Y Limpieza De La Faja (Principal Y Enlaces)\", \"Km\", \"48,2190\"], [\"T5.301.A\", \"Escarpe\", \"M3\", \"0,2262\"], [\"T5.301.B\", \"Remocion Y Reemplazo De Material Inadecuado\", \"M3\", \"0,2867\"], [\"T5.301.C\", \"Excavacion De Corte En Terreno Comun\", \"M3\", \"0,1725\"], [\"T5.301.D\", \"Excavacion De Corte En Roca\", \"M3\", \"0,8439\"], [\"T5.303\", \"Terraplenes\", \"M3\", \"0,2322\"], [\"T5.307\", \"Terminación Y Limpieza De La Plataforma\", \"Km\", \"23,1629\"], [\"T5.308\", \"Preparacion De La Subrasante\", \"M2\", \"0,0211\"], [\"T5401B\", \"5.401.B Reparacion De Bermas\", \"M2\", \"0,3310\"], [\"T55010\", \"5.501 Imprimacion Bituminosa\", \"M2\", \"0,0148\"], [\"T55020\", \"5.502 Riego De Liga\", \"M2\", \"0,0032\"], [\"T55070\", \"5.507 Trat.Superf. Doble\", \"M2\", \"0,0784\"], [\"T5511B\", \"5.511.B Rep.Losas Hgon.S/Subbase Gran.\", \"M2\", \"2,4664\"], [\"T55120\", \"5.512 Relleno Junturas Y Grietas\", \"Km\", \"103,5846\"], [\"T55150\", \"5.515 Reparacion De Areas Saltadas\", \"M3\", \"8,1721\"], [\"T56050\", \"5.605 Construccion De Aceras\", \"M2\", \"0,3082\"], [\"T58010\", \"5.801. Cercos De Alambre\", \"Ml\", \"0,1259\"], [\"T60101\", \"1.1.1 Señal Velocidad Maxima\", \"Un\", \"12,5788\"]], \"notas\": null}]}"
+}

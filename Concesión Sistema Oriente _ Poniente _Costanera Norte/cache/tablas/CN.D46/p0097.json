@@ -1,0 +1,456 @@
+{
+ "documento": "CN.D46",
+ "pagina": 97,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:13",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "DESIGNACIÓN",
+    "UNI",
+    "CANT.",
+    "P.U.",
+    "TOTAL UF"
+   ],
+   "filas": [
+    [
+     "2.1 CALLE COSTANERA SUR (ESCRIVA DE BALAGUER)",
+     "2.1 CALLE COSTANERA SUR (ESCRIVA DE BALAGUER)",
+     "2.1 CALLE COSTANERA SUR (ESCRIVA DE BALAGUER)",
+     "2.1 CALLE COSTANERA SUR (ESCRIVA DE BALAGUER)",
+     "2.1 CALLE COSTANERA SUR (ESCRIVA DE BALAGUER)"
+    ],
+    [
+     "1 DESVÍO DE TRÁNSITO",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1.1 Desvío de Tránsito",
+     "GL",
+     "1,00",
+     "180,7520",
+     "180,75"
+    ],
+    [
+     "2 CONEXIÓN JUAN XXIII Y LOS AROMOS",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.1 Preparacion de la Faja",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.1.1 Demolición de Construcciones (Muro)",
+     "M2",
+     "1.124,40",
+     "0,3493",
+     "392,75"
+    ],
+    [
+     "2.1.2 Remoción de Pavimento de Hormigón",
+     "M2",
+     "843,00",
+     "0,3116",
+     "262,68"
+    ],
+    [
+     "2.1.3 Remoción de Soleras",
+     "ML",
+     "457,20",
+     "0,1256",
+     "57,42"
+    ],
+    [
+     "2.2 Movimiento de Tierra",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.2.1 Roce, Despeje y Limpieza de la Faja (Principal y Enlaces)",
+     "KM",
+     "0,75",
+     "48,2190",
+     "36,22"
+    ],
+    [
+     "2.2.2 Terminación y Limpieza de la Plataforma",
+     "KM",
+     "0,75",
+     "23,1629",
+     "17,40"
+    ],
+    [
+     "2.2.3 Excavacion de Corte en Terreno Común",
+     "M3",
+     "2.813,96",
+     "0,3379",
+     "950,84"
+    ],
+    [
+     "2.2.4 Retiro y Transporte de Excedentes",
+     "M3",
+     "2.813,96",
+     "0,5173",
+     "1.455,66"
+    ],
+    [
+     "2.2.5 Terraplenes",
+     "M3",
+     "150,82",
+     "0,2322",
+     "35,02"
+    ],
+    [
+     "2.2.6 Remoción y Reemplazo de Material Inadecuado",
+     "M3",
+     "1.197,78",
+     "0,2867",
+     "343,40"
+    ],
+    [
+     "2.3 Elementos de Control y Seguridad",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.3.1 2.1.1 Línea Contínua (Acrílica)",
+     "M2",
+     "1.135,00",
+     "0,1335",
+     "151,52"
+    ],
+    [
+     "2.3.2 2.3.1 En \" V \" (Acrílica) (Segmentada)",
+     "M2",
+     "115,00",
+     "0,1673",
+     "19,24"
+    ],
+    [
+     "2.3.3 2.2.2 Flechas Direccionales (T)",
+     "M2",
+     "20,00",
+     "0,7336",
+     "14,67"
+    ],
+    [
+     "2.3.4 2.3.2 Diagonal",
+     "M2",
+     "590,00",
+     "0,1673",
+     "98,71"
+    ],
+    [
+     "2.3.5 1.1.2 Señal Pare (Señales)",
+     "C/U",
+     "4,00",
+     "3,4626",
+     "13,85"
+    ],
+    [
+     "2.3.6 3.1.2 Tachas Tipo \"B\"",
+     "C/U",
+     "580,00",
+     "0,1806",
+     "104,75"
+    ],
+    [
+     "2.4 Proyecto de ingeniería",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2.4.1 Proyecto",
+     "GL",
+     "0,40",
+     "850,0000",
+     "340,00"
+    ],
+    [
+     "3 CALLE KM 0.160 A KM 1.060",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.1 Construcción Pantalla Acústica",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.1.1 Excavación para Construcción de Estructuras, Terreno Común",
+     "M3",
+     "550,28",
+     "0,6177",
+     "339,90"
+    ],
+    [
+     "3.1.2 Relleno de Excavación en torno a Estructuras",
+     "M3",
+     "311,03",
+     "0,9857",
+     "306,58"
+    ],
+    [
+     "3.1.3 261 Acero A63-42h",
+     "KG",
+     "5.916,00",
+     "0,0342",
+     "202,33"
+    ],
+    [
+     "3.1.4 251 Moldajes",
+     "M2",
+     "1.392,00",
+     "0,6105",
+     "849,82"
+    ],
+    [
+     "3.1.5 276 Hormigón H30/40/10",
+     "M3",
+     "295,80",
+     "4,6380",
+     "1.371,92"
+    ],
+    [
+     "3.1.6 271 Hormigon H-5",
+     "M3",
+     "21,75",
+     "3,7170",
+     "80,84"
+    ],
+    [
+     "3.1.7 Cierro Tipo Buldog",
+     "M2",
+     "1.875,00",
+     "0,7290",
+     "1.366,88"
+    ],
+    [
+     "3.2 Movimiento de Tierra",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.2.1 Roce, Despeje Y Limpieza de la Faja (Principal y Enlaces)",
+     "ML",
+     "0,86",
+     "48,2190",
+     "41,55"
+    ],
+    [
+     "3.2.2 Terminación y Limpieza de la Plataforma",
+     "ML",
+     "0,86",
+     "23,1629",
+     "19,96"
+    ],
+    [
+     "3.2.3 Excavación de Corte en Terreno Común",
+     "M2",
+     "24.849,98",
+     "0,3379",
+     "8.396,81"
+    ],
+    [
+     "3.2.4 Retiro y Transporte de Excedentes",
+     "M2",
+     "24.849,98",
+     "0,5173",
+     "12.854,90"
+    ],
+    [
+     "3.2.5 Remoción y Reemplazo de Material Inadecuado",
+     "C/U",
+     "3.369,82",
+     "0,2867",
+     "966,13"
+    ],
+    [
+     "3.3 Pavimentación",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.3.1 Preparación de la Subrasante",
+     "M2",
+     "11.087,28",
+     "0,0211",
+     "233,94"
+    ],
+    [
+     "3.3.2 5.401.A Subbase Granular CBR>50%",
+     "M3",
+     "1.424,34",
+     "1,0116",
+     "1.440,87"
+    ],
+    [
+     "3.3.3 5.402 Base Ganular Chancada CBR>80%",
+     "M3",
+     "1.629,12",
+     "0,8399",
+     "1.368,30"
+    ],
+    [
+     "3.3.4 5.501 Imprimación Bituminosa",
+     "M2",
+     "10.426,00",
+     "0,0148",
+     "154,30"
+    ],
+    [
+     "3.3.5 5.510.A Concreto Asfáltico de Rodado",
+     "M3",
+     "625,56",
+     "3,7236",
+     "2.329,34"
+    ],
+    [
+     "3.3.6 Suministro y Colocación Soleras Tipo A",
+     "ML",
+     "2.988,23",
+     "0,8167",
+     "2.440,49"
+    ],
+    [
+     "3.3.7 Base Granular para Veredas",
+     "M3",
+     "247,82",
+     "0,8399",
+     "208,15"
+    ],
+    [
+     "3.3.8 5.605 Construcción de Aceras",
+     "M2",
+     "2.359,75",
+     "0,3082",
+     "727,27"
+    ],
+    [
+     "3.4 Elementos de Control y Seguridad",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.4.1 2.1.1 Línea Contínua (Acrílica)",
+     "M2",
+     "1.800,00",
+     "0,1335",
+     "240,30"
+    ],
+    [
+     "3.4.2 2.3.1 En \" V \" (Acrílica) (Segmentada)",
+     "M2",
+     "900,00",
+     "0,1673",
+     "150,57"
+    ],
+    [
+     "3.4.3 2.2.2 Flechas Direccionales (T)",
+     "M2",
+     "20,00",
+     "0,7336",
+     "14,67"
+    ],
+    [
+     "3.4.4 2.3.2 Diagonal",
+     "M2",
+     "100,00",
+     "0,1673",
+     "16,73"
+    ],
+    [
+     "3.4.5 1.1.2 Señal Pare (Señales)",
+     "C/U",
+     "6,00",
+     "3,4626",
+     "20,78"
+    ],
+    [
+     "3.5 Obras de Drenaje",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.5.1 Sumidero Especial Tipo Simple",
+     "C/U",
+     "6,00",
+     "15,1047",
+     "90,63"
+    ],
+    [
+     "3.5.2 Camara Especial con 1 llegada",
+     "C/U",
+     "6,00",
+     "20,8202",
+     "124,92"
+    ],
+    [
+     "3.5.3 Rejilla Tipo 60-R",
+     "C/U",
+     "6,00",
+     "5,2965",
+     "31,78"
+    ],
+    [
+     "3.5.4 Tapas de Cámaras H.A para Calzada",
+     "C/U",
+     "6,00",
+     "4,5473",
+     "27,28"
+    ],
+    [
+     "3.5.5 D=0.40m (tubo D=0.30 m)",
+     "ML",
+     "38,00",
+     "2,3915",
+     "90,88"
+    ],
+    [
+     "3.5.6 Gaviones 3 X 1 X 1",
+     "C/U",
+     "6,00",
+     "5,7179",
+     "34,31"
+    ],
+    [
+     "3.5.7 Remoción de Gaviones",
+     "ML",
+     "6,00",
+     "3,9017",
+     "23,41"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

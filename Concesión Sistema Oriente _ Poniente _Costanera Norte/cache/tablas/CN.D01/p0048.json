@@ -1,0 +1,134 @@
+{
+ "documento": "CN.D01",
+ "pagina": 48,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "1.12.1",
+     "100",
+     "No mantención de los puntos de cobro funcionando en el nivel y forma exigida.",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.13\n1.13.1\n1.13.2\n1.13.2.1",
+     "1000",
+     "Cobro de tarifas superiores a las máximas autorizadas y/o incumplimiento de las condiciones dispuestas para su cobro.",
+     "Cada vez",
+     "Sin perjuicio del cobro de las garantías establecidas en 1.7.1 y/o de la extinción del contrato de concesión por incumplimiento grave de las obligaciones de la sociedad concesionaria de acuerdo a lo señalado en 1.10.3.2"
+    ],
+    [
+     "1.14.3",
+     "100",
+     "Se comprueba que no está utilizando la tecnología exigida para la implementación del cobro electrónico de tarifas",
+     "Cada día",
+     ""
+    ],
+    [
+     "1.14.3",
+     "100",
+     "No adquisición de los tags o transponders .",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "10",
+     "No entrega a los usuarios del primer tag o transponder, en forma gratuita e igualitaria y en las condiciones establecidas.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "10",
+     "No garantizar el Tag o Transponder en la condiciones y forma establecidas en las Bases de Licitación.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "10",
+     "No instalación del tag o transponder en la forma establecida.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "10",
+     "Incumplimiento de los requisitos y exigencias establecidas para la suscripción de los contratos de comodato, a efectos de hacer entrega de los tags o transponder.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "50",
+     "Incumplimiento de las exigencias establecidas, para los efectos del sistema de cobro.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "50",
+     "Se compruebe la no entrega de la información a que hace referencia el artículo.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "1.14.3",
+     "1.000",
+     "No resguardar la privacidad de los usuarios con respecto a la información generada a partir del sistema de cobro de tarifas.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "2.5.2.1",
+     "5",
+     "No cumplimiento de las normas sobre equipos de seguridad, vestimenta del personal y otros.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "2.5.3",
+     "20",
+     "No cumplimiento de lo solicitado por el Inspector Fiscal cuando éste requiera del concesionario la ejecución de reparaciones, sustituciones de elementos deteriorados, envejecidos o fatigados y otras adicionales de conservación, cuando a su juicio el mantenimiento efectuado por el concesionario no cumpla con los niveles de servicio especificados en las Bases Técnicas.",
+     "Cada vez",
+     ""
+    ],
+    [
+     "2.5.3.2",
+     "200",
+     "No se cumplan los indicadores exigidos.",
+     "Por cada kilómetro de pista",
+     ""
+    ],
+    [
+     "2.5.3.7.3",
+     "20",
+     "Incumplimiento del Programa de Monitoreo de CO y opacidad al interior del túnel",
+     "Cada vez",
+     ""
+    ],
+    [
+     "2.5.5",
+     "20",
+     "Incumplimiento de las instrucciones del Inspector Fiscal en relación con medidas tendientes al cumplimiento de la normativa ambiental vigente y las exigencias establecidas en la Resolución Ambiental.",
+     "Cada vez",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

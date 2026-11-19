@@ -1,0 +1,69 @@
+{
+ "documento": "CN.D01",
+ "pagina": 94,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 1-12 Períodos Punta Lunes a Viernes",
+   "encabezados": [
+    "Eje Vial",
+    "Tramo",
+    "Sentido",
+    "Horario"
+   ],
+   "filas": [
+    [
+     "Costanera Norte",
+     "La Dehesa – Vivaceta",
+     "Oriente – Poniente",
+     "7:30 - 9:30"
+    ],
+    [
+     "Costanera Norte",
+     "La Dehesa – Vivaceta",
+     "Poniente – Oriente",
+     "18:30 - 20:30"
+    ],
+    [
+     "Costanera Norte",
+     "A. Américo Vespucio – Lo Saldes",
+     "Poniente – Oriente",
+     "7:30 - 9:30"
+    ],
+    [
+     "Costanera Norte",
+     "A. Américo Vespucio – Lo Saldes",
+     "Oriente – Poniente",
+     "18:30 - 20:30"
+    ],
+    [
+     "Av. Kennedy",
+     "Estoril – Padre Hurtado",
+     "Oriente – Poniente",
+     "7:30 - 9:30"
+    ],
+    [
+     "Av. Kennedy",
+     "Estoril – Padre Hurtado",
+     "Poniente – Oriente",
+     "18:30 - 20:30"
+    ],
+    [
+     "Av. Kennedy",
+     "Rotonda Perez Z. – Puente Lo Saldes",
+     "Oriente – Poniente",
+     "7:30 - 9:30"
+    ],
+    [
+     "Av. Kennedy",
+     "Rotonda Perez Z. – Puente Lo Saldes",
+     "Poniente – Oriente",
+     "18:30 - 20:30"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:38",
+ "costo": 0.000524,
+ "usage": {
+  "completion_tokens": 520,
+  "prompt_tokens": 4199,
+  "total_tokens": 4719,
+  "completion_tokens_details": {
+   "reasoning_tokens": 282
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "ANEXO N° 2\nNUEVAS INVERSIONES EN OBRAS ADICIONALES\nÍTEM 2: b) PRESUPUESTO DE OBRAS CUYA CONSERVACIÓN Y OPERACIÓN ES RESPONSABILIDAD DE ORGANISMOS PÚBLICOS\n3.1 PAISAJISMO PARQUE LOS SUSPIROS\nDESIGNACIÓN | UNI | CANT. | P.U. | TOTAL UF\n1 PAISAJISMO (ÍTEM 68900 ANEXO 7 - ÍTEM 2 - CC2) | M2 | 19.993,00 | 1,2717 | 25.425,10\n |  |  | SUBTOTAL | 25.425,10\nNOTAS: 1.- No se considera ningún Cambio de Servicio\nFRANCISCO ROMERO PETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO. PP.\nDEPTO. DE\nCONCESIONES\n1 de 1"
+}

@@ -1,0 +1,78 @@
+{
+ "documento": "CN.D02",
+ "pagina": 77,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:04",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-5 Calzadas Nuevas eje Costanera Norte",
+   "encabezados": [
+    "Tramo",
+    "Vía Expresa / Longitud (Km)",
+    "Vía Expresa / Ancho (m)",
+    "Calle Local / Longitud (Km)",
+    "Calle Local / Ancho (m)"
+   ],
+   "filas": [
+    [
+     "Puente La Dehesa -- Puente Tabancura",
+     "2,68",
+     "7,0+7,0",
+     "-",
+     "-"
+    ],
+    [
+     "Puente Tabancura – Puente Centenario",
+     "4,99",
+     "7,0+7,0",
+     "0,4",
+     "7,0"
+    ],
+    [
+     "Puente Centenario – Bifurcación Bellavista / Sta. María",
+     "2,99",
+     "10,5+10,5",
+     "-",
+     "-"
+    ],
+    [
+     "Bifurcación Bellavista / Santa María – Independencia",
+     "3,75",
+     "10,5+10,5",
+     "3,75",
+     "10,5**"
+    ],
+    [
+     "Independencia – Vivaceta",
+     "0,71",
+     "10,5+10,5",
+     "0,71",
+     "12,0**"
+    ],
+    [
+     "Vivaceta – Walker Martínez",
+     "3,09",
+     "7,0+7,0",
+     "1,4",
+     "5,0 *"
+    ],
+    [
+     "Walker Martínez – Petersen",
+     "5,84",
+     "7,0+7,0",
+     "3,57",
+     "7,0"
+    ],
+    [
+     "Petersen – Américo Vespucio",
+     "3,41",
+     "7,0+7,0",
+     "3,0",
+     "4,0**--"
+    ]
+   ],
+   "notas": "(*) ancho de media calzada cuyo perfil final será de 7m. (**) ancho promedio de calzada a construir."
+  }
+ ]
+}

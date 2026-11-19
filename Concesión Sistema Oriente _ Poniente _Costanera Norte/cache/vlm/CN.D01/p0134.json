@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 134,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 728,
+ "segundos": 12.9,
+ "fecha": "2026-11-18 22:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 521,
+ "frac_rara_vlm": 0.006,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nLos extintores llevarán asociado un detector de extracción conectado con el sistema de control, de forma que en\nel momento en que se extraiga un extintor se produzca una alarma que avise al operador del centro de control y,\nautomáticamente, se enclavará en el monitor principal del CCTV (circuito cerrado de televisión) la cámara que\nencuadra la zona en la que se encuentra el extintor. A la vez, se procederá a la grabación automática de las\nimágenes recogidas por dicha cámara.\n\nAnte la detección de un incendio en el interior del túnel, el sistema de control deberá ser capaz de manejar\neficientemente la ventilación, de manera de favorecer la evacuación de los humos y limitar o retardar su\npropagación en el interior del túnel.\n\na) detección de incendios en locales técnicos.\n\nEl equipamiento para la detección en los diversos locales técnicos se compondrá de:\n\n• 1 juego de detector iónico-óptico con conexión cruzada por cada local menor de 50 m2.\n• 1 juego de detectores térmicos y termovelocimétrico con conexión cruzada dentro de la sala del\ngrupo electrógeno.\n\nEstos detectores se conectarán al sistema de control central del túnel con el fin de poder dar la señal de alarma al\noperador del centro de control, que será el encargado de avisar a las autoridades competentes del percance\n(bomberos, carabineros, etc.)\n\nEste equipamiento poseerá también, los mecanismos necesarios para poder activar un sistema de extinción\nautomática.\n\nb) sistema de detección de incendios lineal.\n\nComo sistema de detección en el interior del túnel se deberá instalar un sistema de detección lineal que cubra la\ntotalidad del túnel, que sea capaz de detectar un incendio de 20 litros de gasolina y pueda dar al sistema de\ncontrol la posición del incendio detectado con una exactitud de, al menos, 25 m.\n\nEl sistema de detección instalado deberá producir la alarma al llegar a una temperatura determinada,\npredeterminada durante la fabricación del cable sensor.\n\nEl complemento a este equipamiento lo constituyen las entradas incorporadas en las estaciones remotas de\ncontrol, así como las rutinas software locales y de centro de control que constituyen el automatismo y la\ninterfase de operador.\n\nLa detección de incendio por medio de este equipo provocará la siguiente secuencia en el centro de control:\n\n• Aparición de la alarma que indica al operador la zona en la que se ha detectado el incendio.\n• Enclavamiento automático en el monitor de TV principal de la cámara que encuadre la zona en la\nque se haya detectado el incendio.\n• Grabación de la imagen captada por la cámara de TV.\n• Petición de confirmación paso a paso por parte del operador del inicio de secuencia de cierre de\ntúnel por incendio (cierre de los semáforos de entrada al túnel, aparición de los correspondientes\nmensajes en los paneles alfanuméricos, activación de la ventilación a tope de potencia, puesta del\nalumbrado a nivel máximo.)\n\nLos detectores de incendio ópticos o iónicos se descartan para el túnel por provocar frecuentes alarmas falsas\ndebido a la existencia de humo de los vehículos.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 133"
+}

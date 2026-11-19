@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:05",
+ "costo": 0.000549,
+ "usage": {
+  "completion_tokens": 541,
+  "prompt_tokens": 4409,
+  "total_tokens": 4950,
+  "completion_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Fecha de Entrega de la Infraestructura Existente\", \"encabezados\": [\"Infraestructura existente\", \"Fecha de entrega\"], \"filas\": [[\"Av. Kennedy (1)\", \"El d\\u00eda de inicio del plazo de concesi\\u00f3n indicado en 1.10.1 de las Bases de Licitaci\\u00f3n\"], [\"Av. Comodoro Arturo Merino Ben\\u00edtez\", \"El d\\u00eda de inicio del plazo de concesi\\u00f3n indicado en 1.10.1 de las Bases de Licitaci\\u00f3n.\"], [\"Av. Sor Teresa de Los Andes\", \"El d\\u00eda de inicio del plazo de concesi\\u00f3n indicado en 1.10.1 de las Bases de Licitaci\\u00f3n.\"], [\"Desnivel Padre Hurtado\", \"01 de Octubre de 2001\"], [\"Desnivel Ger\\u00f3nimo de Alderete\", \"31 de Diciembre de 2002\"], [\"Puente La Dehesa\", \"31 de Agosto de 2002\"]], \"notas\": \"(1) Considera toda la Av. Kennedy, a excepci\\u00f3n de los desniveles de Padre Hurtado y Ger\\u00f3nimo de Alderete.\"}]}"
+}

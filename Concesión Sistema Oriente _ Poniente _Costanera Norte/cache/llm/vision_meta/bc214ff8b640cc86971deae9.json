@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:16",
+ "costo": 0.00053,
+ "usage": {
+  "completion_tokens": 446,
+  "prompt_tokens": 4410,
+  "total_tokens": 4856,
+  "completion_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 1: Plazos de elaboraci\\u00f3n del estudio \\u201cPase Proporcional (PP)\\u201d\", \"encabezados\": [\"FASE\", \"INFORMES\", \"PLAZOS M\\u00c1XIMOS (d\\u00edas) / 1\\u00aa Entrega Concesionaria\", \"PLAZOS M\\u00c1XIMOS (d\\u00edas) / 1\\u00aa Revisi\\u00f3n MOP\", \"PLAZOS M\\u00c1XIMOS (d\\u00edas) / 2\\u00aa Entrega Concesionaria\", \"PLAZOS M\\u00c1XIMOS (d\\u00edas) / 2\\u00aa Revisi\\u00f3n MOP\"], \"filas\": [[\"3\", \"Especificaci\\u00f3n de metodolog\\u00eda\", \"50\", \"15\", \"20\", \"15\"], [\"4\", \"Primer informe\", \"65\", \"20\", \"20\", \"15\"], [\"5\", \"Informe final\", \"25\", \"15\", \"20\", \"15\"]], \"notas\": null}]}"
+}

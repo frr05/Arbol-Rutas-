@@ -1,0 +1,55 @@
+{
+ "documento": "CN.D40",
+ "pagina": 2,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:08",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Tasa de Interés Anual (r_a)",
+    "4,60%"
+   ],
+   "filas": [
+    [
+     "Tasa de Interés Diaria (r_d)",
+     "0,0123%"
+    ]
+   ],
+   "notas": "(r_d) (r_d)=(1+r_a)^(1/365)-1"
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Total UF según Decreto Supremo MOP N° 271",
+    "6.296,55"
+   ],
+   "filas": [
+    [
+     "Fecha de aprobación de la totalidad de los proyectos definitivos de las obras",
+     "28-05-2014"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Días transcurridos entre el trigésimo día siguiente a la fecha de aprobación de los proyectos y el 31-12-2014",
+    "187"
+   ],
+   "filas": [
+    [
+     "Intereses entre el trigésimo día siguiente a la fecha de aprobación de los proyectos y el 31-12-2014",
+     "146,76"
+    ],
+    [
+     "Total UF actualizado al 31-12-2014",
+     "6.443,31"
+    ]
+   ],
+   "notas": "= redondear (6.296,55 * (1+r_d)^(187), 2)-6.296,55 = redondear (6.296,55 * (1+r_d)^(187), 2) Notas: - El cálculo de la Tasa de Interés Diaria considera en su cálculo todos los decimales"
+  }
+ ]
+}

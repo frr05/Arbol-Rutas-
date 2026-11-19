@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:08",
+ "costo": 0.000612,
+ "usage": {
+  "completion_tokens": 962,
+  "prompt_tokens": 4195,
+  "total_tokens": 5157,
+  "completion_tokens_details": {
+   "reasoning_tokens": 228
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nANEXO Nº 10-A MEDIDAS AMBIENTALES EN LA ETAPA DE CONSTRUCCIÓN\nMEDIDAS AMBIENTALES | REFERENCIA\nEn el caso de las plantas de hormigón y asfalto que se instalen exclusivamente para satisfacer la demanda de este proyecto, se deberá restituir las características del suelo, de acuerdo al destino previo que este tenía, según el Plan Regulador Comunal y exigencias de los organismos competentes. | 2.4.8\nImplementación del sistema de manifiesto para el control y registro de residuos y desechos. | 2.4.4 y 1.7.7, 3.b)\nDisposición de residuos de la construcción y escombros, en sitios autorizados. | 2.4.4\nDisposición o eliminación de residuos asimilables a domésticos, en forma adecuada. | 2.4.4\nDisposición o eliminación de residuos no asimilables a domésticos, en forma adecuada. | 2.4.4\nCumplimiento de la normativa vigente, en relación a emisiones de material particulado, durante la operación de plantas de hormigón y asfalto. | 2.4.2 y 2.4.10\nMedición de emisiones de contaminantes atmosféricos de equipos y maquinarias, en plantas de hormigón y asfaltos. | 2.4.2 y 2.4.10\nDeclaración de emisiones de plantas de hormigón y asfaltos | 2.4.2\nHumectación y regadío en zonas de movimientos de tierra y zonas de acopio. | 2.4.10\nPrograma de mantención de vehículos en faena, para evitar emisiones por mal funcionamiento de los motores. | 2.4.10\nMonitoreo de emisiones de vehículos en faena. | 2.4.10\nColocación de mallas para retensión de polvo en suspensión para proteger sectores sensibles. | 2.4.10\nEncarpamiento de camiones. | 2.4.10\nCumplimiento de la normativa vigente, en relación a niveles máximos permisibles de ruidos molestos generados por fuentes estacionarias o fijas. En este caso, por la operación de plantas de hormigón y asfalto. | 2.4.11\nOrganización de trabajos ruidosos en horarios diurnos. Actividades generadoras de ruidos molestos, requieren de la autorización de los organismos correspondientes para su realización en horarios nocturnos. | 2.4.11\nDesratizaciones. | 2.4.4\nANEXO Nº 10-B MEDIDAS AMBIENTALES EN LA ETAPA DE EXPLOTACIÓN\nMEDIDAS AMBIENTALES | REFERENCIA\nDisposición o eliminación de residuos asimilables a domésticos, en forma adecuada. | 2.5.5.1\nDisposición o eliminación de residuos no asimilables a domésticos, en forma adecuada. | 2.5.5.1\nMonitoreo de ruido en sectores sensibles del trazado | 2.5.5.5\nMonitoreo de CO y opacidad al interior del túnel. | 2.2.2.5.5 y 2.5.3.7.3\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 256"
+}

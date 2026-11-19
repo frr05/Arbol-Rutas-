@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:35",
+ "costo": 0.000477,
+ "usage": {
+  "completion_tokens": 283,
+  "prompt_tokens": 4199,
+  "total_tokens": 4482,
+  "completion_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.8,
+ "truncado": false,
+ "texto": "4. ESTABLECESE que el Director General de Obras Públicas informará semestralmente a\nla Dirección de Presupuestos del Ministerio de Hacienda sobre el desarrollo y\ncumplimiento de las estipulaciones del convenio complementario aprobado por el presente\nDecreto Supremo.\n\nANOTESE TOMESE RAZON Y PUBLIQUESE\n\nRICARDO LAGOS ESCOBAR\nPRESIDENTE DE LA REPÚBLICA\n\nJAIME ESTEVEZ VALENCIA\nMinistro de Obras Pública\n\nNICOLAS EYZAGUIRRE GUZMAN\nMinistro de Hacienda"
+}

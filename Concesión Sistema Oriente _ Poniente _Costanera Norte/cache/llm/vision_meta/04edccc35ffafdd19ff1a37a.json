@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:08",
+ "costo": 0.000519,
+ "usage": {
+  "completion_tokens": 387,
+  "prompt_tokens": 4413,
+  "total_tokens": 4800,
+  "completion_tokens_details": {
+   "reasoning_tokens": 152
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"TABLA N\\u00b0 1\", \"encabezados\": [\"Valor de cada cuota mensual IVA incluido (t=0)\", \"\"], \"filas\": [[\"$530(1)\", \"Indefinido\"], [\"$458(2)\", \"Indefinido\"], [\"(1)\", \"Valor a cobrar a usuarios que soliciten un Telev\\u00eda para un veh\\u00edculo al que ya se le ha entregado con anterioridad un dispositivo y que lo devuelve a la sociedad concesionaria nativa en el estado en que se encuentre, y para los usuarios que soliciten un Telev\\u00eda para un veh\\u00edculo al que nunca se le ha entregado con anterioridad este dispositivo.\"], [\"(2)\", \"Valor a cobrar a usuarios que se encuentren en el caso (1), pero que adem\\u00e1s contraten o mantengan con la concesionaria nativa facturaci\\u00f3n electr\\u00f3nica de sus consumos.\"]], \"notas\": null}]}"
+}

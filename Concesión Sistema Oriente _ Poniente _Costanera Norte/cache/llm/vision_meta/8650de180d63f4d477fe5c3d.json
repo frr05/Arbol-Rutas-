@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:29",
+ "costo": 0.000666,
+ "usage": {
+  "completion_tokens": 1229,
+  "prompt_tokens": 4199,
+  "total_tokens": 5428,
+  "completion_tokens_details": {
+   "reasoning_tokens": 310
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "truncado": false,
+ "texto": "ANEXO Nº 1\nITEM 2.b.1\n\nACCESO PROVISORIO\nPUENTE SAN FRANCISCO LADO NORTE\n\nPROYECTO VIAL\nDescripción | Unidad | Cantidad | P.U. | TOTAL UF\nMovimiento de Suelos |  |  |  | \nEscarpe | m3 | 933,4 | 0,096 | 89,61\nTerraplén | m3 | 6875,8 | 0,132 | 907,61\nPaquete Estructural |  |  |  | \nPreparación de la subrasante | m2 | 1983 | 0,012 | 23,80\nBase granular CBR >80% | m3 | 238 | 0,356 | 84,73\nImprimación Bituminosa | m2 | 1983 | 0,015 | 29,75\nBinder | m3 | 109,8 | 2,486 | 272,96\nRiego de Liga | m2 | 1219,1 | 0,006 | 7,31\nConcreto Asfáltico | m3 | 58,5 | 2,983 | 174,51\nBermas |  |  |  | \nTratamiento superficial doble | m2 | 668 | 0,07 | 46,76\nSUB TOTAL |  |  |  | 1637,02\n\nRaúl Labbe; L= 80 m ensanche p/ pista de acceso\nDescripción | Unidad | Cantidad | P.U. | TOTAL UF\nMovimiento de Suelos |  |  |  | \nEscarpe | m3 | 60 | 0,096 | 5,76\nPaquete Estructural |  |  |  | \nPreparación de la subrasante | m2 | 200 | 0,012 | 2,40\nBase granular CBR >80% | m3 | 24 | 0,356 | 8,54\nImprimación Bituminosa | m2 | 200 | 0,015 | 3,00\nBinder | m3 | 18 | 2,486 | 44,75\nRiego de Liga | m2 | 200 | 0,006 | 1,20\nConcreto Asfáltico | m3 | 10 | 2,983 | 29,83\nSUB TOTAL |  |  |  | 95,48\n\nSEGURIDAD VIAL\nDescripción | Unidad | Cantidad | P.U. | TOTAL UF\nPinturas en Pavimento |  |  |  | \nMarcas y Símbolos | m2 | 10 | 0,634 | 6,34\nLíneas Continuas (Pintura ejes acrílicas) | m2 | 82,8 | 0,09 | 7,45\nLíneas Discontinuas (Pintura ejes termoplástica) | m2 | 14,11 | 0,22 | 3,10\nSeñales Verticales |  |  |  | \nCarteles Informativos ( 2 X 1.5) | UND | 2 | 5,24 | 10,48\nSeñal Pare | UND | 1 | 2,239 | 2,24\nCeda el Paso | UND | 1 | 2,239 | 2,24\nReducción de Pistas | UND | 1 | 3,359 | 3,36\nHito de Vértice | UND | 1 | 9,704 | 9,70\nNo entrar | UND | 1 | 2,239 | 2,24\nNo Virar Izquierda | UND | 1 | 2,239 | 2,24\nVelocidad Máxima | UND | 3 | 2,986 | 8,96\nTachas camineras | UND | 59 | 0,45 | 26,55\nDefensas Camineras | ml | 230 | 1,041 | 239,43\nSUB TOTAL |  |  |  | 324,33\n\nGERMAN MILLAN\nInspector Fiscal"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:08",
+ "costo": 0.000654,
+ "usage": {
+  "completion_tokens": 1173,
+  "prompt_tokens": 4195,
+  "total_tokens": 5368,
+  "completion_tokens_details": {
+   "reasoning_tokens": 76
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nIL-6.1.39 | Tablero TDA 6- P | Un | 17,080\nIL-6.1.40 | Tablero TDA 7- P | Un | 17,080\nIL-6.1.41 | Tablero TDA 8- P | Un | 27,580\nIL-6.1.42 | Tablero TDA 9- P | Un | 22,360\nIL-6.1.43 | Tablero TDA 10- P | Un | 17,080\nIL-6.1.44 | Tablero TDA 11- P | Un | 22,360\nIL-6.1.45 | Tablero TDA 12- P | Un | 17,080\nIL-6.1.46 | Tablero TDA 13- P | Un | 26,070\nIL-6.1.47 | Tablero TDA 14- P | Un | 17,080\nIL-6.1.48 | Tablero TDA 15- P | Un | 17,080\nIL-6.1.49 | Tablero TDA 16- P | Un | 22,360\nIL-6.1.50 | Tablero TDA 17- P | Un | 27,580\n | Elementos de tableros |  | \na1 | Automático de 1x10 Amp. Legrand | Un | 0,450\na2 | Automático de 1x16 Amp. Legrand | Un | 0,450\na3 | Automático de 1x20 Amp. Legrand | Un | 0,450\na4 | Automático de 1x25 Amp. Legrand | Un | 0,490\na5 | Automático de 1x32 Amp. Legrand | Un | 0,510\na6 | Automático de 1x40 Amp. Legrand | Un | 0,640\nb1 | Automático de 3x10 Amp. Legrand | Un | 1,610\nb2 | Automático de 3x16 Amp. Legrand | Un | 1,610\nb3 | Automático de 3x20 Amp. Legrand | Un | 1,610\nb4 | Automático de 3x25 Amp. Legrand | Un | 1,610\nb5 | Automático de 3x32 Amp. Legrand | Un | 1,610\nb6 | Automático de 3x40 Amp. Legrand | Un | 2,010\nb7 | Automático de 3x50 Amp. Legrand | Un | 4,180\nb8 | Automático de 3x60 Amp. Legrand | Un | 5,210\nb9 | Automático de 3x63 Amp. Legrand | Un | 5,210\nb10 | Automático de 3x80 Amp. Legrand | Un | 6,290\nb11 | Automático de 3x100 Amp. Legrand | Un | 10,000\nb12 | Automático de 3x125 Amp. Legrand | Un | 11,920\nb13 | Automático de 3x160 Amp. Legrand | Un | 10,440\nb14 | Automático de 3x175 Amp. Legrand | Un | 12,460\nIL-8 c | Gabinete IP-545 | Un | 4,920\nIL-8 d | Alambrado y ferretería | Gl | 4,820\nIL-8 e | Montaje y Mano de Obra | Gl | 2,100\nIL-6.2. | Tipo de empalme |  | \nIL-6.2.1 | SR-18-25 | Un | 125,880\nIL-6.2.2 | SR-27-30 | Un | 138,580\nIL-6.2.3 | SR-27-40 | Un | 138,580\nIL-6.2.4 | SR-48-50 | Un | 351,940\nIL-6.2.5 | SR-48-60 | Un | 351,940\nIL-7. | Equipos de respaldo UPS |  | \nIL-7.1 | UPS 5kVA (4kwatts. 10 minutos P.C.) | Un | 231,330\nIL-7.2 | UPS 7.5kVA (6kwatts. 10 minutos P.C.) | Un | 308,490\nIL-7.3 | UPS 10kVA (8kwatts. 10 minutos P.C.) | Un | 365,420\nIL-7.4 | UPS 12.5kVA (10kwatts. 10 minutos P.C.) | Un | 411,810\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 253"
+}

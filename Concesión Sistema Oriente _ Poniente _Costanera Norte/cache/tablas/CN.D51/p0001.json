@@ -1,0 +1,100 @@
+{
+ "documento": "CN.D51",
+ "pagina": 1,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:15",
+ "tablas": [
+  {
+   "titulo": "CONTRALORIA GENERAL TOMA DE RAZON RECEPCION",
+   "encabezados": [
+    "Departamento",
+    "",
+    ""
+   ],
+   "filas": [
+    [
+     "DEPART. JURIDICO",
+     "",
+     ""
+    ],
+    [
+     "DEPT. T. R. Y REGISTRO",
+     "",
+     ""
+    ],
+    [
+     "DEPART. CONTABIL.",
+     "",
+     ""
+    ],
+    [
+     "SUB. DEP. C. CENTRAL",
+     "",
+     ""
+    ],
+    [
+     "SUB. DEP. E. CUENTAS",
+     "",
+     ""
+    ],
+    [
+     "SUB. DEPTO. C. P. Y BIENES NAC.",
+     "",
+     ""
+    ],
+    [
+     "DEPART. AUDITORIA",
+     "",
+     ""
+    ],
+    [
+     "DEPART. V. O. P. , U. y T.",
+     "",
+     ""
+    ],
+    [
+     "SUB. DEPTO. MUNICIP.",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "REFRENDACION",
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "REF. POR $",
+     ""
+    ],
+    [
+     "IMPUTAC.",
+     ""
+    ],
+    [
+     "ANOT. POR $",
+     ""
+    ],
+    [
+     "IMPUTAC.",
+     ""
+    ],
+    [
+     "DEDUC.DTO.",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

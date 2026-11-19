@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:08",
+ "costo": 0.000243,
+ "usage": {
+  "completion_tokens": 529,
+  "prompt_tokens": 1367,
+  "total_tokens": 1896,
+  "completion_tokens_details": {
+   "reasoning_tokens": 445
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.7\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"PLAN DE MANEJO\", \"debe_decir\": \"PLAN DE PREVENCI\\u00d3N DE RIESGOS Y MEDIDAS DE CONTINGENCIA.\"}]}"
+}

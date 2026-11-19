@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000772,
+ "usage": {
+  "completion_tokens": 1655,
+  "prompt_tokens": 4413,
+  "total_tokens": 6068,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1052
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"ITEM : F361.2.3.1, Trincheras De Entrada Y Salida\", \"\"], [\"TOTAL\", \"-\"], [\"ITEM : F361.2.2.TB, T\\u00fanel De Entradas Y Salidas\", \"\"], [\"TOTAL\", \"204.956,37\"], [\"ITEM : F361.2.4.TB, Salida Peatonal Lateral\", \"\"], [\"TOTAL\", \"33.561,23\"], [\"ITEM : F361.2.6, Portales\", \"\"], [\"TOTAL\", \"-\"], [\"ITEM : F361.2.20.TB, Ventilaci\\u00f3n Iny. Y Ext. En T\\u00fanel Obras Civiles\", \"\"], [\"TOTAL\", \"67.924,53\"], [\"ITEM : F361.2.8.TB, Acondicionamiento T\\u00fanel\", \"\"], [\"TOTAL\", \"60.299,76\"], [\"ITEM : F361.2.9, Remoci\\u00f3n Y Recolocaci\\u00f3n Revestimiento Lecho\", \"\"], [\"TOTAL\", \"172.798,44\"], [\"ITEM : F361.2.10.TB, Canalizaci\\u00f3n R\\u00edo Mapocho\", \"\"], [\"TOTAL\", \"62.431,78\"], [\"ITEM : F361.2.11.TB, Revestimiento Lecho R\\u00edo\", \"\"], [\"TOTAL\", \"-\"], [\"ITEM : F361.2.13.TB, Tajamares Nuevos\", \"\"], [\"TOTAL\", \"4.729,83\"], [\"ITEM : F361.2.14.TB, Remoci\\u00f3n De Gaviones\", \"\"], [\"TOTAL\", \"-\"], [\"ITEM : F361.2.15.TB, Paisajismo C/Reubic. De \\u00c1rboles\", \"\"], [\"TOTAL\", \"1.780,38\"], [\"ITEM : F361.2.17, Demolici\\u00f3n Tajamares\", \"\"], [\"TOTAL\", \"1.261,58\"], [\"ITEM : F361.2.21.TB, Portones De Enlace\", \"\"], [\"TOTAL\", \"2.848,72\"], [\"ITEM : D1.TB, Instaciones Electromec\\u00e1nicas T\\u00fanel\", \"\"], [\"TOTAL\", \"238.798,64\"], [\"SUBTOTAL\", \"2.353.401,11\"], [\"AJUSTE CANTIDADES DE OBRA\", \"20.490,69\"], [\"TOTAL TRAMO 4b\", \"2.332.910\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,53 @@
+{
+ "documento": "CN.D43",
+ "pagina": 63,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:10",
+ "tablas": [
+  {
+   "titulo": "A pagar en Agosto de 2002:",
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Inversiones",
+     "UF 1.933,15."
+    ],
+    [
+     "Intereses",
+     "UF 132,31."
+    ],
+    [
+     "IVA",
+     "UF 371,78."
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "A pagar en Agosto de 2003:",
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Inversiones",
+     "UF 33.939,00."
+    ],
+    [
+     "Intereses",
+     "UF 5.288,68."
+    ],
+    [
+     "IVA",
+     "UF 7.060,98."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

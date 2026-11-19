@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000837,
+ "usage": {
+  "completion_tokens": 2084,
+  "prompt_tokens": 4199,
+  "total_tokens": 6283,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1167
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.9,
+ "truncado": false,
+ "texto": "ANEXO N° 8\nPrograma de Ingenieria\nConvenio Complementario N° 2\nActivity ID | Activity Description | Orig Dur | Early Start | Early Finish\nPSN020 | Proyecto Definitivo | 170 | 31DEC01 | 18JUN02\nPSN025 | Aprobacion Organismo Correspondientes | 155 | 14FEB02 | 18JUL02\nPSN030 | Aprobacion I.F. | 165 | 16MAR02 | 27AUG02\nPSN035 | Correcciones | 145 | 25APR02 | 16SEP02\nPSN040 | Aprobacion I.F. | 165 | 15MAY02 | 26OCT02\nINGENIERIA TRAMOS 1-2-3a-9 (ORIENTE)\nProyecto Desvios de Transito\nPD0005 | Anteproyecto | 75 | 28OCT01 | 10JAN02\nPD0010 | Revision y Comentarios Organ. Correspondientes | 75 | 27NOV01 | 09FEB02\nPD0015 | Revision y Comentarios I.F. | 75 | 27NOV01 | 09FEB02\nPD0020 | Proyecto Definitivo | 120 | 11JAN02 | 10MAY02\nPD0025 | Aprobacion Organismos Correspondientes | 120 | 10FEB02 | 09JUN02\nPD0030 | Aprobacion I.F. | 120 | 12MAR02 | 09JUL02\nPD0040 | Correcciones | 100 | 11APR02 | 19JUL02\nPD0050 | Aprobacion I.F. | 105 | 21APR02 | 03AUG02\nProyecto Estructuras Y Obras Accesorias+Drenaje\nPET0008 | Anteproyecto | 180 | 01MAY01 | 27OCT01\nPET0010 | Revision y Control Organ. Correspondientes | 180 | 01JUL01 | 27DEC01\nPET0015 | Revision y Control I.F. | 180 | 01JUL01 | 27DEC01\nPET0016 | Proyecto Definitivo | 390 | 15AUG01 | 08SEP02\nPET0020 | Aprobacion Organismos Correspondientes | 330 | 13NOV01 | 08OCT02\nPET0030 | Aprobacion I.F. | 335 | 13DEC01 | 12NOV02\nPET0040 | Correcciones | 335 | 22JAN02 | 22DEC02\nPET0050 | Aprobacion I.F. | 330 | 11FEB02 | 06JAN03\nProyecto Urbanistico y Paisajismo\nPU0001 | Anteproyecto | 120 | 28OCT01 | 24FEB02\nPU0003 | Revision y Comentarios Organ. Correspondientes | 90 | 27DEC01 | 26MAR02\nPU0005 | Proyecto Definitivo | 120 | 25FEB02 | 24JUN02\nPU0008 | Aprobacion Organismo C. | 90 | 26APR02 | 24JUL02\nPU0010 | Aprobacion I.F. | 100 | 26MAY02 | 02SEP02\nPU0015 | Correcciones | 80 | 05JUL02 | 22SEP02\nPU0020 | Aprobacion I.F. | 90 | 25JUL02 | 22OCT02\nStart Date | 01APR00\nFinish Date | 25AUG04\nData Date | 18MAY00\nRun Date | 31AUG01 17:41 © Primavera Systems, Inc.\nAUTOPISTA COSTANERA NORTE\nConcesionaria Costanera\nPROGRAMA DE INGENIERIA\nConvenio Complementario N° 2\nSheet 3 of 9\nDate | Revision | Checked | Approved\n25SEP00 | Revision 1 | | |\n14MAY01 | Revision 2 (incluye Tunel Bajo Rio Mapocho) | | |\n30JUL01 | Revision 3 (no incluye fecha inicio Construc | | |\nGERMAN MILLAN"
+}

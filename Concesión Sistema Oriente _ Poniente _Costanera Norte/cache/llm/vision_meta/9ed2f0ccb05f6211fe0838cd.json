@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000551,
+ "usage": {
+  "completion_tokens": 547,
+  "prompt_tokens": 4413,
+  "total_tokens": 4960,
+  "completion_tokens_details": {
+   "reasoning_tokens": 337
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"CONCEPTO\", \"VALOR UF\"], \"filas\": [[\"1\", \"OBRAS NUEVAS\", \"9.421.162\"], [\"1\", \"TRAMO 3 B\", \"1.958.673\"], [\"1\", \"TRAMO 3 C\", \"376.670\"], [\"1\", \"TRAMO 4 A\", \"1.289.764\"], [\"1\", \"TRAMO 4 B\", \"2.332.910\"], [\"1\", \"TRAMO  5\", \"3.463.145\"], [\"2\", \"SEGUROS Y GARANTIAS\", \"24.210,5\"], [\"3\", \"GASTOS DE SUPERVISION\", \"19.845\"], [\"TOTAL ESTIMADO\", \"TOTAL ESTIMADO\", \"9.465.217,50\"]], \"notas\": null}]}"
+}

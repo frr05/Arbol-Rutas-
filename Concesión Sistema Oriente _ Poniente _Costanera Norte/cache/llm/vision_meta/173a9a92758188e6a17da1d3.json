@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000511,
+ "usage": {
+  "completion_tokens": 349,
+  "prompt_tokens": 4409,
+  "total_tokens": 4758,
+  "completion_tokens_details": {
+   "reasoning_tokens": 231
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-10 Tipolog\\u00eda de Veh\\u00edculos\", \"encabezados\": [\"Tipo\", \"Clasificaci\\u00f3n\"], \"filas\": [[\"1\", \"Motos y motonetas\"], [\"1\", \"Autos y camionetas\"], [\"1\", \"Autos y camionetas con remolque\"], [\"2\", \"Buses y Camiones\"], [\"3\", \"Camiones con remolque\"]], \"notas\": null}]}"
+}

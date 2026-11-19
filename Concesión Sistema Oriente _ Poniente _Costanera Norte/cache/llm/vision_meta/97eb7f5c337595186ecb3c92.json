@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000505,
+ "usage": {
+  "completion_tokens": 423,
+  "prompt_tokens": 4199,
+  "total_tokens": 4622,
+  "completion_tokens_details": {
+   "reasoning_tokens": 331
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "ANEXO Nº2\n\nNUEVAS INVERSIONES EN OBRAS ADICIONALES\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES\n\n1"
+}

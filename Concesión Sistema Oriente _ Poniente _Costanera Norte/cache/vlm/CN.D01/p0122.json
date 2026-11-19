@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 122,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 585,
+ "segundos": 11.2,
+ "fecha": "2026-11-18 22:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 414,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n• Fecha/hora de inicio/fin de la intervención.\n• Mantenedor que genera el parte de actuación.\n• Localización de la intervención.\n• Tipo de la intervención (preventiva, reparación, diagnóstico, otros).\n• Equipo sobre el que se actúa.\n• Personal técnico que interviene.\n• Anomalías detectadas.\n• Descripción de la intervención.\n• Materiales empleados.\n\n◆ Gestión de Almacén (materiales y repuestos) de mantenimiento.\n\nEste módulo será de apoyo al mantenedor del sistema para control del almacén de mantenimiento,\npermitiendo consultas de stock de un material determinado y movimientos de los mismos. Permitirá\ngenerar informes del estado del almacén, compras o acopio de los materiales del stock.\nJuego de herramientas de administración del sistema de gestión, salvado y recuperación de datos.\nEste módulo será de uso exclusivo del administrador del sistema, con el cual podrá realizar las\nsiguientes tareas:\n• Copia a cinta del contenido de la Base de Datos en un rango de fechas.\n• Extracción del contenido de la Base de Datos en un rango de fechas. Esta\nfunción implica el borrado de los datos una vez copiados a la cinta.\n• Copia de una tabla a disco o cinta, por fechas si las hay.\n• Extracción de una tabla a disco o cinta, por fechas si las hay (borrado de los\ndatos extraidos).\n• Recuperación de datos extraidos.\n\nb) subsistema de análisis de tráfico\n\nDeberá existir un software de análisis de tráfico que contendrá información de los detectores de tráfico\ncolocados en el piso a lo largo del túnel por medio de una red de comunicaciones. Este subsistema deberá ser\nparte del sistema principal de Gestión de Tráfico.\n\nEl subsistema de análisis de tráfico debe permitir:\n\n• Detectar congestión aplicando algoritmo\n• Detectar fallos de sus sensores\n• Actualizar en tiempo real los datos instantáneos de tráfico, intensidad, velocidad, ocupación\n• Contabilizar vehículos para aforado y clasificación.\n• Visualizar en centro de control datos de tráfico en tiempo real\n• Visualización e impresión de datos de aforo y clasificación de los detectores\n• Configuración de los distintos parámetros de los detectores\n\nc) visualización de datos de trafico en tiempo real\n\nSe deberá visualizar en pantalla, en tiempo real parámetros instantáneos de tráfico e incidentes tales como:\n\n• Intensidad media horaria\n• Velocidad media horaria\n• Longitud media horaria\n• Separación media Horaria\n• Congestión\n• Error de estimación\n• Error de límites\n• Datos de aforo y clasificación\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE\n121"
+}

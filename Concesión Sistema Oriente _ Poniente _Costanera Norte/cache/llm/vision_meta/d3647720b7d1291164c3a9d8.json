@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:08",
+ "costo": 0.00053,
+ "usage": {
+  "completion_tokens": 551,
+  "prompt_tokens": 4195,
+  "total_tokens": 4746,
+  "completion_tokens_details": {
+   "reasoning_tokens": 214
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nPROYECTO PEDRO DE VALDIVIA NORTE\n1 | Muros de Contención |  | \n1.1 | Muros de Contención Tipo 1. H= 1 m. | Ml | 12,200\n1.2 | Muros de Contención Tipo 2. H= 2 m. | Ml | 18,250\n1.3 | Muros de Contención Tipo 3. H= 3 m. | Ml | 21,630\n1.4 | Muros de Contención Tipo 4. H= 4 m. | Ml | 29,670\n2 | Rvestimiento con bloques de absorción | M2 | 1,340\n3 | Colocación de Taludes de tierra vegetal | M3 | 0,800\n4.3 | Mallas Antirodados |  | \n4.3.1 | Fundación |  | \n | Excavación | M3 | 0,090\n | Hormigón H - 20 | M3 | 4,850\n4.3.2 | Pilares |  | \n | Pilares de Fe (100x50x3) | Un | 0,440\n | Grampas Soldadas | Un | 0,020\n4.3.3 | Malla H= 1.5 m | Ml | 0,070\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 255"
+}

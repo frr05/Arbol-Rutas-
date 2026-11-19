@@ -1,0 +1,114 @@
+{
+ "documento": "CN.D01",
+ "pagina": 176,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-5 Calzadas Nuevas eje Costanera Norte",
+   "encabezados": [
+    "Tramo",
+    "Vía Expresa / Longitud (Km)",
+    "Vía Expresa / Ancho (m)",
+    "Calle Local / Longitud (Km)",
+    "Calle Local / Ancho (m)"
+   ],
+   "filas": [
+    [
+     "Puente La Dehesa – Puente Tabancura",
+     "2,68",
+     "7,0+7,0",
+     "-",
+     "-"
+    ],
+    [
+     "Puente Tabancura – Puente Centenario",
+     "4,99",
+     "7,0+7,0",
+     "0,4",
+     "7,0"
+    ],
+    [
+     "Puente Centenario – Bifurcación Bellavista / Sta. María",
+     "2,99",
+     "10,5+10,5",
+     "-",
+     "-"
+    ],
+    [
+     "Bifurcación Bellavista / Santa María – Independencia",
+     "3,75",
+     "10,5+10,5",
+     "-",
+     "-"
+    ],
+    [
+     "Independencia – Vivaceta",
+     "0,71",
+     "10,5+10,5",
+     "-",
+     "-"
+    ],
+    [
+     "Vivaceta – Walker Martínez",
+     "3,09",
+     "7,0+7,0",
+     "1,4",
+     "5,0 *"
+    ],
+    [
+     "Walker Martínez – Petersen",
+     "5,84",
+     "7,0+7,0",
+     "3,57",
+     "7,0"
+    ],
+    [
+     "Petersen – Américo Vespucio",
+     "3,41",
+     "7,0+7,0",
+     "3,0",
+     "4,0 **"
+    ]
+   ],
+   "notas": "(*) ancho de media calzada cuyo perfil final será de 7m. (**) ancho promedio a construir en calle local con pavimento existente."
+  },
+  {
+   "titulo": "Tabla 2-6 Conectividad con la Vialidad Local",
+   "encabezados": [
+    "Tramo",
+    "Enlace Principal",
+    "Enlace Secundario"
+   ],
+   "filas": [
+    [
+     "Puente La Dehesa/Puente Tabancura",
+     "- La Dehesa\n- Puente Nuevo\n- Tabancura",
+     "- R. Labbé / Pte. La Dehesa\n- Camino Turístico / R. Labbé\n- Puente Tabancura / El Portezuelo"
+    ],
+    [
+     "Puente Tabancura/Puente Centenario",
+     "- Gran Vía\n- Centenario",
+     "- Santa María frente a Gran Vía\n-"
+    ],
+    [
+     "Puente Centenario / Bifurcación Bellavista - Sta. María",
+     "- Lo Saldes\n- El Cerro\n- Bifurcación Bellavista",
+     "- Los Conquistadores/ Sta. María\n- Av. El Cerro\n- Bellavista/ Sta. María"
+    ],
+    [
+     "Bifurcación Bellavista - Santa María/ Vivaceta",
+     "- Loreto\n- Recoleta\n- Vivaceta",
+     "-\n- Av. La Paz\n- Vivaceta / Norte – Sur"
+    ],
+    [
+     "Vivaceta / Walker Martínez",
+     "- Ruta 5 Norte\n- Walker Martínez",
+     "- Bulnes\n- General Velásquez"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

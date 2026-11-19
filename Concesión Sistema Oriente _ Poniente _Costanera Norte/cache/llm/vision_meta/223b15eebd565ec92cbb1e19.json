@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:03",
+ "costo": 0.000782,
+ "usage": {
+  "completion_tokens": 1705,
+  "prompt_tokens": 4409,
+  "total_tokens": 6114,
+  "completion_tokens_details": {
+   "reasoning_tokens": 846
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"\", \"Laurel en Flor\", \"Un\", \"0,261\"], [\"\", \"Laurentina\", \"Un\", \"0,261\"], [\"\", \"Ligustrina Amarilla\", \"Un\", \"0,112\"], [\"\", \"Ligustrina Verde\", \"Un\", \"0,112\"], [\"\", \"Retama de Olor\", \"Un\", \"0,187\"], [\"\", \"SUPERFICIES\", \"\", \"\"], [\"\", \"Lirio Lampi\\u00f1o\", \"M2\", \"0,097\"], [\"\", \"Cubresuelo\", \"M2\", \"0,134\"], [\"\", \"Pasto\", \"M2\", \"0,233\"], [\"\", \"Maicillo\", \"M2\", \"0,063\"], [\"\", \"Arcilla\", \"M2\", \"0,050\"], [\"\", \"Asfalto\", \"M2\", \"0,448\"], [\"\", \"MOBILIARIO URBANO\", \"\", \"\"], [\"\", \"Bancos\", \"Un\", \"5,225\"], [\"\", \"Faroles\", \"Un\", \"2,986\"], [\"\", \"Quioscos\", \"Un\", \"14,929\"], [\"\", \"OTROS\", \"\", \"\"], [\"\", \"Tutores\", \"Un\", \"0,037\"], [\"\", \"Solerillas\", \"M\", \"0,090\"], [\"\", \"Vallas de Protecci\\u00f3n de Rodados\", \"M\", \"0,896\"], [\"\", \"Sistema de Sujeci\\u00f3n para Cubrepisos\", \"M\", \"0,463\"], [\"\", \"Muros de Mamposter\\u00eda 0,60x0.40 m.\", \"M\", \"1,269\"], [\"\", \"Flores\", \"Un\", \"0,011\"], [\"\", \"PROTECCI\\u00d3N DE LADERAS\", \"\", \"\"], [\"\", \"Sujeci\\u00f3n\", \"\", \"\"], [\"\", \"Limpieza\", \"M3\", \"0,584\"], [\"\", \"Perforaciones\", \"Un\", \"1,376\"], [\"\", \"Lechada de Cemento\", \"M3\", \"23,358\"], [\"\", \"C\\u00e1ncamos\", \"Un\", \"0,136\"], [\"\", \"Tierra Vegetal\", \"M3\", \"0,876\"], [\"\", \"Malla N\\u00b0 18\", \"M2\", \"0,044\"], [\"\", \"Hebra de Alambre\", \"Ml\", \"0,002\"], [\"\", \"Estacas (con ganchosoldado)\", \"Un\", \"0,088\"], [\"\", \"Geotextil\", \"M2\", \"0,033\"], [\"\", \"Tierra de Hoja\", \"M3\", \"1,460\"], [\"\", \"Plantaci\\u00f3n de Cubresuelos\", \"Un\", \"0,088\"], [\"\", \"SISTEMA DE RIEGO DE JARDINES\", \"\", \"\"], [\"\", \"Matrices de aducci\\u00f3n (P.V.C. Clase 10)\", \"\", \"\"], [\"\", \"D (mm) = 110\", \"M\", \"0,720\"], [\"\", \"D (mm) = 140\", \"M\", \"1,000\"], [\"\", \"D (mm) = 160\", \"M\", \"1,290\"], [\"\", \"Tuber\\u00edas de distribuci\\u00f3n (P.V.C. Clase 10)\", \"\", \"\"], [\"\", \"D (pulg) = 1 1/2\\\"\", \"M\", \"0,400\"], [\"\", \"D (pulg) = 3/4\\\"\", \"M\", \"0,300\"], [\"\", \"D (pulg) = 1/2\\\"\", \"M\", \"0,200\"]], \"notas\": null}]}"
+}

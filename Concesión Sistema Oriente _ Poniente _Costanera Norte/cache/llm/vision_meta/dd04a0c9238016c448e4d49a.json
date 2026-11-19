@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:30",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 908,
+  "prompt_tokens": 4199,
+  "total_tokens": 5107,
+  "completion_tokens_details": {
+   "reasoning_tokens": 239
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "truncado": false,
+ "texto": "ÍTEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\n | Abelia | Un | 0,269\n | Calafate o Michay | Un | 0,299\n | Granado Enano | Un | 0,112\n | Ñipa o Siete Camisas | Un | 0,112\n | Pitosporos | Un | 0,112\n | Plumbago | Un | 0,060\n | Laurel en Flor | Un | 0,261\n | Laurentina | Un | 0,261\n | Ligustrina Amarilla | Un | 0,112\n | Ligustrina Verde | Un | 0,112\n | Retama de Olor | Un | 0,187\n | SUPERFICIES |  | \n | Lirio Lampiño | M2 | 0,097\n | Cubresuelo | M2 | 0,134\n | Pasto | M2 | 0,233\n | Maicillo | M2 | 0,063\n | Arcilla | M2 | 0,050\n | Asfalto | M2 | 0,448\n | MOBILIARIO URBANO |  | \n | Bancos | Un | 5,225\n | Faroles | Un | 2,986\n | Quioscos | Un | 14,929\n | OTROS |  | \n | Tutores | Un | 0,037\n | Solerillas | M | 0,090\n | Vallas de Protección de Rodados | M | 0,896\n | Sistema de Sujeción para Cubrepisos | M | 0,463\n | Muros de Mampostería 0,60x0.40 m. | M | 1,269\n | Flores | Un | 0,011\n | PROTECCIÓN DE LADERAS |  | \n | Sujeción |  | \n | Limpieza | M3 | 0,584\n | Perforaciones | Un | 1,376\n | Lechada de Cemento | M3 | 23,358\n | Cáncamos | Un | 0,136\n | Tierra Vegetal | M3 | 0,876\n | Malla N° 18 | M2 | 0,044\n | Hebra de Alambre | Ml | 0,002\n | Estacas (con ganchosoldado) | Un | 0,088\n | Geotextil | M2 | 0,033\n | Tierra de Hoja | M3 | 1,460\n | Plantación de Cubresuelos | Un | 0,088\n | SISTEMA DE RIEGO DE JARDINES |  | \n | Matrices de aducción (P.V.C. Clase 10) |  | \n | D (mm) = 110 | M | 0,720\n | D (mm) = 140 | M | 1,000\n | D (mm) = 160 | M | 1,290\nGERMAN MILLAN\nInspector Fiscal"
+}

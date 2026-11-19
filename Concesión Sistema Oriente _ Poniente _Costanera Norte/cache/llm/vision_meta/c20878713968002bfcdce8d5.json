@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:35",
+ "costo": 0.000539,
+ "usage": {
+  "completion_tokens": 594,
+  "prompt_tokens": 4199,
+  "total_tokens": 4793,
+  "completion_tokens_details": {
+   "reasoning_tokens": 238
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "ANEXO No 2 - Ítem 2\nPresupuesto de la Nuevas inversiones Relativas a las Obras de Defensa Fluviales\nObras de Limpieza\nSECTOR 6 - LIMPIEZA CAUCE, Sector Oriente y Poniente\nITEM | Descripción | UN | CANTIDAD | P.U. | TOTAL UF\n1 | Excavación Sector Oriente | M3 | 349.738,00 | 0,247 | 86.385,29\n2 | Remoción Material inadecuado Sector Oriente | M3 | 52.460,70 | 0,271 | 14.216,85\n3 | Retiro de excedentes Sector Oriente | M3 | 349.738,00 | 0,195 | 68.198,91\n4 | Excavación Sector Poniente | M3 | 355.420,00 | 0,247 | 87.788,74\n5 | Retiro de excedentes Sector Poniente | M3 | 355.420,00 | 0,195 | 69.306,90\n6 | Excavación corte de fondo Sector 3 Poniente | M3 | 119.537,00 | 0,15 | 17.930,55\n7 | Remoción Material inadecuado Sector Poniente | M3 | 53.313,00 | 0,271 | 14.447,82\nSUBTOTAL | 358.275,06\nGERMAN MILLAN\nInspector Fiscal\n1 de 1\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL\nDEPTO. DE\nCONCESIONES"
+}

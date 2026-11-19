@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:29",
+ "costo": 0.00065,
+ "usage": {
+  "completion_tokens": 1151,
+  "prompt_tokens": 4199,
+  "total_tokens": 5350,
+  "completion_tokens_details": {
+   "reasoning_tokens": 351
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.4,
+ "truncado": false,
+ "texto": "ÍTEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\n2.43 | D=350 mm | Ml | 0,372\n2.44 | D=400 mm | Ml | 0,407\n2.45 | D=450 mm | Ml | 0,442\n | Colocación y prueba de cañerías de acero |  | \n2.46 | D= 75 mm | Ml | 1,309\n2.47 | D=100 mm | Ml | 1,494\n2.48 | D=125 mm | Ml | 1,806\n2.49 | D=200 mm | Ml | 2,231\n2.50 | D=250 mm | Ml | 2,600\n2.51 | D=350 mm | Ml | 3,338\n2.52 | D=400 mm | Ml | 3,462\n2.53 | D=700 mm | Ml | 6,037\n2.54 | D=800 mm | Ml | 6,657\n | Uniones Gibault completas |  | \n2.55 | D= 50 mm | Nº | 0,125\n2.56 | D= 75 mm | Nº | 0,179\n2.57 | D=100 mm | Nº | 0,234\n2.58 | D=125 mm | Nº | 0,265\n2.59 | D=150 mm | Nº | 0,302\n2.60 | D=200 mm | Nº | 0,374\n2.61 | D=250 mm | Nº | 0,468\n2.62 | D=300 mm | Nº | 0,530\n2.63 | D=350 mm | Nº | 0,655\n2.64 | D=400 mm | Nº | 0,780\n2.65 | D=450 mm | Nº | 1,123\n | Uniones Brida |  | \n2.66 | D= 75 mm | Nº | 0,590\n2.67 | D=100 mm | Nº | 0,620\n2.68 | D=125 mm | Nº | 0,766\n2.69 | D=200 mm | Nº | 1,255\n2.70 | D=250 mm | Nº | 1,999\n2.71 | D=300 mm | Nº | 2,353\n2.72 | D=400 mm | Nº | 3,697\n2.73 | D=700 mm | Nº | 4,867\n2.74 | D=800 mm | Nº | 5,893\n | Reconexión de arranques |  | \n2.75 | Reconexión de arranques | Gl | 285,714\n | 3.- OBRAS DE HORMIGÓN |  | \n | Muros de contención pozos |  | \n3.1 | Muros de contención | Gl | 714,286\n | Construcción de tubo de hormigón armado de diámetro 1,75 m. |  | \n3.2 | Tubo hormigón armado D=1,75 m | Ml | 21,770\n | 4.- CÁMARAS DE INSPECCIÓN |  | \n | Cámaras especiales |  | \n4.1 | Cámaras hormigón | Nº | 200,000\n4.2 | Tapa hormigón | Nº | 4,085\n4.3 | Chimenea prefabricada (D=600 mm h=0,6 m) | Nº | 1,426\nGERMAN MILLAN\nInspector Fiscal"
+}

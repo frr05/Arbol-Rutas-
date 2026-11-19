@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:30",
+ "costo": 0.000594,
+ "usage": {
+  "completion_tokens": 871,
+  "prompt_tokens": 4199,
+  "total_tokens": 5070,
+  "completion_tokens_details": {
+   "reasoning_tokens": 562
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.7,
+ "truncado": false,
+ "texto": "- Las UF 1.933,15 de inversión implican IVA por UF 347,97; por lo tanto se devengarán\nintereses por un período efectivo de 10 meses (contados hasta el último día hábil de agosto\nde 2002) equivalentes a UF 132,31; con un IVA asociado a dichos intereses por UF 23,82,\ncompletando de este modo el total a ser pagado en Agosto de 2002.\n- Las UF 33.939,00 de inversión implican IVA por UF 6.109,02; por lo tanto se devengarán\nintereses por un período efectivo de 22 meses (contados hasta el último día hábil de agosto\nde 2003) equivalentes a UF 5.288,68; con un IVA asociado a dichos intereses por UF\n951,96. Estas cantidades serán pagadas en Agosto de 2003.\n\nPor lo tanto, y considerando todos los decimales, se tendrá:\n\nA pagar en Agosto de 2002:\nInversiones UF 1.933,15.\nIntereses UF 132,31.\nIVA UF 371,78.\n\nA pagar en Agosto de 2003:\nInversiones UF 33.939,00.\nIntereses UF 5.288,68.\nIVA UF 7.060,98.\n\nPara el resto de los meses se procede de manera análoga.\n\nGERMAN MILLAN\nInspector Fiscal"
+}

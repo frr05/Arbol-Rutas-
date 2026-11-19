@@ -1,0 +1,369 @@
+{
+ "documento": "CN.D44",
+ "pagina": 74,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ITEM",
+    "DESCRIPCION",
+    "UNI",
+    "P. U. (UF)"
+   ],
+   "filas": [
+    [
+     "T60102",
+     "1.1.2 Señal Pare",
+     "Un",
+     "3,4626"
+    ],
+    [
+     "T60103",
+     "1.1.3 Señal Ceda El Paso",
+     "Un",
+     "3,0812"
+    ],
+    [
+     "T60104",
+     "1.1.4 Señal Circular",
+     "Un",
+     "2,8366"
+    ],
+    [
+     "T60105",
+     "1.1.5 Señal Gran Dimension (3 X 2m)",
+     "Un",
+     "29,1485"
+    ],
+    [
+     "T60106",
+     "1.2.1 Señal Preventiva De Salida",
+     "Un",
+     "13,8896"
+    ],
+    [
+     "T60107",
+     "1.2.2 Señal Preventiva De Acceso",
+     "Un",
+     "13,8896"
+    ],
+    [
+     "T60108",
+     "1.2.3 Señal Reduccion De Pistas",
+     "Un",
+     "13,8896"
+    ],
+    [
+     "T60109",
+     "1.2.4 Señal Aumento De Pistas",
+     "Un",
+     "13,8896"
+    ],
+    [
+     "T60110",
+     "1.3.1 Señal Kilometreadora",
+     "Un",
+     "2,3181"
+    ],
+    [
+     "T60111",
+     "1.3.2 Señal Numeracion De Salida",
+     "Un",
+     "5,8688"
+    ],
+    [
+     "T60112",
+     "1.3.3 Señal Informativa 2 Lecturas",
+     "Un",
+     "5,6243"
+    ],
+    [
+     "T60113",
+     "1.3.4 Señal Informativa 3 Lecturas",
+     "Un",
+     "6,7980"
+    ],
+    [
+     "T60114",
+     "1.3.5 Señal Informativa Especial",
+     "Un",
+     "29,1485"
+    ],
+    [
+     "T60115",
+     "1.3.6 Letrero Tipo Bandera",
+     "Un",
+     "45,1898"
+    ],
+    [
+     "T60116",
+     "1.3.7 Letrero Marco 2 Pistas",
+     "Un",
+     "43,2335"
+    ],
+    [
+     "T60117",
+     "1.3.8 Letrero Marco 1 Pista",
+     "Un",
+     "22,0081"
+    ],
+    [
+     "T60118",
+     "1.3.9 Estructura Bandera",
+     "Un",
+     "199,3810"
+    ],
+    [
+     "T60119",
+     "1.3.10 Estructura Marco",
+     "Un",
+     "390,9372"
+    ],
+    [
+     "T60201",
+     "2.1.1 Linea Continua (Acrilica)",
+     "M2",
+     "0,1335"
+    ],
+    [
+     "T60202",
+     "2.1.2 Linea Segmentada (Term)",
+     "M2",
+     "0,6740"
+    ],
+    [
+     "T60203",
+     "2.1.3 Demarcacion Lineas 1 X 1 \"D\"",
+     "M2",
+     "0,1335"
+    ],
+    [
+     "T60204",
+     "2.2.1 Flechas Fin De Pista (T)",
+     "M2",
+     "0,7336"
+    ],
+    [
+     "T60205",
+     "2.2.2 Flechas Direccionales (T)",
+     "M2",
+     "0,7336"
+    ],
+    [
+     "T60206",
+     "2.3.1 En \" V \" (Acrilica)",
+     "M2",
+     "0,1673"
+    ],
+    [
+     "T60207",
+     "2.3.2 Diagonal",
+     "M2",
+     "0,1673"
+    ],
+    [
+     "T60208",
+     "2.4.1 Linea De Bermas",
+     "M2",
+     "1,5651"
+    ],
+    [
+     "T60301",
+     "3.1.1 Tachas Tipo \"A\"",
+     "Un",
+     "0,1620"
+    ],
+    [
+     "T60302",
+     "3.1.2 Tachas Tipo \"B\"",
+     "Un",
+     "0,1806"
+    ],
+    [
+     "T60303",
+     "3.1.3 Tachones",
+     "Un",
+     "0,9943"
+    ],
+    [
+     "T60304",
+     "3.1.4 Delineadores Franqueables",
+     "Un",
+     "1,7471"
+    ],
+    [
+     "T60305",
+     "3.1.5 Delineadores Laterales",
+     "Un",
+     "0,2637"
+    ],
+    [
+     "T60306",
+     "3.2.1 Hitos De Arista",
+     "Un",
+     "1,0564"
+    ],
+    [
+     "T60307",
+     "3.2.2 Hitos De Vertice",
+     "Un",
+     "5,7515"
+    ],
+    [
+     "T60308",
+     "3.2.3 Hitos Tubulares",
+     "Un",
+     "0,9586"
+    ],
+    [
+     "T60309",
+     "3.3.1 Delineadores Direccionales",
+     "Un",
+     "1,8807"
+    ],
+    [
+     "T60310",
+     "3.3.2 Delineadores Verticales",
+     "Un",
+     "1,7341"
+    ],
+    [
+     "T60311",
+     "3.3.3 Delineadores De Barrera",
+     "Un",
+     "1,6057"
+    ],
+    [
+     "T60401",
+     "4.1.1 Defensa Tipo 1 A (44 Kn)",
+     "MI",
+     "1,0607"
+    ],
+    [
+     "T60402",
+     "4.1.2 Defensa Tipo 1 B (82 Kn)",
+     "MI",
+     "1,6659"
+    ],
+    [
+     "T60403",
+     "4.1.3 Defensa Tipo 2 (463 Kn)",
+     "MI",
+     "6,2422"
+    ],
+    [
+     "T60404",
+     "4.1.4 Piezas De Transicion",
+     "Un",
+     "35,8798"
+    ],
+    [
+     "T60405",
+     "4.2.1 Valla Peatonal",
+     "MI",
+     "1,9012"
+    ],
+    [
+     "T60406",
+     "4.2.3 Valla Segregatoria",
+     "MI",
+     "4,1454"
+    ],
+    [
+     "T60407",
+     "4.2.3 Rejas",
+     "MI",
+     "1,1731"
+    ],
+    [
+     "T60501",
+     "Señal De Limitación Velocidad En Led",
+     "Un",
+     "390,6318"
+    ],
+    [
+     "T60502",
+     "Señal Aspa Flecha Led",
+     "Un",
+     "390,6318"
+    ],
+    [
+     "T60503",
+     "Señal De Velocidad Anormal",
+     "Un",
+     "384,5934"
+    ],
+    [
+     "T60504V",
+     "5.2.2 Panel De Tres Lecturas (Led)",
+     "Un",
+     "5.970,8094"
+    ],
+    [
+     "T60505",
+     "Panel Alfanumérico 1 Lectura Led",
+     "Un",
+     "2.400,2312"
+    ],
+    [
+     "T60506",
+     "Portico Panel",
+     "Un",
+     "1.405,4174"
+    ],
+    [
+     "T60507",
+     "Semáforo Rav S/Columna",
+     "Un",
+     "53,5112"
+    ],
+    [
+     "T60508",
+     "Semáforo M Doble En Bocas S/Báculo",
+     "Un",
+     "44,6217"
+    ],
+    [
+     "T60601",
+     "Detectores De C O",
+     "Un",
+     "59,2291"
+    ],
+    [
+     "T60602",
+     "Opacímetro",
+     "Un",
+     "730,0222"
+    ],
+    [
+     "T60603",
+     "Anemómetro Interior Hélice",
+     "Un",
+     "88,0234"
+    ],
+    [
+     "T60604",
+     "Anemómetro Exterior Cazoleta",
+     "Un",
+     "169,7797"
+    ],
+    [
+     "T60605",
+     "Célula Fotoeléctrica",
+     "Un",
+     "30,7937"
+    ],
+    [
+     "T60606",
+     "Gálibo Electrónico",
+     "Un",
+     "1.534,5205"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

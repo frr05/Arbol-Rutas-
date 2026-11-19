@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000767,
+ "usage": {
+  "completion_tokens": 1630,
+  "prompt_tokens": 4409,
+  "total_tokens": 6039,
+  "completion_tokens_details": {
+   "reasoning_tokens": 920
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 2-1 Tramificaci\\u00f3n Eje Costanera Norte\", \"encabezados\": [\"Tramo\", \"Zona\", \"Comuna\", \"Subtramo\", \"Longitud (km)\"], \"filas\": [[\"1\", \"Oriente\", \"Lo Barnechea\", \"Pte. La Dehesa - Pte. Nuevo\", \"0,70\"], [\"1\", \"Oriente\", \"Vitacura\", \"Pte. Nuevo \\u2013 Pte. Tabancura\", \"1,98\"], [\"2\", \"Oriente\", \"Vitacura\", \"Pte. Tabancura - Lo Curro\", \"3,02\"], [\"2\", \"Oriente\", \"Vitacura\", \"Lo Curro \\u2013 Pte. Centenario\", \"3,18\"], [\"3\", \"Oriente\", \"Vitacura\", \"Pte. Centenario - Lo Saldes\", \"2,47\"], [\"3\", \"Oriente\", \"Providencia\", \"Lo Saldes \\u2013 Bifurcaci\\u00f3n Bellavista/Sta.Mar\\u00eda\", \"2,15\"], [\"4\", \"Centro\", \"Providencia\", \"Bifurcaci\\u00f3n Bellavista/Sta.Mar\\u00eda \\u2013 P\\u00edo IX\", \"2,03\"], [\"4\", \"Centro\", \"Recoleta-Independencia\", \"P\\u00edo IX \\u2013 Independencia\", \"1,72\"], [\"5\", \"Centro\", \"Independencia\", \"Independencia\\u2013 Vivaceta\", \"0,71\"], [\"6\", \"Centro\", \"Independencia\", \"Vivaceta\\u2013 Puente Bulnes\", \"1,08\"], [\"6\", \"Poniente\", \"Renca\", \"Puente Bulnes \\u2013 Walker Mart\\u00ednez\", \"2,01\"], [\"7\", \"Poniente\", \"Renca\", \"Walker Mart\\u00ednez \\u2013 Av. Dorsal\", \"1,81\"], [\"7\", \"Poniente\", \"Renca\", \"Av. Dorsal \\u2013 Carrascal\", \"1,79\"], [\"7\", \"Poniente\", \"Renca\", \"Av. Carrascal \\u2013 Petersen\", \"2,24\"], [\"8\", \"Poniente\", \"Renca\", \"Petersen \\u2013 A. Vespucio\", \"3,41\"], [\"Longitud total\", \"\", \"\", \"\", \"30,30\"]], \"notas\": null}, {\"titulo\": \"Tabla 2-2 Tramificaci\\u00f3n Eje Kennedy\", \"encabezados\": [\"Tramo\", \"Zona\", \"Comuna\", \"Subtramo\", \"Longitud (km)\"], \"filas\": [[\"1\", \"Oriente\", \"Vitacura-LasCondes\", \"Estoril \\u2013 A. Vespucio\", \"5,60\"], [\"1\", \"Oriente\", \"Vitacura-LasCondes\", \"A. Vespucio - Lo Saldes\", \"1,80\"], [\"Longitud Total\", \"\", \"\", \"\", \"7,40\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:18",
+ "costo": 0.000553,
+ "usage": {
+  "completion_tokens": 654,
+  "prompt_tokens": 4223,
+  "total_tokens": 4877,
+  "completion_tokens_details": {
+   "reasoning_tokens": 335
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "8. DENTRO DEL PLAZO de 10 días hábiles contados desde la total tramitación de la\npresente Resolución, tres transcripciones de ésta deberán ser suscritas ante Notario por\nSociedad Concesionaria Costanera Norte S.A. en señal de aceptación de su contenido,\ndebiendo protocolizar ante el mismo uno de los ejemplares. Dentro de los cinco días\nhábiles siguientes, dos de las transcripciones debidamente suscritas deberán entregarse, una\nen la Oficina de Partes de la Dirección General de Obras Públicas y otra en la Coordinación\nde Concesiones de Obras Públicas, ambas con una copia autorizada de la protocolización\nefectuada.\n\n9. COMUNÍQUESE la presente Resolución a Sociedad Concesionaria Costanera Norte S.A.,\na la Coordinación de Concesiones de Obras Públicas, al Inspector Fiscal y demás servicios\nque corresponda.\n\nANÓTESE Y COMUNÍQUESE\n\nJORGE ALÉ YARAD\nIngeniero Civil Industrial\nDirector General de Obras Publicas\n\nVº Bº Sr. Ministro de Obras Públicas\nHernán de Solminihac T\nMINISTRO DE OBRAS PÚBLICAS\n\nVº Bº Sr. Ministro de Hacienda\nREPUBLICA DE CHILE\nMINISTRO\nMINISTERIO DE HACIENDA\n\nJaime Retamal P.\nJefe de Gabinete Ministro\nMINISTERIO DE OBRAS PÚBLICAS\n\n8"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 0.000538,
+ "usage": {
+  "completion_tokens": 484,
+  "prompt_tokens": 4413,
+  "total_tokens": 4897,
+  "completion_tokens_details": {
+   "reasoning_tokens": 106
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Nombre\", \"Calidad\"], \"filas\": [[\"Michele Lombardi\", \"Titular\"], [\"Roberto Mengucci\", \"Titular\"], [\"Massimo Sonego\", \"Titular\"], [\"Bruce Hogg\", \"Titular\"], [\"Alfredo Ergas\", \"Titular\"], [\"Carlos Barrientos\", \"Suplente\"], [\"Giuseppe Natali\", \"Suplente\"], [\"Michelangelo Damasco\", \"Suplente\"], [\"Etienne Middleton\", \"Suplente\"], [\"Andrew Alley\", \"Suplente\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Remuneraci\\u00f3n total\", \"2012\", \"2013\"], \"filas\": [[\"Costo (M$)\", \"604.942\", \"658.973\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Nombre\", \"Cargo\", \"Profesi\\u00f3n\"], \"filas\": [[\"Diego Savino\", \"Gerente General\", \"Economista\"], [\"Carolina Escobar\", \"Gerente de Administraci\\u00f3n y Finanzas\", \"Ingeniero Comercial\"], [\"Juan Kuster\", \"Gerente T\\u00e9cnico y de Mantenimiento de Infraestructura\", \"Ingeniero Civil\"], [\"Nelson Molina\", \"Gerente de Seguridad Vial\", \"General de Carabineros (R)\"], [\"Riccardo Martelletti\", \"Gerente Atenci\\u00f3n al Usuario\", \"Ge\\u00f3metra\"], [\"Patricia V\\u00e1squez\", \"Fiscal\", \"Abogado\"]], \"notas\": null}]}"
+}

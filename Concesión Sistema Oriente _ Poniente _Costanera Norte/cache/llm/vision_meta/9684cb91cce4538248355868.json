@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:07",
+ "costo": 0.00049,
+ "usage": {
+  "completion_tokens": 247,
+  "prompt_tokens": 4410,
+  "total_tokens": 4657,
+  "completion_tokens_details": {
+   "reasoning_tokens": 106
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 2: Pórticos “Equipamiento Electromecánico Etapa 1”\", \"encabezados\": [\"Denominación\", \"Nuevo/reemplazo\", \"Sentido\", \"Km/Ubicación\"], \"filas\": [[\"SB\", \"Nuevo\", \"O-P\", \"Salida Bellavista\"], [\"EP\", \"Nuevo\", \"O-P\", \"Entrada Purísima\"], [\"EV\", \"Nuevo\", \"O-P\", \"Entrada Vivaceta\"], [\"P3\", \"Reemplazo\", \"P-O\", \"13,464\"]], \"notas\": null}]}"
+}

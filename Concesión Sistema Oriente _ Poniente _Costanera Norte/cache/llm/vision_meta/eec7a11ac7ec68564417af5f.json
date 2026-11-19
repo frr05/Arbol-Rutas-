@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000508,
+ "usage": {
+  "completion_tokens": 439,
+  "prompt_tokens": 4199,
+  "total_tokens": 4638,
+  "completion_tokens_details": {
+   "reasoning_tokens": 90
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "truncado": false,
+ "texto": "10 | SUR | 15.500\n11 | NORTE | 15.520\n12 | SUR | 16.350\n13 | NORTE | 16.400\n14 | SUR | 17.250\n15 | NORTE | 17.250\n\nSEÑALES ASPA - FLECHA\n\nITEM N° TUBO KM\n1 | NORTE | 11.390\n2 | NORTE | 11.635\n3 | NORTE | 11.860\n4 | SUR | 11.930\n5 | NORTE | 12.060\n6 | SUR | 12.220\n7 | NORTE | 12.310\n8 | SUR | 12.450\n9 | NORTE | 12.550\n10 | SUR | 12.720\n11 | NORTE | 12.760\n12 | SUR | 12.940\n13 | NORTE | 12.980\n14 | SUR | 13.100\n15 | NORTE | Entrada Los Conquistadores\n16 | NORTE | 13.580\n17 | NORTE | 13.780\n18 | NORTE | 13.950\n19 | SUR | 13.960\n20 | NORTE | 14.150\n21 | SUR | 14.164\n22 | NORTE | 14.380\n23 | SUR | 14.368\n24 | NORTE | 14.580\n25 | SUR | 14.572\n26 | NORTE | 14.810\n27 | SUR | 14.776\n\n. 58 ."
+}

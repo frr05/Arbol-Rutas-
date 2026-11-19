@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.00075,
+ "usage": {
+  "completion_tokens": 1542,
+  "prompt_tokens": 4413,
+  "total_tokens": 5955,
+  "completion_tokens_details": {
+   "reasoning_tokens": 944
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"ITEM : F361.2.1.2, Tramo Bellavista - Vivaceta Sección \\\"D\\\"\", \"encabezados\": [\"TOTAL\", \"712.103\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.3, Tramo Bellavista - Vivaceta Sección \\\"E\\\" Y \\\"F\\\"\", \"encabezados\": [\"TOTAL\", \"203.504\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.4, Tramo Bellavista - Vivaceta Sección \\\"G\\\"\", \"encabezados\": [\"TOTAL\", \"255.731\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.1.5, Tramo Bellavista - Vivaceta Sección Bajo Puentes\", \"encabezados\": [\"TOTAL\", \"72.556\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.2.TB, Túnel De Entradas Y Salidas\", \"encabezados\": [\"TOTAL\", \"186.049\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.4.TB, Salida Peatonal Lateral\", \"encabezados\": [\"TOTAL\", \"31.481\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.20.TB, Ventilación Iny. Y Ext. En Túnel Obras Civiles\", \"encabezados\": [\"TOTAL\", \"40.622\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.9, Remoción Y Recolocación Revestimiento Lecho\", \"encabezados\": [\"TOTAL\", \"179.932\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.10.TB, Canalización Río Mapocho\", \"encabezados\": [\"TOTAL\", \"60.770\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.13.TB, Tajamares Nuevos\", \"encabezados\": [\"TOTAL\", \"4.730\"], \"filas\": [], \"notas\": null}, {\"titulo\": \"ITEM : F361.2.17, Demolición Tajamares\", \"encabezados\": [\"TOTAL\", \"1.892\"], \"filas\": [], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"TOTAL TRAMO 4 b\", \"UF\", \"1.749.369\"], \"filas\": [], \"notas\": null}]}"
+}

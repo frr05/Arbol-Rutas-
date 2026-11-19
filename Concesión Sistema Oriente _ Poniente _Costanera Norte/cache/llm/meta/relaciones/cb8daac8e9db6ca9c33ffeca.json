@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:04",
+ "costo": 0.000547,
+ "usage": {
+  "completion_tokens": 890,
+  "prompt_tokens": 3691,
+  "total_tokens": 4581,
+  "completion_tokens_details": {
+   "reasoning_tokens": 631
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "texto": "{\"operaciones\": [{\"operacion\": \"agrega_parrafo\", \"articulo\": \"2.2.2.5.5\", \"parrafos\": [], \"texto_nuevo\": [1082, 1082]}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.2.2.5.5\", \"parrafos\": [], \"donde_dice\": \"Se\\u00f1ales de l\\u00edmite variable de velocidad realizadas en tecnolog\\u00eda de fibra de vidrio o por diodos Led, fijadas al techo del t\\u00fanel sobre cada uno de los carriles de circulaci\\u00f3n. Estas se\\u00f1ales se situar\\u00e1n en las entradas del t\\u00fanel y cada 200m.\", \"debe_decir\": \"Se\\u00f1ales variables de l\\u00edmite de velocidad sobre cada una de las pistas de circulaci\\u00f3n. Estas se\\u00f1ales se deber\\u00e1n situar en las entradas del t\\u00fanel y a lo menos cada 200m en el interior.\"}]}"
+}

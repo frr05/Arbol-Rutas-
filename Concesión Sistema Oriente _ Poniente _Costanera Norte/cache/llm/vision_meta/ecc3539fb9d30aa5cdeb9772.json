@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.00087,
+ "usage": {
+  "completion_tokens": 2143,
+  "prompt_tokens": 4413,
+  "total_tokens": 6556,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1232
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Activity ID\", \"Activity Description\", \"Orig Dur\", \"Early Start\", \"Early Finish\"], \"filas\": [[\"\", \"Proyecto Estructuras Y Obras Accesorias+Drenaje\", \"\", \"\", \"\"], [\"PET0265\", \"Anteproyecto\", \"150\", \"01SEP01*\", \"28JAN02\"], [\"PET0275\", \"Revision y Control Organ. Correspondientes\", \"150\", \"31OCT01\", \"29MAR02\"], [\"PET0285\", \"Revision y Control I.F.\", \"150\", \"31OCT01\", \"29MAR02\"], [\"PET0295\", \"Proyecto Definitivo\", \"360\", \"15DEC01\", \"09DEC02\"], [\"PET0305\", \"Aprobacion Organismos Corospondientes\", \"300\", \"14JAN02\", \"09NOV02\"], [\"PET0325\", \"Aprobacion I.F.\", \"305\", \"13FEB02\", \"14DEC02\"], [\"PET0335\", \"Correciones\", \"305\", \"25MAR02\", \"23JAN03\"], [\"PET0345\", \"Aprobacion I.F.\", \"300\", \"14APR02\", \"07FEB03\"], [\"\", \"Proyecto Urbanistico y Paisajismo\", \"\", \"\", \"\"], [\"PU0160\", \"Anteproyecto\", \"120\", \"29JAN02\", \"28MAY02\"], [\"PU0165\", \"Revision y Comentarios Organ. Corespondientes\", \"90\", \"30MAR02\", \"27JUN02\"], [\"PU0170\", \"Proyecto Definitivo\", \"120\", \"29MAY02\", \"25SEP02\"], [\"PU0175\", \"Aprobacion Organismos C.\", \"90\", \"28JUL02\", \"25OCT02\"], [\"PU0180\", \"Aprobacion I.F.\", \"100\", \"27AUG02\", \"04DEC02\"], [\"PU0190\", \"Correcciones\", \"80\", \"06OCT02\", \"24DEC02\"], [\"PU0200\", \"Aprobacion I.F.\", \"90\", \"26OCT02\", \"23JAN03\"], [\"\", \"Proyecto Electro-Mec. e Iluminacion\", \"\", \"\", \"\"], [\"PI0170\", \"Proyecto Definitivo\", \"120\", \"29JAN02\", \"28MAY02\"], [\"PI0180\", \"Aprobacion I.F.\", \"125\", \"30MAR02\", \"01AUG02\"], [\"PI0190\", \"Correcciones\", \"80\", \"03JUN02\", \"21AUG02\"], [\"PI0200\", \"Aprobacion I.F.\", \"90\", \"23JUN02\", \"20SEP02\"], [\"\", \"INGENIERIA TRAMOS 8-10 (PONIENTE - kENNEDY)\", \"\", \"\", \"\"], [\"\", \"Proyecto Desvios de Transito\", \"\", \"\", \"\"], [\"PD0295\", \"Anteproyecto\", \"75\", \"30MAR02\", \"12JUN02\"], [\"PD0305\", \"Revision y Comentarios Organ. Correspondientes\", \"75\", \"29APR02\", \"12JUL02\"], [\"PD0315\", \"Revision y Comentarios I.F.\", \"75\", \"29APR02\", \"12JUL02\"], [\"PD0325\", \"Proyecto Definitivo\", \"120\", \"13JUN02\", \"10OCT02\"], [\"PD0335\", \"Aprobacion Organismos Correspondientes\", \"120\", \"13JUL02\", \"09NOV02\"], [\"PD0345\", \"Aprobacion I.F.\", \"120\", \"12AUG02\", \"09DEC02\"], [\"PD0355\", \"Correciones\", \"100\", \"11SEP02\", \"19DEC02\"], [\"PD0365\", \"Aprobacion I.F.\", \"105\", \"21SEP02\", \"03JAN03\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Start Date\", \"01APR00\"], [\"Finish Date\", \"25AUG04\"], [\"Data Date\", \"18MAY00\"], [\"Run Date\", \"31AUG01 17:41\"]], \"notas\": null}]}"
+}

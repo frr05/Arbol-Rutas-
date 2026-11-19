@@ -1,0 +1,40 @@
+{
+ "documento": "CN.D03",
+ "pagina": 7,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:05",
+ "tablas": [
+  {
+   "titulo": "Calendario de Pagos Concesionario",
+   "encabezados": [
+    "N° Cuota",
+    "Fecha de Pago",
+    "Monto (UF)"
+   ],
+   "filas": [
+    [
+     "1",
+     "60 días de constituida la Sociedad Concesionaria",
+     "154.300"
+    ],
+    [
+     "2",
+     "270 días de constituida la Sociedad Concesionaria",
+     "116.300"
+    ],
+    [
+     "3",
+     "630 días de constituida la Sociedad Concesionaria",
+     "58.200"
+    ],
+    [
+     "4",
+     "990 días de constituida la Sociedad Concesionaria",
+     "31.300"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

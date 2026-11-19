@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:12",
+ "costo": 0.000758,
+ "usage": {
+  "completion_tokens": 1695,
+  "prompt_tokens": 4195,
+  "total_tokens": 5890,
+  "completion_tokens_details": {
+   "reasoning_tokens": 854
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.5,
+ "truncado": false,
+ "texto": "9.- De acuerdo con lo dispuesto por el articulo 1.12 de las Bases de Licitación y según la oferta\npresentada por el Grupo Licitante Adjudicatario se adoptó un sistema abierto de cobro de tarifas,\ntanto en el eje Kennedy como en el eje Costanera Norte, utilizando la tecnología de Comunicaciones\nCorto Alcance o DSRC (Dedicatet Short Range Communication), Punto de Cobro Electrónico -\nVehículo, de acuerdo al estándar desarrollado por el Comité Técnico TC278 del Comité Europeo de\nNormalización (CEN) para los niveles OSI 1,2 y 7, según lo definido en los artículos 1.14.3.2 y\n2.2.2.13.2.5 de las Bases de Licitación.\n\nDicho estándar es complementado con la oferta presentada por el Grupo Licitante Adjudicatario, con\nlas normas ENV12253, ENV12795, ENV12834, ENV13372 todas del Comité Europeo de\nNormalización (CEN), ISO ENV14906 del Comité Técnico ISO/TC204, y con las especificaciones\nindustriales GSS (versión 2.0) y TR 4001 A1(versión ER9_1.3).\n\nSegún la oferta del grupo licitante adjudicatario los puntos de cobro se ubicarán en:\n\nEJE COSTANERA NORTE - ORIENTE PONIENTE | UBICACIÓN\nPuente Tabancura - Gran Vía | Kilometro 4\nPuente Centenario - Puente Lo Saldes | Kilometro 10\nPuente El Cerro - Bifurcación Bellavista / Santa Maria | Kilometro 12,8\nVivaceta - Walker Martínez | Kilometro 20\nCarrascal - Petersen | Kilometro 26\nEJE KENNEDY - ORIENTE PONIENTE |\nEstoril - Padre Hurtado | Kilometro 1,2\nRotonda Pérez Zujovic - Puente Lo Saldes | Kilometro 7\nEJE COSTANERA NORTE - PONIENTE ORIENTE |\nPuente Tabancura - Gran Vía | Kilometro 4\nPuente Centenario - Puente Lo Saldes | Kilometro 10\nPuente El Cerro - Bifurcación Bellavista / Santa Maria | Kilometro 12,8\nRecoleta - Vivaceta | Kilometro 17,5\nVivaceta - Walker Martínez | Kilometro 20\nPetersen - Américo Vespucio Poniente | Kilometro 28,5\nEJE KENNEDY - PONIENTE ORIENTE |\nEstoril - Padre Hurtado | Kilometro 1,2\nRotonda Pérez Zujovic - Puente Lo Saldes | Kilometro 7\n\nDurante la Etapa de Explotación de la concesión, el concesionario podrá modificar tanto la ubicación\ncomo la cantidad de los puntos de cobro, previa autorización del Inspector Fiscal.\nEl concesionario sólo podrá cobrar tarifa en el eje Kennedy cuando se encuentren terminadas las\nobras del eje Costanera Norte comprendidas entre Puente Lo Saldes y Puente Bulnes, inclusive.\n\nLa Sociedad Concesionaria está facultada para cobrar a todos los vehículos que circulen por la obra\nconcesionada una tarifa única. En caso que opte por este sistema, la tarifa única que podrá cobrar será la\nque corresponda al vehículo tipo 1 de la tabla que se indica a continuación, contabilizándose los ingresos\ncon esta única tarifa para todo tipo de vehículos. No obstante lo anterior el Concesionario podrá optar\npor el cobro de tarifas diferenciadas por tipo de vehículo de acuerdo a la tabla 1-10 de las Bases de\nLicitación:\n\nTipología de vehículos\nTIPO | CLASIFICACIÓN\n1 | Motos y motonetas\n | Autos y camionetas\n | Autos y camionetas con remolque\n2 | Buses y Camiones\n3 | Camiones con remolque"
+}

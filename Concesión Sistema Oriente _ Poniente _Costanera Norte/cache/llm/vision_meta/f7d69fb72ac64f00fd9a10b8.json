@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000642,
+ "usage": {
+  "completion_tokens": 1112,
+  "prompt_tokens": 4199,
+  "total_tokens": 5311,
+  "completion_tokens_details": {
+   "reasoning_tokens": 380
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "Tabla N° 2\nPeríodos Punta Lunes a Viernes Hábiles\n\nEje Vial | Tramo | Sentido | Horario\nCostanera Norte | La Dehesa – Vivaceta | Oriente – Poniente | 07:00 - 10:00\n| | | 12:00 - 15:00\n| | Poniente – Oriente | 12:00 - 15:00\n| | | 18:00 - 21:00\n| Américo Vespucio | Poniente – Oriente | 07:00 - 10:00\n| Poniente – Lo Saldes | | 12:00 - 15:00\n| | Oriente – Poniente | 12:00 - 15:00\n| | | 18:00 - 21:00\nAv. Kennedy | Estoril – Padre Hurtado | Oriente – Poniente | 07:00 - 10:00\n| | | 12:00 - 15:00\n| | Poniente – Oriente | 12:00 - 15:00\n| | | 18:00 - 21:00\n| Rotonda Pérez Z. – | Oriente – Poniente | 07:00 - 10:00\n| Puente Lo Saldes | | 12:00 - 15:00\n| | Poniente – Oriente | 12:00 - 15:00\n| | | 18:00 - 21:00\n\nEn los otros horarios, salvo congestión, la Sociedad Concesionaria cobrará la tarifa base fuera de punta.\n\n3.1.3.2  TARIFA DE CONGESTIÓN.\n\nSin perjuicio de lo indicado en la tabla N° 2, La Sociedad Concesionaria siempre podrá cobrar hasta la tarifa punta asociada a congestión (TS) en los tramos, sentidos y horas que se indican en la tabla N° 3, de acuerdo a las normas del contrato de concesión referidas a velocidades de circulación mínimas en ciertos tramos.\n\nTabla N° 3\nPeríodos de Congestión de Lunes a Viernes Hábiles\n\nEje Vial | Tramo | Sentido | Horario\nCostanera Norte | La Dehesa – Vivaceta | Oriente – Poniente | 07:30 - 08:30\n| | | 13:00 - 14:00\n| | Poniente – Oriente | 13:00 - 14:00\n| | | 18:30 - 19:30\n| Vivaceta – Lo Saldes | Poniente – Oriente | 07:30 - 08:30\n| | Oriente – Poniente | 18:30 - 19:30\nAv. Kennedy | Estoril – Padre Hurtado | Oriente – Poniente | 07:30 - 08:30\n| | | 13:00 - 14:00\n| | Poniente – Oriente | 13:00 - 14:00\n| | | 18:30 - 19:30\n| Rotonda Pérez Z. – | Oriente – Poniente | 07:30 - 08:30\n| Puente Lo Saldes | | 13:00 - 14:00\n| | Poniente – Oriente | 13:00 - 14:00\n| | | 18:30 - 19:30\n\n. 28 ."
+}

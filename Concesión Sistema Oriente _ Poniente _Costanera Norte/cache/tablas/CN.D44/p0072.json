@@ -1,0 +1,369 @@
+{
+ "documento": "CN.D44",
+ "pagina": 72,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ITEM",
+    "DESCRIPCION",
+    "UNI",
+    "P. U. (UF)"
+   ],
+   "filas": [
+    [
+     "A20106",
+     "Levantar Pavimento Provisorio",
+     "M2",
+     "0,0866"
+    ],
+    [
+     "A20108",
+     "Solerillas De Islas",
+     "MI",
+     "0,3535"
+    ],
+    [
+     "A20109",
+     "Malla De Señalización",
+     "MI",
+     "0,0646"
+    ],
+    [
+     "A20111",
+     "Pintura",
+     "M2",
+     "0,1129"
+    ],
+    [
+     "A20116",
+     "Gaviones 3 X 1 X 1",
+     "Un",
+     "5,7179"
+    ],
+    [
+     "A20117",
+     "Defensas Camineras Provisorias",
+     "MI",
+     "1,5907"
+    ],
+    [
+     "A20119",
+     "Cilindro Delineador",
+     "Un",
+     "1,2284"
+    ],
+    [
+     "A20120",
+     "Señales Provisorias",
+     "Un",
+     "4,5344"
+    ],
+    [
+     "A20121",
+     "Barrera Delineadora",
+     "MI",
+     "0,9168"
+    ],
+    [
+     "T0510C",
+     "5.510.C Base Asfaltica",
+     "M3",
+     "2,9012"
+    ],
+    [
+     "T10.1.1",
+     "Excavación",
+     "M3",
+     "0,2085"
+    ],
+    [
+     "T10.1.10",
+     "Compuerta",
+     "Un",
+     "44,0161"
+    ],
+    [
+     "T10.1.11",
+     "Tubo Acustermic D = 1,5 M",
+     "MI",
+     "9,2735"
+    ],
+    [
+     "T10.1.12",
+     "Cámara De Inspección Nº2 ( Tipo B Emos Alt De 2,00 A 2,50 M)",
+     "GI",
+     "40,1410"
+    ],
+    [
+     "T10.1.13",
+     "Cámara De Inspección Nº3 ( Tipo A Emos Alt De 3,01 A 3,50 M)",
+     "GI",
+     "43,0069"
+    ],
+    [
+     "T10.1.14",
+     "Tapas De Cámaras H.A Para Calzada",
+     "Un",
+     "4,5473"
+    ],
+    [
+     "T10.1.2",
+     "Relleno",
+     "M3",
+     "0,9857"
+    ],
+    [
+     "T10.1.3",
+     "Retiro De Excedentes",
+     "M3",
+     "0,4804"
+    ],
+    [
+     "T10.1.4",
+     "Hormigón H-30",
+     "M3",
+     "13,2024"
+    ],
+    [
+     "T10.1.5",
+     "Hormigón H-20",
+     "M3",
+     "11,9954"
+    ],
+    [
+     "T10.1.6",
+     "Acero A44-28 H",
+     "Kg",
+     "0,0395"
+    ],
+    [
+     "T10.1.7",
+     "Juntas De Dilatación",
+     "MI",
+     "0,8038"
+    ],
+    [
+     "T10.1.8",
+     "Escalines",
+     "Un",
+     "0,2336"
+    ],
+    [
+     "T10.1.9",
+     "Grating",
+     "Un",
+     "9,2271"
+    ],
+    [
+     "T10.3.1.1",
+     "Excavación",
+     "M3",
+     "0,2085"
+    ],
+    [
+     "T10.3.1.2",
+     "Relleno",
+     "M3",
+     "0,9857"
+    ],
+    [
+     "T10.3.1.3",
+     "Hormigón H-30",
+     "M3",
+     "13,2024"
+    ],
+    [
+     "T10.3.1.4",
+     "Acero A44-28 H",
+     "Kg",
+     "0,0395"
+    ],
+    [
+     "T10.3.1.5",
+     "Juntas De Dilatación",
+     "MI",
+     "0,6779"
+    ],
+    [
+     "T10.3.1.6",
+     "Grating",
+     "M2",
+     "9,2271"
+    ],
+    [
+     "T10.3.2.1",
+     "Hormigón H-40",
+     "M3",
+     "8,8265"
+    ],
+    [
+     "T10.3.2.2",
+     "Acero A44-28 H",
+     "Kg",
+     "0,0395"
+    ],
+    [
+     "T10.3.2.3",
+     "Moldaje",
+     "M2",
+     "1,0336"
+    ],
+    [
+     "T10.3.2.4",
+     "Sistema De Postensado",
+     "GI",
+     "547,7560"
+    ],
+    [
+     "T10010",
+     "Trazado Y Niveles",
+     "M2",
+     "0,1472"
+    ],
+    [
+     "T10020",
+     "Excavación Dados Fund.0.5x0.5x0.9",
+     "M3",
+     "0,4091"
+    ],
+    [
+     "T10030",
+     "Excavación Cimientos Corridos",
+     "M3",
+     "0,2557"
+    ],
+    [
+     "T10040",
+     "Dados De Fundación 0.5x0.5x1.0m",
+     "M3",
+     "5,6844"
+    ],
+    [
+     "T10050",
+     "Cimientos Corridos",
+     "M3",
+     "8,5606"
+    ],
+    [
+     "T10060",
+     "Desarme Y Rearme Estructuras Soportantes",
+     "M2",
+     "0,4244"
+    ],
+    [
+     "T10070",
+     "Base De Radier",
+     "M2",
+     "0,0826"
+    ],
+    [
+     "T10080",
+     "Radier",
+     "M2",
+     "0,3918"
+    ],
+    [
+     "T10090",
+     "Instalación Eléctrica",
+     "GI",
+     "391,2543"
+    ],
+    [
+     "T10100",
+     "Reinstalación Cubiertas",
+     "M2",
+     "0,5472"
+    ],
+    [
+     "T10110",
+     "Reinstalación Revestim.Laterales",
+     "M2",
+     "0,7329"
+    ],
+    [
+     "T10210",
+     "Trazado Y Niveles",
+     "M2",
+     "0,1472"
+    ],
+    [
+     "T10220",
+     "Excavación Cimientos Corridos",
+     "M3",
+     "0,2557"
+    ],
+    [
+     "T10230",
+     "Cimientos Corridos",
+     "M3",
+     "8,5606"
+    ],
+    [
+     "T10240",
+     "Sobrecimientos 0.2x0.5m",
+     "M3",
+     "14,6570"
+    ],
+    [
+     "T10250",
+     "Reubicación De Estructura Soportante",
+     "M2",
+     "0,8569"
+    ],
+    [
+     "T10260",
+     "Reubicación De Estructura De Techumbre",
+     "M2",
+     "0,2341"
+    ],
+    [
+     "T10270",
+     "Reubicación De Cubierta",
+     "M2",
+     "0,5472"
+    ],
+    [
+     "T10280",
+     "Base De Radier",
+     "M2",
+     "0,0826"
+    ],
+    [
+     "T10290",
+     "Radier",
+     "M2",
+     "0,3918"
+    ],
+    [
+     "T10295",
+     "Instalación Eléctrica",
+     "GI",
+     "48,9068"
+    ],
+    [
+     "T10310",
+     "Trazado Y Niveles",
+     "M2",
+     "0,1472"
+    ],
+    [
+     "T10320",
+     "Excavación Dados Fund.0.5x0.5x0.9",
+     "M3",
+     "0,4091"
+    ],
+    [
+     "T10330",
+     "Cimientos Corridos",
+     "M3",
+     "8,5606"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

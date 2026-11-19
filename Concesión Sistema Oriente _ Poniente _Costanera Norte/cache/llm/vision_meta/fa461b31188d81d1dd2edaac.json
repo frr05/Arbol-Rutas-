@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.000555,
+ "usage": {
+  "completion_tokens": 569,
+  "prompt_tokens": 4413,
+  "total_tokens": 4982,
+  "completion_tokens_details": {
+   "reasoning_tokens": 243
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"ANEXO N\\u00b0 1 ITEM 4 PROYECTOS DE INGENIERIA\", \"encabezados\": [\"ITEM\", \"CONCEPTO\", \"VALOR UF\"], \"filas\": [[\"Item 4.1\", \"Ingenier\\u00eda Pte. Av. La Paz\", \"1.427,80\"], [\"Item 4.2\", \"Ingenier\\u00eda Accesos\", \"2.448,00\"], [\"Item 4.3\", \"Ingenier\\u00eda de las defensas fluviales\", \"14.486,00\"], [\"Item 4.4\", \"Topograf\\u00eda defensas\", \"2.080,00\"], [\"Item 4.5\", \"Consultora Geofund para la definici\\u00f3n cota de la defensa fluvial\", \"750,00\"], [\"Item 4.6\", \"Gastos de gesti\\u00f3n estudios (12% de 18.166 UF item )\", \"2.179,92\"], [\"Item 4.7\", \"Consultor MOP para Defensa Fluvial N\\u00b0 4 Puentes\", \"1.600,00\"], [\"Item 4.8\", \"Consultor\\u00eda Geofund para Defensa Fluvial N\\u00b0 4 Puentes\", \"100,00\"], [\"\", \"TOTAL\", \"25.071,72\"]], \"notas\": null}]}"
+}

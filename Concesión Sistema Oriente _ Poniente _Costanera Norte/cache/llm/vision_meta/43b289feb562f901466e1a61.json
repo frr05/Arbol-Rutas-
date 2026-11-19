@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:48",
+ "costo": 0.000588,
+ "usage": {
+  "completion_tokens": 843,
+  "prompt_tokens": 4196,
+  "total_tokens": 5039,
+  "completion_tokens_details": {
+   "reasoning_tokens": 134
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "Donde:\n▪ Categoría 1: Autos y Camionetas/ Autos y Camionetas con remolque.\n▪ Categoría 2: Camiones y buses.\n▪ Categoría 3: Camiones y buses con remolque.\n▪ Categoría 4: Motos y Motonetas.\n\niv. El Pase Diario Único Interoperable tendrá una vigencia de 30 días corridos, contados desde\nla fecha de su compra. En caso de no ser utilizado en la fecha informada por el usuario, ya\nsea al momento de su compra o mediante las modificaciones que se indican en el punto v.\nsiguiente, el Pase Diario Único Interoperable caducará como también caducará el derecho\nde reclamar por posibles errores.\n\nv. Los usuarios podrán modificar la fecha informada para el uso de cada Pase Diario Único\nInteroperable, por una fecha anterior o posterior a la informada, las veces que lo deseen y\nsiempre que sea posterior a la fecha de su compra, dentro de los 29 días corridos\nsiguientes a ésta última, debiendo para ello informar telefónicamente, a más tardar a las\n22:00 horas del día previo al informado para su uso.\n\nLas Sociedades Concesionarias deberán mantener disponible un servicio telefónico, las 24\nhoras del día y los 365 días del año, para registrar y gestionar las solicitudes de\nmodificación de la fecha de uso del Pase Diario Único lo cual será fiscalizado por el\nInspector Fiscal del contrato de concesión respectivo.\n\nvi. Si luego de adquirir un Pase Diario Único Interoperable, el usuario decide no utilizarlo,\npodrá solicitar el reembolso del 70% del valor de dicho Pase Diario Único Interoperable\ndentro del plazo de vigencia del mismo.\n\nEn este caso, la Sociedad Concesionaria en la cual el usuario solicitó el reembolso, deberá\ndevolver a éste el 70% del valor de dicho Pase Diario Único Interoperable, dentro del plazo\nde 30 días corridos contados desde la solicitud del usuario. El 30% restante será destinado\na gastos de gestión.\n\nSólo en caso que el usuario suscriba un contrato de Arriendo y/o Venta de un Televía, la\nSociedad Concesionaria deberá reembolsar a éste el 100% del valor del Pase Diario Único\nInteroperable no utilizado(s) y que esté vigente a la fecha de suscripción del contrato, de\nacuerdo al plazo indicado en el punto iv. precedente.\n\nEl procedimiento para la devolución del dinero deberá ser informado previamente a los\nusuarios, por parte de las Sociedades Concesionarias, mediante los distintos canales de\ncomunicación que posee el Concesionario y/o proveedor del servicio de ventas de Pase\nDiario Único Interoperable, o en su defecto, a lo menos, al momento de la compra.\n\nEl Pase Diario Único Interoperable será habilitado para su uso, desde las 22:01 horas del\ndía anterior y hasta las 01:59 horas del día posterior al informado para su uso por el\nusuario. Sin perjuicio de lo anterior, la comunicación a usuarios indicará vigencia desde las\n00:00 hrs. hasta las 24:00 horas del día de uso.\n\nPágina 9 de 12"
+}

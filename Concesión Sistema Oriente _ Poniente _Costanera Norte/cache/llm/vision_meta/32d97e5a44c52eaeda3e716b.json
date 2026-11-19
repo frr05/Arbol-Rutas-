@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:36",
+ "costo": 0.000545,
+ "usage": {
+  "completion_tokens": 624,
+  "prompt_tokens": 4199,
+  "total_tokens": 4823,
+  "completion_tokens_details": {
+   "reasoning_tokens": 227
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "ITEM 2.- DESCRIPCIÓN DE OBRAS QUE SE ELIMINAN.\n\nEl Proyecto original PRID consideraba básicamente la construcción de un Paso Inferior, por el que la Avenida Kennedy, mediante las respectivas rampas de acceso y salida, entre Muros de Contención y/o taludes, pasaba bajo el Eje Estoril-Tabancura, manteniendo este último la cota existente.\n\nConsideraba también, en el sector Poniente del Enlace, un Paso Superior en la pista Norte de Avenida Kennedy, y los respectivos terraplenes y Muros de Contención de acceso y salida. Esta estructura permitía el paso del tránsito local de la Avenida Las Condes hacia el Poniente, bajo la Avenida Kennedy, cruzando la calzada Sur de esa Avenida bajo el Paso Superior existente, cuya estructura y terraplenes se mantenía. Así se mantenía la continuidad local, de Oriente a Poniente, a la Avenida Las Condes, afectada por el hecho de enterrar la Avenida Kennedy bajo el Eje Estoril-Tabancura.\n\nEl Proyecto incluía, además, un mejoramiento simple de la vialidad superficial local existente, conexiones entre la Av. Kennedy y las calzadas locales, y la correspondiente Semaforización, así como la Iluminación, Demarcación, Señalización, Seguridad Vial y Paisajismo, de toda el área del Enlace, de acuerdo al estándar de las Bases de Licitación.\n\nPor efecto del presente Convenio Complementario, se eliminan todas las Obras antes descritas, y los respectivos proyectos de Ingeniería.\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES"
+}

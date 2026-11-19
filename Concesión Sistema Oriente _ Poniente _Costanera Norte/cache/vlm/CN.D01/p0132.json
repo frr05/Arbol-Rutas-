@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 132,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 649,
+ "segundos": 10.9,
+ "fecha": "2026-11-18 22:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 466,
+ "frac_rara_vlm": 0.031,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n• Medición de CO.\n• Medición de opacidad.\n• Medición de velocidad del viento, en el interior y exterior del túnel.\n\na.1) aplicación en sistema de control.\n\nRealizará la adquisición de todos los datos y, de acuerdo a su automatismo, manejará cada ventilador e informará al operador del estado de las instalaciones. Este automatismo correrá en tres niveles, con el fin de garantizar el funcionamiento ante situaciones degradadas, tales como: sin centro de control, sin estación master. Además contendrá la lógica necesaria para realizar el tratamiento de reversibilidad (caso de la ventilación longitudinal), caídas de tensión y comportamiento especial contra incendios.\n\nLos armarios eléctricos para alimentación de ventiladores, deberán proporcionar los estados de cada automatismo en marcha, parado, protección disparada, falta de tensión, manual o automático y permitirá las órdenes remotas desde la estación de control.\n\na.2) medición de co.\n\nPara el túnel se hará un control que tenga en cuenta la velocidad media de los vehículos y la longitud del túnel para decidir en que momento y con que intensidad se encienden los ventiladores. Podrán establecerse 4 niveles de concentración de CO y, según se vayan sobrepasando, deberán ir encendiéndose más ventiladores.\n\nUn nivel de 250 ppm de CO desencadenará la secuencia de cierre de túnel, para impedir que entren vehículos en el interior hasta que no se alcancen niveles de CO aceptables.\n\nLos niveles de concentración de CO que pueden desencadenar el arranque de los diversos niveles de ventilación serán modificables por el operador, de forma que se puedan ajustar a las necesidades del túnel. Niveles habituales son:\n\nConcentración de CO | Niveles de Ventilación\n50 ppm | Ventilación al 25%.\n75 ppm | Ventilación al 50%.\n100 ppm | Ventilación al 75%.\n125 ppm | Ventilación al 100%.\n150 ó 250 ppm | Cierre de túnel (la ventilación sigue al 100%)\n\nSegún las recomendaciones internacionales los valores máximos admisibles de CO con relación a la velocidad de los vehículos son de 250 ppm para velocidades por debajo de 15 Km/h y de 150 ppm para velocidades por encima de este nivel, por lo que el sistema de control deberá tener en cuenta este parámetro a la hora de desencadenar la secuencia de cierre de túnel por exceso de CO.\n\na.3) medición de la opacidad.\n\nEl parámetro medido por los opacímetros es el llamado factor de Extinción (K).\n\nSobre opacidad no hay una normativa tan definida como en el caso de la concentración de CO, dado que la falta de visibilidad no incide tan directamente sobre la salud humana. No obstante, hay unos valores máximos recomendados, que se reflejan en la tabla siguiente:\n\nTipo de túnel | K máximo\nTúnel urbano con circulación densa y rápida. | 0,0050\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 131"
+}

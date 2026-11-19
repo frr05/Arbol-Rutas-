@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000784,
+ "usage": {
+  "completion_tokens": 1818,
+  "prompt_tokens": 4199,
+  "total_tokens": 6017,
+  "completion_tokens_details": {
+   "reasoning_tokens": 109
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.1,
+ "truncado": false,
+ "texto": "ITEM | DESCRIPCION | UNI | P. U. (UF)\nT72876 | Anclajes En Suelo L=12.0 M | nro | 53,8737\nT73305 | Viga Pretensada L=11 M (G) | nro | 145,1892\nT73307 | Viga Pretensada L=11.96 M | nro | 176,5352\nT73308 | Viga Pretensada L=7.0 M (G) | nro | 106,2829\nT73309 | Viga Pretensada L=8.0 M (G) | nro | 105,9206\nT7330B | Viga Pretensada L=15.05 M | nro | 179,2099\nT7330O | Viga Pretensada L=17.5 M. (G) Vivaceta | nro | 178,3510\nT7331B | Viga Pretensada L=30 M. | nro | 469,5386\nT7331G | Viga Pretensada L=19.5 M. (G) | nro | 227,3371\nT7331I | Viga Postensada L=19.00 M | nro | 237,2762\nT7331N | Viga Postensada L=19.00 M P.S. Frei 1 | nro | 246,4565\nT7331O | Viga Postensada L=19.00 M P.S. Frei 3 | nro | 277,0354\nT73320 | Viga Pretensada L=20 M. | nro | 258,6744\nT7332A | Viga Pretensada L=14.5 M | nro | 149,2260\nT7332F | Viga Pretensada L=14.4 M Frei 3 | nro | 215,9317\nT7332G | Viga Pretensada L=14.4 M Frei 1 | nro | 186,8737\nT73333 | Viga Pretensada L=27 M | num | 355,9942\nT7333A | Viga Pretensada L=26 m Puente Raúl Labbé | nro | 316,3008\nT7333B | Viga Pretensada L=18 M. P.I. Frei 3 | nro | 261,9797\nT7333H | Viga Pretensada L=26 m P.S. Frei 1 | nro | 355,9942\nT7333I | Viga Pretensada L=18 M. P.I. Frei 1 | nro | 244,3775\nT73341 | Viga Pretensada 24 M (G) | nro | 327,8586\nT73359 | Viga Pretensada L=33.9 M | nro | 479,4147\nT73372 | Viga Pretensada L=33.0 Mts P.S. San Francisco | nro | 504,5624\nT73382 | Viga Pretensada L=22.6 M | nro | 345,9512\nT73405 | Viga Pretensada L=28 M. P.S. Frei 3 | nro | 417,1358\nT73407 | Viga Pretensada L=28 M. P.I. Frei 1 | nro | 372,3740\nT73513 | Juntas De Dilatación | ml | 8,9371\nT73531 | 355 Baranda Mixta | ml | 6,9733\nT73540 | 184 Defensas Camineras | Ml | 0,9390\nT74516 | Impermeabilización Tablero | m2 | 0,3070\nT74517 | Impermeabilización Muros | m2 | 0,1161\nT75320 | Demolicion Puente Existente | gl | 1.089,2102\nT75410 | 541 Postes Senalizadores | nro | 2,3351\nT75510 | 551 Senalizacion | gl | 88,5585\nT8.1.1 | Excavaciones En Zanja De 0 A 2 M, Terreno Semiduro | M3 | 0,5522\nT8.1.2 | Excavacion Para Construccion De Estructuras, Terreno Comun | M3 | 0,6177\nT8.1.3 | Relleno De Excavacion En Zanja Con Materiales De Excavacion | M3 | 0,6697\nT8.1.4 | Relleno De Excavacion En Torno A Estructuras | M3 | 0,9857\nT8.1.5 | Retiro Y Transporte De Exedentes | M3 | 0,5173\nT8.2.1 | Tuberias De Asbesto-Cemento Clase Av-15 D = 250 Mm | Ml | 0,5159\nT8.2.2 | Tuberias De Asbesto-Cemento Clase Av-15 D = 350 Mm | Ml | 0,9393\nT8.2.3 | Tuberias De Asbesto-Cemento Clase Av-15 D = 400 Mm | Ml | 1,2364\nT8.2.4 | Tuberias De Asbesto-Cemento Clase Av-15 D = 450 Mm | Ml | 1,5579\nT8.3.1 | Sum. De Piezas Especiales De Fe Fundido Para Union Gibault | Kg | 0,0440\nT8.3.10 | Sum. De Valvulas De Retencion De Fund. Ductil D = 200 Mm | Un | 10,7423\nT8.3.11 | Sum. De Valvulas De Retencion De Fund. Ductil D = 250 Mm | Un | 14,6544\nT8.3.12 | Sum. De Ventosas Trifuncionales Vanniar 510-Sr D = 75 Mm | Un | 33,7845\nT8.3.14 | Suministro De Uniones Gibault, Completas D = 350 Mm | Un | 4,5952\nT8.3.16 | Suministro De Uniones Gibault, Completas D = 450 Mm | Un | 7,2040\nT8.3.2 | Sum. De Piezas Especiales De Fe Fundido Con Una Union Brida | Kg | 0,0538\nT8.3.3 | Suministro De Piezas Especiales De Fe Fundido | Kg | 0,0440\nT8.3.4 | Sum. De Piezas Especiales De Acero Con Revest. Int Y Ext. | Kg | 0,1208\nT8.3.5 | Sum. De Valvulas De Corta De Fundicion Ductil D = 150 Mm | Un | 10,1855\nT8.3.6 | Sum. De Valvulas De Corta De Fundicion Ductil D = 200 Mm | Un | 17,7953\nT8.3.7 | Sum. De Valvulas De Corta De Fundicion Ductil D = 250 Mm | Un | 29,9407\nT8.3.8 | Sum. De Valvulas De Mariposa De Fundicion Gris D = 75 Mm | Un | 3,1300\nT8.3.9 | Sum. De Valvulas De Retencion De Fund. Ductil D = 150 Mm | Un | 11,0355\nGERMAN MILLAN\nInspector Fiscal"
+}

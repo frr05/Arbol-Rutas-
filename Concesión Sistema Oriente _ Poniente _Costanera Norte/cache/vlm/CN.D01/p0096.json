@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 96,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 803,
+ "segundos": 9.8,
+ "fecha": "2026-11-18 22:03",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 500,
+ "frac_rara_vlm": 0.058,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nEn Kennedy, la tarifa máxima que puede cobrar el concesionario, por punto de cobro y período, es la siguiente:\n\n• Punto de Cobro en el tramo Estoril – Padre Hurtado\n\nTarifa($)=T_t x 1,85 x F_j\n\n• Punto de Cobro en el tramo Rotonda Pérez Zujovic - Lo Saldes\n\nTarifa($)=T_t x 3,0 x F_j\n\n1.13.2.3 TARIFAS MÁXIMAS SISTEMA DE COBRO CERRADO\n\nEn Costanera Norte, si el concesionario decide utilizar un sistema de cobro cerrado, podrá cobrar una de las tarifas máximas T_t multiplicada por el factor correspondiente a la categoría de vehículo de que se trate según lo indicado en la Tabla 1-13, por tramo y sentido, y de acuerdo a las condiciones indicadas en1.12.3, 1.13.1 y 1.13.2.\n\nEn Kennedy sólo podrá utilizar sistema abierto, de acuerdo a lo indicado en 1.13.2.2\n\n1.13.3 TARIFAS MÁXIMAS PARA EL PERÍODO DE PUESTA EN SERVICIO PROVISORIA DE LA OBRA CONCESIONADA\n\nSe establece un período de marcha blanca entre la fecha de Puesta en Servicio Provisoria del primer sector que entre en operación y la fecha que resulte de la Tabla 1-14 (la cual depende de la fecha de Puesta en Servicio Definitiva del total de la obra concesionada). En este período, además de la tarifa máxima TBFP indicada en la letra b) de 1.13.2, sólo podrá cobrarse la tarifa máxima TBP en los períodos indicados en la Tabla 1-12, de 1.13.2.\n\nTabla 1-14\nFecha Fin Período de Marcha Blanca\n\nCondición | Fecha de Puesta en Servicio Definitiva de la obra | Fecha fin período Transición\n1 | Entre el 01 de Enero y el 28 ó 29 de Febrero del año t | 30 de Junio año t\n2 | Entre el 01 de Marzo y el 30 de Agosto del año t | 31 de Diciembre año t\n3 | Entre el 01 de Septiembre y el 31 de Diciembre del año t | 30 de Junio año t+1\n\nSólo una vez vencido el período de transición, regirá lo dispuesto en las letras c) y d) de 1.13.2, para lo cual la condición indicada en la letra e), para el primero de los períodos indicados en la letra i) de 1.13.2, se cuantificará a partir de la séptima semana desde el inicio de la Puesta en Servicio Definitiva hasta el fin del período de transición.\n\n1.13.4 FÓRMULA DE AJUSTE TARIFARIO Y DE SU REVISIÓN\n\nEl valor de la tarifa se reajustará de acuerdo a lo siguiente:\n\nA partir del 10 de Enero de cada año, la tarifa será reajustada de la siguiente manera:\n\nT_t = T_{t-1} x (1+ IPC_{t-1}) x (1+ RR_{t-1})\n\nT_0 = {20 $ / km si T_t = TBFP_t\n40 $ / km si T_t = TBP_t\n60 $ / km si T_t = TS_t\n\ndonde:\nt:Año calendario de explotación contabilizado desde el 1º de Enero del año de la Puesta en Servicio Provisoria del primer tramo en entrar en operación de la Concesión.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 95"
+}

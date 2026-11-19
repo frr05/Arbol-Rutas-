@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.000543,
+ "usage": {
+  "completion_tokens": 510,
+  "prompt_tokens": 4413,
+  "total_tokens": 4923,
+  "completion_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Puesta en Servicio Provisoria\", \"Sector\", \"Nº\", \"Tramos de construcción de acuerdo a 1.8.2.2\"], \"filas\": [[\"Eje Costanera Norte\", \"Puente La Dehesa – Puente Tabancura\", \"1\", \"1\"], [\"Eje Costanera Norte\", \"Puente Tabancura – Lo Saldes\", \"2\", \"2 y 3a\"], [\"Eje Costanera Norte\", \"Puente Los Saldes – Vivaceta\", \"3\", \"3b, 3c , 4a, 4b y 5\"], [\"Eje Costanera Norte\", \"Vivaceta – A. Vespucio\", \"4\", \"6, 7 y 8\"], [\"Eje Kennedy\", \"Estoril – Puente Lo Saldes\", \"5\", \"9\"], [\"Extensión Américo Vespucio Poniente – Ruta 68\", \"A. Vespucio Poniente – Ruta 68\", \"6\", \"10\"]], \"notas\": null}]}"
+}

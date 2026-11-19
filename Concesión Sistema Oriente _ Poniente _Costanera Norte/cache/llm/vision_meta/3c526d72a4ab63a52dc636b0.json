@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000577,
+ "usage": {
+  "completion_tokens": 790,
+  "prompt_tokens": 4195,
+  "total_tokens": 4985,
+  "completion_tokens_details": {
+   "reasoning_tokens": 35
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n1.12 SISTEMAS DE COBRO DE TARIFAS\n\n1.12.1 NIVEL DE SERVICIO EN PUNTOS DE COBRO\n\nSe exigirá al concesionario mantener todos sus puntos de cobro de tarifas funcionando a un óptimo nivel, para lo cual deberá tomar todas las medidas necesarias para no afectar la velocidad normal de operación del flujo vehicular.\n\nSe exigirá que la velocidad de circulación vehicular por los distintos puntos de cobro sólo esté determinada por las condiciones de operación de la vía, según su diseño y no por las características del sistema de cobro utilizado, es decir, el sistema de cobro no debe ser una limitante sobre el desplazamiento de los vehículos. Ello será requerido tanto en los puntos de cobro en las calzadas expresas como en las ubicadas en los accesos.\n\nBajo ningún punto de vista se permitirá a los vehículos detenerse en un punto de cobro, salvo que ello sea necesario por razones no imputables al sistema de cobro de tarifas.\n\nNo obstante lo señalado precedentemente, durante el período que transcurra entre la fecha de puesta en servicio provisoria del primer tramo en entrar en operación y la fecha de autorización de la puesta en servicio definitiva de toda la concesión, el concesionario estará autorizado para rebajar los niveles de servicio en los puntos de cobro, de modo de implementar mecanismos que permitan facilitar el cobro de las tarifas a los usuarios. Entre dichas medidas se consideran: instalación de semáforos, segregaciones físicas entre pistas de cobro, etc.\n\nEl período indicado en el párrafo anterior podrá ser prorrogado con la autorización del Inspector Fiscal, cuando existan razones justificadas formuladas por escrito por el Concesionario.\n\nTranscurrido este período, se deberá cumplir el nivel de servicio exigido en los tres primeros párrafos anteriores para todos los puntos de cobro. Si se comprobara que en alguno de ellos no se cumple lo anteriormente dispuesto, el Inspector Fiscal dispondrá las acciones que procedan a fin de alcanzar el nivel de servicio exigido, debiendo éstas estar implementadas y completamente operativas en un plazo no superior a 90 días, contados desde la respectiva notificación del Inspector Fiscal.\n\n1.12.2 SISTEMA ABIERTO DE COBRO DE TARIFAS\n\nEl sistema de cobro abierto de tarifas estará constituido por una serie de puntos de cobro ubicados en las calzadas expresas de la vía, en que se cobrará una tarifa fija según el tipo de vehículo de que se trate, de acuerdo a lo indicado en 1.13.\n\nSi el concesionario opta por un sistema abierto de cobro de tarifas, deberá tener presente las siguientes consideraciones:\n\ni) El concesionario fijará cuantos puntos de cobro estime conveniente por sentido en Costanera Norte. Durante la etapa de Explotación de la Concesión podrá modificar tanto su ubicación como cantidad, previa autorización del Inspector Fiscal.\n\nii) En el eje Kennedy, sólo se podrán instalar puntos de cobro en los siguientes tramos:\n\n• Estoril - Padre Hurtado\nSe podrá instalar un punto de cobro, por sentido, al poniente de la salida hacia Av. Las Condes.\n\n• Rotonda Pérez Zujovic - Lo Saldes.\nSe podrá instalar un punto de cobro, por sentido, en el sector bajo la rotonda Perez Zujovic.\n\niii) Lo indicado en 1.13.2 sobre Tarifas máximas por tipo de vehículos y tramo.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 90"
+}

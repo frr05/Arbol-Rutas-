@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000751,
+ "usage": {
+  "completion_tokens": 1549,
+  "prompt_tokens": 4413,
+  "total_tokens": 5962,
+  "completion_tokens_details": {
+   "reasoning_tokens": 413
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"2.3 REPAVIMENTACI\\u00d3N DE AVENIDA LAS CONDES, ENTRE ESTORIL Y SAN FRANCISCO\", \"encabezados\": [\"DESIGNACI\\u00d3N\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1 PREPARACI\\u00d3N \\u00c1REA DE TRABAJO\", \"\", \"\", \"\", \"\"], [\"1.2 Remoci\\u00f3n de Pavimento de Hormig\\u00f3n\", \"M2\", \"3.568,00\", \"0,3116\", \"1.111,79\"], [\"1.3 Retiro y Transporte de Excedentes (Pavimento de Hormig\\u00f3n)\", \"M3\", \"892,00\", \"0,5173\", \"461,43\"], [\"2 MOVIMIENTO DE TIERRA\", \"\", \"\", \"\", \"\"], [\"2.1 Preparaci\\u00f3n de la Subrasante\", \"M2\", \"3.568,00\", \"0,0211\", \"75,28\"], [\"2.2 Excavacion de Corte en Terreno Com\\u00fan\", \"M3\", \"714,00\", \"0,3379\", \"241,26\"], [\"2.3 Retiro y Transporte de Excedentes. (TCN)\", \"M3\", \"714,00\", \"0,5173\", \"369,35\"], [\"3 CAPAS GRANULARES\", \"\", \"\", \"\", \"\"], [\"3.1 5.401.A Subbase Granular CBR > 50%\", \"M3\", \"714,00\", \"0,6945\", \"495,87\"], [\"4 ESTRUCTURAS Y OBRAS CONEXAS\", \"\", \"\", \"\", \"\"], [\"4.1 Fresado Pavimento Asf\\u00e1ltico\", \"M2\", \"33.292,00\", \"0,1030\", \"3.429,08\"], [\"4.2 Retiro y Transporte de Excedentes. (Fresado)\", \"M3\", \"2.330,00\", \"0,5173\", \"1.205,31\"], [\"4.3 5.511.A Pavimento de Hormig\\u00f3n\", \"M3\", \"821,00\", \"4,2076\", \"3.454,44\"], [\"4.4 5.512 Relleno Junturas y Grietas (Sello)\", \"KM\", \"1,90\", \"103,5846\", \"196,81\"], [\"4.5 5.502 Riego de Liga\", \"M2\", \"34.727,00\", \"0,0032\", \"111,13\"], [\"4.6 5.510.A Concreto Asf\\u00e1ltico de Rodado\", \"M3\", \"2.431,00\", \"3,6101\", \"8.776,15\"], [\"5 SANEAMIENTO\", \"\", \"\", \"\", \"\"], [\"5.1 Remoci\\u00f3n y Recolocaci\\u00f3n de Tapas y Anillos. (Sumideros)\", \"C/U\", \"9,00\", \"5,4221\", \"48,80\"], [\"5.2 Suministro de Tapas de Hormig\\u00f3n y Anillos Fe Fundido. (Sumideros)\", \"C/U\", \"9,00\", \"4,5473\", \"40,93\"], [\"5.3 Remoci\\u00f3n y Recolocaci\\u00f3n de Tapas y Anillos. (C\\u00e1maras Inspecci\\u00f3n)\", \"C/U\", \"55,00\", \"5,4221\", \"298,22\"], [\"5.4 Suministro de Tapas de Hormig\\u00f3n y Anillos Fe Fundido. (C. Insp.)\", \"C/U\", \"55,00\", \"4,5473\", \"250,10\"], [\"6 ELEMENTOS DE CONTROL Y SEGURIDAD\", \"\", \"\", \"\", \"\"], [\"6.1 2.1.1 Linea Continua. (Acr\\u00edlica)\", \"ML\", \"1.100,00\", \"0,1335\", \"146,85\"], [\"6.2 2.3.1 En \\\" V \\\" (Acr\\u00edlica) (Segmentada)\", \"ML\", \"7.600,00\", \"0,1673\", \"1.271,48\"], [\"7 OBRAS ANEXAS Y MANTENCION\", \"\", \"\", \"\", \"\"], [\"7.1 Desv\\u00edos de Tr\\u00e1nsito. (Se\\u00f1alizaci\\u00f3n y Seguridad)\", \"GL\", \"1,00\", \"981,0400\", \"981,04\"], [\"8 PROYECTO\", \"\", \"\", \"\", \"\"], [\"8.1 Proyecto\", \"GL\", \"1,00\", \"1.148,2660\", \"1.148,27\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"24.113,59\"]], \"notas\": \"NOTAS: 1.- No se considera ning\\u00fan Cambio de Servicio\"}]}"
+}

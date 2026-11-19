@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000658,
+ "usage": {
+  "completion_tokens": 1084,
+  "prompt_tokens": 4409,
+  "total_tokens": 5493,
+  "completion_tokens_details": {
+   "reasoning_tokens": 286
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"1.11.1\", \"450\", \"Atraso en cualquiera de los pagos que la Sociedad Concesionaria deba realizar al Estado.\", \"Cada d\\u00eda\", \"Sin perjuicio del Cobro de las garant\\u00edas establecidas en 1.7.1.\"], [\"1.11.3.2\", \"100\", \"No entrega de la Boleta Bancaria de Garant\\u00eda para la realizaci\\u00f3n de nuevas inversiones.\", \"Cada D\\u00eda\", \"\"], [\"1.11.6\", \"20\", \"No presentar la relaci\\u00f3n de todos los pagos que tenga que efectuar el MOP a la Sociedad Concesionaria, as\\u00ed como los que tenga que realizar la Sociedad Concesionaria al MOP\", \"Cada vez\", \"\"], [\"1.11.6\", \"200\", \"Entregar la relaci\\u00f3n con errores atribuibles a actuaciones negligentes de la Sociedad Concesionaria\", \"Cada vez\", \"Si se comprobare, con posterioridad a la aplicaci\\u00f3n de esta multa, que los errores se deb\\u00edan a actuaciones maliciosas del concesionario, se aplicara adem\\u00e1s una multa adicional de 4.800 UTM\"], [\"1.11.6\", \"5.000\", \"Entregar la relaci\\u00f3n con datos o antecedentes maliciosamente falsos o incompletos\", \"Cada vez\", \"En caso de reiteraci\\u00f3n (m\\u00e1s de una vez) el MOP cobrar\\u00e1 las garant\\u00edas del contrato establecidas en 1.7.1.\"], [\"1.11.7\", \"1.000\", \"Atraso en alguno de los pagos que debe realizar la Sociedad Concesionaria.\", \"Cada d\\u00eda\", \"\"], [\"1.11.7.2\", \"1.000\", \"No pago de la Coparticipaci\\u00f3n de ingresos de la Sociedad Concesionaria.\", \"Cada d\\u00eda\", \"\"]], \"notas\": null}, {\"titulo\": \"b) Durante la Etapa de Construcci\\u00f3n\", \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"1.4.5, N\\u00b07; 2.4.1\", \"200\", \"No implementaci\\u00f3n o incumplimiento del Plan de Autocontrol por parte de la Sociedad Concesionaria.\", \"Cada vez\", \"En caso de aplicaci\\u00f3n reiterada de esta multa (tres veces) el MOP har\\u00e1 efectiva la garant\\u00eda establecida en 1.7.2\"], [\"1.4.5, N\\u00b0 10\", \"1.000\", \"Atraso en el plazo ofrecido m\\u00e1s las pr\\u00f3rrogas autorizadas para la puesta en servicio provisoria de cada tramo\", \"Cada d\\u00eda\", \"\"], [\"1.8.1.4\", \"100\", \"No presentaci\\u00f3n del Plan de Promoci\\u00f3n del Proyecto o no implementaci\\u00f3n del mismo, en los plazos y forma se\\u00f1alados en 1.8.1.4.\", \"Cada vez\", \"\"], [\"1.8.1.4\", \"100\", \"No cumplimiento del Plan de Promoci\\u00f3n del Proyecto.\", \"Cada vez\", \"\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:15",
+ "costo": 0.000726,
+ "usage": {
+  "completion_tokens": 1424,
+  "prompt_tokens": 4410,
+  "total_tokens": 5834,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1044
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"CONTRALORIA GENERAL TOMA DE RAZON RECEPCION\", \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"DEPART. JURIDICO\", \"\", \"\"], [\"DEPART. JURIDICO\", \"\", \"\"], [\"DEPT. T. R. Y REGISTRO\", \"\", \"\"], [\"DEPT. T. R. Y REGISTRO\", \"\", \"\"], [\"DEPART. CONTABIL.\", \"\", \"\"], [\"DEPART. CONTABIL.\", \"\", \"\"], [\"SUB. DEP. C. CENTRAL\", \"\", \"\"], [\"SUB. DEP. C. CENTRAL\", \"\", \"\"], [\"SUB. DEP. E. CUENTAS\", \"\", \"\"], [\"SUB. DEP. E. CUENTAS\", \"\", \"\"], [\"SUB. DEPTO. C. P. Y BIENES NAC.\", \"\", \"\"], [\"SUB. DEPTO. C. P. Y BIENES NAC.\", \"\", \"\"], [\"DEPART. AUDITORIA\", \"\", \"\"], [\"DEPART. AUDITORIA\", \"\", \"\"], [\"DEPART. V. O. P., U. y T.\", \"\", \"\"], [\"DEPART. V. O. P., U. y T.\", \"\", \"\"], [\"SUB. DEPTO. MUNICIP.\", \"\", \"\"], [\"SUB. DEPTO. MUNICIP.\", \"\", \"\"], [\"\", \"\", \"\"], [\"\", \"\", \"\"]], \"notas\": null}, {\"titulo\": \"REFRENDACION\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"REF. POR $\", \"\"], [\"IMPUTAC.\", \"\"], [\"ANOT. POR $\", \"\"], [\"IMPUTAC.\", \"\"], [\"DEDUC.DTO.\", \"\"]], \"notas\": null}]}"
+}

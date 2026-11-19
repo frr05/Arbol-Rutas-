@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:34",
+ "costo": 0.000646,
+ "usage": {
+  "completion_tokens": 1131,
+  "prompt_tokens": 4199,
+  "total_tokens": 5330,
+  "completion_tokens_details": {
+   "reasoning_tokens": 583
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "truncado": false,
+ "texto": "Para determinar el MCD, se procederá a encargar a una consultoría independiente\ncontratada por mutuo acuerdo entre el MOP y la Sociedad Concesionaria, la que\ndeberá entregar su informe dentro de los 60 días de su contratación. Los costos de\ndichos estudios serán financiados por la Sociedad Concesionaria y compensados\npor el MOP en un 50% de su valor junto con el pago del MCD respectivo. Para su\ndesarrollo actuarán como contraparte técnica un representante del Ministerio de\nObras Públicas, uno del Ministerio de Hacienda y dos de la Sociedad Concesionaria.\nLa firma consultora deberá encontrarse inscrita en 1ª categoría del registro de\nconsultores del MOP.\n\nEn caso de discrepancia en el valor del factor MCD, tanto el MOP como la\nSociedad Concesionaria podrán recurrir a la comisión que se establece en el\nartículo 36 de la Ley de Concesiones.\n\nEl monto resultante será pagado por el MOP a más tardar el último día del mes de\nmarzo del año siguiente al de su determinación.\n\nEn el evento de aplicación y pago del Monto de Compensación Diario (MCD), éste\nno estará afecto a IVA, por constituir una indemnización de daños y perjuicios y\ncuyo costo de construcción ya ha sido a esa fecha facturado al MOP. Esto es sin\nperjuicio de las facultades del Servicio de Impuestos Internos.\n\nSEXTO: OTRAS ESTIPULACIONES SOBRE EL RÉGIMEN DEL CONTRATO\nDE CONCESIÓN.\n\nEn consideración a las particulares condiciones a que se sujeta la ampliación y\nmejoramiento de las obras contratadas, las partes acuerdan lo siguiente:\n\n6.1 Se modifica el artículo 1.8.1.3 de las Bases de Licitación que fuera\nmodificado por el numeral 7.6 del Convenio Complementario Nº 2, que\nregula los proyectos de ingeniería de detalle del sistema electrónico de\ncobro, de la siguiente manera:\n\n6.1.1 Se reemplaza el cuadro Nº 2 por el siguiente:\n\nPunto | Actividad | Fecha Máxima\n1 | El concesionario deberá entregar la ingeniería de diseño referente al software, hardware e integración del sistema de cobro y los procedimientos administrativos de la gestión de cobro de acuerdo a lo señalado en 2.2.2.13. | 28/02/01\n2 | Respuesta del Inspector Fiscal a lo solicitado en el punto 1 | 29/04/01\n\n25"
+}

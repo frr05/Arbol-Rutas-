@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.000928,
+ "usage": {
+  "completion_tokens": 2433,
+  "prompt_tokens": 4413,
+  "total_tokens": 6846,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1163
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"N\\u00b0\", \"Descripci\\u00f3n\", \"Item 1.d Seguro de Construcci\\u00f3n\"], \"filas\": [[\"1.1.\", \"COSTO DE CONSTRUCCI\\u00d3N OBRAS NUEVAS O ADICIONALES\", \"\"], [\"1.1.\", \"OBRAS VIALES, ESTRUCTURAS y OBRAS ADICIONALES\", \"\"], [\"1.1.\", \"Tramo 1 - Modificaci\\u00f3n Enlace Tabancura Norte\", \"371,88\"], [\"1.2.\", \"Tramo 1 - Modificaci\\u00f3n Enlace San Francisco\", \"511,51\"], [\"1.3.\", \"Tramo 1 - Modificaci\\u00f3n Enlace La Dehesa\", \"420,00\"], [\"1.4.\", \"Mejoramiento del Eje San Francisco\", \"42,00\"], [\"1.5.\", \"Tramo 9 - Mejoramiento Estructuras y de Seguridad Vial del Puente Lo Saldes\", \"193,26\"], [\"1.6.\", \"Caletera Sur Cerro Navia (Calle Ventisqueros - Am\\u00e9rico Vespucio)\", \"84,00\"], [\"1.7.\", \"Tramo 9 - Modificaci\\u00f3n Enlace Tabancura Sur\", \"286,26\"], [\"1.8.\", \"Tramo 1 - Modificaci\\u00f3n de Puente Tabancura Lado Sur\", \"51,40\"], [\"1.9.\", \"Tramo 9 - Modificaci\\u00f3n Calle Nor Poniente Enlace Estoril\", \"29,35\"], [\"1.10.\", \"Refuerzo Pasarela Quinchamali\", \"17,54\"], [\"1.11.\", \"Obras Plaza Tirso Molina - Obras Preliminares\", \"91,58\"], [\"1.12.\", \"Obras adicionales Escriv\\u00e1 de Balaguer\", \"10,09\"], [\"1.13.\", \"Se\\u00f1ales variables Andr\\u00e9s Bello\", \"18,06\"], [\"1.14.\", \"Tramo 5 - Obras Entradas y Salidas Sector Vivaceta\", \"101,86\"], [\"1.15.\", \"Tramo 9 - Modificaci\\u00f3n Entradas y Salidas Ejes 35 y 36 Avda. Kennedy\", \"14,32\"], [\"1.16.\", \"Tramo 9 - Paisajismo adicional Enlace Estoril\", \"98,36\"], [\"1.17.\", \"Obras Adicionales Estacionamientos Borde R\\u00edo San Francisco\", \"25,85\"], [\"1.18.\", \"Empalme Proyecto Nollagan Camino Tur\\u00edstico\", \"2,68\"], [\"1.\", \"TOTAL OBRAS VIALES, ESTRUCTURAS Y OBRAS ADICIONALES\", \"2.369,99\"], [\"2.\", \"DEFENSAS FLUVIALES - SANEAMIENTO - COLECTORES DE AGUAS DE LLUVIA\", \"\"], [\"2.1.\", \"Tramo 1 - Limpieza del Cauce del R\\u00edo Mapocho\", \"1.501,71\"], [\"2.2.\", \"Defensas Fluviales Puente San Enrique\", \"46,85\"], [\"2.3.\", \"Tramo 1 - Enrocados La Dehesa Ribera Norte\", \"38,36\"], [\"2.4.\", \"Tramo 1 - Bocatoma Canal Lo Gallo\", \"166,33\"], [\"2.5.\", \"Tramo 6 - Modificaci\\u00f3n Defensas Fluviales Sector Walker Mart\\u00ednez, Ribera Norte\", \"530,41\"], [\"2.6.\", \"Limpieza adicional Cauce del R\\u00edo Mapocho Sectores Oriente y Poniente\", \"407,12\"], [\"2.7.\", \"Readecuaci\\u00f3n de defensas fluviales del Enlace San Francisco, Ribera Sur\", \"50,43\"], [\"2.8.\", \"Tramo 1 - Enrocados La Dehesa Ribera Sur\", \"64,03\"], [\"2.9.\", \"Tramo 8 - Defensas Fluviales Ribera Sur Sector Poniente entre km fluvial 30,269 a 30,419 del Eje del R\\u00edo Mapocho\", \"59,13\"], [\"2.10.\", \"Sumideros adicionales Comuna de Renca\", \"3,88\"], [\"2.11.\", \"Colector Aguas Lluvia Costanera Sur, Quinta Normal\", \"62,83\"], [\"2.\", \"TOTAL DEFENSAS FLUVIALES - SANEAMIENTO - COLECTORES DE AGUA DE LLUVIA\", \"2.931,08\"], [\"3.\", \"OTRAS OBRAS\", \"\"], [\"3.1\", \"Mayor costo de Transporte a botadero materiales excedentes de Tramos 2 y 3 por no disponibilidad de terrenos Tramo 1\", \"0,00\"], [\"3.2\", \"Mayor costo Material Tramo 1, deducido recupero de material limpieza del Cauce\", \"0,00\"], [\"3.3\", \"Costos Directos Paralizaci\\u00f3n de Obras Foro APEC\", \"0,00\"], [\"3.4\", \"Limpieza y despeje de cercos, cuidado de terrenos entrega parciales, compensaci\\u00f3n areneros\", \"0,00\"], [\"3.\", \"TOTAL OTRAS OBRAS\", \"0,00\"], [\"\", \"TOTAL COSTO DE SEGUROS CONSTRUCCI\\u00d3N\", \"5.301,07\"]], \"notas\": null}]}"
+}

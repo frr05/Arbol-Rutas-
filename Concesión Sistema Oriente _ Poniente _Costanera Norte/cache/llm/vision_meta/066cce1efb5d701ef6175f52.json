@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:15",
+ "costo": 0.000522,
+ "usage": {
+  "completion_tokens": 401,
+  "prompt_tokens": 4413,
+  "total_tokens": 4814,
+  "completion_tokens_details": {
+   "reasoning_tokens": 67
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cambios de Servicios Gastos Rendidos Clasificados por Sector.\", \"encabezados\": [\"ITEM o Sector\", \"Facturados\", \"Sin Facturar\", \"Total Aprobado\"], \"filas\": [[\"Eje Costanera Norte Sector Oriente\", \"309.249,56\", \"27.266,83\", \"336.516,39\"], [\"Eje Costanera Norte Sector Centro\", \"186.703,48\", \"247,91\", \"186.951,39\"], [\"Eje Costanera Norte Sector Poniente\", \"354.980,08\", \"-480,27\", \"354.499,81\"], [\"Eje Kennedy \\u2013 Puente Lo Saldes \\u2013 Estoril\", \"9.794,34\", \"139,10\", \"9.933,44\"], [\"Eje Kennedy \\u2013 Enlace Estoril\", \"230.628,97\", \"27.281,05\", \"257.910,02\"], [\"Eje Estoril \\u2013 Tabancura\", \"92.881,48\", \"22,61\", \"92.904,09\"], [\"Ingenier\\u00eda y Gastos de Administraci\\u00f3n\", \"127.347,12\", \"1.952,66\", \"129.299,78\"], [\"Total sin IVA\", \"1.311.585,03\", \"56.429,89\", \"1.368.014,92\"]], \"notas\": null}]}"
+}

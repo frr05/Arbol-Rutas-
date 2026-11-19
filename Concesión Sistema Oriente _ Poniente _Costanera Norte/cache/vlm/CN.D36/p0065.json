@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D36",
+ "pagina": 65,
+ "archivo": "4_modificacion_obras_convenios/Decreto-Supremo-N_-318-2013.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 941,
+ "segundos": 10.3,
+ "fecha": "2026-11-18 22:24",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 385,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "CONCESIÓN INTERNACIONAL SISTEMA ORIENTE - PONIENTE\n\nCONVENIO AD – REFERÉNDUM N° 2\n\nANEXO N° 2\n\nDetalle de cálculo del monto total actualizado al 31 de mayo de 2013, por la elaboración de los Estudios dispuestos mediante Resolución DGOP (Exenta) N° 3003, sancionada por Decreto Supremo MOP N° 407, con excepción del denominado \"Proyecto N° 5 Manquehue - Pasarelas Peatonales\".\n\nAnexo Nº 2: Detalle de cálculo del monto total actualizado al 31 de mayo de 2013, por la elaboración de los Estudios dispuestos mediante Resolución DGOP (Exenta) N° 3003, sancionada por Decreto Supremo MOP Nº 407, con excepción del \"Proyecto Nº 5 Manquehue - Pasarelas Peatonales\".\n\nTasa de Interés Anual (Ta) | 5,3% |\nTasa de Interés Mensual (Tm) | 0,4313% | Tm = (1 + Ta) ^ (1/12) - 1\n\nTodos los valores en UF netos de IVA\nMes | Monto certificado A | Interés del Mes B = Redondear (C-1 * Tm ;2) | Saldo Acumulado C = C-1 + A + B\nnov-10 |  |  | 0,00\ndic-10 | 18.936,86 | 0,00 | 18.936,86\nene-11 | 0,00 | 81,67 | 19.018,53\nfeb-11 | 0,00 | 82,02 | 19.100,55\nmar-11 | 88,39 | 82,38 | 19.271,32\nabr-11 | 979,54 | 83,11 | 20.333,97\nmay-11 | 1.501,96 | 87,70 | 21.923,63\njun-11 | 1.176,25 | 94,55 | 23.194,43\njul-11 | 15.706,72 | 100,03 | 39.001,18\nago-11 | 0,00 | 168,21 | 39.169,39\nsep-11 | 3.230,17 | 168,93 | 42.568,49\noct-11 | 10.751,62 | 183,59 | 53.503,70\nnov-11 | 2,50 | 230,75 | 53.736,95\ndic-11 | 1.544,51 | 231,76 | 55.513,22\nene-12 |  | 239,42 | 55.752,64\nfeb-12 |  | 240,45 | 55.993,09\nmar-12 |  | 241,49 | 56.234,58\nabr-12 |  | 242,53 | 56.477,11\nmay-12 |  | 243,58 | 56.720,69\njun-12 |  | 244,63 | 56.965,32\njul-12 |  | 245,68 | 57.211,00\nago-12 | 1.056,24 | 246,74 | 58.513,98\nsep-12 |  | 252,36 | 58.766,34\noct-12 |  | 253,45 | 59.019,79\nnov-12 |  | 254,55 | 59.274,34\ndic-12 |  | 255,64 | 59.529,98\nene-13 |  | 256,75 | 59.786,73\nfeb-13 |  | 257,85 | 60.044,58\nmar-13 |  | 258,96 | 60.303,54\nabr-13 |  | 260,08 | 60.563,62\nmay-13 |  | 261,20 | 60.824,82\nTOTAL | 54.974,76 |  |\n\nNota:\nEl cálculo de la Tasa de Interés Mensual considera todos los decimales.\n\nPágina 65 de 90"
+}

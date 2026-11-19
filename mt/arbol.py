@@ -45,8 +45,13 @@ SIGLAS_DGC = {"PSP": "Puesta en Servicio Provisoria", "PSD": "Puesta en Servicio
 
 
 _RE_FIN_FRASE = re.compile(r"[.:;?!»”\")]\s*$")
-_RE_ENUMERACION = re.compile(r"^\s*(?:[a-zA-Z]\)|[ivxIVX]{1,4}\)|\d{1,3}[.)-]\s|\d{1,2}(?:\.\d{1,2})+\s|[-•–*e▪●■◆◇►➢✓]\s)")
+_RE_ENUMERACION = re.compile(r"^\s*(?:[a-zA-Z]\)|[ivxIVX]{1,4}\)|\d{1,3}[.)-]\s|\d{1,2}(?:\.\d{1,2})+\s|"
+                             r"\(\w{1,4}\)\s|[-•–*e▪●■◆◇►➢✓♦❖○◦➤·]\s|\.\s(?=\S))")
+# "T_t: Tarifa…", "IPC_0 : variación…", "F = factor…": definición de una variable (va con su "donde:")
+_RE_DEFINICION = re.compile(r"^\s*[A-Za-zÁÉÍÓÚÑ$\][\w$\{}^_,.()'´ ]{0,24}?\s*[:=]\s+\S")
 _RE_TITULO_TABLA = re.compile(r"^\s*(?:TABLA|CUADRO)\s*(?:N\s*[°º]?\s*)?\d", re.I)
+FRAGMENTOS_MAX = 2500   # caracteres de un nodo de acto posterior armado con fragmentos seguidos del mismo acto
+FORMALIDAD_MAX = 8000   # formalidades (vistos, firmas, distribución): no se vectorizan, pueden ser más largas
 SUBTITULO_MAX = 60       # "vi) Señalización.": un ítem corto que encabeza el párrafo que sigue
 _RE_FILA = re.compile(r"\|.*\|")                  # fila de tabla Markdown de la visión
 ROTULO_MAX = 60          # "Umbral:", "Consideraciones:", "i) Pavimento Asfáltico:" (rótulo de lo que sigue)
@@ -57,6 +62,20 @@ TABLA_MAX = 2500         # tope de un inciso armado con filas de tabla seguidas
 
 def _es_item(t: str) -> bool:
     return bool(_RE_ENUMERACION.match(t))
+
+
+def _marcador(t: str) -> str:
+    """Familia del ítem ("•", "a)", "1.", "i)"…): una lista seguida de ítems de la misma familia."""
+    m = _RE_ENUMERACION.match(t)
+    if not m:
+        return ""
+    x = m.group(0).strip()
+    return ("letra" if re.fullmatch(r"[a-zA-Z]\)", x) else "romano" if re.fullmatch(r"[ivxIVX]+\)", x)
+            else "numero" if re.match(r"\d", x) else "parentesis" if x.startswith("(") else x[:1])
+
+
+def _es_definicion(t: str) -> bool:
+    return bool(_RE_DEFINICION.match(t)) and len(t) <= 400
 
 
 def _es_rotulo(t: str) -> bool:
@@ -88,7 +107,10 @@ def _parrafos_logicos(parrafos: list) -> list:
       con el párrafo siguiente si este no es ítem, aunque termine en punto (en una lista, el último ítem corto
       sigue a otro ítem y no se une con el texto de después).
     - Filas de tabla seguidas forman un solo inciso (hasta TABLA_MAX), junto con su título ("Tabla 2-11 …") o la
-      introducción que termina en ":"."""
+      introducción que termina en ":".
+    - Lista de ítems cortos de la misma familia (viñetas, "a)", "1.", "(1)"), sin introducción: un solo inciso.
+    - Definiciones de variables ("T_t: …", "F = …") van con su "donde:".
+    - El tope GRUPO_MAX no separa una introducción con ":" de lo que introduce: si no cabe, abre su inciso."""
     from .consolidar import Parrafo
 
     def original(par) -> bool:
@@ -98,10 +120,12 @@ def _parrafos_logicos(parrafos: list) -> list:
     grupo = None             # {"ultimo": texto del último trozo} si salida[-1] es un grupo de rótulo abierto
     entradas: list[str] = []   # textos de los párrafos de entrada, en orden
     solo = False               # salida[-1] es un único párrafo de entrada (sin uniones)
-    for par in parrafos:
+    for k, par in enumerate(parrafos):
         previo = salida[-1] if salida else None
         b = par.texto.strip()
         antes = entradas[-2] if len(entradas) >= 2 else ""     # el párrafo de entrada anterior a `previo`
+        anterior = entradas[-1] if entradas else ""             # el párrafo de entrada justo antes de este
+        siguiente = parrafos[k + 1].texto.strip() if k + 1 < len(parrafos) else ""
         entradas.append(b)
         unir = False
         if previo is not None and original(par) and original(previo) \
@@ -113,18 +137,24 @@ def _parrafos_logicos(parrafos: list) -> list:
             ultima = a.splitlines()[-1] if a else ""
             subtitulo = (solo and _es_item(a) and len(a) <= SUBTITULO_MAX and not _es_item(antes)
                          and not _es_item(b) and not _es_tabla(b) and not _abre(b))
+            # lista de ítems cortos de la misma familia ("• Especificaciones Técnicas." / "• Planos…"): un inciso
+            lista = (_es_item(anterior) and _es_item(b) and len(anterior) <= ITEM_CORTO and len(b) <= ITEM_CORTO
+                     and _marcador(anterior) == _marcador(b) and not _abre(b))
+            # una introducción ("d) … de la siguiente manera:") no se separa de lo que introduce por el tope
+            parte_intro = _abre(b) and largo + len(siguiente) > GRUPO_MAX
             if _es_tabla(b) and (_es_tabla(ultima) or _abre(a) or _RE_TITULO_TABLA.match(ultima)):
                 unir = largo <= TABLA_MAX                     # filas con su tabla, su título o su introducción
             elif continua:
                 unir = True                                   # frase cortada
-            elif largo > GRUPO_MAX or _es_rotulo(b) or (_abre(b) and not _es_item(b)):
+            elif largo > GRUPO_MAX or _es_rotulo(b) or (_abre(b) and not _es_item(b)) or parte_intro:
                 unir = False                                  # otra introducción abre su propio inciso
-            elif subtitulo:
+            elif subtitulo or lista:
                 unir = True
             elif grupo is not None:
-                # dentro de un grupo: lo que introduce un ":", los ítems y la explicación de un ítem corto
+                # dentro de un grupo: lo que introduce un ":", los ítems, las definiciones ("T_t: …", "F = …")
+                # y la explicación de un ítem corto
                 ultimo = grupo["ultimo"]
-                unir = (_abre(ultimo) or _es_item(b)
+                unir = (_abre(ultimo) or _es_item(b) or _es_definicion(b)
                         or (_es_item(ultimo) and len(ultimo) <= ITEM_CORTO and not _es_tabla(b)))
             else:
                 unir = _abre(a)                               # la introducción va con lo que introduce
@@ -385,36 +415,52 @@ class Constructor:
         # dentro de los artículos
         for destino, its in hijos.items():
             if destino.startswith("BL:") and destino in self.nodos:
-                for it in its:
-                    self._fragmento(it, destino, "acto_posterior")
+                self._fragmentos(its, destino, "acto_posterior")
         # temas al final
         for t in temas_usados:
             tid = f"TEMA:{t}"
             self.agregar({"id": tid, "tipo": "tema", "titulo": TEMAS[t].capitalize(),
                           "ruta": f"Otros contenidos de los actos › {t.replace('_', ' ')}"}, None)
-            for it in hijos.get(tid, []):
-                self._fragmento(it, tid, "acto_posterior")
+            self._fragmentos(hijos.get(tid, []), tid, "acto_posterior")
         # destinos inválidos o artículos inexistentes → otros
         for destino, its in hijos.items():
             if destino.startswith("BL:") and destino not in self.nodos:
                 if "TEMA:otros" not in self.nodos:
                     self.agregar({"id": "TEMA:otros", "tipo": "tema", "titulo": TEMAS["otros"].capitalize(),
                                   "ruta": "Otros contenidos de los actos › otros"}, None)
-                for it in its:
-                    self._fragmento(it, "TEMA:otros", "acto_posterior")
+                self._fragmentos(its, "TEMA:otros", "acto_posterior")
         self.agregar({"id": "FORMALIDADES", "tipo": "raiz", "titulo": "Formalidades de los actos",
                       "ruta": "Formalidades (vistos, considerandos, firmas, publicaciones ajenas)"}, None)
-        for it in hijos.get("FORMALIDAD", []):
-            self._fragmento(it, "FORMALIDADES", "formalidad")
+        self._fragmentos(hijos.get("FORMALIDAD", []), "FORMALIDADES", "formalidad")
 
-    def _fragmento(self, it: dict, padre: str, tipo: str):
-        f, acto = it["frag"], it["acto"]
-        seg = {"doc": it["doc"], "lineas": [ln["i"] for ln in it["lineas"]], "texto": it["texto"], "cuenta": True}
+    def _fragmentos(self, items: list[dict], padre: str, tipo: str):
+        """Un nodo por tramo de fragmentos SEGUIDOS del mismo acto con el mismo destino (un convenio partido en 40
+        fragmentos que van al mismo tema era 40 nodos), hasta FRAGMENTOS_MAX caracteres (los de formalidades, que no
+        se vectorizan, hasta FORMALIDAD_MAX). El texto sigue siendo la unión literal de sus líneas."""
+        tope = FORMALIDAD_MAX if tipo == "formalidad" else FRAGMENTOS_MAX
+        grupo: list[dict] = []
+        for it in items:
+            if grupo and (it["acto"]["acto"] != grupo[0]["acto"]["acto"] or it["doc"] != grupo[0]["doc"]
+                          or it["frag"]["ajeno"] != grupo[0]["frag"]["ajeno"]
+                          or sum(len(g["texto"]) for g in grupo) + len(it["texto"]) > tope):
+                self._fragmento(grupo, padre, tipo)
+                grupo = []
+            grupo.append(it)
+        if grupo:
+            self._fragmento(grupo, padre, tipo)
+
+    def _fragmento(self, grupo: list[dict], padre: str, tipo: str):
+        it, acto = grupo[0], grupo[0]["acto"]
+        seg = {"doc": it["doc"], "lineas": [ln["i"] for g in grupo for ln in g["lineas"]],
+               "texto": "\n".join(g["texto"] for g in grupo), "cuenta": True}
         nombre = nombre_acto(acto)
-        self.agregar({"id": f["id"], "tipo": tipo, "titulo": nombre, "ruta": f"{self.nodos[padre]['ruta']} › {nombre}",
-                      "fragmento": f["id"], "ajeno": f["ajeno"],
-                      "versiones": [self.version([seg], True, acto["acto"],
-                                                 "formalidad" if tipo == "formalidad" else "acto_posterior")]}, padre)
+        nodo = {"id": it["frag"]["id"], "tipo": tipo, "titulo": nombre, "ruta": f"{self.nodos[padre]['ruta']} › {nombre}",
+                "fragmento": it["frag"]["id"], "ajeno": it["frag"]["ajeno"],
+                "versiones": [self.version([seg], True, acto["acto"],
+                                           "formalidad" if tipo == "formalidad" else "acto_posterior")]}
+        if len(grupo) > 1:
+            nodo["fragmentos"] = [g["frag"]["id"] for g in grupo]
+        self.agregar(nodo, padre)
 
     # --- ficha de actos -------------------------------------------------------------------------------
     def _titulos(self, doc_id: str) -> str:

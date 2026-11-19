@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:16",
+ "costo": 0.000546,
+ "usage": {
+  "completion_tokens": 617,
+  "prompt_tokens": 4223,
+  "total_tokens": 4840,
+  "completion_tokens_details": {
+   "reasoning_tokens": 28
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "ESTABLÉCENSE las siguientes condiciones de implementación del Pase Diario Único:\n\na) El Pase Diario Único deberá asociarse a un vehículo específico, debiendo el usuario\nindicar, al momento de su adquisición, el número de la placa patente respectiva, el\ntipo de vehículo (categoría) y la fecha en que hará efectivo el uso del mismo.\n\nb) El Pase Diario Único tendrá una vigencia máxima de 30 días contados desde la fecha\nde su compra hasta la fecha máxima de uso. El Pase Diario Único caducará en caso\nde no ser utilizado en la fecha convenida.\n\nc) Los usuarios podrán modificar la fecha de uso de un Pase Diario Único las veces que\nlo deseen, mientras éste se encuentre vigente, debiendo para ello informar\ntelefónicamente al operador respectivo, a más tardar a las 22:00 horas del día previo\nal determinado para su uso. Este servicio estará disponible las 24 horas del día y los\n365 días del año.\n\nd) Sólo en el caso en que suscriba un Convenio Televía, el usuario tendrá derecho a\nreembolso de los Pase Diario Único vigentes.\n\ne) El Pase Diario Único se habilitará para su uso en la fecha indicada por el usuario,\ndesde las 00:00 del día elegido hasta las 23:59 del mismo día, sin embargo, con el\npropósito de entregar una flexibilidad en el uso del mismo, se extenderá su\nhabilitación desde un mínimo de dos horas antes de la hora de inicio de uso y de dos\nhoras adicionales sobre la hora final de uso.\n\nf) Se mantendrá vigente el Sistema de Cobro Transitorio a que se refiere la Resolución\nDGOP Nº 915 (Exenta), de fecha 11 de Abril de 2005, permitiendo adquirir un Pase\nDiario Único después de la circulación por las vías, hasta el día 31 de diciembre de\n2005.\n\nESTABLÉCESE que el valor por el Pase Diario Único que podrá cobrar la Sociedad\nConcesionaria dependerá del número de concesiones urbanas que cuenten con Puesta en\nServicio Provisoria, según el siguiente detalle:\n\nCantidad Autopistas con PSP | Vehículos Livianos ($) | Vehículos Pesados ($)\n1 Autopista | 2.100 | 4.200\n2 Autopistas | 2.700 | 5.400\n3 Autopistas | 3.100 | 6.200\n4 Autopistas | 3.500 | 7.000\n\nSe entenderá por vehículos livianos a motos, motonetas, autos y camionetas y autos y\ncamionetas con remolque, y por vehículos pesados a buses y camiones y camiones con\nremolque."
+}

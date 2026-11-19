@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:01",
+ "costo": 0.000689,
+ "usage": {
+  "completion_tokens": 1347,
+  "prompt_tokens": 4195,
+  "total_tokens": 5542,
+  "completion_tokens_details": {
+   "reasoning_tokens": 675
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nLos licitantes que ofrecieren en su Oferta Económica el pago señalado en 1.11.2, deberán además incluir en este\nsobre o paquete una o más Boletas Bancarias de Garantía, de conformidad con el numeral antes señalado.\n\n1.4.7 GARANTÍA DE SERIEDAD DE LA OFERTA\n\nLos oferentes deberán hacer entrega de una o más Boletas de Garantía Bancarias de Seriedad de la Oferta, que\ncumplan con las siguientes características:\n\na) Emitidas por un Banco con oficina en Santiago de Chile;\n\nb) Por un monto total de UF 350.000 (trescientas cincuenta mil unidades de fomento);\n\nc) A nombre del Director General de Obras Públicas;\n\nd) Si es un grupo licitante, el tomador de las mencionadas garantías deberá ser uno o varios integrantes del\nmismo;\n\ne) Pagaderas a la vista;\n\nf) La glosa de dichas boletas será la siguiente: \"Para garantizar la seriedad de la oferta en la licitación\npara la concesión de la obra pública fiscal denominada Sistema Oriente - Poniente\";\n\ng) El plazo de vigencia de dichas boletas de garantía será igual al de validez de la Oferta establecido en el\nartículo 1.4.8.\n\nEl adjudicatario deberá mantener siempre vigente la Garantía de Seriedad de la Oferta hasta que ésta sea sustituida\npor la garantía de construcción.\n\nLas boletas de Garantía de Seriedad de la Oferta serán devueltas a los licitantes o grupos licitantes no\nadjudicatarios, dentro de los 15 días siguientes a la publicación del Decreto Supremo de Adjudicación de la\nConcesión en el Diario Oficial. En el caso de que la licitación no fuera adjudicada, éstas serán devueltas en el plazo\nde 30 días desde la notificación de no adjudicación. La garantía de los licitantes o grupos licitantes cuyas ofertas no\nresulten técnicamente aceptables serán devueltas dentro de los 15 días posteriores a la fecha de apertura de la Oferta\nEconómica. Las boletas de Garantía de Seriedad de la Oferta del licitante o grupo licitante adjudicatario serán\ndevueltas dentro de los 15 días siguientes desde la recepción por el MOP de la garantía de construcción a entera\nconformidad.\n\n1.4.8 VALIDEZ DE LA OFERTA\n\nLa Oferta permanecerá válida por un plazo de 150 días a contar de la fecha de la apertura de la Oferta Técnica.\n\nEl DGOP, si lo estima necesario, podrá prorrogar la validez de las Ofertas, antes del vencimiento del plazo de\nvalidez de las mismas. En caso de prórroga de las Ofertas, también deberán reemplazarse las boletas de garantía de\nseriedad de la oferta por otras boletas que cumplan con todos los requisitos establecidos en 1.4.7 y cuyo plazo de\nvigencia será el que determine el DGOP.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 22"
+}

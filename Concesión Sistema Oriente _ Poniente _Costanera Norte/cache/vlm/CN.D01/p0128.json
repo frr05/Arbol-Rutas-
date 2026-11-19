@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 128,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 720,
+ "segundos": 8.9,
+ "fecha": "2026-11-18 22:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 521,
+ "frac_rara_vlm": 0.029,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nEn los planos, deberá indicarse en forma detallada la distribución de los diversos interruptores que alimentan los servicios auxiliares desde este sistema de tableros.\n\nA la barra principal de servicios auxiliares se conectará también el grupo electrógeno de emergencia, mediante un interruptor de poder.\n\nAdemás se deberá proyectar un banco de condensadores de acuerdo a las necesidades del sistema.\n\nc) grupo generador\n\nPara los efectos de alimentar los servicios auxiliares principales (ventilación, alumbrado y comunicaciones) en caso de cortes prolongados de energía eléctrica desde el sistema central, el concesionario debe proyectar una solución en base a grupos electrógenos en ambos extremos del túnel, y/o en los lugares que estime conveniente conforme a lo establecido en la Resolución Ambiental en el numeral 7.4.7 y exigencias N°11 y N°12. Su conexión eléctrica al sistema de servicios auxiliares, se indicará en los planos.\n\nEl grupo motogenerador diesel deberá tener arranque automático ante la caída del sistema central y su funcionamiento normal deberá ser con petróleo diesel liviano.\n\nd) fuente ininterrumpida de poder (ups)\n\nEl diseño del sistema de suministro de energía eléctrica debe contemplar la utilización de fuentes ininterrumpida de poder (UPS), para asegurar la alimentación eléctrica de, por lo menos:\n\n• Equipos de control: unidades master y remotas.\n• Alumbrado de emergencia.\n• Semáforos y otra señalización vital.\n• Sistemas de comunicación y CCTV.\n\nLa potencia y autonomía de los equipos serán definidas por el Concesionario.\n\ne) control del suministro de energía\n\nEste subsistema es el encargado de controlar y gestionar el suministro eléctrico a todas las instalaciones del túnel. A través de él se podrá conocer en todo momento, en el centro de control, el estado de todas las instalaciones eléctricas.\nEl equipo eléctrico en el que se apoya este subsistema, es el que se cita a continuación, y que se ha de encontrar instalado en los cuadros de maniobra.\n\n• Contactos NA/NC que dan señalización del estado de los interruptores de A.T., B.T., térmicos, diferenciales y conmutadores auto/manuales de los cuadros de alimentación.\n• Relés de mando (situados en estaciones remotas) destinados a dar orden de marcha y parada o encendido y apagado.\n• Interfase serie/paralelo para enlazar con grupo electrógeno y/o SAI con el fin de recoger sus alarmas y estados y poder generar órdenes de marcha/parada y conexión/desconexión a red.\n• Equipos convertidores de potencia activa, reactiva, intensidad y tensión, destinados a controlar el consumo y el reparto de cargas.\n\nEl grupo electrógeno podrá ser actuado desde el centro de control, para labores de mantenimiento, no obstante, ante una caída de tensión de la red, el grupo arrancará en automático, desconectándose previamente todas las cargas del sistema. Luego, se habilitará el encendido del alumbrado y la partida de los ventiladores en secuencia, de tal manera que el incremento de la carga sea progresivo.\n\nCon todo este equipamiento, el sistema de telecontrol, gobernará las instalaciones eléctricas y elaborará la información a presentar al operador, así como los procesos estadísticos correspondientes que serán utilizados para labores como el ahorro energético y la gestión del mantenimiento.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 127"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000433,
+ "usage": {
+  "completion_tokens": 63,
+  "prompt_tokens": 4199,
+  "total_tokens": 4262,
+  "completion_tokens_details": {
+   "reasoning_tokens": 36
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.6,
+ "truncado": false,
+ "texto": "COSTANERA NORTE\nREGLAMENTO DE\nSERVICIO DE LA OBRA"
+}

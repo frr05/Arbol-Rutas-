@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:01",
+ "costo": 0.000644,
+ "usage": {
+  "completion_tokens": 1014,
+  "prompt_tokens": 4409,
+  "total_tokens": 5423,
+  "completion_tokens_details": {
+   "reasoning_tokens": 483
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-4 Infracciones y Multas a) Relacionadas con las Obligaciones de Informaci\\u00f3n y Otras\", \"encabezados\": [\"Art\\u00edculo Bases\", \"Monto (UTM)\", \"Tipo de Infracci\\u00f3n\", \"Criterio de Aplicaci\\u00f3n\", \"Otros\"], \"filas\": [[\"1.4.5, N\\u00b07 y 8\", \"1.000\", \"No entregar los documentos que contienen el detalle de los Planes se\\u00f1alados en los respectivos n\\u00fameros al Inspector Fiscal, en los plazos y forma establecidos.\", \"Cada d\\u00eda\", \"\"], [\"1.6.1\", \"1.000\", \"Incumplimiento en lo establecido en ese punto.\", \"Cada d\\u00eda\", \"\"], [\"1.6.4.3\", \"450\", \"No tener el capital invertido en la obra o en instrumentos con liquidez suficiente\", \"Cada Semana\", \"\"], [\"1.6.4.3\", \"450\", \"Reducci\\u00f3n del Capital de la Sociedad Concesionaria sin autorizaci\\u00f3n del MOP.\", \"Cada vez\", \"Sin perjuicio del Cobro de las garant\\u00edas establecidas en 1.7.1.\"], [\"1.7.2 y 1.7.3\", \"500\", \"No renovar o restutuir las Boletas de Grant\\u00eda en el plazo indicado.\", \"Cada Semana\", \"\"], [\"1.7.7.4\", \"100\", \"No otorgar acceso a la informaci\\u00f3n solicitada.\", \"Cada d\\u00eda\", \"\"], [\"1.7.8\", \"20\", \"Atraso en el cumplimiento de las obligaciones de informaci\\u00f3n\", \"Cada d\\u00eda\", \"\"], [\"1.7.8\", \"200\", \"Entregar la Informaci\\u00f3n requerida, al Inspector Fiscal, con errores atribuibles a negligencia de la Sociedad Concesionaria.\", \"Cada vez\", \"Si se comprobare, con posterioridad a la aplicaci\\u00f3n de esta multa, que los errores se deb\\u00edan a actuaciones maliciosas del concesionario, se aplicara adem\\u00e1s una multa adicional de 4.800 UTM\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000624,
+ "usage": {
+  "completion_tokens": 915,
+  "prompt_tokens": 4409,
+  "total_tokens": 5324,
+  "completion_tokens_details": {
+   "reasoning_tokens": 606
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Item\", \"Descripci\\u00f3n\", \"Unidad\", \"Cantidad\", \"Valor UF\", \"Total UF\"], \"filas\": [[\"1\", \"Proyecto Vial\", \"\", \"\", \"\", \"\"], [\"1.1\", \"Dise\\u00f1o Geom\\u00e9trico\", \"Gl\", \"\", \"\", \"\"], [\"1.2\", \"Paisajismo\", \"Gl\", \"\", \"\", \"\"], [\"1.3\", \"Demarcaci\\u00f3n y Se\\u00f1alizaci\\u00f3n\", \"Gl\", \"\", \"\", \"\"], [\"1.4\", \"Semaforizaci\\u00f3n\", \"Gl\", \"\", \"\", \"\"], [\"1.5\", \"Firmes y Pavimentos\", \"Gl\", \"\", \"\", \"\"], [\"2\", \"Obras Conexas\", \"\", \"\", \"\", \"\"], [\"2.1\", \"Estructuras\", \"Gl\", \"\", \"\", \"\"], [\"2.2\", \"Planta Elevadora Aguas Lluvias\", \"Gl\", \"\", \"\", \"\"], [\"3\", \"Desv\\u00edos de Tr\\u00e1nsito\", \"Gl\", \"\", \"\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Subtotal 3.4.1 (UF)\", \"\"], \"filas\": [], \"notas\": null}]}"
+}

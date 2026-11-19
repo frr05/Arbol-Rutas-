@@ -1,0 +1,123 @@
+{
+ "documento": "CN.D36",
+ "pagina": 26,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:07",
+ "tablas": [
+  {
+   "titulo": "Tabla N°3: Plazos de Elaboración “Modificaciones PID Obras Etapa 2 Programa SCO”",
+   "encabezados": [
+    "Fase",
+    "Informe",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID ELS - RPZ / Plazo Entrega",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID ELS - RPZ / Plazo Revisión",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID CS / Plazo Entrega",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID CS / Plazo Revisión",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID TK / Plazo Entrega",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID TK / Plazo Revisión",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID Prolongación PLD - PA / Plazo Entrega",
+    "Modificaciones PID Obras Etapa 2 Programa SCO / PID Prolongación PLD - PA / Plazo Revisión"
+   ],
+   "filas": [
+    [
+     "1",
+     "Informe Unificado Fase 1",
+     "60",
+     "30",
+     "60",
+     "30",
+     "90",
+     "30",
+     "60",
+     "30"
+    ],
+    [
+     "2",
+     "Informe de Ingeniería Definitiva Fase 2",
+     "60",
+     "30",
+     "60",
+     "30",
+     "90",
+     "30",
+     "60",
+     "30"
+    ],
+    [
+     "3",
+     "Análisis Ambiental",
+     "60",
+     "30",
+     "60",
+     "30",
+     "60",
+     "30",
+     "60",
+     "30"
+    ],
+    [
+     "4",
+     "Informe Electromecánico",
+     "60",
+     "30",
+     "N/A",
+     "N/A",
+     "60",
+     "30",
+     "N/A",
+     "N/A"
+    ],
+    [
+     "5A",
+     "Informe de Diagnóstico de Expropiaciones",
+     "60",
+     "30",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "60",
+     "30"
+    ],
+    [
+     "5B",
+     "Informe de Proyecto Definitivo de Expropiaciones",
+     "60",
+     "30",
+     "N/A",
+     "N/A",
+     "N/A",
+     "N/A",
+     "60",
+     "30"
+    ],
+    [
+     "6A",
+     "Informe de Estudio de Tráfico",
+     "90",
+     "30",
+     "N/A",
+     "N/A",
+     "90",
+     "30",
+     "N/A",
+     "N/A"
+    ],
+    [
+     "6B",
+     "Informe de Microsimulación",
+     "60",
+     "30",
+     "N/A",
+     "N/A",
+     "60",
+     "30",
+     "N/A",
+     "N/A"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

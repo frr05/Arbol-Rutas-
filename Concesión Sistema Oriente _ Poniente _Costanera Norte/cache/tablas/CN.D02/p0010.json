@@ -1,0 +1,87 @@
+{
+ "documento": "CN.D02",
+ "pagina": 10,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:03",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-1 Proyectos y Estudios Referenciales",
+   "encabezados": [
+    "Eje Costanera Norte / N°",
+    "Eje Costanera Norte / Descripción",
+    "Eje Costanera Norte / Proyecto",
+    "Eje Costanera Norte / Anteproyecto"
+   ],
+   "filas": [
+    [
+     ".",
+     "",
+     "",
+     ""
+    ],
+    [
+     "10",
+     "Proyecto de Cambios de Servicios Públicos (1)",
+     "",
+     "X"
+    ],
+    [
+     ".",
+     "",
+     "",
+     ""
+    ],
+    [
+     "13",
+     "Proyectos Especiales",
+     "X",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Eje Kennedy / N°",
+    "Eje Kennedy / Descripción",
+    "Eje Kennedy / Proyecto",
+    "Eje Kennedy / Anteproyecto"
+   ],
+   "filas": [
+    [
+     ".",
+     "",
+     "",
+     ""
+    ],
+    [
+     "16",
+     "Modificación de Servicios y Alumbrado Público(2)",
+     "",
+     ""
+    ],
+    [
+     "16.1",
+     "Alcantarillado Aguas Lluvias y Aguas Servidas",
+     "X",
+     ""
+    ],
+    [
+     "16.2",
+     "Agua Potable",
+     "X",
+     ""
+    ],
+    [
+     "16.3",
+     "Alumbrado Público",
+     "",
+     "X"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

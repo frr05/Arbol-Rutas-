@@ -1,0 +1,91 @@
+{
+ "documento": "CN.D33",
+ "pagina": 9,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:07",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Monto Ejecución de la Obra neto de IVA",
+     "4.312,66"
+    ],
+    [
+     "IVA",
+     "819,41"
+    ],
+    [
+     "Monto Total IVA incluido (UF)",
+     "5.132,07"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Tasa de Interés Anual (Ta)",
+     "5,10%"
+    ],
+    [
+     "Tasa de Interés Diaria (Td)",
+     "0,0136%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Fecha de Aprobación",
+    "Monto total actualizado UF"
+   ],
+   "filas": [
+    [
+     "08/04/2008",
+     "5.132,07"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Fecha de Pago",
+    "Total a Pagar UF"
+   ],
+   "filas": [
+    [
+     "30/09/2011",
+     "6.101,80"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Fecha de Pago",
+    "Total a Pagar UF"
+   ],
+   "filas": [
+    [
+     "31/12/2011",
+     "6.178,79"
+    ]
+   ],
+   "notas": "Nota: El cálculo de la tasa de interés diaria considera todos los decimales."
+  }
+ ]
+}

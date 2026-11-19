@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000607,
+ "usage": {
+  "completion_tokens": 936,
+  "prompt_tokens": 4199,
+  "total_tokens": 5135,
+  "completion_tokens_details": {
+   "reasoning_tokens": 376
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "2.1.6 DERECHO A INFORMACIÓN.\n\nEl Usuario tiene derecho a recibir información general sobre los servicios que la Sociedad Concesionaria otorga, de manera de utilizarlos integralmente.\n\nDe igual forma, tiene derecho a:\n\n• Recibir de parte de la Sociedad Concesionaria información sobre cualquier circunstancia que altere el tránsito y los servicios.\n• Conocer con la debida antelación el régimen tarifario aprobado y sus eventuales modificaciones\n• Conocer los servicios comerciales que la concesionaria ofrece en la vía concesionada\n• Conocer la ubicación de las áreas de emergencia y,\n• Conocer la ubicación de los puntos de cobro del sistema de peaje, a saber:\n\nEJE COSTANERA NORTE\n\nSECTOR-TRAMO | SENTIDO | UBICACIÓN PÓRTICO KM | N° PÓRTICO\nLa Dehesa – Gran Vía | O / P | 3.103 | P1\nGran Vía - La Dehesa | P / O | 3.141 |\nGran Vía - Lo Saldes | O / P | 9.553 | P2\nLo Saldes - Gran Vía | P / O | 9.578 |\nLo Saldes - Puente Purísima | O / P | 13.455 | P3\nTorres Tajamar - Lo Saldes | P / O | 13.481 |\nTorres Tajamar - Vivaceta | P / O | 17.620 | P4\nVivaceta - Carrascal | O / P | 18.810 | P5\nCarrascal - Vivaceta | P / O | 18.835 |\nCarrascal - Américo Vespucio | O / P | 28.655 | P6\nAmérico Vespucio - Carrascal | P / O | 28.680 |\nAmérico Vespucio - Ruta 68 | O / P | 30.600 | P9\nRuta 68 – Américo Vespucio | P / O | 30.625 |\n\nEJE KENNEDY\n\nSECTOR-TRAMO | SENTIDO | UBICACIÓN PÓRTICO KM | N° PÓRTICO\nEstoril - Padre Hurtado | O / P | 1.134 | P7\nPadre Hurtado - Estoril | P / O | 1.156 |\nRotonda Pérez Zujovic - Lo Saldes | O / P | 6.980 | P8\nLo Saldes - Rotonda Pérez Zujovic | P / O | 7.005 |\n\n. 13 ."
+}

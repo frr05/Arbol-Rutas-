@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:54",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 640,
+  "prompt_tokens": 4199,
+  "total_tokens": 4839,
+  "completion_tokens_details": {
+   "reasoning_tokens": 391
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "35\n6 | ACTIVIDADES DE LA EXPLOTACIÓN Y CONSERVACIÓN DE LA OBRA\n\nEn el gráfico siguiente, se representa en distin-\ntas escalas la correlación entre los documentos\nde cobro emitidos mensualmente y número de\nreclamos que recibe esta Sociedad, a través de\nla página web, call center, atención presencial y\nlibros de reclamos:\n\nLa relación de reclamos de los usuarios repre-\nsenta un 0,08% en relación al total de los do-\ncumentos de cobro emitidas por esta Sociedad.\n\nTASA DE RECLAMOS VS. DOCUMENTOS DE COBRO EMITIDOS\n\n800.000 | 1.000\n780.000 | 900\n760.000 | 800\n740.000 | 700\n720.000 | 600\n700.000 | 500\n680.000 | 400\n660.000 | 300\n | 200\n | 100\nEne | Feb | Mar | Abr | May | Jun | Jul | Ago | Sep | Oct | Nov | Dic\nNº de documentos de cobro | Nº de reclamos"
+}

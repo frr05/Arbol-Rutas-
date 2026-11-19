@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000597,
+ "usage": {
+  "completion_tokens": 887,
+  "prompt_tokens": 4195,
+  "total_tokens": 5082,
+  "completion_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n1.13.2.1 TARIFAS MÁXIMAS POR TIPO DE VEHÍCULO\n\nEn el evento que la sociedad concesionaria opte por cobrar tarifas diferenciadas por tipo de vehículo, de acuerdo a lo indicado en 1.13.1, para la determinación de las tarifas máximas por tipo de vehículo, se deberá multiplicar las tarifas indicadas en 1.13.2 por el factor correspondiente de la Tabla 1-13 siguiente:\n\nTabla 1-13\nFactor Tarifas Máximas para Cada Tipo de Vehículo\n\nCategoría | Tipo de Vehículo | Factor (F)\n1 | Motos y motonetas Autos y camionetas Autos y camionetas con remolque | 1,0\n2 | Buses y camiones | 2,0\n3 | Camiones con remolques | 3,0\n\n1.13.2.2 TARIFAS MÁXIMAS SISTEMA DE COBRO ABIERTO\n\nEn Costanera Norte, si el concesionario contempla un sistema de cobro en la calzada, podrá cobrar una de las siguientes tarifas máximas por sector y sentido, de acuerdo a las condiciones indicadas en 1.13.1, 1.13.2 y al factor tarifario indicado en 1.13.2.1:\n\na) Si decide colocar puntos de cobro en todos los tramos indicados en 1.13.2, la tarifa será determinada de acuerdo a la siguiente expresión:\n\nTarifa($) = T_i^ik × D_i^k × F_j\n\ndonde:\nT_t^ik: Corresponde a la tarifa máxima para el tramo i del sector k en el período temporal del año t, en $/km, según lo dispuesto en 1.13.2.\n\nD_i^k: Corresponde a la longitud del tramo i del sector k, en km, de acuerdo a lo indicado en la Tabla 1-11.\n\nF_j: Corresponde al factor para cada tipo de vehículo j definido en 1.13.2.1, si la sociedad concesionaria opta por tarifas diferenciadas por tipo de vehículo.\n\nb) Si el concesionario decide no colocar puntos de cobro en todos los tramos, deberá cumplir lo siguiente:\n\n• La distancia entre puntos de cobro no podrá ser superior a 5 km\n\n• La tarifa máxima a cobrar en cada punto de cobro será la siguiente.\n\nTarifa($) = ∑_{i=1}^{N} T_t^ik × D_i^k × F_j\n\ndonde:\n\nN: Número de tramos asociados al punto de cobro\n\nT_t^ik: Corresponde a la tarifa del tramo i del sector k para el período t, según lo dispuesto en 1.13.2\n\nD_i^k: Longitud del tramo i del sector k indicada en la Tabla 1-11\n\nF_j: Corresponde al factor para cada tipo de vehículo j definido en 1.13.2.1, si la sociedad concesionaria opta por tarifas diferenciadas por tipo de vehículo.\n\n• La distancia entre el extremo más alejado del tramo medida con respecto al punto de cobro no puede ser superior a 5 km.\n\n• Un tramo puede ser asociado solamente a un punto de cobro de su propio sector\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 94"
+}

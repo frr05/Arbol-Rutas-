@@ -1,0 +1,345 @@
+{
+ "documento": "CN.D44",
+ "pagina": 82,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ITEM",
+    "DESCRIPCION",
+    "UNI",
+    "P. U. (UF)"
+   ],
+   "filas": [
+    [
+     "68900",
+     "Paisajismo C/Reub. Árboles",
+     "m2",
+     "1,2717"
+    ],
+    [
+     "69200",
+     "Demolición Tajamar Sector Vivaceta",
+     "ml",
+     "15,7697"
+    ],
+    [
+     "6C51",
+     "Señalización Vertical",
+     "un",
+     "6,6131"
+    ],
+    [
+     "6C52",
+     "Canalizadoras",
+     "gl",
+     "2.966,7409"
+    ],
+    [
+     "6C53",
+     "Semáforos",
+     "un",
+     "4,0696"
+    ],
+    [
+     "6C54",
+     "Pavimentos Prov Y Varios",
+     "gl",
+     "15.261,0129"
+    ],
+    [
+     "6C55",
+     "Defensas",
+     "gl",
+     "3.052,2025"
+    ],
+    [
+     "6S_PIN0021",
+     "Pintura En Techos",
+     "M2",
+     "0,1969"
+    ],
+    [
+     "6S_TER0011",
+     "Acondicionamiento Interior Tunel Con Paneles Tipo Alcopla",
+     "M2",
+     "2,8858"
+    ],
+    [
+     "6S_TER0012",
+     "Terminación Interior Tunel",
+     "M2",
+     "1,8403"
+    ],
+    [
+     "93200",
+     "Manejo Río Localmente",
+     "gl",
+     "2.543,5021"
+    ],
+    [
+     "93300",
+     "Desvío Local Canal La Pólvora",
+     "gl",
+     "1.271,7511"
+    ],
+    [
+     "A10010",
+     "Cuadrilla Montaje Estructura Desvío Río",
+     "hr",
+     "1,1542"
+    ],
+    [
+     "A20400",
+     "Remoción de pindongos",
+     "m2",
+     "0,2570"
+    ],
+    [
+     "A23102",
+     "Demol. Hormigon Armado",
+     "m3",
+     "1,8765"
+    ],
+    [
+     "A35526",
+     "Grua De 25 Ton",
+     "Nro",
+     "3,2986"
+    ],
+    [
+     "A60780",
+     "Estructura Desvío Río",
+     "ml",
+     "24,8132"
+    ],
+    [
+     "A60781",
+     "Estructura Desvío Río 2ª Etapa",
+     "ml",
+     "19,1469"
+    ],
+    [
+     "A61400",
+     "Dren basal",
+     "ml",
+     "42,0182"
+    ],
+    [
+     "A61500",
+     "Construcción de subdrenes",
+     "ml",
+     "1,3736"
+    ],
+    [
+     "C110107",
+     "Excavación Comun En Tunel Alternativo",
+     "m3",
+     "0,3981"
+    ],
+    [
+     "F361.2.10.4",
+     "Manejo Del Río Localmente",
+     "nro",
+     "2.543,5021"
+    ],
+    [
+     "F361.2.12.1",
+     "Protección Paredes Túnel Y Costado Río",
+     "m2",
+     "2,3585"
+    ],
+    [
+     "F361.2.14.1",
+     "Remoción De Gaviones",
+     "ml",
+     "3,9017"
+    ],
+    [
+     "F361.2.15.1",
+     "Paisajismo (C/Reubicación De Árboles)",
+     "m2",
+     "1,2717"
+    ],
+    [
+     "T2.6.1.1.1",
+     "Excavacion De Corte En Terreno Comun",
+     "M3",
+     "0,1662"
+    ],
+    [
+     "T40156",
+     "156 Relleno Estructural",
+     "M3",
+     "0,5572"
+    ],
+    [
+     "T40353",
+     "Baranda Peatonal",
+     "ml",
+     "1,5765"
+    ],
+    [
+     "T5.301.F",
+     "Excavacion De Corte En Terreno Comun",
+     "m3",
+     "0,3379"
+    ],
+    [
+     "T5.301.G",
+     "Excavacion De Corte En Terreno Comun",
+     "m3",
+     "0,2252"
+    ],
+    [
+     "T5.308.",
+     "Preparacion De La Subrasante",
+     "M2",
+     "0,0204"
+    ],
+    [
+     "T60504T",
+     "Panel Alfanumérico 3 Lecturas Túnel",
+     "un",
+     "5.791,9713"
+    ],
+    [
+     "T60822",
+     "6.3.3.3 Medidores De C O Y Opacidad",
+     "Un",
+     "2.193,0337"
+    ],
+    [
+     "T60827",
+     "6.3.3.4 Cable De Fibra Optica",
+     "gl",
+     "10.709,1203"
+    ],
+    [
+     "T70640",
+     "Demolicion Horm. En Puentes",
+     "m3",
+     "2,1934"
+    ],
+    [
+     "T71561",
+     "156 Relleno Estructural Alternativo",
+     "m3",
+     "0,3912"
+    ],
+    [
+     "T71563",
+     "Relleno Tajamar",
+     "m3",
+     "0,1004"
+    ],
+    [
+     "T72415",
+     "241 Pilotes Preexcavados D=0.8",
+     "m3",
+     "15,4024"
+    ],
+    [
+     "T72500",
+     "Pilotes Preexcavados D=1.0 p/trincheras",
+     "m3",
+     "17,1525"
+    ],
+    [
+     "T7251B",
+     "251 Moldajes",
+     "m2",
+     "0,6105"
+    ],
+    [
+     "T7251D",
+     "Moldaje Deslizante",
+     "m2",
+     "0,9156"
+    ],
+    [
+     "T7251E",
+     "251 Moldajes",
+     "m2",
+     "0,7631"
+    ],
+    [
+     "T72615",
+     "Pavimentos Y Terminaciones Sección Tipica",
+     "ml",
+     "6,1495"
+    ],
+    [
+     "T72616",
+     "Pavimentos Y Terminaciones Sección Típica",
+     "ml",
+     "7,0035"
+    ],
+    [
+     "T72618",
+     "Sistema De Impermeabilización",
+     "m2",
+     "0,5087"
+    ],
+    [
+     "T7261B",
+     "Pavimentos Y Terminaciones Salidas Peatonales",
+     "ml",
+     "3,2589"
+    ],
+    [
+     "T7261D",
+     "Pavimentos Y Terminaciones Trinchera Entradas y Salidas",
+     "ml",
+     "1,7266"
+    ],
+    [
+     "T7261E",
+     "Pavimentos Y Terminaciones Sección Tipica",
+     "ml",
+     "8,6791"
+    ],
+    [
+     "T7261F",
+     "Pavimentos Y Terminaciones Sección Abierta",
+     "ml",
+     "20,4438"
+    ],
+    [
+     "T7261G",
+     "Pavimentos Y Terminaciones Sección Abierta",
+     "ml",
+     "4,2789"
+    ],
+    [
+     "T72620",
+     "Obra Arquitectónica",
+     "nro",
+     "813,9207"
+    ],
+    [
+     "T72623",
+     "Empalme Losa - Muros",
+     "ml",
+     "13,0977"
+    ],
+    [
+     "T73391",
+     "Viga postensada L=45 m (Puente Típico)",
+     "nro",
+     "1.206,2449"
+    ],
+    [
+     "T75521",
+     "Estructura Intermedia de Desvío de Río",
+     "ml",
+     "13,8350"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

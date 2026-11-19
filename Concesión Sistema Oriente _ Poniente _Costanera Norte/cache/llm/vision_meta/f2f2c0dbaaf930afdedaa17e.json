@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000657,
+ "usage": {
+  "completion_tokens": 1078,
+  "prompt_tokens": 4413,
+  "total_tokens": 5491,
+  "completion_tokens_details": {
+   "reasoning_tokens": 458
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.1.2. Tramo Bellavista - Vivaceta Secci\\u00f3n \\\"D\\\"\", \"UF\"], \"filas\": [[\"TOTAL\", \"339.949\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.1.5. Tramo Bellavista - Vivaceta Secci\\u00f3n Bajo Puentes\", \"\"], \"filas\": [[\"TOTAL\", \"26.731\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.3.1, Trincheras De Entrada Y Salida\", \"\"], \"filas\": [[\"TOTAL\", \"14.939\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.4.TB, Salida Peatonal Lateral\", \"\"], \"filas\": [[\"TOTAL\", \"15.740\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.6, Portales\", \"\"], \"filas\": [[\"TOTAL\", \"40.018\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.20.TB, Ventilaci\\u00f3n Iny. Y Ext. En T\\u00fanel Obras Civiles\", \"\"], \"filas\": [[\"TOTAL\", \"20.642\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.9, Remoci\\u00f3n Y Recolocaci\\u00f3n Revestimiento Lecho\", \"\"], \"filas\": [[\"TOTAL\", \"51.642\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.10.TB, Canalizaci\\u00f3n Rio Mapocho\", \"\"], \"filas\": [[\"TOTAL\", \"24.226\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.13.TB, Tajamares Nuevos\", \"\"], \"filas\": [[\"TOTAL\", \"7.686\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"ITEM : F361.2.17, Demolici\\u00f3n Tajamares\", \"\"], \"filas\": [[\"TOTAL\", \"2.050\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"TOTAL TRAMO 5\", \"UF\"], \"filas\": [[\"TOTAL TRAMO 5\", \"543.624\"]], \"notas\": null}]}"
+}

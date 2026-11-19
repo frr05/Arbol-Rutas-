@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000528,
+ "usage": {
+  "completion_tokens": 543,
+  "prompt_tokens": 4199,
+  "total_tokens": 4742,
+  "completion_tokens_details": {
+   "reasoning_tokens": 310
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "6. ANEXO Nº 2 DE LA OBRA ENTREGADA EN CONCESIÓN\n\n1º Características de la Obra entregada en Concesión:\n\nUbicación: Ciudad de Santiago, Región Metropolitana.\n\n• Comunas que atraviesa: Lo Barnechea, Las Condes, Vitacura, Providencia, Recoleta, Santiago,\nIndependencia, Quinta Normal, Renca, Cerro Navia y Pudahuel.\n\n• Plano de su localización :\n\n• Nombre de la Concesión: \"Concesión Internacional Sistema Oriente-Poniente\".\n\nEl proyecto Costanera Norte está constituido por dos ejes viales:\n\n• \"Eje Oriente-Poniente\", con longitud de 35,26 Km., recorre la ciudad de oriente a poniente por la\nribera norte del Río Mapocho, entre el Puente La Dehesa hasta la Ruta 68, atravesando las comunas\nde Lo Barnechea, Vitacura, Providencia, Recoleta, Santiago, Independencia, Quinta Normal, Renca,\n\n. 45 ."
+}

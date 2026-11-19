@@ -1,0 +1,57 @@
+{
+ "documento": "CN.D01",
+ "pagina": 130,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Zona",
+    "Día soleado",
+    "Día nublado",
+    "Noche"
+   ],
+   "filas": [
+    [
+     "Accesos",
+     "2.500 lux",
+     "1.200 lux",
+     "100 lux"
+    ],
+    [
+     "Transición 1",
+     "1.500 lux",
+     "720 lux",
+     "100 lux"
+    ],
+    [
+     "Transición 2",
+     "800 lux",
+     "350 lux",
+     "100 lux"
+    ],
+    [
+     "Transición 3",
+     "350 lux",
+     "100 lux",
+     "100 lux"
+    ],
+    [
+     "Interior",
+     "100 lux",
+     "100 lux",
+     "100 lux"
+    ],
+    [
+     "Entradas/Salidas Laterales",
+     "900 lux",
+     "500 lux",
+     "100 lux"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

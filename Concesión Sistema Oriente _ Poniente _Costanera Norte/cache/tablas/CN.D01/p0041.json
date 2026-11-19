@@ -1,0 +1,40 @@
+{
+ "documento": "CN.D01",
+ "pagina": 41,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:01",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Mes",
+    "Año",
+    "Monto U.F."
+   ],
+   "filas": [
+    [
+     "Agosto",
+     "2001",
+     "261.537"
+    ],
+    [
+     "Agosto",
+     "2002",
+     "261.537"
+    ],
+    [
+     "Agosto",
+     "2003",
+     "188.282"
+    ],
+    [
+     "",
+     "Total",
+     "711.356"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

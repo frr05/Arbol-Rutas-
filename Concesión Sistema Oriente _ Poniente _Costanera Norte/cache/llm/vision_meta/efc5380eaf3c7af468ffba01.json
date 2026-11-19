@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.00062,
+ "usage": {
+  "completion_tokens": 1002,
+  "prompt_tokens": 4195,
+  "total_tokens": 5197,
+  "completion_tokens_details": {
+   "reasoning_tokens": 223
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nTúnel de autopista de montaña | 0,0075\nValor máximo admisible (tráfico congestionado) | 0,0090\nComo en el caso de los niveles de CO se podrán determinar niveles para activar la ventilación.\n\nNiveles habituales utilizados en estos casos son:\n\nK > 0,0025 m⁻¹ → ventilación al 25%.\nK > 0,0045 m⁻¹ → ventilación al 50%.\nK > 0,0065 m⁻¹ → ventilación al 75%.\nK > 0,0075 m⁻¹ → ventilación al 100%.\nK > 0,012 m⁻¹ → Cierre del túnel.\n\nSe usarán preferentemente opacímetros (o medidores de visibilidad/opacidad) de medición directa, basados en un par de elementos con una separación de entre 20 y 60 m. Estos equipos poseen en un punto un emisor de luz y en el otro un receptor. Comparando el nivel de iluminación recibido en el receptor, con el valor obtenido en condiciones óptimas se calcula la opacidad en el interior del túnel. Con equipos dotados de doble emisor/receptor y controlados por microprocesador se consiguen equipos con autoajuste y gran fiabilidad. Estos aparatos se sitúan aproximadamente una altura de 2,4 m sobre el suelo.\n\na.4) anemómetros\n\nCon el fin de poder conocer la velocidad y dirección del viento en el interior y exterior del túnel se instalará un anemómetro de hélice en el interior del túnel y uno de cazoletas con catavientos en cada boca.\n\nLa dirección del viento en el interior solo influirá cuando este sople a más de 2 m/s en dirección opuesta a la dirección de giro de los ventiladores (ventilación longitudinal), o cuando estos se encuentren parados. El viento en el exterior se considerará cuando la resultante en dirección hacia la boca sea mayor a 15 m/s.\n\nDe esta forma se podrá optimizar el consumo de los ventiladores en caso de que el tiro natural del túnel o el efecto pistón del paso de los vehículos sea considerable.\n\nx) Detección de Incendios\n\nTanto en el interior del túnel como en las instalaciones que lo rodean (centro de control, locales técnicos, centros de transformación) se dispondrá de un sistema que permita detectar rápidamente un incendio y facilite los medios para su extinción.\n\nDada la centralización de la totalidad de elementos del túnel, se podrá hacer una detección de incendio por varias vías, aprovechando todos los medios disponibles (opacímetros, detectores de monóxido de carbono, sensores de extracción de extintor, teléfonos de emergencia, detectores de tráfico, etc.)\n\nLa detección de incendios dentro del túnel, se realizará a través de:\n\n• Incremento de humos con superación del límite de opacidad de 0,012m⁻¹\n• Incremento del nivel de monóxido de carbono en valores superiores a 250 ppm.\n• Utilización de un extintor.\n• Aviso desde un teléfono de emergencia.\n• Detección, por el sistema de aforos e incidencias, de un vehículo parado.\n• Supervisión a través del circuito cerrado de televisión.\n• Detección de un incremento de la temperatura por medio de un sistema de detección lineal de incendios.\n\nComo sistema de extinción se instalará junto a cada teléfono de emergencia del interior del túnel, 1 extintor de polvo seco A, B, C de 6 dm³.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 132"
+}

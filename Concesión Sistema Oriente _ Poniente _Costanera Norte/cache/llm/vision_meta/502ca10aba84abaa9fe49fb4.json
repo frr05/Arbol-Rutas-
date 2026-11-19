@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:15",
+ "costo": 0.00052,
+ "usage": {
+  "completion_tokens": 503,
+  "prompt_tokens": 4196,
+  "total_tokens": 4699,
+  "completion_tokens_details": {
+   "reasoning_tokens": 394
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "INUTILIZADO\n\nTOMADO RAZÓN\nFecha : 01/02/2021\nAndres Bermudez Soto\nContralor General\n7 de 48\n\nCONTRALORIA GENERAL DE LA REPUBLICA\nCHILE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE CONCESIONES\nDGC\n\nDIRECCION DE PRESUPUESTOS\nSECTOR PASIVOS\nCONTINGENTES\nMINISTERIO DE HACIENDA"
+}

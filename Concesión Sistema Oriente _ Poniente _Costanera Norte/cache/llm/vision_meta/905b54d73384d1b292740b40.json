@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:38",
+ "costo": 0.000764,
+ "usage": {
+  "completion_tokens": 1719,
+  "prompt_tokens": 4199,
+  "total_tokens": 5918,
+  "completion_tokens_details": {
+   "reasoning_tokens": 932
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.8,
+ "truncado": false,
+ "texto": "Sur del parque, destinada a la futura Costanera Sur, cuya construcción y tuición corresponde al\nServiu Metropolitano, a quién la Municipalidad de Quinta Normal le deberá solicitar la debida\nautorización.\n\n3. 3 Modificación de Instalaciones Municipales de Quinta Normal.\n\nLos trabajos acordados por este concepto, corresponden a la reubicación de instalaciones\nMunicipales deportivas y de Ornato, afectadas por la modificación del ancho basal del Río\nMapocho y la construcción de las respectivas defensas fluviales. Contempla las siguientes\nobras:\n\na) Cercado del Estadio Potrerillos Salinas y plantación de árboles.\nb) Trabajos en cancha de futbolito existente. (entre aparcadero y estadio)\nc) Instalaciones en vivero municipal y aparcadero municipal:\nd) Reconstrucción y recarpeteo con mezcla asfáltica de la Multicancha sector Carrascal.\n\n4 OBRAS ENLACE AMERICO VESPUCIO PONIENTE.\n\n4. 1 Ingeniería de Caleteras.\n\nLa ingeniería de la Caleteras de Américo Vespucio Poniente, en el sector del Enlace con la\nCostanera Norte, fue elaborada por la Concesionaria Costanera Norte a solicitud del MOP.\n\n4. 2 Calle de Servicio Poniente, Lado Norte.\n\nEl proyecto de la Calle de Servicio (Caletera) Poniente mencionado en el punto 4.1 anterior,\ngenera un tramo común con el Ramal 3 del Enlace, en una longitud aproximada de 150 m, en\nlos que ambas pistas se fusionan, resultando constructivamente conveniente su construcción\nsimultánea, por parte, en este caso de la Concesionaria Costanera Norte. Lo anterior implica\nque esta última construirá el Ramal 3, en la longitud indicada, con un sobre ancho de 2,3 m\ncorrespondiente al complemento necesario para dar los 7,00 m proyectados para la Calle de\nServicio, lo que constituye una obra adicional respecto a su proyecto.\n\nAdemás, según lo solicitado por el MOP, la Concesionaria Costanera Norte construirá a todo\nsu ancho (7,00 m), el tramo de la Calle de Servicio Poniente, de aproximadamente 50 m., entre\nel ramal 3 y el acceso Norte de esa calle al Paso Superior sobre la Autopista Costanera Norte.\nLas Obras incluyen el asfalto del sobre ancho y del tramo adicional, más bermas, veredas y\nsoleras. El resto de la Calle de Servicio Poniente, a excepción de la Obra de Arte que se\ndescribe en el numeral 4.3 siguiente, no será construido por la Concesionaria Costanera Norte,\nal igual que la totalidad de la calle de Servicio Oriente.\n\n4. 3 Obra de Arte Río Viejo, bajo Caletera Poniente de Américo Vespucio Norte.\n\nConsiste en la construcción de un cajón de 34 m de longitud, de HA de 3 x 3 m, solicitada por\nla DOH del MOP, y por el Inspector Fiscal, para cruzar aguas del caudal de la hondonada Río\nViejo, bajo la Caletera Poniente. Incluye un alargue de 5 m para dar soporte al oleoducto de\nSonacol modificado por el respectivo Cambio de Servicio.\nFRANCISCO ROMERO CETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE CONCESIONES"
+}

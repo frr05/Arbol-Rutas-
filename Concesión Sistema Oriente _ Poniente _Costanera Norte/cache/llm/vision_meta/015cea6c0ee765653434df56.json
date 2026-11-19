@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000561,
+ "usage": {
+  "completion_tokens": 707,
+  "prompt_tokens": 4199,
+  "total_tokens": 4906,
+  "completion_tokens_details": {
+   "reasoning_tokens": 393
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "ANEXO N° 1\n\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY\nY PASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\n\nITEM 3: PRESUPUESTOS DE OBRAS NUEVAS\n\n3 r. COSTOS DE CONSERVACIÓN, MANTENCIÓN, OPERACIÓN Y EXPLOTACIÓN\n\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n1 Espacios Verdes y Sistema de Drenaje (BALI 2.5.3.6 y 2.5.3.11) | GL | 1,00% | 26.876,2956 | 26.876,30\n2 Consumo electricidad del área concesionada (BALI 2.5.3.10) | GL | 1,00% | 5.430,6361 | 5.430,64\nSUBTOTAL | 32.306,93\n\nFRANCISCO ROMERO RETAMAL\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO. PP.\nDEPTO. DE\nCONCESIONES\n\n1 de 1"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:16",
+ "costo": 0.001411,
+ "usage": {
+  "completion_tokens": 765,
+  "prompt_tokens": 12585,
+  "total_tokens": 13350,
+  "completion_tokens_details": {
+   "reasoning_tokens": 225
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D43.F0097\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0098\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0099\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0100\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0101\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0102\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0103\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0104\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0105\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0106\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0107\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0108\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0109\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0110\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0111\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0112\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0113\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0114\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0115\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0116\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0117\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0118\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0119\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0120\", \"destino\": \"BL:A9\"}, {\"fragmento\": \"CN.D43.F0121\", \"destino\": \"BL:A9\"}]}"
+}

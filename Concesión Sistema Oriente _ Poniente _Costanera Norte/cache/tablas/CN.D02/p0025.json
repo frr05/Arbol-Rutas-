@@ -1,0 +1,45 @@
+{
+ "documento": "CN.D02",
+ "pagina": 25,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:03",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Puesta en servicio provisoria",
+    "Sector",
+    "N°",
+    "Tramos de construcción de acuerdo a 1.8.2.2"
+   ],
+   "filas": [
+    [
+     "Eje Costanera Norte",
+     "Puente La Dehesa – Puente Centenario",
+     "1",
+     "1 y 2"
+    ],
+    [
+     "Eje Costanera Norte",
+     "Puente Centenario – Vivaceta",
+     "2",
+     "3,4 y 5"
+    ],
+    [
+     "Eje Costanera Norte",
+     "Vivaceta – A. Vespucio",
+     "3",
+     "6,7 y 8"
+    ],
+    [
+     "Eje Kennedy",
+     "Estoril – Puente Lo Saldes",
+     "4",
+     "9"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "documento": "CN.D70",
+ "pagina": 60,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:17",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ITEM N°",
+    "KM",
+    "TIPO"
+   ],
+   "filas": [
+    [
+     "11",
+     "1.150",
+     "PMV 3Lx16+1G"
+    ],
+    [
+     "12",
+     "4.730",
+     "PMV 3Lx16+1G"
+    ],
+    [
+     "13",
+     "6.440",
+     "PMV 3Lx16+1G"
+    ],
+    [
+     "14",
+     "6.140",
+     "PMV 3Lx16+1G"
+    ]
+   ],
+   "notas": "NOTACIÓN\nPMV 3Lx16+1G Panel de Mensaje Variable de 3 Líneas x 16 caracteres + 1 parte gráfica\nPMV 3Lx12+1G Panel de Mensaje Variable de 3 Líneas x 12 caracteres + 1 parte gráfica"
+  }
+ ]
+}

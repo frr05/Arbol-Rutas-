@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000841,
+ "usage": {
+  "completion_tokens": 2105,
+  "prompt_tokens": 4199,
+  "total_tokens": 6304,
+  "completion_tokens_details": {
+   "reasoning_tokens": 429
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.1,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY\nY PASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: PRESUPUESTOS DE OBRAS NUEVAS\n3 e. ESTRUCTURA ORIENTE\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\nTRINCHERA DOBLE ASIMÉTRICA | | | | \n1 EXCAVACIÓN PREVIA Y MUROS GUÍA | | | | \n1.1 202 Excavación | M3 | 5.295,01 | 0,1772 | 938,28\n1.2 251 Moldajes Infra | M2 | 1.423,49 | 1,1423 | 1.626,05\n2 MUROS PANTALLA | | | | \n2.1 Excavación Muro Pantalla tipo esp. 60cm | M2 | 4.235,20 | 7,7675 | 32.896,93\n2.2 Excavación Extra Muro Pantalla 70 cm. | M2 | 705,87 | 7,7675 | 5.482,82\n2.3 261 Acero A63-42h Infra | KG | 300.114,44 | 0,0341 | 10.233,90\n2.4 276 Hormigón H30/40/10 Infra | M3 | 3.159,02 | 4,6380 | 14.651,56\n2.5 Water Stop | ML | 1.134,34 | 1,5261 | 1.731,12\n3 LOSA SUPERIOR | | | | \n3.1 Preparación De La Subrasante | M2 | 5.749,93 | 0,0204 | 117,30\n3.2 271 Hormigón H-5 | M3 | 304,90 | 3,7170 | 1.133,32\n3.3 Polietileno | M2 | 6.137,08 | 0,0184 | 113,22\n3.4 251 Moldajes Infra | M2 | 610,83 | 1,1423 | 697,75\n3.5 261 Acero A63-42h Infra | KG | 568.483,54 | 0,0341 | 19.385,29\n3.6 276 Hormigón H30/40/10 Infra | M3 | 5.523,37 | 4,6380 | 25.617,40\n3.7 Sistema De Impermeabilización | M2 | 6.729,85 | 0,5087 | 3.423,47\n3.8 Water Stop | ML | 666,80 | 1,5261 | 1.017,60\n3.9 355 Baranda Mixta | ML | 75,00 | 6,9733 | 523,00\n4 EXCAVACIÓN EN TÚNEL | | | | \n4.1 Excavación Común En Túnel Alternativo | M3 | 28.543,90 | 0,3981 | 11.363,33\n5 PAVIMENTO RADIER | | | | \n5.1 Preparación De La Subrasante | M2 | 5.749,93 | 0,0204 | 117,30\n5.2 Base Granular CBR/80% | M3 | 856,32 | 0,6680 | 572,02\n5.3 271 Hormigón H-5 | M3 | 285,44 | 3,7170 | 1.060,98\n5.4 251 Moldajes Infra | M2 | 395,93 | 1,1423 | 452,27\n5.5 261 Acero A63-42h Infra | KG | 119.199,36 | 0,0341 | 4.064,70\n5.6 276 Hormigón H30/40/10 Infra | M3 | 1.801,97 | 4,6380 | 8.357,56\n5.7 Sistema De Impermeabilización | M2 | 6.153,62 | 0,5087 | 3.130,35\n5.8 Water Stop | ML | 1.018,60 | 1,5261 | 1.554,49\n6 RELLENO SUPERIOR | | | | \n6.1 156 Relleno Estructural | M3 | 2.815,80 | 0,5800 | 1.633,16\n7 TERMINACIONES | | | | \n7.1 Pintura o terminación En Techos | M2 | 5.749,56 | 0,1969 | 1.132,09\n7.2 Revestimiento interior túnel | M2 | 3.076,07 | 2,8858 | 8.876,92\n7.3 Cepillado pavimento | M2 | 5.179,61 | 0,3332 | 1.725,93\n7.4 Suministro De T A G 4\" | ML | 1.853,50 | 0,7610 | 1.410,51\n7.5 Terminación pantallas | M2 | 4.448,40 | 0,1969 | 875,89\n8 MOVIMIENTO DE TIERRAS | | | | \n8.1 Excavación De Corte En Terreno Común | M3 | 2.287,00 | 0,1725 | 394,51\n8.2 Terraplenes | M3 | 841,21 | 0,2322 | 195,33\n8.3 Relleno De Veredón (esp. = 25 Cms) | M2 | 250,00 | 0,2462 | 61,55\n9 PAVIMENTO RAMALES BUSES NORTE (Eje 4B) | | | | \n9.1 Preparación De La Subrasante | M2 | 1.708,88 | 0,0204 | 34,86\n9.2 5.402 Base Granular Chancada Cbr>80% (K.) | M3 | 247,76 | 0,6680 | 165,50\n9.3 Imprimación Asfáltica | M3 | 1.585,89 | 0,0148 | 23,47\n9.4 Riego de Liga | M2 | 1.447,90 | 0,0032 | 4,63\n9.5 Concreto Asfáltico de Superficie | M3 | 73,13 | 3,5785 | 261,71\n9.6 Mezcla Asfáltica tipo Binder | M3 | 132,54 | 3,0108 | 399,04\n9.7 5.605 Construcción De Aceras | M2 | 350,73 | 0,3082 | 108,09\nFRANCISCO ROMERO DETTON\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n1 de 2\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE CONCESIONES"
+}

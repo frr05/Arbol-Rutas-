@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:38",
+ "costo": 0.000704,
+ "usage": {
+  "completion_tokens": 1418,
+  "prompt_tokens": 4199,
+  "total_tokens": 5617,
+  "completion_tokens_details": {
+   "reasoning_tokens": 708
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.5,
+ "truncado": false,
+ "texto": "4. 4      Obra de Arte Río Viejo, bajo Autopista Costanera Norte (Km 30,690).\n\nConsiste en la construcción de un cajón adicional de 44 m de longitud, de HA de 3 x 3m, para\ncomplementar la capacidad de porteo del cajón ya construido en el mismo kilometraje de la\nCostanera Norte, aumentándola de 6m3/seg, considerados en el Proyecto Referencial (PRID),\na 18 m³/seg, correspondiente al caudal real verificado y confirmado posteriormente por la\nDOH, para la hondonada Río Viejo.\n\n5          OBRAS EN PARQUE METROPOLITANO.\n\n5. 1      Parque de Las Etnias.\n\nEste ítem corresponde a una solicitud del Parque Metropolitano, en compensación por los\nterrenos del Parque de las Etnias afectados por las obras de modificación del ancho basal del\nRío Mapocho en ese sector. Consiste en el relleno de una hondonada, y el posterior Paisajismo,\nde una superficie aproximada de  3.500 m2. Incluye arborización, plantación de arbustos,\ncubresuelos, césped y solerillas, de acuerdo a un proyecto especial.\n\n5. 2      Sector Cerro San Cristóbal.\n\nCorresponde a la instalación de un sistema de contención de derrames en las laderas del Cerro\nSan Cristóbal, en el sector de la Avenida Arturo Merino Benítez, necesario a consecuencia de\nla activa inestabilidad preexistente de los respectivos taludes, en una longitud aproximada de\n200 m, detectada durante el período de construcción de las Obras del sector.\nEste ítem sólo será ejecutado en el caso que el monto de ejecución del Proyecto Definitivo que\napruebe la Inspección Fiscal, no supere al valor previamente acordado a través de este\ninstrumento.\n\n6          PROTOCOLO MUNICIPALIDAD DE RECOLETA.\n\n6. 1      Proyecto Arquitectura e Ingeniería Plaza del Abasto.\n\nConsiste en la elaboración del proyecto de Arquitectura e Ingeniería para la remodelación de la\nPlaza del Abasto, en cumplimiento inicial de una obligación y compromiso del MOP con\nvecinos y Municipios, según lo establecido en los Documentos de Licitación. Sólo se contrata\nla ejecución del Proyecto de Arquitectura e Ingeniería. Según el alcance y costos del proyecto\nque el MOP disponga, deberá definir el financiamiento para ejecutar las obras, cuya\nmaterialización no se contrata en el presente Convenio.\n\n7          SOLUCIÓN DE AGUAS LLUVIAS EN EL SECTOR DE AV. PRESIDENTE\nKENNEDY, ENTRE AMÉRICO VESPUCIO Y LA ROTONDA PÉREZ ZUJOVIC.\n\nPara evitar las inundaciones de la Avenida Presidente Kennedy, que afectan la operación del\ntramo esta Autopista entre Américo Vespucio y la Rotonda Zujovic, se ejecutarán las\nsiguientes obras:\n\nFRANCISCO ROMERO CETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO. PP.\nDEPTO. DE\nCONCESIONES"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:24",
+ "costo": 0.001605,
+ "usage": {
+  "completion_tokens": 1503,
+  "prompt_tokens": 13042,
+  "total_tokens": 14545,
+  "completion_tokens_details": {
+   "reasoning_tokens": 941
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10225
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.2,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D60.F0020\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D60.F0021\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D60.F0022\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D60.F0023\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D60.F0024\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D35.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0002\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0004\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0007\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0010\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0011\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0012\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0013\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0014\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0015\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0016\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0017\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0018\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0019\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0020\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D35.F0021\", \"destino\": \"FORMALIDAD\"}]}"
+}

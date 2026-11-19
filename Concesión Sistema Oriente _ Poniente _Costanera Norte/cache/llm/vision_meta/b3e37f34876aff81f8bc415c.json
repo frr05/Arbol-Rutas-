@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:09",
+ "costo": 0.000667,
+ "usage": {
+  "completion_tokens": 1235,
+  "prompt_tokens": 4196,
+  "total_tokens": 5431,
+  "completion_tokens_details": {
+   "reasoning_tokens": 508
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n2. En 1.7.3. GARANTIAS DE EXPLOTACIÓN, modificado por la Circular Aclaratoria N° 2, se rectifica el\nartículo de la siguiente manera:\n\n• Se reemplaza el primer párrafo por el siguiente:\n\n“Dentro de los 30 días previos a la puesta en servicio provisorio de cada sector de la obra señalado 1.8.2.4, el\nconcesionario entregará al MOP la garantía de explotación del mismo. La garantía de explotación de cada sector\ndeberá estar constituida por diez boletas de garantía bancaria, del mismo monto, emitidas por un Banco con\noficina en Santiago, a nombre del Director General de Obras Públicas. El valor total de las boletas de garantía de\nexplotación es el que se indica en el cuadro siguiente:\n\nValor total Boletas de Garantía de Explotación\n\nEje Vial | Sector | N° | Valor total Boletas de Garantía (UF)\nEje Costanera Norte | Puente La Dehesa – Puente Centenario | 1 | 55.000\nEje Costanera Norte | Puente Centenario – Vivaceta | 2 | 82.500\nEje Costanera Norte | Vivaceta – A. Vespucio | 3 | 82.500\nEje Kennedy | Estoril – Puente Lo Saldes | 4 | 27.500\n\n• Se elimina segundo párrafo\n\n• En el cuarto párrafo,\n\nDonde dice:\n\n“El MOP, no otorgará la autorización de puesta en servicio provisoria de los sectores indicados en 1.8.2.4, si\nno da cumplimiento a la obligación de entregar la garantía de explotación.”\n\nDebe decir:\n\n“El MOP, no otorgará la autorización de puesta en servicio provisoria de los sectores indicados en 1.8.2.4, si\nno se da cumplimiento a la obligación de entregar la garantía de explotación.”\n\n3. En 1.7.9.2.1 PUENTES, modificado por la Circular Aclaratoria N° 2, se reemplaza el último párrafo por el\nsiguiente:\n\n“Estas cifras no incluyen IVA (Impuesto al Valor Agregado) y serán pagadas el último día hábil del mes de\nAgosto del año respectivo. En caso de que el concesionario no opte por construir dichos puentes, el MOP\nentregará las obras construidas de los cuatro puentes para su uso respectivo el 31 de Diciembre del año\n2003.”\n\n4. En 1.7.9.2.2. DEFENSAS FLUVIALES, modificado por la Circular Aclaratoria N° 2, se reemplaza el último\npárrafo por el siguiente:\n\n“Estas cifras no incluyen IVA (Impuesto al Valor Agregado) y serán pagadas el último día hábil del mes de\nAgosto del año respectivo. En caso de que el concesionario no opte por construir las defensas fluviales, el\nMOP entregará las obras construidas a más tardar el 31 de Diciembre del año 2003, lo cual se\ncompatibilizará con el programa de obras propuesto por el licitante adjudicatario.”\n\nCULAR ACLARATORIA N°3 SISTEMA ORIENTE - PONIENTE 2"
+}

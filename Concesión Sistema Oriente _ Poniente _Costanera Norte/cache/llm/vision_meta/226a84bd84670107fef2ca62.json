@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.000586,
+ "usage": {
+  "completion_tokens": 726,
+  "prompt_tokens": 4413,
+  "total_tokens": 5139,
+  "completion_tokens_details": {
+   "reasoning_tokens": 344
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCION\", \"UNI\", \"P. U. (UF)\"], \"filas\": [[\"61355\", \"Subestación Tranformadora Arzobispo\", \"GI\", \"24.520,5934\"], [\"61356\", \"Subestación Tranformadora Mallinkrodt\", \"GI\", \"22.327,8516\"], [\"61357\", \"Subestación Tranformadora Pio Nono\", \"GI\", \"24.570,0376\"], [\"61358\", \"Subestación Tranformadora Portal Poniente\", \"GI\", \"24.570,0376\"], [\"61359\", \"Subestación Tranformadora Independencia\", \"GI\", \"22.327,8516\"], [\"61360\", \"Subestación Tranformadora Recoleta\", \"GI\", \"24.520,5934\"], [\"61361\", \"Subestación Tranformadora Loreto\", \"GI\", \"27.812,1463\"], [\"D3\", \"Suministro De Agua (Estanques Y Bombeo Requerido)\", \"GI\", \"-\"], [\"61351\", \"Instalación De Agua P/Red De Incendio\", \"GI\", \"61.281,9615\"], [\"61352\", \"Gabinetes De Incendio\", \"GI\", \"6.593,0412\"], [\"61353\", \"Sistema Detección De Incendio\", \"GI\", \"43.377,5916\"], [\"80040\", \"Sistema De Ventilación Forzada\", \"GI\", \"341.367,1208\"], [\"61340\", \"Ventiladores\", \"GI\", \"46.306,3602\"]], \"notas\": null}]}"
+}

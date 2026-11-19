@@ -1,0 +1,57 @@
+{
+ "documento": "CN.D44",
+ "pagina": 12,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:10",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Valor Referencial (UF)",
+    "Valor del Proyecto (UF)",
+    "Diferencial (UF)",
+    "Valor a Rebajar del Valor Referencial (UF)",
+    "Valor a Pagar por el MOP (UF)"
+   ],
+   "filas": [
+    [
+     "2.760.350",
+     "2.861.350",
+     "101.000",
+     "0",
+     "2.760.350"
+    ],
+    [
+     "2.760.350",
+     "2.760.350",
+     "0",
+     "0",
+     "2.760.350"
+    ],
+    [
+     "2.760.350",
+     "2.680.350",
+     "- 80.000",
+     "0",
+     "2.760.350"
+    ],
+    [
+     "2.760.350",
+     "2.650.370",
+     "- 109.980",
+     "9.980",
+     "2.750.370"
+    ],
+    [
+     "2.760.350",
+     "2.500.000",
+     "- 260.350",
+     "160.350",
+     "2.600.000"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:39",
+ "costo": 0.000611,
+ "usage": {
+  "completion_tokens": 953,
+  "prompt_tokens": 4199,
+  "total_tokens": 5152,
+  "completion_tokens_details": {
+   "reasoning_tokens": 616
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "truncado": false,
+ "texto": "ANEXO N° 2\n\nNUEVAS INVERSIONES EN OBRAS ADICIONALES\nÍTEM 2: b) PRESUPUESTO DE OBRAS CUYA CONSERVACIÓN Y OPERACIÓN ES RESPONSABILIDAD DE ORGANISMOS PÚBLICOS\n6.1 PROYECTO ARQUITECTURA E INGENIERÍA PLAZA DEL ABASTO\nDESIGNACIÓN | UNI | CANT. | P.U. | TOTAL UF\n1 PROYECTO DE ARQUITECTURA | | | | \n1.1 Honorarios | GL | 1,00 | 3.100,0000 | 3.100,00\n2 PROYECTO DE ESPECIALIDADES | | | | \n2.1 Mecánica de Suelos | GL | 1,00 | 70,0000 | 70,00\n2.2 Instalaciones Sanitarias | GL | 1,00 | 70,0000 | 70,00\n2.3 Iluminación | GL | 1,00 | 50,0000 | 50,00\n2.4 Electricidad y Corrientes Débiles | GL | 1,00 | 70,0000 | 70,00\n | | | | 3.360,00\n[ilegible] DETTO\n[ilegible] FISCAL\nCONTRATO CONCES [ilegible]\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES\n1 de 1"
+}

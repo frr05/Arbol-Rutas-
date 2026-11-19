@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:46",
+ "costo": 0.00038,
+ "usage": {
+  "completion_tokens": 604,
+  "prompt_tokens": 2597,
+  "total_tokens": 3201,
+  "completion_tokens_details": {
+   "reasoning_tokens": 506
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.1.1\", \"operacion\": \"agrega_texto\", \"parrafos\": [\"P9\"], \"donde_dice\": \"\", \"debe_decir\": \"Los sobrecostos, as\\u00ed como los posibles ahorros que se generen producto de estos cambios ser\\u00e1n de exclusivo cargo de la Sociedad Concesionaria.\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000777,
+ "usage": {
+  "completion_tokens": 1678,
+  "prompt_tokens": 4413,
+  "total_tokens": 6091,
+  "completion_tokens_details": {
+   "reasoning_tokens": 383
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"DESIGNACIÓN\", \"TOTAL UF\"], \"filas\": [[\"\", \"CONVENIO COMPLEMENTARIO N\\u00ba 5 ANEXO N\\u00ba2 NUEVAS INVERSIONES EN OBRAS ADICIONALES ITEM 2: PRESUPUESTO DE NUEVAS INVERSIONES EN OBRAS ADICIONALES\", \"\"], [\"a\", \"OBRAS CUYA CONSERVACI\\u00d3N, MANTENCI\\u00d3N, OPERACI\\u00d3N Y EXPLOTACI\\u00d3N ES RESPONSABILIDAD Y CARGO DE LA SOCIEDAD CONSECCIONARIA\", \"\"], [\"1\", \"Mejoramiento de Seguridad de Avenida Kennedy\", \"28.556,10\"], [\"2\", \"OBRAS EN AREAS COMUNES ENTRE SISTEMA NORTE-SUR Y COSTANERA NORTE\", \"\"], [\"2.1\", \"Muros de Contenci\\u00f3n en \\u00c1reas Comunes entre Sistema Norte - Sur y Costanera Norte\", \"8.364,94\"], [\"2.2\", \"Modificaci\\u00f3n Muros Ala Paso Superior Santa Mar\\u00eda\", \"2.479,33\"], [\"b\", \"OBRAS CUYA CONSERVACI\\u00d3N Y OPERACI\\u00d3N ES RESPONSABILIDAD DE ORGANISMOS P\\u00daBLICOS\", \"\"], [\"1\", \"PROTOCOLO MUNICIPALIDAD DE LO BARNECHEA\", \"\"], [\"1.1\", \"Calle San Francisco\", \"5.000,00\"], [\"1.2\", \"Obras de Estacionamiento Borde R\\u00edo\", \"4.500,00\"], [\"1.3\", \"Paisajismo Plazoleta Interior\", \"3.728,35\"], [\"2\", \"OBRAS EN COMUNAS DE LAS CONDES Y VITACURA\", \"\"], [\"2.1\", \"Calle Costanera Sur (Escriv\\u00e1 de Balaguer)\", \"51.033,13\"], [\"2.2\", \"Caletera Sector El Crep\\u00fasculo\", \"23.015,97\"], [\"2.3\", \"Repavimentaci\\u00f3n de Avenida Las Condes, entre Estoril y San Francisco\", \"24.113,59\"], [\"2.4\", \"Rotonda Lo Curro. Vialidad Local\", \"535,72\"], [\"2.5\", \"Rotonda Lo Curro. Repavimentaci\\u00f3n y Sem\\u00e1foros con Canalizaci\\u00f3n Subterr\\u00e1nea\", \"4.233,62\"], [\"2.6\", \"Reacondicionamiento Camino Santa Teresa de Los Andes\", \"7.077,80\"], [\"3\", \"PROTOCOLO MUNICIPALIDAD DE QUINTA NORMAL\", \"\"], [\"3.1\", \"Paisajismo Parque Los Suspiros\", \"25.425,10\"], [\"3.2\", \"Pavimentaci\\u00f3n de la Costanera Sur, entre calles Lo Espinosa y Santa Edelmira\", \"11.310,95\"], [\"3,3\", \"Ingenier\\u00eda Colector Aguas lluvia Costanera norte\", \"159,31\"], [\"3.3\", \"Modificaci\\u00f3n de Instalaciones Municipales de Quinta Normal\", \"5.042,17\"], [\"4\", \"OBRAS ENLACE AM\\u00c9RICO VESPUCIO\", \"\"], [\"4.1\", \"Ingenier\\u00eda de Caleteras\", \"895,10\"], [\"4.2\", \"Calle de Servicio Poniente, Lado Norte\", \"2.157,09\"], [\"4.3\", \"Obra de Arte R\\u00edo Viejo, bajo Caletera Poniente de Am\\u00e9rico Vespucio Norte\", \"6.295,99\"], [\"4.4\", \"Obra de Arte R\\u00edo Viejo, bajo Autopista Costanera Norte (Km. 30,690)\", \"6.854,90\"], [\"5\", \"OBRAS EN PARQUE METROPOLITANO\", \"\"], [\"5.1\", \"Parque de Las \\u00c9tnias\", \"3.510,40\"], [\"5.2\", \"Sector Cerro San Crist\\u00f3bal\", \"5.811,25\"], [\"6\", \"PROTOCOLO MUNICIPALIDAD DE RECOLETA\", \"\"], [\"6.1\", \"Proyecto Arquitectura e Ingenier\\u00eda Plaza del Abasto\", \"3.360,00\"], [\"7\", \"SOLUCION DE AGUAS LLUVIA EN EL SECTOR DE AV. PRESIDENTE KENNEDY ENTRE AMERICO VESPUCIO Y LA ROTONDA PEREZ ZUJOVIC\", \"\"], [\"7.1\", \"Trasvases de Sistemas Unitarios a Colectores de Aguas Lluvia\", \"15.025,00\"], [\"7.2\", \"Nuevo Ducto Kennedy de 1.450 mm entre Nudos Hyatt y Luz\", \"81.755,00\"], [\"7.3\", \"Prolongaci\\u00f3n Ducto Riesco en 1.450 mm entre Alonso de Cordova y Am\\u00e9rico Vespucio.\", \"45.535,00\"], [\"7.4\", \"Ingenier\\u00eda de los Anteproyectos\", \"2.685,00\"], [\"7.5\", \"Ingenier\\u00eda de Detalle\", \"5.000,00\"], [\"TOTAL OBRAS ADICIONALES\", \"UF\", \"383.460,82\"], [\"SEGURO OBRAS SDICIONALES\", \"\", \"\"], [\"Seg\\u00fan Numeral 2,2,4 del presente Convenio Complementario\", \"\", \"1.100,00\"]], \"notas\": null}]}"
+}

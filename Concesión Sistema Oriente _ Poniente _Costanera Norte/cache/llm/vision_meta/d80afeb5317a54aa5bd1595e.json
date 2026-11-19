@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:06",
+ "costo": 0.000518,
+ "usage": {
+  "completion_tokens": 374,
+  "prompt_tokens": 4437,
+  "total_tokens": 4811,
+  "completion_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cuadro N\\u00ba 2: Estudios de Tr\\u00e1nsito y Evaluaci\\u00f3n Social, Sector Oriente de Santiago.\", \"encabezados\": [\"Informe\", \"Plazo Entrega\", \"Plazo Revisi\\u00f3n\"], \"filas\": [[\"Informe Estudio de Tr\\u00e1fico e Ingresos y Evaluaci\\u00f3n Social Preliminar\", \"60\", \"60\"], [\"Informe de calibraci\\u00f3n de la red del modelo\", \"30\", \"60\"], [\"Informe Final Estudio Operacional\", \"60\", \"60\"], [\"Informe Estudio de Microsimulaci\\u00f3n\", \"60\", \"60\"], [\"Informe Estudio de Tr\\u00e1fico e Ingresos Actualizados\", \"60\", \"60\"], [\"Informe Estudio de Evaluaci\\u00f3n Social\", \"60\", \"60\"]], \"notas\": null}]}"
+}

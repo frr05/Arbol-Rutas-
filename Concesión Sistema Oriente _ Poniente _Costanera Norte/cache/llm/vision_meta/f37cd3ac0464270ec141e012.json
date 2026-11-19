@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:35",
+ "costo": 0.000522,
+ "usage": {
+  "completion_tokens": 508,
+  "prompt_tokens": 4199,
+  "total_tokens": 4707,
+  "completion_tokens_details": {
+   "reasoning_tokens": 255
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\nFormulario para optar al Mecanismo de Cobertura Cambiaria\nResumen Ejecutivo\nRazón Social |\nB) Perfil de la Deuda adquirida en bonos\n1) Fecha de Colocación | 2) Moneda | 3) N° de Series | 4) Monto Total | 5) Nombre y R.U.T. del Emisor\n | US$ |  |  | \n6) Monto Nominal Serie | 7) Monto Obtenido | 8) Monto en US$ | 9) Tasa de Interés | 10) Serie | 11) Reajustabilidad | 12) Forma y Plazo\n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n |  |  |  |  |  | \n13) Pago de intereses, reajustes y amortizaciones y fechas\nFirma Revisión\nGERMAN MILLAN\nInspector Fiscal"
+}

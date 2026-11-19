@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000725,
+ "usage": {
+  "completion_tokens": 1526,
+  "prompt_tokens": 4199,
+  "total_tokens": 5725,
+  "completion_tokens_details": {
+   "reasoning_tokens": 775
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "truncado": false,
+ "texto": "3.4.6 PAGO DE LOS ESTADOS DE CUENTA.\n\nLa Sociedad Concesionaria ofrecerá distintos canales al usuario para los efectos del pago de las cuentas de cobro de tarifas. Para ello, se han celebrado convenios con instituciones, incluyendo bancos, administradoras de tarjetas de crédito, empresas de servicio de pago, etc., para que el Usuario o dueño del vehículo pueda efectuar allí el pago de tarifas cobradas.\n\nEn la cuenta respectiva, se especifica exactamente las instituciones que recaudarán el pago de las tarifas, indicándose la ubicación exacta de los respectivos centros de pago.\n\nLa Sociedad Concesionaria entregará el documento de cobro de venta de servicios a todos los usuarios, de acuerdo a las normas e interpretaciones del Servicio de Impuestos Internos (SII). Dichos documentos podrán ser utilizados como medios de prueba para el control del cumplimiento de los pagos tarifarios a que se alude en el artículo 42 de la Ley de Concesiones, cobro judicial de las tarifas de peaje no pagadas.\n\n3.4.7 REEMBOLSOS DE LOS USUARIOS.\n\nSiempre que se produjera un cobro de tarifas superior al permitido, el monto cobrado en exceso será reembolsado por la Sociedad Concesionaria a quien corresponda, en un plazo máximo de 30 días siguientes a la ocurrencia del hecho. La restitución o reembolso se verificará en dinero efectivo o mediante el abono en la siguiente cuenta de cobro de tarifas, a elección del Usuario.\n\n3.4.8 USUARIOS NO FRECUENTES.\n\nLa Sociedad Concesionaria ha adoptado un mecanismo de pago previo para usuarios de la vía concesionada que no posean un Televía denominado \"Pase Diario\" el cual se encuentra definido en numeral 1.1 del presente reglamento.\n\n3.4.9 COBROS POR MOROSIDAD.\n\nLa Sociedad Concesionaria llevará el control de todas las cuentas activas con los cargos vigentes y las que se encuentran vencidas a 30, 60 y 90 días y el total adeudado. La Sociedad Concesionaria podrá realizar la cobranza por morosidad, con sus respectivos reajustes y podrá aplicar el interés máximo convencional para operaciones financieras, según la tasa vigente fijada por la Superintendencia de Bancos e Instituciones Financieras o el organismo que lo reemplace. La Sociedad Concesionaria podrá recargar los gastos de cobranza, sea esta judicial o extrajudicial, establecidos en el respectivo Convenio de Televía, notificándolo paralelamente en el estado de cuenta más próxima u otro medio escrito antes de la aplicación de dicho cargo.\n\n3.4.10 INHABILITACIÓN DEL TELEVIA POR NO PAGO DE TARIFAS.\n\nLa Sociedad Concesionaria quedará facultada en el caso de que algún usuario de Televía incumpla, en al menos dos oportunidades consecutivas, el pago oportuno de la cuenta, para dar aviso por carta certificada de la inhabilitación de su o sus Televías al moroso e iniciar el cobro judicial por evasión de pago de peaje, de acuerdo a lo dispuesto en el artículo 42° de la Ley de Concesiones sobre el saldo insoluto. Ello, sin perjuicio de la infracción a la Ley del Tránsito en que incurra el Usuario de un Televía inhabilitado, si vuelve a circular por la vía concesionada, con posterioridad a la inhabilitación de su Televía y antes de haber regularizado su situación.\n\n. 33 ."
+}

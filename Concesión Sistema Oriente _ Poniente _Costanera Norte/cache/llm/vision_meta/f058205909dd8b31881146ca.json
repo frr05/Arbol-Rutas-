@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:10",
+ "costo": 0.000729,
+ "usage": {
+  "completion_tokens": 1548,
+  "prompt_tokens": 4196,
+  "total_tokens": 5744,
+  "completion_tokens_details": {
+   "reasoning_tokens": 835
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n21. En los siguientes Planos de Planta General aparecen indicadas algunas modificaciones en los Nudos, respecto\na los Planos de Planta del Nudo correspondiente, lo que implicaría un cambio en las cubicaciones, tanto de\ncorte como de terraplén, así como también en el hormigón de las estructuras.\n- NUDO LA DEHESA: Volumen III Tomo 4 Plano 1 Ramal \"A\", modificado según Plano de Planta General.\nContempla Estructura para Paso Bajo Nivel, indicada en\n\nPlano de Planta. Sin embargo en Planta Geométrica del Nudo Volumen III Tomo 7 Plano 1 no existe estructura.\n\n- NUDO GRAN VÍA: En Km. 4.750, Calle Lateral Norte, en Plano de Planta General Volumen III Tomo IV\nPlano 15 existe un cambio importante respecto a la Planta Geométrica del Nudo Volumen III Tomo 9 Plano 1, ya\nque se introduce un Paso Inferior para el cruce con la Vialidad Local.\n\nEn Km. 4.950, calle Lateral Norte al cruzar Avda. Gran Vía hacia el poniente para converger con Avda. Sta.\nTeresa de Los Andes Volumen III Tomo IV Plano 16, se producen cambios importantes, con respecto al Plano\nGeométrico del Nudo Volumen III Tomo 9 Plano 2.\n\n- NUDO CENTENARIO: Calle Lateral Sur Volumen III Tomo IV Plano 26 y 27 se ensancha, agregándose 1/2\ncalzada y atraviesa Costanera Norte en Paso sobre Nivel, falta considerar en Volumen III Tomo 10 Plano 1 y 2\nestructura y rellenos de acceso. Se agrega 1/2 calzada en Ramal Norte, a partir del Km. 8.900 al Km. 9.100.\n\nTodos estos cambios generan aumentos de volúmenes en los ítemes de excavaciones, terraplenes, hormigones,\nrellenos estructurales y otros.\n\nPor lo tanto, agradeceremos indicarnos cuándo serían entregadas a todos los licitantes las nuevas cantidades que\nsurgen de estas modificaciones.\n\nRespuesta:\n\nLa valorización estimada de las modificaciones que se incluyen en los planos de planta y que no están\nincorporadas en los nudos se encuentran dentro del ítem global \"Red Vial Adyacente\" del Volumen\nXVI \"Presupuesto\".\n\nSaluda atentamente a Ud.,\n\nJUAN LOBOS DIAZ\nIngeniero Civil\nDIRECTOR GENERAL DE OBRAS PUBLICAS\n\nCCL/LJC/JTC/JAF/JSM\n\nDISTRIBUCION:\n- Todini Costruzioni Generali S.p.A\n- Groupe GTM\n- Bouygues - Egis Consortium\n- Consorcio Autopistas Urbanas S.A. (Sacyr - ACS)\n- Consorcio Ecorutas (Agroman - Cintra)\n- Fomento de Construcción y Contratas S.A. Agencia en Chile\n- Inpregilo S.p.A\n- Concesiones Viales Acciona\n- Grupo Dragados S.A.\n- Obrascon Huarte Lain S.A.\n- Hochtief\n- C.P.C.\n\nCIRCULAR ACLARATORIA N°3 SISTEMA ORIENTE - PONIENTE\n17"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:34",
+ "costo": 0.000554,
+ "usage": {
+  "completion_tokens": 671,
+  "prompt_tokens": 4199,
+  "total_tokens": 4870,
+  "completion_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "Tramo 1: Puente La Dehesa - Puente Tabancura (inclusive)\nTramo 2: Puente Tabancura - Puente Centenario (inclusive)\nTramo 3a: Puente Centenario – Puente Lo Saldes (inclusive)\nTramo 3b: Lo Saldes – Bellavista Norte (inclusive)\nTramo 3c: Lo Saldes – Bellavista Sur (inclusive)\nTramo 4a: Bellavista Norte – Purísima (inclusive)\nTramo 4b: Purísima – Independencia (inclusive)\nTramo 5: Independencia - Vivaceta (inclusive)\nTramo 6: Vivaceta - Walker Martínez (inclusive)\nTramo 7: Walker Martínez - Petersen (inclusive)\nTramo 8: Petersen - Américo Vespucio (inclusive)\n\nb) Kennedy:\n\nTramo 9: Estoril - Puente Lo Saldes\n\nc) Extensión Ruta 68:\n\nTramo 10: Américo Vespucio Poniente – Ruta 68.\n\nB.- Con el objeto de disminuir impactos urbanos y considerando que exista\ndisponibilidad efectiva de todos los terrenos necesarios para construir cada tramo,\nsegún consta en el numeral 5.1.1 precedente, se reemplaza el inciso tercero por lo\nsiguiente:\n\nLa duración máxima permitida de construcción de las obras para cada tramo será la siguiente:\n\nCostanera Norte:\n\nTramo 1: Puente La Dehesa – Puente Tabancura (inclusive) 390 días\n\nTramo 2: Puente Tabancura – Puente Centenario (inclusive) 420 días\n\nTramo 3a: Puente Centenario – Puente Lo Saldes (inclusive) 420 días\n\nTramo 3b: Lo Saldes – Bellavista Norte (inclusive) 720 días\n\nTramo 3c: Lo Saldes – Bellavista Sur (inclusive) 720 días\n\nTramo 4a: Bellavista Norte – Purísima (inclusive) 720 días\n\nTramo 4b: Purísima – Independencia (inclusive) 720 días\n\nTramo 5: Independencia – Vivaceta (inclusive) 720 días\n\nTramo 6: Vivaceta – Walker Martínez (inclusive) 300 días\n\nTramo 7: Walker Martínez – Petersen (inclusive) 360 días\n\nTramo 8: Petersen – Américo Vespucio (inclusive) 270 días\n\n19"
+}

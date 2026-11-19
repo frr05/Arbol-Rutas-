@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.000553,
+ "usage": {
+  "completion_tokens": 665,
+  "prompt_tokens": 4195,
+  "total_tokens": 4860,
+  "completion_tokens_details": {
+   "reasoning_tokens": 103
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nEn cada caso, se realizará un escalonamiento de los niveles de luminancia, tomando como referencia la siguiente tabla.\n\nZona | Día soleado | Día nublado | Noche\nAccesos | 2.500 lux | 1.200 lux | 100 lux\nTransición 1 | 1.500 lux | 720 lux | 100 lux\nTransición 2 | 800 lux | 350 lux | 100 lux\nTransición 3 | 350 lux | 100 lux | 100 lux\nInterior | 100 lux | 100 lux | 100 lux\nEntradas/Salidas Laterales | 900 lux | 500 lux | 100 lux\n\nSe considerará la opción de reducir el alumbrado en ciertas horas de la noche, por ejemplo entre 0:00 y 5:00 horas, a un nivel cercano a 50 lux, como medida de ahorro de energía.\n\nc) uniformidad de iluminancia.\n\nE. mínima\nUniformidad media = -------------------- ≥ 0,65.\nE. media\n\nE. mínima\nUniformidad general = -------------------- ≥ 0,35\nE. máxima\n\nd) determinación de las longitudes de los tramos.\n\nEstas longitudes son función de la velocidad que se prevea en el interior del túnel, con el fin de que la curva de adaptación del ojo humano a los cambios de iluminación no se vea afectado.\n\nEl tramo de entrada debe ser de tal longitud que permita satisfacer la distancia de frenado del conductor. Para velocidades de 80 km/h los tramos son de 120 m para la entrada y 60 m en la salida.\n\ne) modo de evitar el flickering.\n\nEl flickering es el fenómeno visual de parpadeo producido por la reflexión de la luz sobre superficies reflectantes en dirección del ojo del conductor de un vehículo y con una determinada frecuencia, lo que la hace peligrosa, por lo que tiene de distracción y perturbación visual. . En publicaciones especializadas, se delimitan las frecuencias peligrosas, y en función de la velocidad del vehículo, se pueden calcular las interdistancias entre luminarias que sería aconsejable evitar. Según la norma, conviene evitar frecuencias de 2,5 a 15 c/s.\n\nConsiderando una velocidad de 80 km/h las distancias que hay que evitar son 1,48 m y 8,9 m.\n\nEste fenómeno preceptivo, solo tiene repercusión cuando el tiempo de permanencia supera los 20 segundos en un determinado tramo.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 129"
+}

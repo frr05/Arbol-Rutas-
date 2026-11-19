@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.000641,
+ "usage": {
+  "completion_tokens": 1105,
+  "prompt_tokens": 4195,
+  "total_tokens": 5300,
+  "completion_tokens_details": {
+   "reasoning_tokens": 377
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nCAMBIO DE SERVICIO AGUAS LLUVIAS | | |\n| 1.- MOVIMIENTO DE TIERRAS | | |\n| Excavación en zanja en terreno semiduro | | |\n1.1 | Excavación en zanja de 0-2 m de profundidad | M3 | 0,250\n1.2 | Excavación en zanja de 2-4 m de profundidad | M3 | 0,347\n1.3 | Excavación en zanja de profundidad > de 4 m. | M3 | 0,406\n| Relleno de excavación en zanja | | |\n1.4 | Relleno de excavación en zanja compactado a mano con pisón | M3 | 0,114\n1.5 | Relleno de excavación en zanja compactado a máquina | M3 | 0,130\n1.6 | Relleno con cama de arena | M3 | 0,823\n| Retiro y transporte de excedentes | | |\n1.7 | Retiro y transporte de excedentes | M3 | 0,187\n| 2.- COLECTOR AGUAS LLUVIAS | | |\n| Suministro, transporte, colocación y prueba | | |\n| de cañerías de hormigón de alta resistencia base plana | | |\n2.1 | Tubo hormigón base plana D=1200 mm. | Ml | 6,864\n| Suministro, transporte, colocación y prueba | | |\n| de cañerías de acero ASTM 53 | | |\n2.2 | Tubo de acero D=48\" | Ml | 23,810\n| 3.- CÁMARAS DE INSPECCIÓN | | |\n| Cámaras especiales | | |\n3.1 | Cámaras tipo \"a\" | Nº | 22,611\n3.2 | Tapas circulares tipo calzada | Nº | 4,841\n3.3 | Escalines (3/4\") | Nº | 0,256\nMODIFICACIÓN DE CANALES | | |\n| Excavación | M3 | 0,247\n| Relleno | M3 | 0,338\n| Retiro Excedente | M3 | 0,195\n| Hormigón | | |\n| H40 | M3 | 7,280\n| H30 | M3 | 7,280\n| H20 | M3 | 6,305\n| Acero A44-28H | Kg | 0,052\n| Junta de dilatación | Ml | 0,975\n| Escalines | Un | 0,208\n| Tubo Acustermic | Ml | 6,305\n| Grating | M2 | 6,799\n| Compuerta | Un | 48,516\n| Modificación Aforador | Gl | 194,077\n| Adecuación Telecomando | Gl | 291,122\n| Relleno Cauce Actual | M3 | 0,195\n| Moldaje | M2 | 0,741\n| Sistema de postesado | Gl | 194,077\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 243"
+}

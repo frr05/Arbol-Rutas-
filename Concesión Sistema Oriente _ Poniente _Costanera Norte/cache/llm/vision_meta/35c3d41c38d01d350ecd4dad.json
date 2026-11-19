@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:39",
+ "costo": 0.000567,
+ "usage": {
+  "completion_tokens": 736,
+  "prompt_tokens": 4199,
+  "total_tokens": 4935,
+  "completion_tokens_details": {
+   "reasoning_tokens": 405
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "ANEXO N° 4\nÍtem 1\n\nOBRAS DEL CONVENIO COMPLEMENTARIO N°1\nITEM 1: PRESUPUESTOS DE OBRAS DEL CONVENIO COMPLEMENTARIO N° 1 YA EJECUTADAS\nOBRAS DEL CONVENIO COMPLEMENTARIO EJECUTADAS TOTAL Y PARCIALMENTE\nDESIGNACION | CONTRATO [UF] | OBRAS TOTAL Y PARCIALMENTE EJECUTADAS AL 31.12.2003 (*) [UF]\n1 Puentes Nuevos | 234.319,00 | 224.391,79\n2 Accesos Provisorios y Definitivos | 17.519,85 | 15.003,43\n3 Conservación y Mantención | 10.698,00 | 1.406,61\n4 Proyectos de Ingeniería | 25.071,72 | 23.455,72\nSUBTOTAL | 287.608,57 | 264.257,55\nNOTAS: 1.- No se considera ningún Cambio de Servicio\n(*) Incluye Puente y accesos del Puente Tabancura en conformidad a lo dispuesto en el numeral 6.9 del convenio Complementario N°1.\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO DE CONCESIONES\n1 de 1"
+}

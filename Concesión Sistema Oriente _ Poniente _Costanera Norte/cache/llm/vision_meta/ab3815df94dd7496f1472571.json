@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000533,
+ "usage": {
+  "completion_tokens": 567,
+  "prompt_tokens": 4199,
+  "total_tokens": 4766,
+  "completion_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "EJE KENNEDY\n\nITEM N° | KM | SECTOR\n1 | 0,00 | Sur\n2 | 0,00 | Norte\n3 | 1,00 | Sur\n4 | 1,00 | Norte\n5 | 2,00 | Sur\n6 | 2,00 | Norte\n7 | 2,88 | Sur\n8 | 2,88 | Norte\n9 | 3,88 | Sur\n10 | 3,88 | Norte\n11 | 5,00 | Sur\n12 | 5,00 | Norte\n13 | 6,00 | Sur\n14 | 6,00 | Norte\n15 | 7,00 | Sur\n16 | 7,00 | Norte\n\nd.- Señalización Variable: La vía en concesión dispone de un sistema variable de señalización de alto estándar\nlos cuales se ubican en los siguientes puntos:\n\nTodas estas señales variables han sido instaladas en las vías expresas, según se indica en la tabla a continuación.\nSu diseño es en base a pórtico, con tecnología de punta y su manejo es automático desde la sala de control. Igual-\nmente, consideran mensajes en base a pictogramas y/o alfanuméricos.\n\nEJE COSTANERA NORTE\n\nZona Oriente\n\nITEM N° | KM | SECTOR | TIPO\n1 | 3.850 | Sur | PMV 3Lx16+1G\n2 | 6.950 | Sur | PMV 3Lx16+1G\n3 | 8.000 | Norte | PMV 3Lx16+1G\n4 | 9.300 | Sur | PMV 3Lx16+1G\n5 | 10.750 | Sur | PMV 3Lx16+2G\n\n. 56 ."
+}

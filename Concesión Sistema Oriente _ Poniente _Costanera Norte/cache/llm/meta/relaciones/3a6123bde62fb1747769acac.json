@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:05",
+ "costo": 0.000326,
+ "usage": {
+  "completion_tokens": 559,
+  "prompt_tokens": 2146,
+  "total_tokens": 2705,
+  "completion_tokens_details": {
+   "reasoning_tokens": 277
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"La apertura de las ofertas econ\\u00f3micas se realizar\\u00e1 el d\\u00eda 30 de Noviembre de 1999, a las 12:00 horas, en Audit\\u00f3rium del Ministerio de Obras P\\u00fablicas, ubicado en calle Morand\\u00e9 N\\u00b071, tercer piso, Santiago. La Comisi\\u00f3n de Apertura estar\\u00e1 integrada de la misma forma indicada en 1.5.1 de las presentes Bases.\", \"debe_decir\": \"La apertura de las ofertas econ\\u00f3micas se realizar\\u00e1 el d\\u00eda 06 de Diciembre de 1999, a las 12:00 horas, en el Audit\\u00f3rium del Ministerio de Obras P\\u00fablicas, ubicado en calle Morand\\u00e9 N\\u00b071, tercer piso, Santiago. La Comisi\\u00f3n de Apertura estar\\u00e1 integrada de la misma forma indicada en 1.5.1. de las presentes Bases.\"}]}"
+}

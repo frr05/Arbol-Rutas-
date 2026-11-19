@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000504,
+ "usage": {
+  "completion_tokens": 424,
+  "prompt_tokens": 4196,
+  "total_tokens": 4620,
+  "completion_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 17.4,
+ "truncado": false,
+ "texto": "CONTRALORÍA GENERAL DE LA REPÚBLICA\nDIVISIÓN DE INFRAESTRUCTURA Y REGULACIÓN\n\nN° 19.880, de Bases de los Procedimientos Administrativos que Rigen\nlos Actos de los Órganos de la Administración del Estado, relativo al\nprincipio de celeridad, conforme al cual las autoridades y funcionarios\ndeben actuar por propia iniciativa en el procedimiento de que se trate y\nen su prosecución, haciendo expeditas las actuaciones pertinentes.\n\nPor tanto, ese ministerio deberá en\nlo sucesivo adoptar las medidas que sean conducentes a fin de evitar\nretrasos como el de la especie.\n\nCon los alcances que preceden, se\nha tomado razón del decreto del epígrafe.\n\nSaluda atentamente a Ud.,\n\nVERÓNICA ORREGO AHUMADA\nCONTRALOR GENERAL DE LA REPÚBLICA (S)"
+}

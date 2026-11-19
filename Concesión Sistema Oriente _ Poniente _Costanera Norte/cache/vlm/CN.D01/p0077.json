@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 77,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 621,
+ "segundos": 7.9,
+ "fecha": "2026-11-18 22:02",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 356,
+ "frac_rara_vlm": 0.054,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nPara efectos de este mecanismo de Ingreso Mínimo, se establece como primer año calendario de explotación,\naquel que comienza el 1º de Enero del año en que se autorice la Puesta en Servicio Definitiva del total de las\nObras.\n\nPara los efectos del cálculo del pago de parte del Estado, para el primer año calendario de operación de la\nConcesión, en el caso que considere menos de 12 meses de explotación, contados desde la Puesta en Servicio\nDefinitiva de las Obras, el Ingreso Mínimo Garantizado será por la proporción de los meses que efectivamente\noperó la Concesión. Este mismo criterio se utilizará para el último año.\n\nSe definen los siguientes Ingresos, para efectos de este mecanismo:\n\na) Ingresos percibidos por la sociedad concesionaria en el año calendario t, por concepto de peaje, de\nacuerdo a la siguiente expresión:\n\n$I_t = \\sum_{i=1}^{12} (I'_i)$\n\nDonde:\n\nI'_i: Son los Ingresos percibidos por la Sociedad Concesionaria por concepto de peajes, en el mes i\ndel año calendario t de explotación de la concesión, calculados de acuerdo a lo solicitado en 1.7.8\npunto 5, letra f).\n\nb) Ingresos percibidos por la sociedad concesionaria en el año calendario t, por concepto de\nindemnización compensatoria, de acuerdo a la siguiente expresión:\n\n$I_{IC,t} = \\sum_{i=1}^{12} (I'_{IC,i})$\n\nDonde:\n\nI'_{IC,i}: Son los ingresos percibidos por la sociedad concesionaria por concepto de indemnización\ncompensatoria de infractores, en el mes i del año calendario t de explotación de la concesión,\ncalculados de acuerdo a lo solicitado en 1.7.8 Nº 5, letra k).\n\nc) Ingresos dejados de percibir por la sociedad concesionaria en el año calendario t, por concepto de\ninfractores, de acuerdo a la siguiente expresión:\n\n$I_{INF,t} = \\sum_{i=1}^{12} (I'_{INF,i})$\n\nDonde:\n\nI'_{INF,i}: Son los ingresos dejados de percibir por la sociedad concesionaria por concepto de\ninfractores, en el mes i del año calendario t de explotación de la concesión, calculados de acuerdo a\nlo solicitado en 1.7.8 Nº 5, letra j).\n\nd) Ingresos Potenciales de la Sociedad Concesionaria (IP_t), los cuales se calcularán de la siguiente\nmanera:\n\n$IP_t = \\sum_{i=1}^{12} IP'_i$\n\nDonde:\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 76"
+}

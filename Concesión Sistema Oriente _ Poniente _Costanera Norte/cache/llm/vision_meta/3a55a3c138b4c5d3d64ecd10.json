@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:41",
+ "costo": 0.000856,
+ "usage": {
+  "completion_tokens": 2179,
+  "prompt_tokens": 4199,
+  "total_tokens": 6378,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1059
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 14.2,
+ "truncado": false,
+ "texto": "Concesión: Sistema Oriente Poniente\nANEXO N° 3 Item 2: EJEMPLO NUMÉRICO DE NUMERAL 4.2 DEL CONVENIO COMPLEMENTARIO N° 6\nValores en UF. Monto netos\nInterés Mensual: 0,4074%\n\nMes | Inversión UF | Inv a) UF | Inv b) UF | Inv c) UF | Inv d) UF | Inv e) UF | Intereses a) UF | Intereses b) UF | Intereses c) UF | Intereses d) UF | Intereses e) UF | Total Resolución | Total a) Acumulado Vto 31/12/2007 | Total b) Acumulado Vto 30/06/2008 | Total c) Acumulado Vto 30/06/2009 | Total d) Acumulado Vto 30/06/2010 | Total e) Acumulado Vto 30/06/2011\nMay-07 | 1.120.490,34 | 372.773,43 | 607.051,58 | 140.665,32 | - | - | 10.761,57 | 32.958,42 | 15.049,55 | - | - | 1.179.249,87 | 383.535,00 | 640.000,00 | 155.714,87 | - | -\nJun-07 | 42.163,88 | - | - | 42.163,88 | - | - | - | - | 4.331,66 | - | - | 46.495,52 | - | - | 202.200,39 | - | -\nJul-07 | 44.009,03 | - | - | 44.009,03 | - | - | - | - | 4.313,92 | - | - | 48.322,97 | - | - | 250.523,35 | - | -\nAgo-07 | 44.183,95 | - | - | 44.183,95 | - | - | - | - | 4.134,21 | - | - | 48.318,16 | - | - | 298.841,52 | - | -\nSep-07 | 1.325.454,87 | - | - | 313.239,14 | 559.643,12 | 452.572,61 | - | - | 27.919,34 | 80.356,88 | 90.960,04 | 1.524.591,13 | - | - | 640.000,00 | 640.000,00 | 543.432,65\nOct-07 | - | - | - | - | - | 12.058,07 | - | - | - | - | 2.303,56 | 14.361,63 | - | - | - | - | 543.432,65\nNov-07 | - | - | - | - | - | 12.244,10 | - | - | - | - | 2.838,55 | 15.082,65 | - | - | - | - | 557.794,28\nDic-07 | - | - | - | - | - | 15.558,08 | - | - | - | - | 2.822,13 | 18.380,21 | - | - | - | - | 575.876,93\nEne-08 | - | - | - | - | - | 16.681,94 | - | - | - | - | 2.977,82 | 19.659,76 | - | - | - | - | 594.257,15\nFeb-08 | - | - | - | - | - | 9.558,08 | - | - | - | - | 1.642,33 | 11.200,41 | - | - | - | - | 614.056,91\nMar-08 | - | - | - | - | - | 9.558,08 | - | - | - | - | 1.642,33 | 11.200,41 | - | - | - | - | 625.297,31\nAbr-08 | - | - | - | - | - | 12.744,09 | - | - | - | - | 2.129,17 | 14.873,26 | - | - | - | - | 640.170,68\n\nNota:\n- Las letras a), b), c), d) y e) indicadas se refieren a las indicadas en el numeral 4.1 del presente convenio.\n- Los montos de inversión indicados son sólo estimados referenciales y no comprometen a las partes.\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE CONCESIONES"
+}

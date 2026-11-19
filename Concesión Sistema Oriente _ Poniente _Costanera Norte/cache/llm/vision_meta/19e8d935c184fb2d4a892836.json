@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:34",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 908,
+  "prompt_tokens": 4199,
+  "total_tokens": 5107,
+  "completion_tokens_details": {
+   "reasoning_tokens": 191
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.0,
+ "truncado": false,
+ "texto": "Kennedy:\n\nTramo 9:      Estoril – Puente Lo Saldes                                     390 días\n\nNudo  Kennedy – Estoril – Tabancura                                          570 días\n\nExtensión Ruta 68:\n\nTramo 10:  Américo Vespucio Poniente – Ruta 68:                              360 días\n\nC.-    Se reemplaza el inciso cuarto por el  siguiente:\n\n“La Sociedad Concesionaria deberá presentar a la aprobación del Inspector Fiscal un programa de\nconstrucción del nudo Kennedy – Estoril – Tabancura que sea compatible con el resto de las obras\nde la Concesión, de forma tal que minimice los desvíos de tránsito requeridos para la construcción\nde dichas obras.”\n\n5.2.2  Se modifica el artículo 1.8.2.4 de las Bases de Licitación que fuera\nmodificado por el numeral 7.9 del Convenio Complementario Nº 2\nreemplazándolo por el siguiente:\n\n“El plazo máximo para la Puesta en Servicio Provisoria de la totalidad de la obra será de 720 días\ncontados desde el día 15 de diciembre del 2002. En caso de que a la fecha señalada\nanteriormente, la Sociedad Concesionaria no hubiere terminado la construcción de las obras\ncorrespondientes a alguno de los tramos de la concesión, debido al retraso del MOP en la entrega\nde la totalidad de los terrenos necesarios para emplazar las obras respectivas o por otra causa no\nimputable a la Sociedad Concesionaria, ésta podrá solicitar la Puesta en Servicio Provisoria del\nresto de las obras de la concesión en los términos y condiciones estipulados en las Bases de\nLicitación para la Puesta en Servicio Provisoria de la Totalidad de las Obras.\n\nSin perjuicio de lo indicado en el párrafo anterior, la Sociedad Concesionaria podrá solicitar la\nautorización de Puesta en Servicio Provisoria Parcial de la Obra en Costanera Norte, para los\nsectores 1, 2, 3, 4, 5 y 6 indicados en el cuadro siguiente:\n\nPuesta en Servicio Provisoria | Sector | Nº | Tramos de construcción de acuerdo a 1.8.2.2\nEje Costanera Norte | Puente La Dehesa – Puente Tabancura | 1 | 1\nEje Costanera Norte | Puente Tabancura – Lo Saldes | 2 | 2 y 3a\nEje Costanera Norte | Puente Los Saldes – Vivaceta | 3 | 3b, 3c , 4a, 4b y 5\nEje Costanera Norte | Vivaceta – A. Vespucio | 4 | 6, 7 y 8\nEje Kennedy | Estoril – Puente Lo Saldes | 5 | 9\nExtensión Américo Vespucio Poniente – Ruta 68 | A. Vespucio Poniente – Ruta 68 | 6 | 10\n\nLa Sociedad Concesionaria podrá solicitar la autorización de puesta en servicio provisoria del eje\nKennedy (sector 5), sólo una vez que se haya autorizado la Puesta en Servicio Provisoria de todos\nlos sectores del eje Costanera Norte indicados en el cuadro anterior, exceptuados aquellos\n\n20"
+}

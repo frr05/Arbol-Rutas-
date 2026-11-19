@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.000568,
+ "usage": {
+  "completion_tokens": 742,
+  "prompt_tokens": 4195,
+  "total_tokens": 4937,
+  "completion_tokens_details": {
+   "reasoning_tokens": 40
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nEn el caso de que los cuadros eléctricos dispusiesen de equipos para rearme remoto de los térmicos, el sistema estará dotado con el automatismo y telemando necesarios para realizar esta función.\n\nPor tanto, el software que constituye el subsistema de control de suministro eléctrico, dispone de las herramientas que permitirán realizar las mediciones, funciones, etc., conforme a los equipos que componen los cuadros eléctricos, dotando al operador de la sala de control, de las utilidades necesarias para realizar el mando manual de los automatismos.\n\nf) malla de tierra de protección y servicio\n\nEl concesionario deberá proyectar la malla de tierra de servicio, que tendrá por objeto conectar a un nivel común, todos los puntos neutros del sistema eléctrico para evitar desequilibrio de tensión y unir a la malla de tierra de protección todas las carcazas de los equipos eléctricos y estructuras metálicas, por motivos de protección contra fallas de aislamiento en los equipos eléctricos.\n\nLas mallas podrán estar constituidas por una red de cables de cobre desnudo, conectada a electrodos de barras de cobre con alma de acero, teniendo en claro la independencia de ambas y que cumplan con la normativa vigente a mallas de tierra.\n\nPara los equipos de baja tensión (computadores, central telefónica, equipos de sala de control, otros) se debe considerar una malla de tierra de protección independiente.\n\ng) canalización de poder y control\n\nEl concesionario proyectará todas las canalizaciones de las líneas de poder que se requieran, definiendo sus trazados, conductos y protección.\n\nLas señales de control deberán instalarse en otra canalización diferente a las de poder de manera de evitar interferencias con los campos magnéticos.\n\nviii) Sistema de Alumbrado\n\na) proyectores y lámparas.\n\nLas luminarias empleadas tendrán una eficiencia superior al 85% y serán realizadas con carcasa de aluminio inyectado de alta presión, cierre de vidrio templado de alta resistencia térmica y mecánica, grado de protección IP65 e incluirán los auxiliares de arranque.\n\nDe todos los tipos de lámparas existentes el más adecuado para el alumbrado del túnel es el tipo de Sodio de Alta Presión (VSAP), por conjugar un alto rendimiento (hasta 150 lúmenes por watio), larga duración (vida media de 24.000 horas) y una aceptable reproducción cromática.\n\nPodrán aceptarse también lámparas de Vapor de Sodio de Baja Presión (VSBP) cuando el ahorro de energía sea muy importante, ya que, aunque no ofrecen una reproducción cromática tan buena como las lámparas VSAP (luz amarilla), si ofrecen un mejor rendimiento luminoso (hasta 173 lúmenes por watio).\n\nLas luminarias deberán ubicarse preferentemente en la parte superior de las paredes laterales del túnel, de manera de facilitar las operaciones de instalación y mantenimiento. Esta posición es también más favorable desde el punto de vista de las perturbaciones visuales que pueden causar a los conductores.\n\nb) niveles de iluminancia.\n\nSe considerarán por lo menos 3 niveles de alumbrado, que correspondan a las siguientes condiciones:\n• Día soleado\n• Día nublado\n• Noche\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 128"
+}

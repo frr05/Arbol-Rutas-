@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000519,
+ "usage": {
+  "completion_tokens": 498,
+  "prompt_tokens": 4199,
+  "total_tokens": 4697,
+  "completion_tokens_details": {
+   "reasoning_tokens": 183
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "Zona Oriente Poniente\nITEM N° | KM | SECTOR\n1 | 18,4 | Sur\n2 | 18,4 | Norte\n3 | 19,4 | Sur\n4 | 19,4 | Norte\n5 | 20,4 | Sur\n6 | 20,4 | Norte\n7 | 21,4 | Sur\n8 | 21,4 | Norte\n9 | 22,4 | Sur\n10 | 22,4 | Norte\n11 | 23,4 | Sur\n12 | 23,4 | Norte\n13 | 24,4 | Sur\n14 | 24,4 | Norte\n15 | 25,4 | Sur\n16 | 25,4 | Norte\n17 | 26,4 | Sur\n18 | 26,4 | Norte\n19 | 27,4 | Sur\n20 | 27,4 | Norte\n21 | 28,4 | Sur\n22 | 28,4 | Norte\n23 | 29,4 | Sur\n24 | 29,4 | Norte\n27 | 30,4 | Sur\n28 | 30,4 | Norte\n29 | 31,4 | Sur\n30 | 31,4 | Norte\n31 | 32,4 | Sur\n32 | 32,4 | Norte\n33 | 33,6 | Sur\n34 | 33,6 | Norte\n. 55 ."
+}

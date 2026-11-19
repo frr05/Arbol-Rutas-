@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 803,
+  "prompt_tokens": 4410,
+  "total_tokens": 5213,
+  "completion_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCIÓN\", \"UNIDAD\", \"P. U. (U.F.)\"], \"filas\": [[\"\", \"ARBUSTOS\", \"\", \"\"], [\"\", \"Abelia\", \"Un\", \"0,269\"], [\"\", \"Calafate o Michay\", \"Un\", \"0,299\"], [\"\", \"Granado Enano\", \"Un\", \"0,112\"], [\"\", \"Ñipa o Siete Camisas\", \"Un\", \"0,112\"], [\"\", \"Pitosporos\", \"Un\", \"0,112\"], [\"\", \"Plumbago\", \"Un\", \"0,060\"], [\"\", \"Laurel en Flor\", \"Un\", \"0,261\"], [\"\", \"Laurentina\", \"Un\", \"0,261\"], [\"\", \"Ligustrina Amarilla\", \"Un\", \"0,112\"], [\"\", \"Ligustrina Verde\", \"Un\", \"0,112\"], [\"\", \"Retama de Olor\", \"Un\", \"0,187\"], [\"\", \"SUPERFICIES\", \"\", \"\"], [\"\", \"Lirio Lampiño\", \"M2\", \"0,097\"], [\"\", \"Cubresuelo\", \"M2\", \"0,134\"], [\"\", \"Pasto\", \"M2\", \"0,233\"], [\"\", \"Maicillo\", \"M2\", \"0,063\"], [\"\", \"Arcilla\", \"M2\", \"0,050\"], [\"\", \"Asfalto\", \"M2\", \"0,448\"], [\"\", \"MOBILIARIO URBANO\", \"\", \"\"], [\"\", \"Bancos\", \"Un\", \"5,225\"], [\"\", \"Faroles\", \"Un\", \"2,986\"], [\"\", \"Quioscos\", \"Un\", \"14,929\"], [\"\", \"OTROS\", \"\", \"\"], [\"\", \"Tutores\", \"Un\", \"0,037\"], [\"\", \"Solerillas\", \"M\", \"0,090\"], [\"\", \"Vallas de Protección de Rodados\", \"M\", \"0,896\"], [\"\", \"Sistema de Sujeción para Cubrepisos\", \"M\", \"0,463\"], [\"\", \"Muros de Mampostería 0,60x0.40 m.\", \"M\", \"1,269\"], [\"\", \"Flores\", \"Un\", \"0,011\"], [\"\", \"PROTECCIÓN DE LADERAS\", \"\", \"\"], [\"\", \"Sujeción\", \"\", \"\"], [\"\", \"Limpieza\", \"M3\", \"0,584\"], [\"\", \"Perforaciones\", \"Un\", \"1,376\"], [\"\", \"Lechada de Cemento\", \"M3\", \"23,358\"], [\"\", \"Cáncamos\", \"Un\", \"0,136\"], [\"\", \"Tierra Vegetal\", \"M3\", \"0,876\"], [\"\", \"Malla N° 18\", \"M2\", \"0,044\"], [\"\", \"Hebra de Alambre\", \"Ml\", \"0,002\"], [\"\", \"Estacas (con ganchosoldado)\", \"Un\", \"0,088\"], [\"\", \"Geotextil\", \"M2\", \"0,033\"], [\"\", \"Tierra de Hoja\", \"M3\", \"1,460\"], [\"\", \"Plantación de Cubresuelos\", \"Un\", \"0,088\"]], \"notas\": null}]}"
+}

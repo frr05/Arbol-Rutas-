@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:46",
+ "costo": 0.00048,
+ "usage": {
+  "completion_tokens": 872,
+  "prompt_tokens": 3053,
+  "total_tokens": 3925,
+  "completion_tokens_details": {
+   "reasoning_tokens": 689
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.7.4\", \"parrafos\": [\"P1\"], \"donde_dice\": \"se canalizar\\u00e1 a trav\\u00e9s del Inspector Fiscal designado por le DGOP para la etapa respectiva,\", \"debe_decir\": \"se canalizar\\u00e1 a trav\\u00e9s del Inspector Fiscal designado por el DGOP para la etapa respectiva,\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.7.4\", \"parrafos\": [\"P6\"], \"donde_dice\": \"Velar por el correcto desarrollo de proceso expropiatorio\", \"debe_decir\": \"Velar por el correcto desarrollo del proceso expropiatorio\"}]}"
+}

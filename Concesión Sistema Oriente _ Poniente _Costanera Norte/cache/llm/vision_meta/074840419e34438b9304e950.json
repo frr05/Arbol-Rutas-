@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:49",
+ "costo": 0.000612,
+ "usage": {
+  "completion_tokens": 962,
+  "prompt_tokens": 4196,
+  "total_tokens": 5158,
+  "completion_tokens_details": {
+   "reasoning_tokens": 241
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "El plazo máximo para la elaboración y desarrollo del estudio, tendrá la siguiente\nregulación:\n\nTabla N° 1: Plazos de elaboración del estudio \"Pase Proporcional (PP)\"\nFASE | INFORMES | PLAZOS MÁXIMOS (días)\nFASE | INFORMES | 1ª Entrega Concesionaria | 1ª Revisión MOP | 2ª Entrega Concesionaria | 2ª Revisión MOP\n1 | Términos de referencia | 45 | 10 | 10 | 10\n2 | Licitación y adjudicación | 50 | 5 | 5 | 5\n3 | Especificación de metodología | 45 | 10 | 10 | 10\n4 | Primer informe | 60 | 20 | 20 | 10\n5 | Informe final | 15 | 10 | 10 | 10\n\n(a) Cada uno de los informes señalados en la Tabla N° 1 anterior, deberán ser\nrevisados por el Inspector Fiscal de la Sociedad Concesionaria que tenga en\nadministración el Pase Diario Único Interoperable, en los plazos máximos que se\nsingularizan en la columna del título \"1ª Revisión MOP\" de la misma Tabla,\ncontados desde la entrega de los mismos por parte de la Sociedad Concesionaria\nadministradora del PDUI.\n\n(b) Los plazos máximos para la entrega de cada uno de los informes señalados al\nInspector Fiscal, serán los que se fijan en la columna del título \"1ª Entrega\nConcesionaria\" de la Tabla N° 1, los que se contarán de acuerdo a lo siguiente:\n\n(i) Respecto al Informe de la Fase 1, el plazo se contará desde la fecha en que el\nInspector Fiscal referido en la letra (a) remita a la Sociedad Concesionaria que\nadministre el PDUI, mediante anotación en el Libro de Explotación u Oficio,\ncopia de la Addenda N° 11 al Protocolo de Acuerdo de fecha 6 de octubre de\n2004.\n\na. Respecto al Informe de la Fase 2, el plazo se contará desde la fecha en que\nel Inspector Fiscal referido en la letra (a) comunique a la Sociedad\nConcesionaria que administre el PDUI, mediante anotación en el Libro de\nExplotación u Oficio, la aprobación del Informe de la Fase 1.\n\n(ii) Respecto del Informe de la Fase 3, el plazo se contará desde la fecha en que el\nInspector Fiscal referido en la letra (a) comunique a la Sociedad Concesionaria\nque administre el PDUI, mediante anotación en el Libro de Explotación u Oficio,\nla aprobación del Informe de la Fase 2.\n\n(iii) Respecto del Informe de la Fase 4, el plazo se contará desde la fecha en que el\nInspector Fiscal referido en la letra (a) comunique a la Sociedad Concesionaria\nque administre el PDUI, mediante anotación en el Libro de Explotación u Oficio,\nla aprobación del Informe de la Fase 3.\n\n(iv) Respecto del Informe de la Fase 5, el plazo se contará desde la fecha en que el\nInspector Fiscal referido en la letra (a) comunique a la Sociedad Concesionaria\n\nPágina 13 de 16"
+}

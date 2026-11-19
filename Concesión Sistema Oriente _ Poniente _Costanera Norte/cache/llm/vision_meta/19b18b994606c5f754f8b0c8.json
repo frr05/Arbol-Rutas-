@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:11",
+ "costo": 0.000571,
+ "usage": {
+  "completion_tokens": 755,
+  "prompt_tokens": 4196,
+  "total_tokens": 4951,
+  "completion_tokens_details": {
+   "reasoning_tokens": 196
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nANEXO Nº 2: FORMULARIO DOCUMENTO Nº 6 DE LA OFERTA TÉCNICA\nIdentificación del Licitante:\n\nForman parte de nuestra Oferta Técnica los documentos marcados con una X en la casilla denominada \"Acepta\".\n\nEje Costanera Norte\nNº | Proyectos Referenciales | Acepta\n1 | Proyecto Vial | \n2 | Proyecto de Gestión de Tráfico y Seguridad Vial | \n2.1 | - Gestión de Tráfico | \n2.2 | - Seguridad Vial | \n3 | Proyecto de Saneamiento, Drenaje y Plantas Elev. | \n3.1 | - Zona Oriente y Poniente | \n3.2 | - Zona Centro | \n4 | Proyecto de Estructuras | \n5 | Proyecto Túnel Trinchera Cubierta | \n6 | Proyecto de Paisajismo | \n7 | Proyecto de Desvíos de Tránsito | \n8 | Proyecto de Iluminación | \n9 | Proyecto de Semaforización | \n10 | Impactos Viales de la Operación de la Vía Concesionada Costanera Norte | \nEje Kennedy\nNº | Proyectos Referenciales | Acepta\n11 | Proyecto Vial | \n11.1 | - Diseño Geométrico | \n11.2 | - Paisajismo | \n11.3 | - Demarcación y Señalización | \n11.4 | - Semaforización | \n11.5 | - Firmes y Pavimentos | \n12 | Obras Conexas | \n12.1 | - Estructuras | \n12.2 | - Planta Elevadora de Aguas Lluvias | \n13 | Desvíos de Tránsito | \n14 | Anteproyecto A. Eje Kennedy. Nudo Estoril -Tabancura- Las Condes | \nOtros Estudios\nNº | Nombre | Acepta\n15 | Evaluación Técnica, Diseño y Plan de Conservación Avenida Presidente Kennedy. | \n16 | Rediseño Nudo Vial Estoril – Tabancura – Las Condes. | \n17 | Mejoramiento Eje Tabancura entre Vitacura y Estoril. | \n\nFIRMA DEL REPRESENTANTE ANTE EL MOP (*)\nFIRMA DEL DIRECTOR GENERAL DE OBRAS PÚBLICAS\n\n(*) Representante designado de acuerdo al artículo 1.4.5, letra A, número 2 de las Bases de Licitación.\n\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE 37"
+}

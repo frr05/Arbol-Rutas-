@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:29",
+ "costo": 0.000642,
+ "usage": {
+  "completion_tokens": 1110,
+  "prompt_tokens": 4199,
+  "total_tokens": 5309,
+  "completion_tokens_details": {
+   "reasoning_tokens": 196
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.3,
+ "truncado": false,
+ "texto": "ANEXO Nº 3\nPRECIOS UNITARIOS\n\nCorresponde a los PU indicados en el ANEXO Nº 9 de las Bases de Licitación (Precios sin IVA)\nÍTEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\nPROYECTO VIAL\n5.200 | PREPARACIÓN DE LA FAJA |  | \n5.201.a | Remoción de pavimento de hormigón | M2 | 0,064\n5.201.b | Remoción de pavimento asfáltico | M2 | 0,031\n5.201.c | Remoción de soleras | Ml | 0,060\n5.201.d | Remoción de caseta de paradero de buses | Un | 4,804\n5.201.e | Remoción de defensas camineras | Ml | 0,145\n5.201.f | Remoción de señales camineras | Un | 0,281\n5.201.g | Remoción de cercos | Ml | 0,037\n5.201.h | Remoción de cierros | Ml | 0,037\n5.201.i | Remoción de cámaras | Un | 0,037\n5.201.j | Remoción de cunetas de hormigón | Ml | 0,037\n5.201.k | Remoción de árboles | Un | 0,037\n5.201.l | Demolición de construcciones | M2 | 0,950\n5.201.m | Remoción de aceras | M2 | 0,020\n5.201.n | Remoción de puentes | Gl | 516,000\n5.201.ñ | Remoción de pasarelas | Gl | 356,850\n5.202 | Roce, despeje y limpieza de la faja | Km | 30,000\n5.300 | MOVIMIENTO DE TIERRAS |  | \n5.301.a | Escarpe | M3 | 0,096\n5.301.b | Remoción y reemplazo de material inadecuado | M3 | 0,271\n5.301.c | Excavación de corte en terreno común | M3 | 0,090\n5.301.d | Excavación de corte en roca | M3 | 0,583\n5.301.e | Suministro y colocación de fibra de geotextil | M2 | 0,650\n5.303 | Terraplenes | M3 | 0,132\n5.307 | Terminación y limpieza de la plataforma | Km | 11,346\n5.308 | Preparación de la subrasante | M2 | 0,012\n5.400 | BASES Y SUBBASES |  | \n5.401.a | Subbase granular CBR >= 50% | M3 | 0,305\n5.402 | Base granular chancada CBR >= 80% | M3 | 0,356\n5.401.b | Reparación de bermas | M2 | 0,052\n5.500 | REVESTIMIENTOS Y PAVIMENTOS |  | \n5.501 | Imprimación bituminosa | M2 | 0,015\n5,502 | Riego de liga | M2 | 0,006\n5.507 | Tratamiento superficial doble | M2 | 0,070\n5.510.a | Concreto asfáltico de rodado | M3 | 2,983\n5.510.b | Mezcla asfáltica tipo binder | M3 | 2,486\n5.511.a | Pavimento de hormigón | M3 | 3,300\n5.511.b | Reposición de losas de hormigón sobre subbase granular | M2 | 3,394\n5.512 | Relleno de junturas y grietas | Km | 116,430\n5.515 | Reparación de áreas saltadas | Ml | 0,200\n5.600 | ESTRUCTURAS Y OBRAS CONEXAS |  | \n5.605 | Construcción de aceras | M2 | 0,226\nGERMAN MILLAN\nInspector Fiscal"
+}

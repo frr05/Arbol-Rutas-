@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000499,
+ "usage": {
+  "completion_tokens": 393,
+  "prompt_tokens": 4199,
+  "total_tokens": 4592,
+  "completion_tokens_details": {
+   "reasoning_tokens": 225
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "Construcción del nuevo revestimiento sobre la mitad sur del nuevo cauce del Río Mapocho\n\nObras del Sector Purísima-Vivaceta\n\nCanal de desvío Tramo Purísima - Vivaceta\n\nRetiro de la faja de revestimiento del cauce del río necesaria para la construcción de la losa\nsuperior del tunel\n\nConstrucción de las tres pantallas de hormigón armado\n\nConstrucción de la losa de techo\n\nRelleno y reposición del revestimiento del cauce del río\n\nExcavación del túnel\n\nLosa de fondo\n\nTrinchera de acceso y salida vehicular del tramo Vivaceta – Purísima\n\nRampas de acceso provisorias\n\nGERMAN MILLAN\nInspector Fiscal"
+}

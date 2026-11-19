@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:45",
+ "costo": 0.000461,
+ "usage": {
+  "completion_tokens": 702,
+  "prompt_tokens": 3208,
+  "total_tokens": 3910,
+  "completion_tokens_details": {
+   "reasoning_tokens": 583
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.4.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"El MOP exigir\\u00e1 una garant\\u00eda de seriedad del cesionario igual la establecida en 1.4.7\", \"debe_decir\": \"El MOP exigir\\u00e1 una garant\\u00eda de seriedad del cesionario igual a la establecida en 1.4.7\"}]}"
+}

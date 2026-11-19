@@ -1,0 +1,35 @@
+{
+ "documento": "CN.D01",
+ "pagina": 203,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla 2-16 Señalización Variable",
+   "encabezados": [
+    "Evento",
+    "Tipo de señal"
+   ],
+   "filas": [
+    [
+     "Tramo supera los 475 veh/calzada en 5 minutos, para calzada de tres pistas y 320 veh/calzada en 5 minutos para calzada de dos pistas.",
+     "Indicar en señal aguas arriba, del anterior egreso, congestión y dar alternativas."
+    ],
+    [
+     "Accidente en la calzada.",
+     "Disminución de velocidad, la pista ocupada y el evento."
+    ],
+    [
+     "Lluvia o neblina.",
+     "Velocidad máxima y algún tipo de advertencia."
+    ],
+    [
+     "Trabajos de mantención.",
+     "Algún tipo de advertencia."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:16",
+ "costo": 0.000575,
+ "usage": {
+  "completion_tokens": 668,
+  "prompt_tokens": 4413,
+  "total_tokens": 5081,
+  "completion_tokens_details": {
+   "reasoning_tokens": 249
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Zona Oriente Poniente\", \"encabezados\": [\"ITEM N°\", \"KM\", \"SECTOR\"], \"filas\": [[\"1\", \"18,4\", \"Sur\"], [\"2\", \"18,4\", \"Norte\"], [\"3\", \"19,4\", \"Sur\"], [\"4\", \"19,4\", \"Norte\"], [\"5\", \"20,4\", \"Sur\"], [\"6\", \"20,4\", \"Norte\"], [\"7\", \"21,4\", \"Sur\"], [\"8\", \"21,4\", \"Norte\"], [\"9\", \"22,4\", \"Sur\"], [\"10\", \"22,4\", \"Norte\"], [\"11\", \"23,4\", \"Sur\"], [\"12\", \"23,4\", \"Norte\"], [\"13\", \"24,4\", \"Sur\"], [\"14\", \"24,4\", \"Norte\"], [\"15\", \"25,4\", \"Sur\"], [\"16\", \"25,4\", \"Norte\"], [\"17\", \"26,4\", \"Sur\"], [\"18\", \"26,4\", \"Norte\"], [\"19\", \"27,4\", \"Sur\"], [\"20\", \"27,4\", \"Norte\"], [\"21\", \"28,4\", \"Sur\"], [\"22\", \"28,4\", \"Norte\"], [\"23\", \"29,4\", \"Sur\"], [\"24\", \"29,4\", \"Norte\"], [\"27\", \"30,4\", \"Sur\"], [\"28\", \"30,4\", \"Norte\"], [\"29\", \"31,4\", \"Sur\"], [\"30\", \"31,4\", \"Norte\"], [\"31\", \"32,4\", \"Sur\"], [\"32\", \"32,4\", \"Norte\"], [\"33\", \"33,6\", \"Sur\"], [\"34\", \"33,6\", \"Norte\"]], \"notas\": null}]}"
+}

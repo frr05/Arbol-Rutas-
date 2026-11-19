@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:00",
+ "costo": 0.000502,
+ "usage": {
+  "completion_tokens": 414,
+  "prompt_tokens": 4195,
+  "total_tokens": 4609,
+  "completion_tokens_details": {
+   "reasoning_tokens": 270
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "REPÚBLICA DE CHILE\nMINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\nUNIDAD EJECUTIVA DE CONCESIONES URBANAS\nCENTRO DE DOCUMENTACION\nC.G.C.\n\nCONCESIÓN INTERNACIONAL\n\nSISTEMA ORIENTE - PONIENTE\n\nBASES DE LICITACIÓN\n\nCENTRO DE DOCUMENTACION\nC.G.C.\nMINISTERIO DE HACIENDA\nSUBSECRETARIA\nOFICINA\nASESORES\nCHILE\nCOORDINACION GENERAL DE PROYECTOS DE CONCESIONES\nDGOP"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:01",
+ "costo": 0.000271,
+ "usage": {
+  "completion_tokens": 415,
+  "prompt_tokens": 1880,
+  "total_tokens": 2295,
+  "completion_tokens_details": {
+   "reasoning_tokens": 257
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.1.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P8\"], \"donde_dice\": \"d) Se podr\\u00e1 proponer cambios a las obras de ingenier\\u00eda del t\\u00fanel teniendo en consideraci\\u00f3n lo indicado en 2.2.5.1.3.\", \"debe_decir\": \"d) Se podr\\u00e1 proponer cambios a las obras de ingenier\\u00eda del t\\u00fanel teniendo en consideraci\\u00f3n lo indicado en 2.2.2.5.1.\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:27",
+ "costo": 0.00061,
+ "usage": {
+  "completion_tokens": 955,
+  "prompt_tokens": 4185,
+  "total_tokens": 5140,
+  "completion_tokens_details": {
+   "reasoning_tokens": 692
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.8,
+ "truncado": false,
+ "texto": "2. DENTRO DEL PLAZO de 10 días hábiles contados desde la fecha de publicación en el Diario Oficial\ndel presente Decreto Supremo, tres transcripciones de éste serán suscritas ante notario por las\nSociedades Concesionarias por separado, en señal de aceptación de su contenido, debiendo\nprotocolizarse ante el mismo notario uno de los ejemplares. Dentro de los 5 días hábiles siguientes a\ndicha protocolización, dos de las transcripciones debidamente suscritas deberán entregarse, una en\nla Oficina de Partes de la Dirección General de Obras Públicas y la otra en la Fiscalía del Ministerio\nde Obras Públicas, ambas con una copia autorizada de la protocolización efectuada.\n\nANÓTESE, TÓMESE RAZÓN Y PUBLÍQUESE\n\nMICHELLE BACHELET JERIA\nPRESIDENTA DE LA REPÚBLICA\n\nMinistro de Obras Públicas\nALBERTO UNDURRAGA VICUÑA\nMinistro de Obras Públicas\n\nMinistro de Hacienda\n\nJUAN MANUEL SÁNCHEZ MEDIOLI\nDirector General de Obras Públicas\nMINISTERIO DE OBRAS PÚBLICAS\n\nPágina 7 de 8"
+}

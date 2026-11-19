@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:30",
+ "costo": 0.000853,
+ "usage": {
+  "completion_tokens": 2168,
+  "prompt_tokens": 4199,
+  "total_tokens": 6367,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1188
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 15.3,
+ "truncado": false,
+ "texto": "425\nCONTR0220 | Presentacion Proyecto Definitivo Puentes | 50 | 21FEB01A | 18JUL01\nCONTR0230 | Aprobacion Proyecto Definitivo Puentes I.F. | 30 | 19JUL01 | 22AUG01\nCONSTRUCCION\nSan Francisco (1a Etapa)\nSANF0005 | Accesos a la obra | 13 | 02JUL01* | 16JUL01\nSANF0020 | Fundacion | 65 | 17JUL01 | 29SEP01\nSANF0030 | Pilas y estribos | 65 | 01AUG01 | 15OCT01\nSANF0040 | Superestructura | 91 | 01OCT01 | 14JAN02\nSANF0050 | Illuminacion y Ornamentacion | 78 | 15JAN02 | 15APR02\nSANF0060 | Accesos provisorios al Puente | 52 | 15JAN02 | 15MAR02\nSANF0070 | Accesos definitivos al Puente | 143 | 15JAN02 | 29JUN02\nPuente Tabancura\nTABAN0090 | Accesos a la obra | 13 | 23AUG01 | 06SEP01\nTABAN0100 | Fundacion | 104 | 07SEP01 | 05JAN02\nTABAN0110 | Pilas y estribos | 104 | 22SEP01 | 21JAN02\nTABAN0120 | Superestructura | 156 | 22NOV01 | 22MAY02\nTABAN0130 | Illuminacion y Ornamentacion | 78 | 23MAY02 | 21AUG02\nTABAN0140 | Accesos provisorios al Puente | 52 | 23APR02 | 21JUN02\nTABAN0150 | Accesos definitivos al Puente | 156 | 23APR02 | 21OCT02\nPuente Av. La Paz\nLAPAZ0200 | Fundacion | 104 | 07SEP01 | 05JAN02\nLAPAZ0220 | Superestructura | 78 | 07JAN02 | 06APR02\nLAPAZ0230 | Illuminacion y Ornamentacion | 78 | 08APR02 | 06JUL02\nLAPAZ0240 | Accesos definitivos al Puente | 78 | 08APR02 | 06JUL02\nPuente Petersen (1a Etapa)\nPETER0290 | Accesos a la obra | 13 | 07SEP01 | 21SEP01\nPETER0300 | Fundacion | 104 | 22SEP01 | 21JAN02\nPETER0310 | Pilas y estribos | 104 | 08OCT01 | 05FEB02\nPETER0320 | Superestructura | 104 | 07DEC01 | 06APR02\nPETER0330 | Illuminacion y Ornamentacion | 78 | 08APR02 | 06JUL02\nPETER0340 | Accesos provisorios al Puente | 52 | 08MAR02 | 07MAY02\nPETER0350 | Accesos definitivos al Puente | 156 | 08MAR02 | 05SEP02\nCONTR0220\nCONTR0230\nSANF0005\nSANF0020\nSANF0030\nSANF0040\nSANF0050\nSANF0060\nSANF0070\nTABAN0090\nTABAN0100\nTABAN0110\nTABAN0120\nTABAN0130\nTABAN0140\nTABAN0150\nLAPAZ0200\nLAPAZ0220\nLAPAZ0230\nLAPAZ0240\nPETER0290\nPETER0300\nPETER0310\nPETER0320\nPETER0330\nPETER0340\nPETER0350\nStart Date | 01JAN01 | Early Bar\nFinish Date | 21OCT02 | Progress Bar\nData Date | 01JUN01 | Critical Activity\nRun Date | 20JUN01 09:02 | © Primavera Systems, Inc.\nIFI/PUENTE | Concesionaria Costanera Norte Programa de Obra para N° 4 Puentes sobre el Rio Mapocho | PG 1 de 2\nDate | 08JUN01 | Revision 2 | Revision | Checked | Approved\nGERMAN MILLAN\nInspector Fiscal"
+}

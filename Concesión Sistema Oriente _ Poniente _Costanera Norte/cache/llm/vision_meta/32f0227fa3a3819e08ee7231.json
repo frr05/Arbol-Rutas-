@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000681,
+ "usage": {
+  "completion_tokens": 1200,
+  "prompt_tokens": 4409,
+  "total_tokens": 5609,
+  "completion_tokens_details": {
+   "reasoning_tokens": 203
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"1.7.8\", \"5.000\", \"Entregar la Informaci\\u00f3n requerida, al Inspector Fiscal, con datos o antecedentes maliciosamente falsos o incompletos.\", \"Cada vez\", \"En caso de reiteraci\\u00f3n de estas multas (m\\u00e1s de una vez), el MOP cobrar\\u00e1 la garant\\u00eda estipulada en 1.7.3, seg\\u00fan lo establecido en la letra h) de 1.7.1\"], [\"1.7.9\", \"20\", \"Incumplimiento de las Instrucciones impartidas por el Inspector Fiscal acerca de la mantenci\\u00f3n y conservaci\\u00f3n de la Infraestructura existente en las fechas se\\u00f1aladas y de acuerdo con los est\\u00e1ndares para la concesi\\u00f3n\", \"Cada d\\u00eda\", \"\"], [\"1.7.12\", \"100\", \"Atraso en cualquiera de los pagos por concepto de adquisiciones y expropiaciones\", \"Cada d\\u00eda\", \"Sin perjuicio del cobro de las garant\\u00edas establecidas en 1.7.1\"], [\"1.7.17\", \"100\", \"Atraso en la contrataci\\u00f3n de seguros de responsabilidad Civil por da\\u00f1os a terceros\", \"Cada d\\u00eda\", \"Sin perjuicio del cobro de las Garant\\u00edas establecidas en 1.7.1\"], [\"1.7.17\", \"500\", \"No mantener vigente la p\\u00f3liza de seguro por Responsabilidad Civil\", \"Cada semana\", \"\"], [\"1.7.17\", \"480\", \"No pago al MOP de las eventuales indemnizaciones que \\u00e9ste deba realizar por concepto de da\\u00f1os a terceros, cuando el MOP las requiera\", \"Cada d\\u00eda\", \"Sin perjuicio del cobro de las Garant\\u00edas establecidas en 1.7.1\"], [\"1.7.17\", \"100\", \"No gestionar oportunamente ante la Compa\\u00f1\\u00eda de Seguros los eventuales siniestros ocurridos durante la concesi\\u00f3n\", \"Cada vez\", \"\"], [\"1.7.18\", \"100\", \"Atraso en la contrataci\\u00f3n de seguros por cat\\u00e1strofe.\", \"Cada d\\u00eda\", \"Sin perjuicio del cobro de las Garant\\u00edas establecidas 1.7.1\"], [\"1.8.1.1 y 1.8.1.2\", \"500\", \"Iniciar obras sin la aprobaci\\u00f3n del Inspector Fiscal de los proyectos de ingenier\\u00eda.\", \"Cada d\\u00eda\", \"\"], [\"1.8.1.3\", \"500\", \"Incumplimiento en la entrega del cronograma de pruebas del Sistema de Cobro.\", \"Cada d\\u00eda\", \"\"], [\"1.8.2.2\", \"1000\", \"Retraso en plazo m\\u00e1ximo de construcci\\u00f3n de cada tramo.\", \"\", \"\"], [\"1.8.2.8\", \"2.000\", \"Incumplimiento por subcontrataci\\u00f3n de empresas contratistas no inscritas en los Registros del MOP o cuya inscripci\\u00f3n no se encuentre vigente.\", \"Cada vez\", \"\"], [\"1.8.2.14\", \"200\", \"Incumplimiento de la obligaci\\u00f3n de entregar resultados de los ensayos y/o certificados de calidad solicitados por el Inspector Fiscal, en los plazos y condiciones fijados por \\u00e9ste.\", \"Cada vez\", \"\"], [\"1.8.2.17\", \"20\", \"Atraso en la entrega al MOP de la solicitud y de los antecedentes del nuevo acceso requerido por un tercero y de la propuesta de pago sugerida por la Sociedad Concesionaria.\", \"Cada d\\u00eda\", \"\"], [\"1.9.4\", \"20\", \"Atraso en la entrega del Reglamento de Servicio de la Obra\", \"Cada d\\u00eda\", \"\"], [\"1.10.6\", \"20\", \"No designaci\\u00f3n de los representantes de la Comisi\\u00f3n Conciliadora en el plazo establecido\", \"Cada d\\u00eda\", \"\"]], \"notas\": null}]}"
+}

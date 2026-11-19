@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:24",
+ "costo": 0.00165,
+ "usage": {
+  "completion_tokens": 1752,
+  "prompt_tokens": 12999,
+  "total_tokens": 14751,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1106
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D59.F0023\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D59.F0024\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D59.F0025\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D59.F0026\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0027\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D59.F0028\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D59.F0029\", \"destino\": \"BL:1.13.1\"}, {\"fragmento\": \"CN.D59.F0030\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0031\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0032\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D59.F0033\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0034\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0035\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0036\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D59.F0037\", \"destino\": \"TEMA:operacion_y_servicios\"}, {\"fragmento\": \"CN.D59.F0038\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D59.F0039\", \"destino\": \"BL:2.5.7.3\"}, {\"fragmento\": \"CN.D59.F0040\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D59.F0041\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D59.F0042\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D34.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D34.F0002\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D34.F0004\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D34.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D34.F0007\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}]}"
+}

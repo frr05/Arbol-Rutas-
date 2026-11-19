@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:32",
+ "costo": 0.000485,
+ "usage": {
+  "completion_tokens": 327,
+  "prompt_tokens": 4199,
+  "total_tokens": 4526,
+  "completion_tokens_details": {
+   "reasoning_tokens": 208
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "PRESUPUESTO DE LAS NUEVAS OBRAS EN QUE SE RECONOCE LA MAYOR INVERSION\n\nRESUMEN\n\n | CONCEPTO | VALOR UF |\n | TRAMO 3 C | 376.670 |\n | TRAMO 4 A | 90.686 |\n | TRAMO 4 B | 1.749.369 |\n | TRAMO 5 | 543.624 |\n | TOTAL ESTIMADO | 2.760.350 |\n\nGERMAN MILLAN\nInspector Fiscal"
+}

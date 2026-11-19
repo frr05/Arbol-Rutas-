@@ -1,0 +1,303 @@
+{
+ "documento": "CN.D43",
+ "pagina": 45,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:09",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ÍTEM",
+    "DESCRIPCIÓN",
+    "UNIDAD",
+    "P. U. (U.F.)"
+   ],
+   "filas": [
+    [
+     "4.4",
+     "Escalines (3/4\")",
+     "Nº",
+     "0,229"
+    ],
+    [
+     "",
+     "Rotura y reposición de pavimentos",
+     "",
+     ""
+    ],
+    [
+     "4.5",
+     "Rotura y reposición de pavimentos",
+     "M2",
+     "1,564"
+    ],
+    [
+     "",
+     "Losetas de hormigón",
+     "",
+     ""
+    ],
+    [
+     "4.6",
+     "Losetas de hormigón",
+     "Nº",
+     "6,019"
+    ],
+    [
+     "",
+     "Machones de anclaje",
+     "",
+     ""
+    ],
+    [
+     "4.7",
+     "Machones de hormigón",
+     "Nº",
+     "1,950"
+    ],
+    [
+     "",
+     "Tapas para cámaras",
+     "",
+     ""
+    ],
+    [
+     "4.8",
+     "Tapas para cámaras",
+     "Nº",
+     "10,972"
+    ],
+    [
+     "",
+     "Afianzamiento de grifos",
+     "",
+     ""
+    ],
+    [
+     "4.9",
+     "Afianzamiento de grifos",
+     "Nº",
+     "2,469"
+    ],
+    [
+     "CAMBIO DE SERVICIO ALCANTARILLADO",
+     "CAMBIO DE SERVICIO ALCANTARILLADO",
+     "CAMBIO DE SERVICIO ALCANTARILLADO",
+     "CAMBIO DE SERVICIO ALCANTARILLADO"
+    ],
+    [
+     "",
+     "1.- MOVIMIENTO DE TIERRAS",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Excavación en zanja en terreno semiduro",
+     "",
+     ""
+    ],
+    [
+     "1.1",
+     "Excavación en zanja de 0-2 m de profundidad",
+     "M3",
+     "0,250"
+    ],
+    [
+     "1.2",
+     "Excavación en zanja de 2-4 m de profundidad",
+     "M3",
+     "0,347"
+    ],
+    [
+     "1.3",
+     "Excavación en zanja de 4-7 m de profundidad",
+     "M3",
+     "0,406"
+    ],
+    [
+     "",
+     "Relleno de excavación en zanja",
+     "",
+     ""
+    ],
+    [
+     "1.4",
+     "Relleno de excavación en zanja compactado a mano con pisón",
+     "M3",
+     "0,114"
+    ],
+    [
+     "1.5",
+     "Relleno de excavación en zanja compactado a máquina",
+     "M3",
+     "0,130"
+    ],
+    [
+     "1.6",
+     "Relleno con cama de arena",
+     "M3",
+     "0,823"
+    ],
+    [
+     "",
+     "Retiro y transporte de excedentes",
+     "",
+     ""
+    ],
+    [
+     "1.7",
+     "Retiro y transporte de excedentes",
+     "M3",
+     "0,187"
+    ],
+    [
+     "",
+     "2.- CONSTRUCCIÓN COLECTOR",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Construcción de cajón de hormigón armado",
+     "",
+     ""
+    ],
+    [
+     "2.1",
+     "Hormigón H30",
+     "M3",
+     "5,550"
+    ],
+    [
+     "2.2",
+     "Fierro A-44-28H",
+     "M3",
+     "0,053"
+    ],
+    [
+     "2.3",
+     "Emplantillado e=0,05 m. Hormigón H5",
+     "M3",
+     "1,559"
+    ],
+    [
+     "2.4",
+     "Moldaje",
+     "M2",
+     "0,471"
+    ],
+    [
+     "",
+     "3.- SUMINISTRO PIEZAS ESPECIALES",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Tapón Gibault",
+     "",
+     ""
+    ],
+    [
+     "3.1",
+     "Tapón Gibault D=100 mm",
+     "Nº",
+     "1,715"
+    ],
+    [
+     "",
+     "Uniones Gibault",
+     "",
+     ""
+    ],
+    [
+     "3.2",
+     "D=100 mm",
+     "Nº",
+     "1,141"
+    ],
+    [
+     "",
+     "Transporte interno, colocación y prueba",
+     "",
+     ""
+    ],
+    [
+     "",
+     "de piezas especiales",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Uniones Gibault completas",
+     "",
+     ""
+    ],
+    [
+     "3.3",
+     "D=100 mm",
+     "Nº",
+     "0,302"
+    ],
+    [
+     "",
+     "4.- CAÑERÍAS PARA COLECTORES",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Suministro, transporte, colocación y prueba",
+     "",
+     ""
+    ],
+    [
+     "",
+     "de cañerías de hormigón de alta resistencia Graufort",
+     "",
+     ""
+    ],
+    [
+     "4.1",
+     "Tubo hormigón alta resistencia D=400 mm.",
+     "Ml",
+     "0,857"
+    ],
+    [
+     "",
+     "Suministro, transporte, colocación y prueba",
+     "",
+     ""
+    ],
+    [
+     "",
+     "de tuberías de hormigón armado base plana",
+     "",
+     ""
+    ],
+    [
+     "4.2",
+     "D=900 mm",
+     "Ml",
+     "7,166"
+    ],
+    [
+     "",
+     "Suministro, transporte, colocación y prueba",
+     "",
+     ""
+    ],
+    [
+     "",
+     "de tuberías de hormigón simple",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

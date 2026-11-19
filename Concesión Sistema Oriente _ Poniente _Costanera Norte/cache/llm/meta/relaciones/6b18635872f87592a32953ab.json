@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:03",
+ "costo": 0.000234,
+ "usage": {
+  "completion_tokens": 415,
+  "prompt_tokens": 1505,
+  "total_tokens": 1920,
+  "completion_tokens_details": {
+   "reasoning_tokens": 289
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.2.9\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"El no cumplimiento de estas obligaciones har\\u00e1 merecedora a la sociedad Concesionaria de las multas establecidas en 1.7.13.\", \"debe_decir\": \"El no cumplimiento de estas obligaciones har\\u00e1 incurrir a la sociedad Concesionaria en las multas establecidas en 1.7.13.\"}]}"
+}

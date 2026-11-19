@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.000533,
+ "usage": {
+  "completion_tokens": 566,
+  "prompt_tokens": 4195,
+  "total_tokens": 4761,
+  "completion_tokens_details": {
+   "reasoning_tokens": 293
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n3.7.2 Cronograma de Inversión en UF\nItem | Descripción | Mes 1 | Mes 2 | Mes.... | Mes....\n1 | Estudios |  |  |  | \n1.1 | De Ingeniería Definitiva |  |  |  | \n1.2 | Proyecto Sistema de Control y Gestión de Tráfico |  |  |  | \n1.3 | Proyecto de Sistema de Cobro |  |  |  | \n1.4 | Proyecto de Estructuras |  |  |  | \n2 | Garantías |  |  |  | \n3 | Seguros |  |  |  | \n4 | Supervisión Contrato de Construcción |  |  |  | \n5 | Pagos al MOP |  |  |  | \n6 | Medidas de Mitigación de Impacto Ambiental de acuerdo a lo estipulado en la Resolución Ambiental. |  |  |  | \n7 | Otros |  |  |  | \nSubtotal 3.7.2 (UF) |  |  |  | \nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 227"
+}

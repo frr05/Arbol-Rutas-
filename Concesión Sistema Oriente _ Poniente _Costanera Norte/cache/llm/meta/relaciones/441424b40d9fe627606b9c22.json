@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:03",
+ "costo": 0.000433,
+ "usage": {
+  "completion_tokens": 423,
+  "prompt_tokens": 3486,
+  "total_tokens": 3909,
+  "completion_tokens_details": {
+   "reasoning_tokens": 179
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.11.7.3.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P24\"], \"donde_dice\": \"Se entender\\u00e1 por tipo de cambio impl\\u00edcito en la cotizaci\\u00f3n del swap en cada per\\u00edodo semestral o anual, al cuociente entre las cantidades en d\\u00f3lares y las cantidades en la moneda del financiamiento que constan en la cotizaci\\u00f3n y que se intercambiar\\u00edan en el contrato de cobertura\", \"debe_decir\": \"Se entender\\u00e1 por tipo de cambio impl\\u00edcito en la cotizaci\\u00f3n del swap en cada per\\u00edodo semestral o anual, al cuociente, con dos decimales, entre las cantidades en d\\u00f3lares y las cantidades en la moneda del financiamiento que constan en la cotizaci\\u00f3n y que se intercambiar\\u00edan en el contrato de cobertura\"}]}"
+}

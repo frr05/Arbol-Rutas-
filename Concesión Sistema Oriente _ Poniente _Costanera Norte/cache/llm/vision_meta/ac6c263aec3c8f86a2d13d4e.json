@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000557,
+ "usage": {
+  "completion_tokens": 580,
+  "prompt_tokens": 4410,
+  "total_tokens": 4990,
+  "completion_tokens_details": {
+   "reasoning_tokens": 213
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"2.4.2\", \"20\", \"Incumplimiento de exigencia de medición de emisiones contaminantes atmosféricos de equipos y maquinarias en plantas de hormigón y asfaltos.\", \"Cada vez\", \"\"], [\"2.4.2\", \"20\", \"Incumplimiento de exigencia de declaración de emisiones de plantas de hormigón y asfaltos.\", \"Cada vez\", \"\"], [\"2.4.4\", \"20\", \"Disposición de residuos en lugares no autorizados.\", \"Cada vez\", \"\"], [\"2.4.6\", \"20\", \"Incumplimiento del programa de mantención de vehículos en faena, para evitar emisiones por mal funcionamiento de los motores.\", \"Cada vez\", \"\"], [\"2.4.11\", \"20\", \"Incumplimiento de medidas de mitigación, reparación, compensación, planes de prevención de riesgo, control de accidentes y seguimiento incluidas en la Resolución Ambiental no especificada en los puntos anteriores.\", \"Cada vez\", \"\"], [\"2.4.11\", \"20\", \"Incumplimiento de cualquiera de las exigencias establecida en la Resolución Ambiental no especificada en los puntos anteriores.\", \"Cada vez\", \"\"], [\"2.4.12\", \"50\", \"Por no entregar información solicitada\", \"Cada día\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"1.14.3\", \"10\", \"No instalación del tag o transponder en la forma establecida.\", \"Cada vez\", \"\"]], \"notas\": null}]}"
+}

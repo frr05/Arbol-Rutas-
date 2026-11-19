@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:47",
+ "costo": 0.001678,
+ "usage": {
+  "completion_tokens": 1814,
+  "prompt_tokens": 13154,
+  "total_tokens": 14968,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1206
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.6,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[CN.D43.F0010]\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"[CN.D43.F0011]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D43.F0012]\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"[CN.D43.F0013]\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"[CN.D43.F0014]\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"[CN.D43.F0016]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D43.F0017]\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"[CN.D43.F0018]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D43.F0019]\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"[CN.D43.F0020]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D43.F0021]\", \"destino\": \"BL:1.5.6\"}, {\"fragmento\": \"[CN.D43.F0022]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D43.F0023]\", \"destino\": \"BL:1.6.2\"}, {\"fragmento\": \"[CN.D43.F0027]\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"[CN.D43.F0028]\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"[CN.D43.F0031]\", \"destino\": \"BL:1.11.3\"}, {\"fragmento\": \"[CN.D43.F0033]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[CN.D43.F0034]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[CN.D43.F0036]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[CN.D43.F0037]\", \"destino\": \"BL:1.7.9.2.1\"}, {\"fragmento\": \"[CN.D43.F0038]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[CN.D43.F0039]\", \"destino\": \"BL:1.7.9.2.1\"}, {\"fragmento\": \"[CN.D43.F0040]\", \"destino\": \"BL:1.7.9.2.1\"}, {\"fragmento\": \"[CN.D43.F0041]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[CN.D43.F0042]\", \"destino\": \"TEMA:obras\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000516,
+ "usage": {
+  "completion_tokens": 479,
+  "prompt_tokens": 4199,
+  "total_tokens": 4678,
+  "completion_tokens_details": {
+   "reasoning_tokens": 82
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "truncado": false,
+ "texto": "126 | 14,93 | Norte\n127 | 14,98 | Sur\n128 | 14,98 | Norte\n129 | 15,03 | Sur\n130 | 15,03 | Norte\n131 | 15,08 | Sur\n132 | 15,08 | Norte\n133 | 15,13 | Norte\n134 | 15,18 | Sur\n135 | 15,18 | Norte\n136 | 15,23 | Sur\n137 | 15,23 | Norte\n138 | 0,05 | Entrada Baquedano\n139 | 0,10 | Entrada Baquedano\n140 | 0,15 | Entrada Baquedano\n141 | 15,28 | Sur\n142 | 15,28 | Norte\n143 | 15,33 | Sur\n144 | 15,33 | Norte\n145 | 15,38 | Sur\n146 | 15,38 | Norte\n147 | 15,43 | Sur\n148 | 15,43 | Norte\n149 | 15,48 | Sur\n150 | 15,48 | Norte\n151 | 15,53 | Sur\n152 | 15,53 | Norte\n153 | 15,58 | Sur\n154 | 15,58 | Norte\n155 | 15,63 | Sur\n156 | 15,63 | Norte\n157 | 15,68 | Sur\n158 | 0,06 | Salida Purísima\n159 | 0,11 | Salida Purísima\n160 | 0,16 | Salida Purísima\n161 | 15,73 | Sur\n162 | 15,73 | Norte\n163 | 15,78 | Sur\n164 | 15,78 | Norte\n165 | 15,83 | Sur\n. 52 ."
+}

@@ -1,0 +1,175 @@
+{
+ "documento": "CN.D24",
+ "pagina": 5,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:06",
+ "tablas": [
+  {
+   "titulo": "Cuadro Nº 1: Estudios de Ingeniería (Parte A).",
+   "encabezados": [
+    "Informe",
+    "Mejoramiento de las Conexiones de Costanera Norte con Autopista Central / Plazo Entrega",
+    "Mejoramiento de las Conexiones de Costanera Norte con Autopista Central / Plazo Revisión",
+    "Mejoramiento de Salida La Concepción / Plazo Entrega",
+    "Mejoramiento de Salida La Concepción / Plazo Revisión",
+    "Mejoramiento del Enlace Lo Saldes y la Rotonda Pérez Zujovic / Plazo Entrega",
+    "Mejoramiento del Enlace Lo Saldes y la Rotonda Pérez Zujovic / Plazo Revisión",
+    "Mejoramiento de Avenida Kennedy (Puentes Manquehue) / Plazo Entrega",
+    "Mejoramiento de Avenida Kennedy (Puentes Manquehue) / Plazo Revisión"
+   ],
+   "filas": [
+    [
+     "Fase 1: Informe Unificado",
+     "60",
+     "60",
+     "60",
+     "60",
+     "120",
+     "60",
+     "60",
+     "60"
+    ],
+    [
+     "Fase 2: Informe Final de Ingeniería Definitiva",
+     "60",
+     "60",
+     "60",
+     "60",
+     "120",
+     "60",
+     "60",
+     "60"
+    ],
+    [
+     "Fase 3: Impacto Ambiental",
+     "30",
+     "30",
+     "n/a",
+     "n/a",
+     "30",
+     "30",
+     "n/a",
+     "n/a"
+    ],
+    [
+     "Fase 4: Electromecánico",
+     "120",
+     "60",
+     "120",
+     "60",
+     "180",
+     "60",
+     "90",
+     "60"
+    ],
+    [
+     "Fase 5: e.1.-Diagnóstico de Expropiaciones",
+     "30",
+     "30",
+     "n/a",
+     "n/a",
+     "30",
+     "30",
+     "n/a",
+     "n/a"
+    ],
+    [
+     "Fase 5: e.2.-Proyecto Definitivo de Expropiaciones",
+     "90",
+     "30",
+     "n/a",
+     "n/a",
+     "90",
+     "30",
+     "n/a",
+     "n/a"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Cuadro Nº 1: Estudios de Ingeniería (Parte B).",
+   "encabezados": [
+    "Informe",
+    "Construcción del tramo de Costanera Sur entre calle Tajamar y Escrivá de Balaguer al Oriente del Puente Centenario / Tramo A / Plazo Entrega",
+    "Construcción del tramo de Costanera Sur entre calle Tajamar y Escrivá de Balaguer al Oriente del Puente Centenario / Tramo A / Plazo Revisión",
+    "Construcción del tramo de Costanera Sur entre calle Tajamar y Escrivá de Balaguer al Oriente del Puente Centenario / Tramo B / Plazo Entrega",
+    "Construcción del tramo de Costanera Sur entre calle Tajamar y Escrivá de Balaguer al Oriente del Puente Centenario / Tramo B / Plazo Revisión",
+    "Construcción de un Túnel bajo la Av. Kennedy, entre Américo Vespucio y la Rotonda Pérez Zujovic / Plazo Entrega",
+    "Construcción de un Túnel bajo la Av. Kennedy, entre Américo Vespucio y la Rotonda Pérez Zujovic / Plazo Revisión",
+    "Prolongación de Costanera Norte entre el Puente La Dehesa y la calle Padre Arteaga / Plazo Entrega",
+    "Prolongación de Costanera Norte entre el Puente La Dehesa y la calle Padre Arteaga / Plazo Revisión"
+   ],
+   "filas": [
+    [
+     "Fase 1: Informe Unificado",
+     "60",
+     "60",
+     "30/105*",
+     "15/60*",
+     "30/150*",
+     "15/60*",
+     "90",
+     "60"
+    ],
+    [
+     "Fase 2: Informe Final de Ingeniería Definitiva",
+     "90",
+     "60",
+     "90",
+     "60",
+     "120",
+     "60",
+     "90",
+     "60"
+    ],
+    [
+     "Fase 3: Impacto Ambiental",
+     "n/a",
+     "n/a",
+     "n/a",
+     "n/a",
+     "30",
+     "30",
+     "45",
+     "30"
+    ],
+    [
+     "Fase 4: Electromecánico",
+     "120",
+     "60",
+     "120",
+     "60",
+     "180",
+     "60",
+     "120",
+     "60"
+    ],
+    [
+     "Fase 5: e.1.-Diagnóstico de Expropiaciones",
+     "30",
+     "30",
+     "30",
+     "30",
+     "30",
+     "30",
+     "30",
+     "30"
+    ],
+    [
+     "Fase 5: e.2.-Proyecto Definitivo de Expropiaciones",
+     "90",
+     "30",
+     "90",
+     "30",
+     "90",
+     "30",
+     "90",
+     "30"
+    ]
+   ],
+   "notas": "*En Fase 1 se considera un análisis de alternativas"
+  }
+ ]
+}

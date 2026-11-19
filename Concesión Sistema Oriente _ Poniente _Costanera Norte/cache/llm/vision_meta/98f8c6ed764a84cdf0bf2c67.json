@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:34",
+ "costo": 0.00054,
+ "usage": {
+  "completion_tokens": 598,
+  "prompt_tokens": 4199,
+  "total_tokens": 4797,
+  "completion_tokens_details": {
+   "reasoning_tokens": 389
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "Item 2: Obras de Limpieza\n\nLimpieza de Cauce, Sector Oriente y Poniente.\n* Retiro de material excedente del cauce hasta una cantidad máxima de 349.738 m3,\nSector Oriente, tramo La Dehesa – Lo Saldes. En su mayor parte corresponde a la\nmaterialización de un nuevo cauce en el sector del Cerro Alvarado, además de la\nejecución de un sector retenedor de sobre tamaños (aguas arriba de puente San\nFrancisco), y el retiro de excesos en el resto del tramo.\n* Retiro de material excedente desde el cauce hasta una cantidad máxima de 355.420\nm3, sector poniente, tramo puente Bulnes – pasarela Carrascal. En su mayor parte\ncorresponde a la ampliación del cauce en el sector Parque de Los Reyes y los\nexcedentes de su tramo final.\n\nGERMAN MILLAN\nInspector Fiscal\n\n1 de 1"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000775,
+ "usage": {
+  "completion_tokens": 1776,
+  "prompt_tokens": 4195,
+  "total_tokens": 5971,
+  "completion_tokens_details": {
+   "reasoning_tokens": 975
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nEl Concesionario sólo podrá cobrar tarifa en el eje Kennedy cuando se encuentren terminadas las obras del eje\nCostanera Norte comprendidas entre Puente Lo Saldes y Puente Bulnes inclusive.\n\n1.12.3 SISTEMA CERRADO DE COBRO DE TARIFAS\n\nEl sistema de cobro cerrado de tarifas, también conocido como sistema de cobro por uso efectivo, es aquel sistema\ncapaz de cobrar a los usuarios de la vía según la distancia total o parcial que se haya recorrido dentro del área de\nConcesión. El sistema de cobro cerrado sólo podrá ser implementado en Costanera Norte. En el eje Kennedy sólo\nse permitirá instalar puntos de cobro de acuerdo a lo indicado en el punto ii) de 1.12.2.\n\nSi el concesionario opta por un sistema de cobro cerrado, deberá identificar el lugar en que el usuario ha ingresado\na la vía concesionada y el punto en el cual la abandone, cobrando la tarifa correspondiente a la salida de la vía de\nacuerdo a lo indicado en 1.13.\n\n1.13 SISTEMA TARIFARIO\n\nEl concesionario deberá tener en cuenta las consideraciones que se señalan a continuación para establecer sus\ntarifas.\n\n1.13.1 CLASIFICACIÓN DE LOS TIPOS DE VEHÍCULOS\n\nEl concesionario podrá adoptar las siguientes categorías para la clasificación de tipos de vehículos:\n\nTabla 1-10\nTipología de Vehículos\nTipo | Clasificación\n1 | Motos y motonetas\n | Autos y camionetas\n | Autos y camionetas con remolque\n2 | Buses y Camiones\n3 | Camiones con remolque\n\nLa sociedad concesionaria está facultada para cobrar a todos los vehículos que circulen por la obra\nconcesionada una tarifa única. En caso que opte por este sistema, la tarifa única que podrá cobrar será la que\ncorresponda al tipo de vehículo 1 de la tabla 1-10, contabilizándose los ingresos, con esta única tarifa para todo\ntipo de vehículos. No obstante lo anterior el Concesionario podrá optar por el cobro de tarifas diferenciadas por\ntipo de vehículo.\n\nLa sociedad concesionaria podrá utilizar la clasificación de la tabla 1-10, si desea cobrar tarifa diferenciada por\ntipo de vehículo, para lo cual deberá contar con un sistema de clasificación con el criterio de exactitud definido\nen el artículo 1.14 y los ingresos se contabilizarán, con las tarifas vigentes para cada tipo de vehículos.\n\nEn el evento que la sociedad concesionaria opte por cobrar tarifas diferenciadas por tipo de vehículos, y no haya\nejercido la facultad indicada en 1.9.9.3, letra d), la categoría tipo 2 de la tabla 1-10 se refiere a Buses Urbanos\nque circularán por la vía concesionada, en una frecuencia no superior a 50 veh/h, que corresponderán a aquellos\nbuses pertenecientes a la o las empresas que se adjudicarán la licitación que llame en su oportunidad el\nMinisterio de Transportes y Telecomunicaciones, dentro de su programa de licitación de recorridos de vías\nurbanas. Este tipo de buses tendrá un tratamiento tarifario especial, el cual se especifica en 1.13.2.\n\n1.13.2 TARIFAS MÁXIMAS POR TIPO DE VEHÍCULO Y TRAMO\n\nEl concesionario tendrá derecho a cobrar tarifas máximas por tipo de vehículo, de acuerdo a lo indicado a\ncontinuación:\n\n• Existirán tres tipos de tarifas máximas (T_J), estas tarifas son:\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 91"
+}

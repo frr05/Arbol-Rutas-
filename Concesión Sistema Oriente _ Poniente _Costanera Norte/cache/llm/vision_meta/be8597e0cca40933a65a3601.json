@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:36",
+ "costo": 0.000596,
+ "usage": {
+  "completion_tokens": 880,
+  "prompt_tokens": 4199,
+  "total_tokens": 5079,
+  "completion_tokens_details": {
+   "reasoning_tokens": 38
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "ITEM 1.- DESCRIPCIÓN DE LAS OBRAS NUEVAS.\n\nENLACE NUDO ESTORIL – KENNEDY - TABANCURA.\n\nProducto del acuerdo entre el MOP y los Municipios de Vitacura y Las Condes, el Enlace Kennedy-Estoril-Tabancura fue enteramente reformulado, para realizar una obra de mayor envergadura que la considerada inicialmente en el Proyecto Referencial.\n\nEl cambio principal del diseño consiste en el traslado altimétrico de la Avda Kennedy (Eje 2 del Diseño Geométrico) desde el terraplén en que se ubicaba, a una trinchera de aproximadamente 920m, cubierta en 295 m y descubierta en 625 m., pasando el Eje 2, bajo las Avenidas Estoril-Tabancura (Ejes 3A y 3B del Diseño geométrico), generandose además una nueva disposición de los ramales de conexión con Las Condes, Tabancura y Estoril. Las nuevas obras que generan la modificación y el mejoramiento, se describen a continuación:\n\nTrinchera Avda Kennedy (Eje 2)\n\nEsta compuesta por los siguientes tramos, de Oriente a Poniente:\n\n• Km 0,180 a 0,370 = 190 m de trinchera abierta (Rampa Oriente), conformada por un muro de contención continuo por el lado Sur , y muros y taludes por el lado Norte.\nConsidera 3 pistas de 3,50 mts. en cada sentido. En el Km 0,345 recibe la pista de la Entrada Kennedy (Lazo Eje 12) desde Estoril (Eje 3 A) y las Condes Sur (Eje 10A)\n• Km 0,370 a 0,555 = 185 m de trinchera cubierta, conformada por un túnel de diseño y método constructivo similar al de los túneles de la Zona Centro. En su sección Norte tiene 5 pistas: las 3 expresas, más las 2 generadas por la Entrada Kennedy (Eje 12), que se mantiene hasta la salida del túnel para conformar la Salida Las Condes (Eje 13). En su sección Sur tiene las 3 pistas expresas en la boca Oriente, mas una cuarta en la boca Poniente, correspondiente a la Entrada Las Condes (Eje 9).\nEsta trinchera cubierta permite la construcción de la Plaza Estoril, sobre su losa superior, de una superficie de 0,70 Has.\n• Km 0,555 a 0,770 = 215 m de trinchera abierta (Central). Esta conformada por muros de contención a ambos lados de la mitad Poniente, y taludes en la mitad Oriente, en la que se desarrollan la Entrada Las Condes (Eje 9) por el lado Sur, y la Salida Las Condes (Eje 13) por el lado Norte.\n• Km 0,770 a 0,880 = 110 m de trinchera cubierta, conformada por un túnel de diseño y método constructivo similar al de los túneles de la Zona Centro. Tiene 3 pistas de 3,50 mts. en cada sentido, en toda su longitud. Esta trinchera cubierta permite la construcción de la Plaza Las Condes, sobre su losa superior, de una superficie de 0,65 Has.\n• Km 0,880 a 1,100 = 220 m de trinchera abierta (Rampa Poniente), conformada por taludes en ambos lados.\nConsidera 3 pistas de 3,50 en cada sentido. En el Km 0,980 del lado Sur, se genera la Salida Estoril (Eje 9B).\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.00052,
+ "usage": {
+  "completion_tokens": 500,
+  "prompt_tokens": 4199,
+  "total_tokens": 4699,
+  "completion_tokens_details": {
+   "reasoning_tokens": 98
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "truncado": false,
+ "texto": "166 | 15,83 | Norte\n167 | 15,88 | Sur\n168 | 15,88 | Norte\n169 | 15,93 | Sur\n170 | 15,93 | Norte\n171 | 15,98 | Sur\n172 | 0,11 | Entrada Purísima\n173 | 0,16 | Entrada Purísima\n174 | 0,21 | Entrada Purísima\n175 | 16,03 | Sur\n176 | 16,03 | Norte\n177 | 16,08 | Sur\n178 | 16,08 | Norte\n179 | 16,13 | Sur\n180 | 16,13 | Norte\n181 | 16,18 | Sur\n182 | 16,18 | Norte\n183 | 16,23 | Sur\n184 | 16,23 | Norte\n185 | 16,28 | Sur\n186 | 16,28 | Norte\n187 | 16,33 | Sur\n188 | 16,33 | Norte\n189 | 16,38 | Sur\n190 | 16,38 | Norte\n191 | 16,43 | Sur\n192 | 16,43 | Norte\n193 | 16,48 | Sur\n194 | 16,48 | Norte\n195 | 16,53 | Sur\n196 | 0,05 | Salida Recoleta\n197 | 0,10 | Salida Recoleta\n198 | 0,15 | Salida Recoleta\n199 | 0,20 | Salida Recoleta\n200 | 0,25 | Salida Recoleta\n201 | 16,58 | Sur\n202 | 16,63 | Sur\n203 | 16,63 | Norte\n204 | 16,68 | Sur\n205 | 16,68 | Norte\n. 53 ."
+}

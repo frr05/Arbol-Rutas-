@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D45",
+ "pagina": 74,
+ "archivo": "4_modificacion_obras_convenios/SOP-Convenio-Complementario-N_-3-y-4.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 718,
+ "segundos": 9.4,
+ "fecha": "2026-11-18 22:35",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 506,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Instructivo para Llenado del Perfil de Deuda\n\nEn el caso de un financiamiento pactado entre privados (créditos bancarios, organismo multilaterales, fondos de\ninversión, etc., una colocación privada), se deberá completar el perfil de deuda correspondiente a la letra A del\nformulario.\n\nCaracterística 1): Señalar el R.U.T. del deudor\n\nCaracterística 2): Característica 2): Señalar en forma completa, clara y precisa. Si son varios los acreedores, deberá\nidentificarse cada uno de ellos en un formulario anexo , elaborado por el concesionario, con sus respectivas\nparticipaciones en monto y porcentaje\n\nCaracterística 3): - en caso de operaciones con tasa fija, especificar, en términos porcentuales, la tasa nominal\nanualizada para la estimación del cálculo de intereses.\n- en caso que la operación no contemple pago de intereses deberá poner \"0\".\n\nCaracterística 4: Tasa de interés nominal base del crédito, si corresponde.\n- en caso de operaciones con tasa variable se deberá especificar la base nominal.\n\nCaracterística 5): Spread: se refiere al \"spread\", o cantidad que se adiciona o resta a la tasa de interés variable,\nanteponiendo el signo (-) en este último caso. Se deberá, si corresponde, expresar en términos porcentuales. Si la tasa\nvariable corresponde a \"otros\", se deberá especificar la tasa del crédito.\n\nCaracterística 6): Señalar el nombre de la moneda extranjera en que se otorga el crédito.\n\nCaracterística 7): Si el perfil de deuda no es el más adecuado para el desarrollo del perfil de deuda, entonces, Indicar a\ntravés de una tabla de desarrollo la siguiente información respecto al crédito: el número de cuotas de intereses; el\nnúmero de cuotas de amortizaciones; la fecha de pago para intereses y amortizaciones; la tasa de interés (base más\nspread si es necesario) para cada período y el monto de intereses a pagar en cada cuota; el monto de amortización de\ncapital a pagar en cada cuota; la cuota total a pagar en intereses y reajustes y amortizaciones; y el saldo de capital\nadeudado luego de pagar la cuota total, respectivamente; los montos en la moneda del crédito y el monto en dólares del\ncontrato de cobertura si fueren necesario.\n\nCaracterística 8) : Se debe indicar el Valor Preseente de los servicos de deuda en dólares, utilizando una tasa de\ndescuento del 12% anual\n\nColumna 1): Indicar fecha a la cual se estima que ocurrirán las operaciones correspondientes a las próximas columnas,\n(día y mes con dos dígitos y el año con cuatro dígitos).\n\nColumna 2): Monto del desembolso entregado por el acreedor en la fecha correspondiente.\n\nColumna 3): Tasa libor o en caso de ser una tasa fija repetirla en toda la columna\n\nColumna 4): Se debe especificar la tasa Swap estimada para cada pago.\n\nColumna 5): Monto a cancelar por el acreedor por concepto de intereses\n\nColumna 6): Porcentaje del capital a amortizar en la fecha correspondiente.\n\nColumna 7):Monto de la amortización entregada al acreedor en la fecha correspondiente\n\nColumna 8): Se debe especificar el monto total de la cuota en la fecha correspondiente incluyendo en su totalidad el\nservicio de la deuda\nGERMAN MILLAN\nInspector Fiscal"
+}

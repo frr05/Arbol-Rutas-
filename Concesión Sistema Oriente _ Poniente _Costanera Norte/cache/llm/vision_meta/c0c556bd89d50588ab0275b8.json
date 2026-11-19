@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:07",
+ "costo": 0.000638,
+ "usage": {
+  "completion_tokens": 1014,
+  "prompt_tokens": 4356,
+  "total_tokens": 5370,
+  "completion_tokens_details": {
+   "reasoning_tokens": 487
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cuadro N\\u00ba 1\", \"encabezados\": [\"Informe\", \"Estudio Obras Adicionales Sistema Oriente \\u2013 Poniente, Grupo 1 / Plazo Entrega\", \"Estudio Obras Adicionales Sistema Oriente \\u2013 Poniente, Grupo 1 / Plazo Revisi\\u00f3n\", \"Estudio Obras Adicionales Sistema Oriente \\u2013 Poniente, Grupo 2 / Plazo Entrega\", \"Estudio Obras Adicionales Sistema Oriente \\u2013 Poniente, Grupo 2 / Plazo Revisi\\u00f3n\"], \"filas\": [[\"Fase 1: Informe Unificado\", \"120\", \"60\", \"120\", \"60\"], [\"Fase 2: Informe de Ingenier\\u00eda Definitiva\", \"120\", \"60\", \"120\", \"60\"], [\"Fase 3 c.1: Informe Pertinencia de Sometimiento al Sistema de Evaluaci\\u00f3n de Impacto Ambiental\", \"135\", \"30\", \"135\", \"30\"], [\"Fase 3 c.2: Informe Declaraci\\u00f3n de Impacto Ambiental o Estudio de Impacto Ambiental\", \"30/45(*)\", \"30/45 (*)\", \"30/45 (*)\", \"30/45 (*)\"], [\"Fase 4: Informe Electromec\\u00e1nico\", \"180\", \"30\", \"180\", \"30\"], [\"Fase 5 c.1: Informe de Diagn\\u00f3stico de Expropiaciones\", \"60\", \"30\", \"60\", \"30\"], [\"Fase 5 c.2: Informe de Proyecto Definitivo de Expropiaciones\", \"90\", \"30\", \"90\", \"30\"]], \"notas\": \"(*) Cabe se\\u00f1alar que la Fase 3 c.2 s\\u00f3lo se desarrollar\\u00e1 si as\\u00ed se desprendiere de la Fase 3 c.1. As\\u00ed, los plazos para la entrega y revisi\\u00f3n de la Fase 3 c.2 ser\\u00e1n de 30 d\\u00edas si correspondiere desarrollar un Informe de Declaraci\\u00f3n de Impacto Ambiental (DIA) o 45 d\\u00edas si correspondiere un Estudio de Impacto Ambiental (EIA).\"}]}"
+}

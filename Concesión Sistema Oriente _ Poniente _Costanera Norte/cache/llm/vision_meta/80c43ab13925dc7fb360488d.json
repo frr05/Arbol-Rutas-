@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.00065,
+ "usage": {
+  "completion_tokens": 1046,
+  "prompt_tokens": 4410,
+  "total_tokens": 5456,
+  "completion_tokens_details": {
+   "reasoning_tokens": 555
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 2-8 Ubicación y Operación Intersecciones semaforizadas\", \"encabezados\": [\"Eje Vial\", \"N°\", \"Intersección semaforizada\", \"Modo de Operación\"], \"filas\": [[\"Costanera Norte\", \"1\", \"Raúl Labbé - La Dehesa\", \"Red 55\"], [\"Costanera Norte\", \"2\", \"Raúl Labbé – Camino Turístico\", \"Red 55\"], [\"Costanera Norte\", \"3\", \"Tabancura - Vitacura\", \"Red 55\"], [\"Costanera Norte\", \"4 .\", \"Juan XXIII - Sta. María\", \"Aislado\"], [\"Costanera Norte\", \"5\", \"Gran Vía – Sta. María - Emp. local\", \"Aislado\"], [\"Costanera Norte\", \"6\", \"Puente Centenario (Oriente)\", \"Aislado\"], [\"Costanera Norte\", \"7\", \"Puente Centenario (Poniente)\", \"Aislado\"], [\"Costanera Norte\", \"8\", \"El Cerro - Los Conquistadores\", \"Red 02\"], [\"Costanera Norte\", \"9\", \"Purísima-Bellavista\", \"Red 17\"], [\"Costanera Norte\", \"10\", \"Loreto-Bellavista\", \"Red 17\"], [\"Costanera Norte\", \"11\", \"Recoleta-Bellavista\", \"Red 17\"], [\"Costanera Norte\", \"12\", \"Av. La Paz-Artesanos\", \"Red 17\"], [\"Costanera Norte\", \"13\", \"Independencia-Artesanos\", \"Red 17\"], [\"Costanera Norte\", \"14\", \"Jorge Hirmas - Dorsal\", \"Aislado\"], [\"Costanera Norte\", \"15\", \"Raúl Labbé – Camino Turístico\", \"Aislado\"], [\"Costanera Norte\", \"16\", \"Carrascal - Condell\", \"Aislado\"], [\"Costanera Norte\", \"17\", \"Vicuña Mackenna\", \"Aislado\"], [\"Kennedy\", \"18\", \"Estoril-Tabancura\", \"Red 55\"]], \"notas\": null}]}"
+}

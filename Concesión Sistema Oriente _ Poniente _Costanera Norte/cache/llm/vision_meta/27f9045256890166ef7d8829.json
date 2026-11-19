@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000615,
+ "usage": {
+  "completion_tokens": 979,
+  "prompt_tokens": 4196,
+  "total_tokens": 5175,
+  "completion_tokens_details": {
+   "reasoning_tokens": 612
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "truncado": false,
+ "texto": "del sistema de Pase Diario Único Interoperable, de acuerdo al formato de presentación vigente.\n\nSin perjuicio de lo anterior, el Inspector Fiscal podrá solicitar, con al menos 30 (treinta) días de anticipación, modificaciones al formato de presentación vigente, las que serán informadas y solicitadas a cada Sociedad Concesionaria.\n\n3. ESTABLÉCESE que, en todo lo no modificado por el presente Decreto Supremo, regirán las disposiciones contenidas en las Bases de Licitación y demás instrumentos que conforman los respectivos contratos de concesión.\n\n4. DENTRO DEL PLAZO de 10 días hábiles contados desde la fecha de publicación en el Diario Oficial del presente Decreto Supremo, tres transcripciones de éste serán suscritas ante notario por las Sociedades Concesionarias por separado, en señal de aceptación de su contenido, debiendo protocolizar ante el mismo notario uno de los ejemplares. Dentro de los cinco días hábiles siguientes a dicha protocolización, dos de las transcripciones debidamente suscritas, deberán entregarse, una en la Oficina de Partes de la Dirección General de Obras Públicas y la otra, a la Fiscalía del Ministerio de Obras Públicas, ambas acompañadas de una copia autorizada de la protocolización efectuada.\n\nANÓTESE, TÓMESE RAZÓN Y PUBLÍQUESE\n\nSEBASTIÁN PIÑERA ECHENIQUE\nPRESIDENTE DE LA REPÚBLICA\n\nREPUBLICA DE CHILE\nMINISTRO\nMINISTERIO DE HACIENDA\nMinistro de Hacienda\n\nJUAN ANDRÉS FONTAINE T.\nMINISTRO DE OBRAS PÚBLICAS\nMinistro de Obras Públicas\n\nPágina 17 de 18"
+}

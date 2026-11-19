@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:14",
+ "costo": 0.000723,
+ "usage": {
+  "completion_tokens": 1410,
+  "prompt_tokens": 4413,
+  "total_tokens": 5823,
+  "completion_tokens_details": {
+   "reasoning_tokens": 750
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"V\\u00e9rtice\", \"Lat\", \"Long.\"], \"filas\": [[\"V\\u00e9rtice A\", \"Lat 42\\u00b053'22,27\\\" S.\", \"Long. 73\\u00b034'11,50\\\" W.\"], [\"V\\u00e9rtice B\", \"Lat 42\\u00b053'24,02\\\" S.\", \"Long. 73\\u00b033'49,59\\\" W.\"], [\"V\\u00e9rtice C\", \"Lat 42\\u00b053'27,89\\\" S.\", \"Long. 73\\u00b033'50,16\\\" W.\"], [\"V\\u00e9rtice D\", \"Lat 42\\u00b053'26,14\\\" S.\", \"Long. 73\\u00b034'12,07\\\" W.\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"V\\u00e9rtice\", \"Latitud (S)\", \"Longitud (W)\"], \"filas\": [[\"A\", \"43\\u00b014'03,30\\\"\", \"73\\u00b042'54,60\\\"\"], [\"B\", \"43\\u00b013'59,10\\\"\", \"73\\u00b042'47,00\\\"\"], [\"C\", \"43\\u00b014'02,30\\\"\", \"73\\u00b042'41,80\\\"\"], [\"D\", \"43\\u00b014'06,80\\\"\", \"73\\u00b042'50,00\\\"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"V\\u00e9rtice\", \"Latitud (S)\", \"Longitud (W)\"], \"filas\": [[\"A\", \"41\\u00b040'48,98\\\"\", \"72\\u00b026'32,13\\\"\"], [\"B\", \"41\\u00b040'48,77\\\"\", \"72\\u00b026'22,63\\\"\"], [\"C\", \"41\\u00b040'49,74\\\"\", \"72\\u00b026'22,59\\\"\"], [\"D\", \"41\\u00b040'49,95\\\"\", \"72\\u00b026'32,09\\\"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"V\\u00e9rtice\", \"Latitud (S)\", \"Longitud (W)\"], \"filas\": [[\"A\", \"43\\u00b013'54,76\\\"\", \"73\\u00b042'30,32\\\"\"], [\"B\", \"43\\u00b013'52,10\\\"\", \"73\\u00b042'24,76\\\"\"], [\"C\", \"43\\u00b013'57,52\\\"\", \"73\\u00b042'19,90\\\"\"], [\"D\", \"43\\u00b014'00,18\\\"\", \"73\\u00b042'25,46\\\"\"]], \"notas\": null}]}"
+}

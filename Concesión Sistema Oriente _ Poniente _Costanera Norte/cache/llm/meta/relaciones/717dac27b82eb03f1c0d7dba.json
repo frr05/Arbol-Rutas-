@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:47",
+ "costo": 0.000276,
+ "usage": {
+  "completion_tokens": 252,
+  "prompt_tokens": 2258,
+  "total_tokens": 2510,
+  "completion_tokens_details": {
+   "reasoning_tokens": 144
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.1.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"\\u2022 Fotos a\\u00e9reas de la zona de influencia del proyecto\", \"debe_decir\": \"\\u2022 Fotos a\\u00e9reas actuales y de a\\u00f1os anteriores de la zona de influencia del proyecto\"}]}"
+}

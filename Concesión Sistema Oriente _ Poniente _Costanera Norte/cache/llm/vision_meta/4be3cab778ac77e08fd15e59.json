@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:24",
+ "costo": 0.000668,
+ "usage": {
+  "completion_tokens": 1240,
+  "prompt_tokens": 4196,
+  "total_tokens": 5436,
+  "completion_tokens_details": {
+   "reasoning_tokens": 375
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.8,
+ "truncado": false,
+ "texto": "Tabla N°7\n\nA | B | C | D\nPórtico | Sentido | % Transacción de Negocio tarificada que se contabiliza | % Transacción de Negocio tarificada que se excluyen de la BSI-IMG\nSB | O-P | 64,00% | 100,00%\nEP | O-P | 64,00% | 100,00%\nEV | O-P | 64,00% | 100,00%\nP0 | O-P, P-O | 31,50% | 50,00%\nP7 | O-P, P-O | 19,89% | 20,89%\n |  | 12,58% | \nP8 Provisorio (O-P y P-O) | O-P, P-O | 28,26% | 45,02%\nP8.0 | O-P, P-O | 28,26% | 45,02%\nP8.1 | O-P | 31,50% | 50,00%\nP8.2 | P-O | 28,26% | 45,02%\nP8.3 | P-O | 64,00% | 100,00%\nP8.1 | P-O | 64,00% | 100,00%\n\nEn el caso particular del punto de cobro denominado \"P7\", el primer porcentaje indicado en la columna C de la Tabla N° 7, se aplicará desde el 1 de enero de 2014 hasta el 30 de junio de 2017 y, el segundo, se aplicará a partir del 1 de julio de 2017.\n\nEn el caso particular del punto de cobro denominado para estos efectos como \"P8 Provisorio (O-P y P-O)\" (que tarificará provisoriamente el Tramo Las Tranquera – Costanera Norte, de conformidad a lo señalado en la minuta adjunta como Anexo N° 3 al Oficio Ord. N° 640/2013 del Inspector Fiscal, lo que se dispondrá en el Decreto Supremo que apruebe el presente Convenio), el porcentaje señalado en la columna C de la Tabla N° 7 anterior, se aplicará desde el 1 de enero de 2015 y hasta que se habiliten de forma definitiva al cobro los puntos de cobro denominados \"P8.0\" (en ambos sentidos), \"P8.1\" (en ambos sentidos)y \"P8.2\" momento en el cual se deberá deshabilitar el pórtico \"P8 Provisorio (O-P y P-O)\".\n\nLas partes acuerdan que las \"Transacciones de Negocio Tarificadas\" provenientes de los puntos de cobro singularizados en la Tabla N° 7 anterior multiplicadas por los porcentajes que se fijan en la Columna D de la misma tabla, no se considerarán para la determinación del pago anual por concepto de Banda Superior de Ingresos por parte de la Sociedad Concesionaria, que se regula en el artículo 1.11.7.2 de las Bases de Licitación ni para la determinación del pago anual por concepto de Ingreso mínimo Garantizado (IMG) por el Estado a que se refiere el artículo 1.11.7.1 de las mismas Bases.\n\n5.8 Respecto de la oportunidad y la forma en que deberán ser contabilizados en la \"Cuenta de Inversión y Compensación Convenio Ad- Referéndum N° 2\" los montos determinados de acuerdo al procedimiento señalado en el numeral 5.7 precedente, las partes acuerdan que éstos serán contabilizados mensualmente, con signo positivo, el último día del mes subsiguiente de cada \"Mes de Operación\" del punto de cobro respectivo, debidamente actualizado entre el día 45° contado desde el término del \"Mes de Operación\" respectivo y el último día del mes subsiguiente a dicho \"Mes de Operación\", considerando para estos efectos una tasa de interés real diaria compuesta, equivalente a una tasa real anual de 7,0%.\n\nPágina 59 de 90"
+}

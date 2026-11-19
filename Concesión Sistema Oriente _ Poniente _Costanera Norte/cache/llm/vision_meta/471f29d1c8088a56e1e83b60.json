@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:03",
+ "costo": 0.000597,
+ "usage": {
+  "completion_tokens": 888,
+  "prompt_tokens": 4195,
+  "total_tokens": 5083,
+  "completion_tokens_details": {
+   "reasoning_tokens": 48
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\ntipos de cambio implícitos en el swap entre los flujos en la moneda del crédito y el dólar, correspondiente\na la cotización seleccionada de acuerdo a lo dispuesto en el párrafo cuarto del presente numeral. Los\nmontos en dólares así determinados constituirán los servicios de deuda a cubrir por el Mecanismo de\nCobertura Cambiaria (S_t).\n\nSe entenderá por tasa swap a aquella tasa fija, establecida en un contrato estandarizado por la ISDA\n(International Swaps Derivatives Association), que intercambia la tasa flotante o variable correspondiente\ncon el objeto de cubrir el riesgo de variación de esta última.\n\nSe entenderá por tipo de cambio implícito en la cotización del swap en cada período semestral o anual, al\ncuociente entre las cantidades en dólares y las cantidades en la moneda del financiamiento que constan en\nla cotización y que se intercambiarían en el contrato de cobertura.\n\n1.11.7.3.5 FORMALIZACIÓN DEL MECANISMO DE COBERTURA CAMBIARIA\n\na) El DGOP, dentro del plazo de diez días hábiles de presentados los antecedentes, dictará una Resolución,\nque deberá llevar el VºBº del Ministerio de Hacienda, la que para todos los efectos legales y\ncontractuales se entenderá formar parte integrante de las Bases de Licitación.\n\nEl MOP podrá solicitar, en casos justificados, antecedentes adicionales otorgándole al concesionario\nplazos fatales para su entrega. Se entenderá que el caso es justificado cuando los antecedentes\nacompañados no son suficientes para determinar si se cumplen efectivamente los requisitos establecidos\nen las presentes Bases. En este caso el plazo de 10 días señalado en el párrafo precedente, se contará\ndesde la entrega por parte de la Sociedad Concesionaria de los antecedentes a satisfacción del MOP.\n\nLas presentaciones que no contengan todos los antecedentes indicados en los numerales anteriores o que\nno cumplan los requisitos establecidos en ellos serán rechazadas y se entenderán como no presentadas.\n\nEn la Resolución del DGOP constará lo siguiente:\n\n- El otorgamiento del Mecanismo de Cobertura Cambiaria.\n\n- La individualización del contrato de financiamiento o emisión de bonos cubierto por el\nmecanismo.\n\n- El monto cubierto por el mecanismo de cobertura para cada año o semestre calendario.\n\n- En el caso de financiamiento a través de la emisión de bonos los montos cubiertos se\nentenderán como montos provisionales máximos. Estos montos provisionales máximos serán\nlos utilizados para verificar las condiciones señaladas precedentemente y la cantidad a que se\nrefiere el párrafo siguiente.\n\n- El monto total de inversión complementaria, en obras de seguridad vial, que la Sociedad\nConcesionaria debe realizar por haber optado al Mecanismo de Cobertura Cambiaria.\n\nb) El MOP fijará el valor de TC_0 como aquel Tipo de Cambio US$/UF del día de la primera liquidación en el\nmercado cambiario formal de las divisas correspondientes al primer desembolso de fondos del financista,\no tenedores de bonos o su representante, al concesionario en virtud del contrato de financiamiento o la\nemisión, que se encuentre cubierto por el Mecanismo de Cobertura Cambiaria. El valor TC_0 quedará fijo\ndurante toda la vigencia del mecanismo.\n\nPara esto deberá remitir al MOP los antecedentes y documentos que acrediten la fecha y monto efectivo\nde la primera liquidación en el mercado cambiario formal de las divisas correspondientes al primer\ndesembolso y que debieron constar en los antecedentes referidos en el numeral 1.11.7.3.3.b) anterior.\n\nEl DGOP, de acuerdo a los antecedentes acompañados dictará una Resolución, la que deberá llevar el\nVºBº del Ministerio de Hacienda, donde se fijará el Tipo de Cambio US$/UF TC_0.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 85"
+}

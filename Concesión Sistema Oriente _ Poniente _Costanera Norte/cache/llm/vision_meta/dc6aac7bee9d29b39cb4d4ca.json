@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:39",
+ "costo": 0.000595,
+ "usage": {
+  "completion_tokens": 876,
+  "prompt_tokens": 4199,
+  "total_tokens": 5075,
+  "completion_tokens_details": {
+   "reasoning_tokens": 147
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "ANEXO N° 4\n\nOBRAS DEL CONVENIO COMPLEMENTARIO N°1\nITEM 3: PRESUPUESTOS DE OBRAS DEL CONVENIO COMPLEMENTARIO N° 1 PENDIENTES DE EJECUCIÓN\n\nDESIGNACION | OBRAS POR CERTIFICAR [UF]\n1 PUENTE NUEVOS |\n1.1 PUENTE SAN FRANCISCO DE ASIS 1ª ETAPA |\n1.1.1 Juntas de Dilatación | 1.112,37\n1.1.2 Carpeta de Rodado Asfáltica | 190,01\n1.1.3 Postes Señalizadores | 9,34\n1.1.4 Señalización | 38,97\n1.1.5 Instalaciones de Faena | 292,69\n1.1.6 Proyecto de Arquitectura | 4.086,14\n1.2 PUENTE AVENIDA LA PAZ |\n1.2.1 Traslado de Hitos del Calicanto | 160,05\n1.3 PUENTE PETERSEN 1° ETAPA |\n1.3.1 Carpeta de Rodado Asfáltica | 195,10\n1.3.2 Juntas de Dilatación | 861,20\n1.3.3 Postes Señalizadores | 9,30\n1.3.4 Señalización | 116,90\n1.3.5 Defensas Camineras | 60,10\n1.3.6 Proyecto de Arquitectura | 2.795,04\nSubtotal 1 | 9.927,21\n2 OBRAS ADICIONALES |\n2.1 ACCESOS DEFINITIVOS LADO SUR |\n2.1.1 Puente San Francisco de Asís 1ª Etapa | 1.619,40\n2.2 ACCESOS DEFINITIVOS LADO SUR |\n2.2.1 Puente San Francisco de Asís 1ª Etapa | 2.532,78\nSubtotal 2 | 4.152,18\n3 CONSERVACIÓN Y MANTENCIÓN |\n3.1 Puente San Francisco de Asís 1ª Etapa 52 UF/mes x 36 meses | 1.872,00\n3.2 Puente Avenida La Paz y Accesos 95 UF/mes x 12 meses | 1.140,00\n3.3 Puente Petersen 1° Etapa 54 UF/mes x 27 meses | 1.404,00\nSubtotal 3 | 4.416,00\n4 PROYECTOS DE INGENIERÍA |\n4.1 Ingeniería de Accesos Puente Tabancura | 1.257,60\n4.2 Gastos de Gestión de Estudios | 38,40\n4.3 Consultor MOP para Defensa Fluvial N°4 Puentes | 320,00\nSubtotal 4 | 1.616,00\nTOTAL | 20.111,39\n\nNOTAS: 1.- No se considera ningún Cambio de Servicio\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE CONCESIONES\n\n1 de 1"
+}

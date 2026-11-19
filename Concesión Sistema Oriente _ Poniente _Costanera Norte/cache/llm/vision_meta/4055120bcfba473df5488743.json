@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000545,
+ "usage": {
+  "completion_tokens": 625,
+  "prompt_tokens": 4199,
+  "total_tokens": 4824,
+  "completion_tokens_details": {
+   "reasoning_tokens": 116
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "Zona Poniente\nITEM N° | TUBO | TIPO | KM\n1 | N / A | Móvil | 19,00\n2 | N / A | Móvil | 20,40\n3 | N / A | Móvil | 21,20\n4 | N / A | Móvil | 22,80\n5 | N / A | Móvil | 24,60\n6 | N / A | Móvil | 26,75\n7 | N / A | Móvil | 28,95\n8 | N / A | Móvil | 30,20\nEJE KENNEDY\nITEM N° | TUBO | TIPO | CRUCE\n1 | N / A | Móvil | Estoril\n2 | N / A | Móvil | Las Condes\n3 | N / A | Móvil | Padre Hurtado\n4 | N / A | Móvil | Gerónimo de Alderete\n5 | N / A | Móvil | Manquehue Norte\n6 | N / A | Móvil | Américo Vespucio\n7 | N / A | Móvil | Rotonda Pérez Zujovic\n8 | N / A | Móvil | Rotonda Pérez Zujovic\nf.- Elementos de Control de Gases: En todos los túneles hay instrumentos de monitoreo o medición continua, de los niveles de concentración de CO en ppm y opacidad en porcentaje.\nEstos instrumentos se encuentran distribuidos, de forma tal que la información entregada es representativa de los niveles de calidad del aire en todo el túnel. Esa información se recibe en la sala de control, para su análisis y registro.\ng.- Edificio de Administración y Control: La Sociedad Concesionaria dispone de un Edificio, en donde se concentran las actividades de administración y control y se dispone de una sala de control con todos los servicios necesarios. El Inspector Fiscal de Explotación tiene sus oficinas en el citado Edificio.\nSERVICIOS COMPLEMENTARIOS\nAquellos de carácter adicional, útiles y necesarios, que la Sociedad Concesionaria está facultada a prestar, previa autorización del Inspector Fiscal y por los cuales podrá cobrar un precio a los usuarios diferente de las tarifas de peaje, en virtud del Contrato de Concesión y del artículo 7º, letra j) del DS MOP Nº 900 de 1996.\n. 63 ."
+}

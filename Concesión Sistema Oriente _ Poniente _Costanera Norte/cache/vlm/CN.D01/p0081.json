@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D01",
+ "pagina": 81,
+ "archivo": "1_licitacion/Bases-de-Licitacion-Sistema-Oriente-Poniente-Costanera-Norte.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 838,
+ "segundos": 13.2,
+ "fecha": "2026-11-18 22:03",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 521,
+ "frac_rara_vlm": 0.065,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n$$PCC_t = \\frac{S_t}{0,9 \\times TC_0} \\times \\frac{[0,9 \\times TC_0 - TC_t]}{TC_t} \\quad (2)$$\n\nEl pago se realiza el último día hábil del mes de marzo del año siguiente a aquel en que se verifica la condición anterior.\n\nSin perjuicio de lo anterior, el DGOP, a requerimiento de la sociedad concesionaria, fijará dentro del plazo de 15 días desde la presentación de la solicitud en tal sentido y siempre que ella se presente luego de verificada la relación (1), el monto del pago que deberá realizarse a la concesionaria en el mes de marzo del año calendario siguiente. Para estos efectos dictará una Resolución, la que deberá llevar el V°B° del Ministerio de Hacienda, donde conste el monto del pago.\n\nb) En cada año o semestre calendario t, contado desde el primer año o semestre calendario en que el concesionario realice un pago o reembolso por concepto de servicio de deuda según conste en los documentos a que se refiere el numeral 1.11.7.3.3 b), el concesionario deberá pagar al MOP si se cumple la siguiente relación:\n\n$$TC_t > 1,1 \\times TC_0 \\quad (3)$$\n\nEl monto a pagar, expresado en Unidades de Fomento sin decimales, será igual a:\n\n$$PCC_t = \\frac{S_t}{1,1 \\times TC_0} \\times \\frac{[TC_t - 1,1 \\times TC_0]}{TC_t} \\quad (4)$$\n\nPara los efectos de las formulas 1, 2, 3 y 4 de este punto, se entenderá por:\n\nTC₀ El Tipo de Cambio US$/UF para la fecha de la primera liquidación en el mercado cambiario formal de las divisas correspondientes al primer desembolso de fondos, establecido en la Resolución señalada en 1.11.7.3.5 b), o al Tipo de Cambio US$/UF del último día hábil del mes de Junio del año 2002, según corresponda, expresada en dólares por UF con dos decimales.\n\nTCₜ El Tipo de Cambio US$/UF en la fecha correspondiente al pago de servicios de deuda estipulada por el concesionario en el contrato de financiamiento que conste en los documentos a que se refiere el numeral 1.11.7.3.3 b), para el año o semestre calendario t contado desde el primer año o semestre calendario en que el concesionario realice un pago por concepto de servicio de deuda. La razón se expresará en dólares por UF con dos decimales.\n\nPCCₜ Monto del pago según la aplicación del mecanismo, para el año o semestre calendario t, según corresponda, expresado en Unidades de Fomento sin decimales.\n\nSₜ Pago de servicio de deuda en el año o semestre calendario t expresado en dólares de los Estados Unidos sin decimales, que conste en la Resolución a que se refiere los numerales 1.11.7.3.5 a), 1.11.7.3.5 c), 1.11.7.3.7 b) o 1.11.7.3.7 c), según corresponda.\n\nEl pago deberá realizarse el último día hábil del mes de marzo del año siguiente a aquel en que se verifica la condición anterior.\n\n1.11.7.3.3 REQUISITOS QUE DEBE CUMPLIR LA SOCIEDAD CONCESIONARIA PARA OPTAR AL MECANISMO DE COBERTURA CAMBIARIA\n\na) La Sociedad Concesionaria deberá presentar una solicitud, en original y dos copias, donde conste su decisión de optar al Mecanismo de Cobertura Cambiaria. Para estos efectos remitirá una carta al Director\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 80"
+}

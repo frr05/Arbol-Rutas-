@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000525,
+ "usage": {
+  "completion_tokens": 524,
+  "prompt_tokens": 4199,
+  "total_tokens": 4723,
+  "completion_tokens_details": {
+   "reasoning_tokens": 125
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "45 | 12,65 | Norte\n46 | 12,71 | Sur\n47 | 12,70 | Norte\n48 | 12,75 | Sur\n49 | 12,75 | Norte\n50 | 12,80 | Sur\n51 | 12,80 | Norte\n52 | 12,85 | Sur\n53 | 12,85 | Norte\n54 | 12,90 | Sur\n55 | 12,90 | Norte\n56 | 12,95 | Norte\n57 | 0,07 | Salida Bellavista\n58 | 0,12 | Salida Bellavista\n59 | 0,17 | Salida Bellavista\n60 | 0,22 | Salida Bellavista\n61 | 13,04 | Norte\n62 | 13,10 | Norte\n63 | 12,95 | Sur\n64 | 13,00 | Sur\n65 | 13,05 | Sur\n66 | 13,11 | Sur\n67 | 13,14 | Norte\n68 | 13,24 | Norte\n69 | 13,30 | Sur\n70 | 13,33 | Norte\n71 | 0,15 | Entrada Los Conquistadores\n72 | 13,40 | Norte\n73 | 13,49 | Sur\n74 | 13,49 | Norte\n75 | 13,58 | Norte\n76 | 13,76 | Sur\n77 | 13,63 | Norte\n78 | 13,68 | Norte\n79 | 13,73 | Norte\n80 | 13,78 | Norte\n81 | 13,83 | Sur\n82 | 13,83 | Norte\n83 | 13,88 | Sur\n84 | 13,88 | Norte\n85 | 13,93 | Sur\n. 50 ."
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:31",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 763,
+  "prompt_tokens": 4199,
+  "total_tokens": 4962,
+  "completion_tokens_details": {
+   "reasoning_tokens": 313
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "ITEM : F361.2.3.1, Trincheras De Entrada Y Salida\nTOTAL | 25.566,85\n\nITEM : F361.2.2.TB, Túnel De Entradas Y Salidas\nTOTAL | -\n\nITEM : F361.2.4.TB, Salida Peatonal Lateral\nTOTAL | 16.780,62\n\nITEM : F361.2.6, Portales\nTOTAL | 114.797,27\n\nITEM : F361.2.20.TB, Ventilación Inv. Y Ext. En Túnel Obras Civiles\nTOTAL | 20.642,45\n\nITEM : F361.2.8.TB, Acondicionamiento Túnel\nTOTAL | 25.263,86\n\nITEM : F361.2.9, Remoción Y Recolocación Revestimiento Lecho\nTOTAL | 51.642,42\n\nITEM : F361.2.10.TB, Canalización Río Mapocho\nTOTAL | 24.225,99\n\nITEM : F361.2.11.TB, Revestimiento Lecho Río\nTOTAL | -\n\nITEM : F361.2.13.TB, Tajamares Nuevos\nTOTAL | 7.685,97\n\nITEM : F361.2.14.TB, Remoción De Gaviones\nTOTAL | -\n\nITEM : F361.2.15.TB, Paisajismo C/Reubic. De Árboles\nTOTAL | -\n\nITEM : F361.2.17, Demolición Tajamares\nTOTAL | 2.050,06\n\nITEM : F361.2.21.TB, Portones De Enlace\nTOTAL | 813,92\n\nITEM : D1.TB, Instaciones Electromecánicas Túnel\nTOTAL | 93.322,69\n\nSUBTOTAL 1.301.092,51\n\nAJUSTE CANTIDADES DE OBRA 11.328,41\n\nTOTAL TRAMO 5 | 1.289.764\nGERMAN MILLAN\nInspector Fiscal"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:31",
+ "costo": 0.000448,
+ "usage": {
+  "completion_tokens": 142,
+  "prompt_tokens": 4199,
+  "total_tokens": 4341,
+  "completion_tokens_details": {
+   "reasoning_tokens": 90
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.4,
+ "truncado": false,
+ "texto": "ANEXO Nº 5\n\nDIFERENCIA DE VALOR ENTRE LAS OBRAS\nNUEVAS Y LAS QUE SE ELIMINAN\n\n(1 HOJA)\n\nGERMAN MILLAN\nInspector Fiscal"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:10",
+ "costo": 0.000683,
+ "usage": {
+  "completion_tokens": 1209,
+  "prompt_tokens": 4413,
+  "total_tokens": 5622,
+  "completion_tokens_details": {
+   "reasoning_tokens": 757
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Item\", \"Monto\"], \"filas\": [[\"Proyecto Vial\", \"\"], [\"TOTAL\", \"59.8\"], [\"Gestion de Trafico\", \"\"], [\"TOTAL\", \"210.50\"], [\"Seguridad vial\", \"\"], [\"TOTAL\", \"27.70\"], [\"Proyecto de Saneamiento y drenaje y Plantas elevadoras\", \"\"], [\"TOTAL\", \"51.32\"], [\"Estructuras\", \"\"], [\"TOTAL\", \"177.21\"], [\"Muro de Contenci\\u00f3n de Hormig\\u00f3n\", \"\"], [\"TOTAL\", \"356.48\"], [\"Paisajismo zona centro\", \"\"], [\"TOTAL\", \"37.12\"], [\"Proyecto de Desvios de Transito\", \"\"], [\"TOTAL\", \"26.85\"], [\"Proyecto Iluminacion Centro\", \"\"], [\"TOTAL\", \"183.81\"], [\"Semaforizaci\\u00f3n Tramo Centro\", \"\"], [\"TOTAL\", \"8.91\"], [\"Canal La Punta\", \"\"], [\"TOTAL\", \"42.23\"], [\"Obras Civiles en Trinchera\", \"\"], [\"TOTAL\", \"3.171.35\"], [\"Excavacion y Obras Varias en Tunel\", \"\"], [\"TOTAL\", \"217.17\"], [\"Obras Viales En Zona Tunel\", \"\"], [\"TOTAL\", \"150.04\"], [\"Salidas de Emergencia peatonales\", \"\"], [\"TOTAL\", \"110.53\"], [\"Portales\", \"\"], [\"TOTAL\", \"298.130\"], [\"Extractores y Tomas de aire\", \"\"], [\"TOTAL\", \"57.42\"], [\"Acondicionamiento Interior Tunel Con Paneles Tipo Alcopla\", \"\"], [\"TOTAL\", \"190.408\"], [\"Instalacion Extincion de Incendio, Sistema de ventilacion forzada y Subestaciones Tunel\", \"\"], [\"TOTAL\", \"697.387\"], [\"TOTAL OBRAS PRID BELLAVISTA-VIVACETA U.F.\", \"6.074.466\"]], \"notas\": null}]}"
+}

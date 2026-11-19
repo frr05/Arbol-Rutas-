@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000523,
+ "usage": {
+  "completion_tokens": 515,
+  "prompt_tokens": 4199,
+  "total_tokens": 4714,
+  "completion_tokens_details": {
+   "reasoning_tokens": 267
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "ANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY\nY PASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM 3: PRESUPUESTOS DE OBRAS NUEVAS\n3 p. SEGURO DE CONSTRUCCIÓN\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n1 Seguros por Catástrofe y Responsabilidad Civil 0.84% | % | 0,84% | 744.874,8514 | 6.256,95\n |  |  | SUBTOTAL | 6.256,95\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO. PP.\nDEPTO DE\nCONCESIONES\n1 de 1"
+}

@@ -1,0 +1,40 @@
+{
+ "documento": "CN.D45",
+ "pagina": 36,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:11",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Punto",
+    "Actividad",
+    "Fecha Máxima"
+   ],
+   "filas": [
+    [
+     "7",
+     "El Concesionario deberá entregar el software de operación. Dicho software, deberá contemplar en su diseño, todo lo relacionado con las transacciones del punto de cobro, hasta el nivel de captura y ordenamiento, dicha exigencia está relacionada con las pruebas que se realizarán al primer punto de cobro. El software será sometido al análisis y revisión del Inspector Fiscal, siendo su aprobación un requisito imprescindible para la aceptación del sistema de cobro.",
+     "17/05/03"
+    ],
+    [
+     "8",
+     "Inicio de la instalación del primer punto de cobro, centro de operaciones y servidor de puntos de cobro.",
+     "27/04/03"
+    ],
+    [
+     "8a",
+     "Fin de la instalación del primer punto de cobro, centro de operaciones y servidor de puntos de cobro.",
+     "02/07/03"
+    ],
+    [
+     "9",
+     "Inicio del período de pruebas al sistema, correspondientes al primer punto de cobro. Este período tendrá una duración inicial de 122 días y podrán ser ampliadas en la medida que se estime necesario o hasta que el sistema responda con los requerimientos exigidos.",
+     "03/07/03"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

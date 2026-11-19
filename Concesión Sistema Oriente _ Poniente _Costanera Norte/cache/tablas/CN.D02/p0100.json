@@ -1,0 +1,31 @@
+{
+ "documento": "CN.D02",
+ "pagina": 100,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:04",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "Monto de Pago por Concepto de Bienes o Derechos Utilizados en la Concesión (BD)",
+     "________________ UF"
+    ],
+    [
+     "Valor de NM (*)",
+     "NM = ____________meses"
+    ],
+    [
+     "Valor de S (**)",
+     "____________UF"
+    ]
+   ],
+   "notas": "Notas (*): NM: Número de meses ( NM ) contados desde los 900 días posteriores al inicio del plazo de la concesión indicado en 1.10.1, en que el Licitante ofrece Poner en Servicio Provisorio las Obras correspondientes a los tramos 1 y 2 indicados en 1.8.2.2. Si el Licitante opta por postergar las obras de los tramos 1 y 2 indicados en 1.8.2.2, deberá señalar el número de meses NM (entre 1 y 96) contados desde los 900 días posteriores al inicio del plazo de la concesión indicado en 1.10.1, en que ofrece Poner en Servicio Provisorio las Obras correspondientes a los tramos 1 y 2 indicados en 1.8.2.2. Si el Licitante ofrece Poner en Servicio Provisorio las Obras correspondientes a los tramos 1 y 2 indicados en 1.8.2.2. conjuntamente con la Puesta en Servicio Provisoria de los tramos 3, 4, 5, 6, 7, 8 y 9 indicados en 1.8.2.2, deberá completar en el número de meses NM, con el valor \"0\" (NM=0) Notas (**): S: Corresponde al monto del subsidio solicitado al Estado, de acuerdo a lo indicado en 1.11.9, será un valor inferior o igual a U.F. 450.000 (0 ≤ S ≤ 450.000). Si el Licitante opta por NO solicitar Subsidio al Estado, para los efectos de la evaluación de la Oferta Económica, según 3.3, deberá completar el valor del Subsidio S con el valor \"0\" (S=0)."
+  }
+ ]
+}

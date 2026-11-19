@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:33",
+ "costo": 0.001761,
+ "usage": {
+  "completion_tokens": 2134,
+  "prompt_tokens": 13343,
+  "total_tokens": 15477,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1491
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10225
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.0,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[CN.D12.F0067]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0068]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0069]\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"[CN.D12.F0070]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0071]\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"[CN.D12.F0072]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0073]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0074]\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"[CN.D12.F0075]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0076]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0077]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0078]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0079]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[CN.D12.F0080]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[CN.D12.F0081]\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"[CN.D12.F0082]\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"[CN.D12.F0083]\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"[CN.D12.F0084]\", \"destino\": \"BL:1.13.1\"}, {\"fragmento\": \"[CN.D12.F0085]\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"[CN.D12.F0086]\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"[CN.D12.F0087]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[CN.D12.F0088]\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"[CN.D12.F0089]\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"[CN.D12.F0090]\", \"destino\": \"BL:1.13.2.1\"}, {\"fragmento\": \"[CN.D12.F0091]\", \"destino\": \"TEMA:tarifas_y_peajes\"}]}"
+}

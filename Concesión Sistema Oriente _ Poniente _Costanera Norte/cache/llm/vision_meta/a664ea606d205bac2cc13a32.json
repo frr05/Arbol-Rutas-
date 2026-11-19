@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:35",
+ "costo": 0.000496,
+ "usage": {
+  "completion_tokens": 378,
+  "prompt_tokens": 4199,
+  "total_tokens": 4577,
+  "completion_tokens_details": {
+   "reasoning_tokens": 315
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "ANEXO Nº 4\n\nSUSTITUCIÓN Y COMPENSACIÓN DE OBRAS CCN°2\nEN QUE SE RECONOCE PAGO DE MAYOR\nINVERSIÓN\n\n(3 HOJAS)\nGERMAN MILLAN\nInspector Fiscal"
+}

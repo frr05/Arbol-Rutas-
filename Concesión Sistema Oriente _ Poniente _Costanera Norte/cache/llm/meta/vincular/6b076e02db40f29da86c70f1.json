@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:32",
+ "costo": 0.001548,
+ "usage": {
+  "completion_tokens": 1104,
+  "prompt_tokens": 13272,
+  "total_tokens": 14376,
+  "completion_tokens_details": {
+   "reasoning_tokens": 450
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10225
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D13.F0093\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0094\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0095\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0096\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0097\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0098\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0099\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0100\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0101\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0102\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0103\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0104\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D13.F0105\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0007\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0010\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0011\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0012\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0013\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D12.F0014\", \"destino\": \"FORMALIDAD\"}]}"
+}

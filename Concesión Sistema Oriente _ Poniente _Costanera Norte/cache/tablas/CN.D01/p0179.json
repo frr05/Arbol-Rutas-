@@ -1,0 +1,57 @@
+{
+ "documento": "CN.D01",
+ "pagina": 179,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:02",
+ "tablas": [
+  {
+   "titulo": "Tabla2-9 Sectores definidos para la implementación de desvíos de tránsito",
+   "encabezados": [
+    "Eje Vial",
+    "Tramo",
+    "Sector"
+   ],
+   "filas": [
+    [
+     "Costanera Norte",
+     "Puente La Dehesa -- Puente Tabancura\nPuente Tabancura – Puente Centenario\nPuente Centenario – Bifurcación Bellavista / Santa María\nBifurcación Bellavista / Santa María – Vivaceta\nVivaceta – Walker Martínez\nWalker Martínez – Petersen\nPetersen – Américo Vespucio",
+     "Puente Nuevo\nNudo Tabancura\nNudo Gran Vía\nNudo Centenario\nNudo Lo Saldes\nLo Curro\nSector Bellavista Oriente\nBellavista (13 tramos)\nCalles Locales\nCalles Locales\nCalles Locales"
+    ],
+    [
+     "Kennedy",
+     "Estoril – Puente Lo Saldes",
+     "Estoril\nGerónimo de Alderete\nAlonso de Córdova\nA. Vespucio - Lo Saldes"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla 2-10 Puentes sobre el Estero Las Hualtatas",
+   "encabezados": [
+    "Tramo",
+    "Puente",
+    "Longitud (m)",
+    "Ancho Calzadas (m)",
+    "Aceras (m)"
+   ],
+   "filas": [
+    [
+     "Puente La Dehesa – Puente Tabancura",
+     "- Raúl Labbe",
+     "26",
+     "15.0",
+     "2.0+2.0"
+    ],
+    [
+     "Puente La Dehesa – Puente Tabancura",
+     "-Las Hualtatas",
+     "34",
+     "10.5",
+     "1.0+3.0"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

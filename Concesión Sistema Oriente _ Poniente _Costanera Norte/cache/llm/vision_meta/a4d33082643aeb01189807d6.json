@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000507,
+ "usage": {
+  "completion_tokens": 332,
+  "prompt_tokens": 4409,
+  "total_tokens": 4741,
+  "completion_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 2-3 Ejes Equivalentes Acumulados M\\u00ednimos\", \"encabezados\": [\"Eje\", \"Tramo\", \"Ejes Equivalentes Acumulados M\\u00ednimos (miles)\"], \"filas\": [[\"Costanera Norte\", \"Puente La Dehesa \\u2013 Bifurcaci\\u00f3n Bellavista Santa Mar\\u00eda\", \"16.000\"], [\"Costanera Norte\", \"Vivaceta \\u2013 Am\\u00e9rico Vespucio Poniente\", \"18.000\"], [\"Kennedy\", \"Estoril \\u2013 Puente Lo Saldes\", \"15.000\"]], \"notas\": null}]}"
+}

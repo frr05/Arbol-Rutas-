@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.000556,
+ "usage": {
+  "completion_tokens": 681,
+  "prompt_tokens": 4195,
+  "total_tokens": 4876,
+  "completion_tokens_details": {
+   "reasoning_tokens": 400
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\n3.2.2 Cronograma de Inversión en UF\n\nÍtem | Descripción | Mes 1 | Mes 2 | Mes... | Mes....\n1 | Proyecto Vial |  |  |  | \n2 | Proyecto de Gestión de Tráfico y Seguridad Vial |  |  |  | \n2.1 | Gestión de Tráfico |  |  |  | \n2.2 | Seguridad Vial |  |  |  | \n3 | Proyecto de Saneamiento, Drenaje y Plantas Elev. |  |  |  | \n4 | Proyecto de Estructuras |  |  |  | \n5 | Proyecto Túnel Trinchera Cubierta |  |  |  | \n6 | Proyecto de Paisajismo |  |  |  | \n7 | Proyecto de Desvíos de Tránsito |  |  |  | \n8 | Proyecto de Iluminación |  |  |  | \n9 | Proyecto de Semaforización |  |  |  | \n\nSubtotal 3.2.2 (UF) |  |  |  | \n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 220"
+}

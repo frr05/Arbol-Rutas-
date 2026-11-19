@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:04",
+ "costo": 0.000589,
+ "usage": {
+  "completion_tokens": 847,
+  "prompt_tokens": 4195,
+  "total_tokens": 5042,
+  "completion_tokens_details": {
+   "reasoning_tokens": 139
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\na.3) anemómetros\n\nCon el fin de poder conocer la velocidad y dirección del viento en el interior y exterior del túnel se instalará un anemómetro de hélice en el interior del túnel y uno de cazoletas con catavientos en cada boca.\n\nLa dirección del viento en el interior solo influirá cuando este sople a más de 2 m/s en dirección opuesta a la dirección de giro de los ventiladores (ventilación longitudinal), o cuando estos se encuentren parados. El viento en el exterior se considerará cuando la resultante en dirección hacia la boca sea mayor a 15 m/s.\n\nDe esta forma se podrá optimizar el consumo de los ventiladores en caso de que el tiro natural del túnel o el efecto pistón del paso de los vehículos sea considerable.\n\na.4) medición de iluminación\n\nSe instalará un grupo de tres células fotoeléctricas en cada boca del túnel. El objetivo principal es gobernar automáticamente la iluminación según los niveles de iluminación medidos, los cuales se caracterizarán como:\n\n- pleno sol\n- nublado\n- nocturno\n\na.5) detección de gálibo\n\nPara evitar que circulen por el túnel vehículos que excedan del gálibo autorizado causando daños a sus instalaciones, se debe prever un control de altura para vehículos en las entradas del túnel.\n\nPara ello se ubicarán, antes de los enlaces más próximos, controladores de gálibo electrónicos enlazados con el sistema de control. Este equipo cuando detecte un vehículo con exceso de altura, activará una señal luminosa que invitará al conductor a seguir su camino por una ruta alternativa o a comunicar con el centro de control para poder establecer la mecánica necesaria para el paso del vehículo como \"transporte especial\" con las precauciones necesarias. A la vez, el operador recibirá un aviso en forma de alarma en el centro de control.\n\nAdemás, después del control de altura electrónico y antes de la ruta alternativa y de la entrada al túnel se instalará un pórtico metálico de limitación de altura para evitar entradas al túnel de vehículos con exceso de gálibo que no obedezcan a la señalización.\n\na.6) detección de tráfico\n\nLa detección de vehículos se podrá realizar por medio de espiras electromagnéticas enterradas bajo el pavimento. Esto responde a varias razones:\n\n• Fiabilidad del sistema.\n• Sistema libre de mantenimiento.\n• Detección segura.\n• Facilidad de instalación.\n• Facilidad de reparación.\n\nEste sistema de detección consiste en espiras enterradas en el asfalto, que funcionan como detectores de metales, asociadas a un sensor electrónico. El sensor electrónico emite una señal sinusoidal a la espira y mide la inductancia que ofrece esta. Cuando se detecta un aumento en ese valor, el equipo activa una señal que indicará al sistema de control la presencia de un vehículo.\n\nAl ir enterrado bajo el asfalto de la carretera no es afectado por variables ambientales como suciedad, abrasión o elementos químicos, por lo que su duración puede ser indefinida. Con este sistema se evitan interferencias de peatones u otro tipo de obstáculos, al centrarse únicamente sobre la calzada y no detectar interferencias con elementos no metálicos.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 125"
+}

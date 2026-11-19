@@ -1,0 +1,75 @@
+{
+ "documento": "CN.D47",
+ "pagina": 27,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:14",
+ "tablas": [
+  {
+   "titulo": "Cuadro Nº 5",
+   "encabezados": [
+    "Fila",
+    "Fecha",
+    "Pérdida Estimada del Mes UF (columna a)",
+    "Saldo acumulado y actualizado hasta Fecha UF (columna b)"
+   ],
+   "filas": [
+    [
+     "1",
+     "30 de Junio de 2007",
+     "42.163,86",
+     "42.163,86"
+    ],
+    [
+     "2",
+     "31 de Julio de 2007",
+     "44.009,05",
+     "86.344,69"
+    ],
+    [
+     "3",
+     "30 de Agosto de 2007",
+     "44.183,95",
+     "130.880,42"
+    ],
+    [
+     "4",
+     "30 de Septiembre de 2007",
+     "43.248,24",
+     "174.661,88"
+    ],
+    [
+     "5",
+     "31 de Octubre de 2007",
+     "44.262,65",
+     "219.636,13"
+    ],
+    [
+     "6",
+     "30 de Noviembre de 2007",
+     "42.915,93",
+     "263.446,88"
+    ],
+    [
+     "7",
+     "31 de Diciembre de 2007",
+     "45.521,93",
+     "310.042,12"
+    ],
+    [
+     "8",
+     "31 de Enero de 2008",
+     "43.829,78",
+     "355.135,05"
+    ],
+    [
+     "9",
+     "29 de Febrero de 2008",
+     "39.745,88",
+     "396.327,79"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

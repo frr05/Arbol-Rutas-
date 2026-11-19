@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:12",
+ "costo": 0.000694,
+ "usage": {
+  "completion_tokens": 1370,
+  "prompt_tokens": 4196,
+  "total_tokens": 5566,
+  "completion_tokens_details": {
+   "reasoning_tokens": 394
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PUBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nITEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\n| Losas Descanso y Escaleras |  | \n| Hormigón H30 | M3 | 4,860\n| Sum. y Coloc. Armaduras | Kg | 0,036\n| Techo liviano para rampas | M2 | 5,000\n| Columnas H.A. 50x50 cm incl. Encofrado y armad. | M3 | 6,340\n| Armaduras para columnas | Kg | 0,036\n| Pavimento Hormigón E= 26 cm | M3 | 3,759\n| Pavimento Hormigón E= 24 cm en roca | M3 | 3,580\n| Base Granular E=15 cm. | M3 | 0,284\n| Capa Nivelación Hormigón H15 en roca | M3 | 0,284\n| Losa de Aproximación |  | \n| Hormigón | M3 | 7,880\n| Armaduras | Kg | 0,036\n| Canaletas Drenaje Calzada O->P | Ml | 3,020\n| Reja Protección Derrumbes | Ml | 1,610\n| Cunetas Prefabricadas B=1.00 | Ml | 0,500\n| Vereda Central | Ml | 1,000\n| Baranda 1.20x0.20 m | Ml | 4,070\n| Puertas Corta-Fuego | Un | 6,740\nPROYECTO DE DESVÍOS DE TRÁNSITO |  | \n1 | SEÑALES |  | \n1.1 | Hombres Trabajando | Un | 1,150\n1.2 | Fin de Trabajos | Un | 2,140\n1.3 | Desvío | Un | 2,140\n1.4 | Desvío a 50 m | Un | 2,140\n1.5 | Desvío a100 m | Un | 2,140\n1.6 | Desvío a 200 m | Un | 2,140\n1.7 | 40 k/h vel. Máx | Un | 1,910\n1.8 | 50 k/h vel. Máx | Un | 1,910\n1.9 | 65 k/h vel. Máx | Un | 1,910\n1.10 | Ceda el Paso | Un | 1,050\n1.11 | Pare | Un | 1,050\n1.12 | Direcc. oblig. | Un | 2,140\n1.13 | Próx. Semáforo | Un | 1,150\n1.14 | Peligro a | Un | 2,140\n1.15 | Angostamiento | Un | 1,150\n1.16 | No Adelantar | Un | 1,910\n1.17 | No Estacionar | Un | 1,910\n1.18 | No Virar | Un | 1,910\n1.19 | No Entrar | Un | 1,910\n1.2 | Sólo Tránsito local | Un | 2,140\n1.21 | Una Vía a 50 m | Un | 2,140\n1.22 | Una Vía a 100 m | Un | 2,140\n1.23 | Una Vía a 200 m | Un | 2,140\n1.24 | Fin Restricción | Un | 1,910\n1.25 | Informativa | Un | 2,990\n1.26 | Pre Señal Pare | Un | 1,150\n1.27 | Paso Obligado | Un | 1,150\n2 | Canalizadoras |  | \n2.1 | Barrera Delineadora | Ml | 1,120\n2.2 | Cilindro Delineador | Un | 0,370\n3 | Semáforo de Desvíos |  | \n3.1 | Tres Lámparas + Adicional | Un | 4,490\n3.2 | Tres Lámparas | Un | [ilegible]\n3.3 | Lámparas en Barreras | Un | [ilegible]\nCIRCULAR ACLARATORIA N°5 SISTEMA ORIENTE - PONIENTE"
+}

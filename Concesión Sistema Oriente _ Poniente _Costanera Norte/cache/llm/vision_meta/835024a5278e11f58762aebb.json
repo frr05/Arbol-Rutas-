@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000527,
+ "usage": {
+  "completion_tokens": 534,
+  "prompt_tokens": 4199,
+  "total_tokens": 4733,
+  "completion_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "EJE COSTANERA NORTE\nZona Oriente\nITEM N° | TUBO | TIPO | KM\n1 | N / A | Móvil | 3,10\n2 | N / A | Móvil | 4,70\n3 | N / A | Móvil | 5,85\n4 | N / A | Móvil | 7,60\n5 | N / A | Móvil | 9,00\n6 | N / A | Móvil | 10,00\n7 | N / A | Móvil | Nudo Lo Saldes\nZona Centro - Exterior túnel\nITEM N° | TUBO | TIPO | KM\n1 | N / A | Móvil | Lo Saldes\n2 | N / A | Móvil | Lo Saldes\n3 | N / A | Móvil | Lo Saldes\n4 | N / A | Móvil |\n5 | N / A | Móvil |\n6 | N / A | Móvil | Entrada Baquedano\n7 | N / A | Móvil | Entrada y Salida Purísima\n8 | N / A | Móvil | Salida Mercado Central\n9 | N / A | Móvil | Salida Recoleta\nZona Centro - Interior Túnel\nITEM N° | TUBO | TIPO | KM\n1 | Norte | Fija | 11,38\n2 | Norte | Fija | 11,54\n3 | Norte | Fija | 11,68\n4 | Los Conquistadores | Fija | 0,11\n5 | Norte | Fija | 13,30\n6 | Norte | Fija | 11,83\n7 | Sur | Fija | 12,83\n8 | Norte | Fija | 11,99\n9 | Sur | Fija | 12,04\n10 | Sur | Fija | 12,13\n. 60 ."
+}

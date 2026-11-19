@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000519,
+ "usage": {
+  "completion_tokens": 496,
+  "prompt_tokens": 4199,
+  "total_tokens": 4695,
+  "completion_tokens_details": {
+   "reasoning_tokens": 264
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "ANEXO N° 1\n\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY Y\nPASO SUPERIOR LAS CONDES O KENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\n\nITEM 3: OBRAS QUE SE ELIMINAN\n\n3 j. DESVÍO DE TRANSITO\n\nDESIGNACION | UNI | CANT. | P.U. | TOTAL UF\n1 DESVÍO DE TRANSITO | GL | 1,00 | 2.452,2000 | 2.452,20\n |  |  | SUBTOTAL | 2.452,20\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE\n\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO.PP.\nDEPTO. DE\nCONCESIONES"
+}

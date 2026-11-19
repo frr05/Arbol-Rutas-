@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000455,
+ "usage": {
+  "completion_tokens": 174,
+  "prompt_tokens": 4199,
+  "total_tokens": 4373,
+  "completion_tokens_details": {
+   "reasoning_tokens": 126
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "truncado": false,
+ "texto": "Salida 30\nA 1000m\nAeropuerto\nCOSTANERA NORTE\nGOBIERNO DE CHILE\nMOP\nCoordinación General de Concesiones"
+}

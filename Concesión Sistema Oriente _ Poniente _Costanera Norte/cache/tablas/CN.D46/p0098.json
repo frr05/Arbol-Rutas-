@@ -1,0 +1,407 @@
+{
+ "documento": "CN.D46",
+ "pagina": 98,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:13",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "DESIGNACIÓN",
+    "UNI",
+    "CANT.",
+    "P.U.",
+    "TOTAL UF"
+   ],
+   "filas": [
+    [
+     "3.6 Proyecto de ingenieria",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3.6.1 Proyecto",
+     "GL",
+     "0,60",
+     "850,0000",
+     "510,00"
+    ],
+    [
+     "SUBTOTAL",
+     "",
+     "",
+     "",
+     "41.551,41"
+    ],
+    [
+     "4 OBRAS ADICIONALES POR MODIFICACIÓN CONEXIÓN JUAN XXIII",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.1 Preparacion de la Faja",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.1.1 Remoción de Pavimento de Hormigón",
+     "M2",
+     "-55,85",
+     "0,3116",
+     "-17,40"
+    ],
+    [
+     "4.1.2 Remoción de Soleras",
+     "ML",
+     "-42,70",
+     "0,1256",
+     "-5,36"
+    ],
+    [
+     "4.2 Movimiento de Tierra",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.2.1 Roce, Despeje y Limpieza de la Faja (Principal y Enlaces)",
+     "KM",
+     "0,04",
+     "48,2190",
+     "2,10"
+    ],
+    [
+     "4.2.2 Terminación y Limpieza de la Plataforma",
+     "KM",
+     "0,04",
+     "23,1629",
+     "1,01"
+    ],
+    [
+     "4.2.3 Excavacion de Corte en Terreno Común",
+     "M3",
+     "1.808,22",
+     "0,3379",
+     "611,00"
+    ],
+    [
+     "4.2.4 Retiro y Transporte de Excedentes",
+     "M3",
+     "1.808,22",
+     "0,5173",
+     "935,39"
+    ],
+    [
+     "4.2.5 Terraplenes",
+     "M3",
+     "-11,77",
+     "0,2322",
+     "-2,73"
+    ],
+    [
+     "4.3 Pavimentación",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.3.1 Preparación de la Subrasante",
+     "M2",
+     "263,77",
+     "0,0211",
+     "5,57"
+    ],
+    [
+     "4.3.2 5.401.A Subbase Granular CBR>50%",
+     "M3",
+     "",
+     "1,0116",
+     ""
+    ],
+    [
+     "4.3.3 5.402 Base Ganular Chancada CBR>80%",
+     "M3",
+     "38,65",
+     "0,8399",
+     "32,46"
+    ],
+    [
+     "4.3.4 5.501 Imprimación Bituminosa",
+     "M2",
+     "245,92",
+     "0,0148",
+     "3,64"
+    ],
+    [
+     "4.3.5 5.510.A Concreto Asfáltico de Rodado",
+     "M3",
+     "14,76",
+     "3,7236",
+     "54,94"
+    ],
+    [
+     "4.3.6 Suministro y Colocación Soleras Tipo A",
+     "ML",
+     "97,60",
+     "0,8167",
+     "79,71"
+    ],
+    [
+     "4.3.7 Base Granular para Veredas",
+     "M3",
+     "2,33",
+     "0,8399",
+     "1,96"
+    ],
+    [
+     "4.3.8 5.605 Construcción de Aceras",
+     "M2",
+     "29,12",
+     "0,3082",
+     "8,97"
+    ],
+    [
+     "4.4 Construcción de Gaviones",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.4.1 Muro.de Gavión para Sostener Corte",
+     "ML",
+     "860,00",
+     "1,9060",
+     "1.639,16"
+    ],
+    [
+     "4.5 Construcción Muro de Contención",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.5.1 Excavación para Construcción de Estructuras, Terreno Común",
+     "M3",
+     "138,18",
+     "0,6177",
+     "85,35"
+    ],
+    [
+     "4.5.2 Retiro y Transporte de Excedentes",
+     "M2",
+     "20,73",
+     "0,5173",
+     "10,72"
+    ],
+    [
+     "4.5.3 Relleno de Excavación en torno a Estructuras",
+     "M3",
+     "117,45",
+     "0,9857",
+     "115,77"
+    ],
+    [
+     "4.5.4 261 Acero A63-42h",
+     "KG",
+     "4.586,40",
+     "0,0342",
+     "156,85"
+    ],
+    [
+     "4.5.5 276 Hormigón H30/40/10",
+     "M3",
+     "76,44",
+     "4,6380",
+     "354,53"
+    ],
+    [
+     "4.5.6 271 Hormigon H-5",
+     "M3",
+     "4,94",
+     "3,7170",
+     "18,34"
+    ],
+    [
+     "4.5.7 251 Moldajes Infra",
+     "M2",
+     "110,04",
+     "1,1423",
+     "125,70"
+    ],
+    [
+     "4.6 Elementos de Control y Seguridad",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.6.1 Defensa Caminera",
+     "ML",
+     "150,00",
+     "1,6653",
+     "249,80"
+    ],
+    [
+     "4.7 Iluminación",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.7.1 Poste Gancho Simple (12m)",
+     "C/U",
+     "47,00",
+     "24,7180",
+     "1.161,75"
+    ],
+    [
+     "4.7.2 Luminarias H/Srp-684",
+     "C/U",
+     "47,00",
+     "9,4031",
+     "441,95"
+    ],
+    [
+     "4.7.3 Lampara Na Ap 400 W",
+     "C/U",
+     "47,00",
+     "0,2123",
+     "9,98"
+    ],
+    [
+     "4.7.4 Excavacion",
+     "M3",
+     "853,32",
+     "1,5583",
+     "1.329,73"
+    ],
+    [
+     "4.7.5 Hormigon Pobre",
+     "M3",
+     "16,92",
+     "4,6075",
+     "77,96"
+    ],
+    [
+     "4.7.6 Cama de Arena",
+     "M3",
+     "83,64",
+     "1,1450",
+     "95,77"
+    ],
+    [
+     "4.7.7 Plastico Rojo",
+     "M2",
+     "1.394,00",
+     "0,0096",
+     "13,38"
+    ],
+    [
+     "4.7.8 Relleno Natural",
+     "M3",
+     "752,76",
+     "0,6385",
+     "480,64"
+    ],
+    [
+     "4.7.9 Retiro de Escombros",
+     "M3",
+     "112,91",
+     "0,8121",
+     "91,70"
+    ],
+    [
+     "4.7.10 Obras Civiles de Canalización",
+     "ML",
+     "1.394,00",
+     "0,1463",
+     "203,94"
+    ],
+    [
+     "4.7.11 Ducto Pvc Schedule 40 de 11/4\"",
+     "ML",
+     "1.394,00",
+     "0,1206",
+     "168,12"
+    ],
+    [
+     "4.7.12 Conductor 10 Awg Thwn",
+     "ML",
+     "2.256,00",
+     "0,0225",
+     "50,76"
+    ],
+    [
+     "4.7.13 Conductor 8 Awg Thwn",
+     "ML",
+     "5.576,00",
+     "0,0338",
+     "188,47"
+    ],
+    [
+     "4.7.14 CU Desnudo 2/0 Awg",
+     "ML",
+     "1.394,00",
+     "0,1335",
+     "186,10"
+    ],
+    [
+     "4.7.15 Tablero",
+     "GL",
+     "2,00",
+     "43,6787",
+     "87,36"
+    ],
+    [
+     "4.7.16 Sr-48-60",
+     "C/U",
+     "2,00",
+     "153,9273",
+     "307,85"
+    ],
+    [
+     "4.8 Proyecto de Ingeniería",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4.8.1 Proyecto",
+     "GL",
+     "1,00",
+     "88,0000",
+     "88,00"
+    ],
+    [
+     "4.8.2 Gs Gs Y Uts. (35%)",
+     "GL",
+     "0,35",
+     "88,0000",
+     "30,80"
+    ],
+    [
+     "SUBTOTAL",
+     "",
+     "",
+     "SUBTOTAL",
+     "51.033,13"
+    ]
+   ],
+   "notas": "NOTAS: 1.- No se considera ningún Cambio de Servicio 2.- No se considera protección de talud con shotcret"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "documento": "CN.D71",
+ "pagina": 17,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:17",
+ "tablas": [
+  {
+   "titulo": "A valor nominal",
+   "encabezados": [
+    "Fuente de financiamiento",
+    "Importe en UF al 31-12-2013",
+    "Importe en UF al 31-12-2012",
+    "Tasa nominal"
+   ],
+   "filas": [
+    [
+     "Capital suscrito e integrado",
+     "2.525.134",
+     "2.576.963",
+     "N/A"
+    ],
+    [
+     "Préstamos Grupo Costanera S.p.A.",
+     "",
+     "",
+     ""
+    ],
+    [
+     "(subordinado a la deuda preferente)",
+     "2.249.319",
+     "2.827.565",
+     "4,8855%"
+    ],
+    [
+     "Bonos Serie A",
+     "944.862",
+     "1.210.535",
+     "5,21%"
+    ],
+    [
+     "Bonos Serie B",
+     "7.926.877",
+     "7.959.100",
+     "5,71%"
+    ],
+    [
+     "Total",
+     "13.646.192",
+     "14.574.163",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Cuenta de reserva",
+    "Importe equivalente en UF"
+   ],
+   "filas": [
+    [
+     "Reserva servicio de la deuda",
+     "832.341"
+    ],
+    [
+     "Reserva operación y mantenimiento",
+     "195.912"
+    ],
+    [
+     "Reserva mantenimiento mayor",
+     "82.201"
+    ],
+    [
+     "Total saldo cuentas de reserva",
+     "1.110.454"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

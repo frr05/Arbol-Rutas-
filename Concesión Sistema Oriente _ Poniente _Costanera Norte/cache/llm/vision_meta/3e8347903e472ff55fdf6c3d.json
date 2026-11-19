@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:33",
+ "costo": 0.000442,
+ "usage": {
+  "completion_tokens": 108,
+  "prompt_tokens": 4199,
+  "total_tokens": 4307,
+  "completion_tokens_details": {
+   "reasoning_tokens": 74
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.3,
+ "truncado": false,
+ "texto": "ANEXO Nº 10\n\nEJEMPLO NUMERICO\n\n(1 HOJA)\n\nGERMAN MILLAN\nInspector Fiscal"
+}

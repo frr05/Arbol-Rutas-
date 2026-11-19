@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:02",
+ "costo": 0.000636,
+ "usage": {
+  "completion_tokens": 1083,
+  "prompt_tokens": 4195,
+  "total_tokens": 5278,
+  "completion_tokens_details": {
+   "reasoning_tokens": 455
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\ndurante la etapa de Explotación. Como contrapartida a dicho Ingreso Mínimo la Sociedad Concesionaria deberá\ncompartir sus Ingresos, en el evento que se produzcan las circunstancias detalladas en 1.11.7.2.\n\nEste mecanismo de distribución de riesgos entre la Sociedad Concesionaria y el Estado es de carácter opcional,\ndebiendo el Licitante señalar su aceptación o no en la presentación de la Oferta Económica, según el modelo del\nAnexo N°5. La no aceptación del mecanismo de distribución de riesgos implica que el Estado no garantiza\ningresos mínimos ni coparticipa en los ingresos de la Sociedad Concesionaria en la presente Concesión.\n\n1.11.7.1 DISTRIBUCIÓN DE RIESGOS DE DEMANDA Y DE COBRO ENTRE EL\nCONCESIONARIO Y EL ESTADO\n\nSe establece un mecanismo opcional de Ingresos Mínimos Garantizados (IMG), el cual permite distribuir los\nriesgos derivados de la incertidumbre respecto del número de vehículos que circulará por los puntos de cobro y\nque pagará su tarifa durante la etapa de explotación de la Concesión.\n\nEl Estado garantiza a la Sociedad Concesionaria un Ingreso Mínimo Anual (IMGt) según lo indicado en la\nsiguiente tabla 1-8.\n\nTabla 1-8\nIngresos Mínimos Garantizados por el Estado\nt Año Calendario Operación | IMGt Ingresos Mínimos Garantizados (miles de UF)\n1 | 1.098 × F\n2 | 1.118 × F\n3 | 1.140 × F\n4 | 1.162 × F\n5 | 1.185 × F\n6 | 1.228 × F\n7 | 1.272 × F\n8 | 1.319 × F\n9 | 1.366 × F\n10 | 1.416 × F\n11 | 1.467 × F\n12 | 1.520 × F\n13 | 1.576 × F\n14 | 1.633 × F\n15 | 1.692 × F\n16 | 1.753 × F\n17 | 1.817 × F\n18 | 1.883 × F\n19 | 1.951 × F\n20 | 2.022 × F\n\ndonde,\n\nF= 1,00 Si el Licitante realiza su Oferta Económica en el tramo A señalado en 3 de las presentes Bases.\n\nF = 0,85 Si el Licitante realiza su Oferta Económica en el tramo B señalado en 3 de las presentes Bases.\n\nF= 0,80 Si el Licitante realiza su Oferta Económica en el tramo C señalado en 3 de las presentes Bases.\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 75"
+}

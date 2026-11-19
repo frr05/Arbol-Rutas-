@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000567,
+ "usage": {
+  "completion_tokens": 737,
+  "prompt_tokens": 4199,
+  "total_tokens": 4936,
+  "completion_tokens_details": {
+   "reasoning_tokens": 10
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "2.2.9 OBLIGACIÓN DE NOTIFICAR LOS DAÑOS.\n\nEl Usuario tiene la obligación de poner en antecedentes a Carabineros y al personal de la Sociedad Concesionaria, con la mayor prontitud posible, de cualquier daño o deterioro que pudiera haber producido en las instalaciones, señales o elementos de las vías concesionadas.\n\nEl Usuario podrá dar aviso a la Concesionaria de aquellas anomalías que detecte en las vías concesionadas, relativas a las condiciones de tránsito del momento, uso indebido por parte de terceros, etc.\n\n2.2.10 OBLIGACIÓN DE NOTIFICAR CAMBIO DE DOMICILIO Y PROPIEDAD DEL VEHÍCULO.\n\nEn conformidad al Convenio de Televía y a la Guía del Usuario, éste tiene la obligación de notificar oportunamente y por escrito a la Concesionaria, del cambio de domicilio y/o del cambio en la propiedad del vehículo. Esta comunicación debe ser efectuada por la persona que firmó el Convenio de Televía con la Concesionaria indicando, en su caso, el nuevo domicilio y/o la patente del vehículo.\n\n2.2.11 OBLIGACIÓN DE CUIDADO DEL TELEVIA.\n\nEl Usuario tiene la obligación de usar y cuidar el Televía de acuerdo con su objeto natural, conforme a las estipulaciones del Convenio de Televía y a las normas sobre la materia contenidas en la Guía del Usuario.\n\n2.2.12 OBLIGACIÓN DE PAGO DE TARIFA EN CASO DE TELEVIA DEFECTUOSO O MAL INSTALADO.\n\nSi un vehículo es detectado circulando por la vía concesionada con el Televía desactivado, defectuoso o mal instalado, la Sociedad Concesionaria informará del hecho al dueño del vehículo o al obligado al pago, si éste fuere distinto de aquél, en la forma prevista en el Convenio de Televía o en la Guía del Usuario, con el fin de que regularice la situación. En estos casos, el usuario no se entenderá eximido de la obligación de pago de las respectivas tarifas que haya generado por uso del Sistema Interoperable, durante el tiempo que transcurra entre la fecha de la información a que se ha hecho referencia y la reactivación del equipo.\n\nLuego de transcurridos 15 días desde el término del plazo que la Sociedad Concesionaria haya dado al Usuario para regularizar la situación de anomalía de su Televía, ésta podrá inhabilitar el dispositivo electrónico comunicándole este hecho al Usuario, lo que trae como consecuencia, que si el Usuario vuelve a circular por la vía concesionada con el Televía en esta situación de inhabilitado, cometerá infracción al artículo 118° bis de la Ley del Tránsito, infracción que tiene el carácter de grave.\n\nEn este caso se iniciará el procedimiento de regularización de cobro y pago, así como de reactivación del Televía, enviando carta certificada al domicilio controlado indicando monto adeudado, forma y plazo de pago. Durante el trámite descrito el Usuario no se encontrará eximido de la obligación de pago de las tarifas de peaje vigentes para el tipo de vehículo que se trate.\n\nSi la Concesionaria detecta que la falla del Televía no es por causa imputable a ella, la reposición o reparación será de costo del Usuario, de acuerdo al Convenio de Televía.\n\n. 17 ."
+}

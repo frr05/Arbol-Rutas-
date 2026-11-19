@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:05",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 828,
+  "prompt_tokens": 4195,
+  "total_tokens": 5023,
+  "completion_tokens_details": {
+   "reasoning_tokens": 115
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\n2.3.1.3 SEGURIDAD VIAL\n\nPara ambos ejes, se debe señalizar y demarcar: las vías expresas, las caleteras, los nudos y enlaces de conexión, considerando la señalización vertical en base a señales estáticas fijas y la horizontal en base a pintura termoplástica de demarcación (separación de pistas, retranqueos, soleras, zonas de estacionamiento, parada de buses, líneas de detención, leyendas, flechas, etc.), tachas reflectantes y tachones, de acuerdo a lo indicado en el proyecto referencial.\n\nSe deben incluir, al menos, todos los elementos de seguridad que forman parte del proyecto referencial en los sectores y puntos indicados en él.\n\nEn relación a las señalizaciones y demarcaciones y otros elementos de gestión y control dentro del Túnel, se realizarán de acuerdo a lo establecido en 2.2.2.7 y 2.2.2.8 y las exigencias establecidas en 2.2.2.5.5.\n\n2.3.1.4 SEMAFORIZACIÓN\n\nEn las vías expresas de ambos ejes no se contemplan semáforos. Sin embargo, con el objeto de regular la operación de las calles laterales de servicio y los ramales de enlace con los ejes concesionados, el Proyecto considera la ubicación de los semáforos indicados en la Tabla 2-8.\nEn ésta se indica, además, si el semáforo a instalar opera en forma aislada o forma parte de una red perteneciente al Proyecto SCAT del Gran Santiago.\n\nTabla 2-8\nUbicación y Operación del Nudo\nEje Vial | Nudo Vial | Operación\nCostanera | Raúl Labbé - La Dehesa | Aislado\nNorte | Raúl Labbé – Camino turístico | Aislado\n | Tabancura - Vitacura | Red 55\n | Juan XXIII - Sta. María | Aislado\n | Gran Vía – Sta. María - Emp. local | Aislado\n | Puente Centenario (Oriente) | Aislado\n | Puente Centenario (Poniente) | Aislado\n | El Cerro - Los Conquistadores | Aislado\n | Purísima | Red 17\n | Loreto | Red 17\n | Recoleta | Red 17\n | Av. La Paz | Red 17\n | Independencia | Red 17\n | Jorge Hirmas - Dorsal | Aislado\n | Raúl Labbé – Camino Turístico | Aislado\n | Carrascal - Condell | Aislado\n | Vicuña Mackenna | Aislado\nKennedy | Estoril-Tabancura | Red 55\n\nPara las intersecciones indicadas anteriormente se deberá gestionar la aprobación por parte de la U.O.C.T de los proyectos de semaforización referenciales incluidos en el estudio N°23 de control de tráfico.\n\n2.3.1.5 DESVÍOS DE TRANSITO\n\nEl proyecto considera desvíos de tránsito para toda la extensión de ambos ejes, dentro de los cuales los tramos más importantes se detallan en la siguiente tabla:\n\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE\n177"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.000705,
+ "usage": {
+  "completion_tokens": 1319,
+  "prompt_tokens": 4413,
+  "total_tokens": 5732,
+  "completion_tokens_details": {
+   "reasoning_tokens": 45
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ÍTEM\", \"DESCRIPCIÓN\", \"UNIDAD\", \"P. U. (U.F.)\"], \"filas\": [[\"IL-3.\", \"Provisión y colocación de lámparas\", \"\", \"\"], [\"IL-3.1\", \"Lámpara NA AP 400 W\", \"Un\", \"0,520\"], [\"IL-3.2\", \"Lámpara NA BP 35 W\", \"Un\", \"0,840\"], [\"IL-3.3\", \"Lámpara NA BP 90 W\", \"Un\", \"1,190\"], [\"IL-3.4\", \"Lámpara NA BP 180 W\", \"Un\", \"0,450\"], [\"IL-4.1.\", \"Canalización Subterranea\", \"\", \"\"], [\"IL-4.1.1\", \"Obras civiles de canalización\", \"M\", \"0,090\"], [\"IL-4.1.2\", \"Ducto PVC Schedule 40 de 1\\\"\", \"M\", \"0,120\"], [\"IL-4.1.3\", \"Ducto PVC Schedule 40 de 1 1/4\\\"\", \"M\", \"0,190\"], [\"IL-4.2.\", \"Canalización a la vista\", \"\", \"\"], [\"IL-4.2.1\", \"Obras civiles de canalización\", \"M\", \"0,070\"], [\"IL-4.2.2\", \"Cañerías de Acero Galvanizado de 1\\\"\", \"M\", \"0,110\"], [\"IL-4.2.3\", \"Cañerías de Acero Galvanizado de 1 1/4\\\"\", \"M\", \"0,170\"], [\"IL-4.2.4\", \"Cañería de Acero Galvanizado de 1 1/2\\\"\", \"M\", \"0,220\"], [\"IL-5.\", \"Conductores\", \"\", \"\"], [\"IL-5.1\", \"Conductor 12 AWG THWN\", \"M\", \"0,100\"], [\"IL-5.2\", \"Conductor 10 AWG THWN\", \"M\", \"0,110\"], [\"IL-5.3\", \"Conductor 8 AWG THWN\", \"M\", \"0,120\"], [\"IL-5.4\", \"Conductor 7 AWG THWN\", \"M\", \"0,130\"], [\"IL-5.5\", \"Conductor 6 AWG THWN\", \"M\", \"0,150\"], [\"IL-5.6\", \"Conductor 5 AWG THWN\", \"M\", \"0,160\"], [\"IL-5.7\", \"Conductor 4 AWG THWN\", \"M\", \"0,180\"], [\"IL-5.8\", \"Conductor 3 AWG THWN\", \"M\", \"0,200\"], [\"IL-5.9\", \"Conductor 1 AWG THWN\", \"M\", \"0,220\"], [\"IL-5.10\", \"Desnudo 2/0 AWG\", \"M\", \"0,220\"], [\"IL-6.1.\", \"Tableros\", \"\", \"\"], [\"IL-6.1.1\", \"Tablero TDA 1- O\", \"Un\", \"17,080\"], [\"IL-6.1.2\", \"Tablero TDA 2- O\", \"Un\", \"19,330\"], [\"IL-6.1.3\", \"Tablero TDA 3- O\", \"Un\", \"16,510\"], [\"IL-6.1.4\", \"Tablero TDA 4- O\", \"Un\", \"17,080\"], [\"IL-6.1.5\", \"Tablero TDA 5- O\", \"Un\", \"29,840\"], [\"IL-6.1.6\", \"Tablero TDA 6- O\", \"Un\", \"23,810\"], [\"IL-6.1.7\", \"Tablero TDA 7- O\", \"Un\", \"17,080\"], [\"IL-6.1.8\", \"Tablero TDA 8- O\", \"Un\", \"23,810\"], [\"IL-6.1.9\", \"Tablero TDA 9- O\", \"Un\", \"17,080\"], [\"IL-6.1.10\", \"Tablero TDA 10- O\", \"Un\", \"17,080\"], [\"IL-6.1.11\", \"Tablero TDA 11- O\", \"Un\", \"22,360\"], [\"IL-6.1.12\", \"Tablero TDA 12- O\", \"Un\", \"22,360\"], [\"IL-6.1.13\", \"Tablero TDA 13- O\", \"Un\", \"29,840\"], [\"IL-6.1.14\", \"Tablero TDA 14- O\", \"Un\", \"23,810\"], [\"IL-6.1.15\", \"Tablero TDA 15- O\", \"Un\", \"22,360\"], [\"IL-6.1.16\", \"Tablero TDA 16- O\", \"Un\", \"18,770\"], [\"IL-6.1.17\", \"Tablero TDA 0 –I\", \"Un\", \"19,680\"], [\"IL-6.1.18\", \"Tablero TDA 1 –I\", \"Un\", \"26,020\"], [\"IL-6.1.19\", \"Tablero TDA 2 –I\", \"Un\", \"20,760\"], [\"IL-6.1.20\", \"Tablero TDA 3 –I\", \"Un\", \"20,110\"], [\"IL-6.1.21\", \"Tablero TDA 4 -I\", \"Un\", \"28,850\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:02",
+ "costo": 0.000561,
+ "usage": {
+  "completion_tokens": 602,
+  "prompt_tokens": 4409,
+  "total_tokens": 5011,
+  "completion_tokens_details": {
+   "reasoning_tokens": 354
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Concentraci\\u00f3n de CO\", \"Niveles de Ventilaci\\u00f3n\"], \"filas\": [[\"50 ppm\", \"Ventilaci\\u00f3n al 25%.\"], [\"75 ppm\", \"Ventilaci\\u00f3n al 50%.\"], [\"100 ppm\", \"Ventilaci\\u00f3n al 75%.\"], [\"125 ppm\", \"Ventilaci\\u00f3n al 100%.\"], [\"150 \\u00f3 250  ppm\", \"Cierre de t\\u00fanel (la ventilaci\\u00f3n sigue al 100%)\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Tipo de t\\u00fanel\", \"K m\\u00e1ximo\"], \"filas\": [[\"T\\u00fanel urbano con circulaci\\u00f3n densa y r\\u00e1pida.\", \"0,0050\"], [\"\", \"\"]], \"notas\": null}]}"
+}

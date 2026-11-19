@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:23",
+ "costo": 0.001598,
+ "usage": {
+  "completion_tokens": 1532,
+  "prompt_tokens": 12913,
+  "total_tokens": 14445,
+  "completion_tokens_details": {
+   "reasoning_tokens": 905
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D58.F0020\", \"destino\": \"BL:1.9.7\"}, {\"fragmento\": \"CN.D58.F0021\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D58.F0022\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D25.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D25.F0004\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D25.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D25.F0006\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D25.F0007\", \"destino\": \"BL:1.8.1.1\"}, {\"fragmento\": \"CN.D25.F0008\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"CN.D25.F0009\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"CN.D25.F0010\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"CN.D25.F0011\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"CN.D25.F0012\", \"destino\": \"BL:1.7.13.1\"}, {\"fragmento\": \"CN.D25.F0013\", \"destino\": \"BL:1.7.13.1\"}, {\"fragmento\": \"CN.D25.F0014\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D25.F0016\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D25.F0017\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D25.F0018\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D25.F0019\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D25.F0020\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D26.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D26.F0004\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D26.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D26.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D26.F0008\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}]}"
+}

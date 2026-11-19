@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:11",
+ "costo": 0.000632,
+ "usage": {
+  "completion_tokens": 1063,
+  "prompt_tokens": 4196,
+  "total_tokens": 5259,
+  "completion_tokens_details": {
+   "reasoning_tokens": 119
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PUBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nITEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\nPROYECTO DE ESTRUCTURAS\n | FUNDACIONES, MUROS, ESTRIBOS, MARCOS, CEPAS |  | \n105 | Excavación | M3 | 0,215\n156 | Relleno Estructural | M3 | 0,530\n241 | Pilotes D=1.00 m | Un | 175,000\n241 | Pilotes D=1.00 m L=6.00 m | Un | 106,000\n241 | Pilotes D=1.00 m L=22.00 m | Un | 388,667\n251 | Moldaje | M2 | 0,590\n261 | Acero A 63-42H | Kg | 0,036\n272 | Hormigón H5 | M3 | 4,600\n276 | Hormigón H30 | M3 | 5,410\n | TABLERO |  | \n330 | Viga Pretensada L=3.60 m | Un | 77,900\n330 | Viga Pretensada L=7.00 m | Un | 151,47\n330 | Viga Pretensada L=8.00 m | Un | 173,11\n330 | Viga Pretensada L=11.00 m | Un | 238,03\n330 | Viga Pretensada L=11.96 m | Un | 258,59\n330 | Viga Pretensada L=14.36 m | Un | 310,74\n330 | Viga Pretensada L=14.5 m | Un | 313,77\n331 | Viga Pretensada L=15.05 m | Un | 324,59\n331 | Viga Pretensada L=16.80m | Un | 363,54\n331 | Viga Pretensada L=18 m | Un | 389,50\n331 | Viga Postensada L=18 m | Un | 389,50\n331 | Viga Postensada L=19 m | Un | 411,14\n331 | Viga Postensada L=19.5 m | Un | 421,96\n332 | Viga Postensada L=22.6 m | Un | 489,04\n333 | Viga Postensada L=20 m | Un | 432,78\n333 | Viga Postensada L=24 m | Un | 519,34\n333 | Viga Postensada L=26.8 m | Un | 562,61\n333 | Viga Postensada L=27 m | Un | 584,25\n333 | Viga Postensada L=28 m | Un | 605,89\n334 | Viga Postensada L=33 m | Un | 714,09\n334 | Viga Postensada L=33.8 m | Un | 731,40\n337 | Travesaños | M3 | 5,410\n590 | Losa Postensada | M3 | 5,410\n630 | Acero de Alta Resistencia | Kg | 0,079\n | ANCLAJES |  | \n820.a | Anclajes L=6.0 m | Un | 24,000\n820.b | Anclajes L=8.0 m | Un | 33,400\n820.c | Anclajes L=10.0 m | Un | 44,000\n820.d | Anclajes L=12.0 m | Un | 55,200\n | VARIOS |  | \n180 | Defensas Camineras | Ml | 0,960\n282 | Losas de Aproximación | M3 | 5,410\n283 | Pavimento Asfáltico | M3 | 6,540\n338 | Pasillos | M3 | 5,410\n352 | Barandas Metálicas Livianas | Ml | 3,900\n354 | Barras Antisísmicas D=1\" | Un | 4,300\n357.a | Bajadas de Agua | Un | 3,930\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE 41"
+}

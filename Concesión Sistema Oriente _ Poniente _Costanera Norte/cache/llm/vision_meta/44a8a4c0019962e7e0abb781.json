@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:36",
+ "costo": 0.000473,
+ "usage": {
+  "completion_tokens": 266,
+  "prompt_tokens": 4199,
+  "total_tokens": 4465,
+  "completion_tokens_details": {
+   "reasoning_tokens": 148
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "ANEXO N° 1\n\n“NUEVAS INVERSIONES PARA LA CONSTRUCCIÓN DEL “NUDO ESTORIL –\nTABANCURA, PARTE DE LA AVENIDA KENNEDY, PASO SUPERIOR LAS CONDES O\nKENNEDY Y DEL COLECTOR DE AGUAS DE LLUVIAS ESTORIL – TABANCURA”\n\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE"
+}

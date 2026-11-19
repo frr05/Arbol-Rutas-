@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:01",
+ "costo": 0.000584,
+ "usage": {
+  "completion_tokens": 718,
+  "prompt_tokens": 4409,
+  "total_tokens": 5127,
+  "completion_tokens_details": {
+   "reasoning_tokens": 416
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-3 Puentes sobre el R\\u00edo Mapocho\", \"encabezados\": [\"Tramo\", \"Puente\", \"Longitud (m)\", \"Ancho Calzadas (m)\", \"Aceras (m)\"], \"filas\": [[\"Puente La Dehesa \\u2013 Puente Tabancura\", \"- San Francisco de As\\u00eds (1\\u00aa Etapa)\", \"67\", \"11\", \"3+1\"], [\"Puente La Dehesa \\u2013 Puente Tabancura\", \"- Tabancura\", \"150\", \"24\", \"3+3\"], [\"Walker Mart\\u00ednez \\u2013 Petersen\", \"- Petersen (1\\u00aa Etapa)\", \"100\", \"7,5\", \"3+1\"], [\"Bif. Bellavista/Sta Mar\\u00eda \\u2013 Independencia\", \"-Av. La Paz\", \"45\", \"15\", \"5+5\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Mes\", \"A\\u00f1o\", \"Monto U.F.\"], \"filas\": [[\"Agosto\", \"2002\", \"100.422\"], [\"Agosto\", \"2003\", \"133.897\"], [\"\", \"Total\", \"234.319\"]], \"notas\": null}]}"
+}

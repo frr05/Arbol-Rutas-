@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:11",
+ "costo": 0.000743,
+ "usage": {
+  "completion_tokens": 1615,
+  "prompt_tokens": 4196,
+  "total_tokens": 5811,
+  "completion_tokens_details": {
+   "reasoning_tokens": 814
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n37. En 2.5.7.2 INFORMES MENSUALES modificado en la Circular Aclaratoria Nº 4, se reemplaza el último párrafo\npor el siguiente:\n\nEl concesionario deberá proporcionar, asimismo, la información acerca de los accidentes de tránsito ocurridos\nen la vía concesionada, de acuerdo al formato tipo a definir por el Inspector Fiscal, el cual será informado\noportunamente al concesionario.\n\n38. En 2.5.7 INFORMACIÓN DURANTE LA EXPLOTACIÓN se agrega el siguiente artículo:\n\n2.5.7.7 INFORMES AMBIENTALES DURANTE LA ETAPA DE EXPLOTACIÓN\n\nEn el primer año de operación y durante los primeros 15 días de cada trimestre, la Sociedad Concesionaria\ndeberá elaborar un Informe Ambiental que dé cuenta de la eficacia de la implementación de cada una de las\nmedidas definidas en 2.5.5 de las presentes Bases durante el trimestre anterior, el que será entregado al\nInspector Fiscal. Entre el segundo año y hasta el término de la concesión, la Sociedad Concesionaria deberá\nentregar al Inspector Fiscal Informes Ambientales anuales.\n\nAdemás de incorporar la información arriba señalada, estos informes deberán incluir:\n\n- Problemas ambientales registrados durante la Etapa de Explotación y propuestas de solución.\n- Eficacia de las nuevas medidas de mejoramiento ambiental adoptadas.\n\nLa elaboración de los presentes informes, es sin perjuicio de aquellos que la Inspección Fiscal pudiese exigir\nante eventos excepcionales entre cada trimestre (incendios, sismos de gran intensidad u otros).\n\n39. En el Proyecto \"GESTIÓN DE TRÁFICO Y SEGURIDAD VIAL\" se modifica la calidad del acero estructural\nsoldable especificado en el Volumen IV, Tomo 1, ítem 4.1.3 \"Defensa Camineras Sistema Triple Onda\", de\nA52-34ES por A37-24ES.\n\n40. En 3.2.3 TRAMO C, se rectifica el artículo de acuerdo a lo siguiente:\n\n- Donde dice:\n\nEl Puntaje en este tramo se calculará como sigue: P = - S\n\n- Debe decir:\n\nEl Puntaje en este tramo se calculará como sigue: P = - S - 96\n\nI.3. ANEXOS\n\n41. Se reemplaza el ANEXO Nº2 de acuerdo al formulario que se adjunta a esta Circular.\n\n42. Se reemplaza en el ANEXO Nº3, el punto 3.8 Costos Anuales durante la Explotación (a partir del inicio de la\nconcesión) de acuerdo al formulario que se adjunta a esta Circular.\n43. Se reemplaza el ANEXO Nº5 de acuerdo al formulario que se adjunta a esta Circular.\n\n44. Se elimina el ANEXO Nº8.\n\n45. Se reemplaza el ANEXO Nº9 por el que se adjunta a esta Circular.\n\nII. SERIE DE PREGUNTAS Y RESPUESTAS\n\n1. Artículo 1.3\n\na) ¿Tratándose consorcios integrados por empresas extranjeras o de empresas extranjeras individuales, en\nambos casos debidamente precalificados, pueden presentar sus ofertas constituidos en una sociedad\nanónima o de responsabilidad limitada chilena, sin alterar el cumplimiento de los requisitos financieros\nexigidos para la precalificación, considerando que el patrimonio ponderado de los socios o accionistas, en\ncaso de un consorcio o el patrimonio particular en caso de empresas individuales, permitirá a esta sociedad\nfilial constituida en Chile seguir cumpliendo indirectamente con tales requisitos?\nCIRCULAR ACLARATORIA Nº5 SISTEMA ORIENTE - PONIENTE"
+}

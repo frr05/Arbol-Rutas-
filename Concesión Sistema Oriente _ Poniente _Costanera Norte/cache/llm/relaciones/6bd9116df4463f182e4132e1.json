@@ -1,0 +1,78 @@
+{
+ "tarea": "relaciones",
+ "modelo": "deepseek/deepseek-v4-flash",
+ "fecha": "2026-11-18 23:45",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "1.5.2",
+    "operacion": "reemplaza_parrafo",
+    "parrafos": [
+     "P1"
+    ],
+    "texto_nuevo": [
+     386,
+     386
+    ],
+    "donde_dice": null,
+    "debe_decir": null,
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.5.2",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P8"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "a) Nota correspondiente al documento Nº5, Estructura de Fianciamiento Estimada 10%",
+    "debe_decir": "a) Nota correspondiente al documento Nº5, Estructura de Financiamiento Estimada 10%",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.5.2",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P14"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "El resultado de la evaluación para cada Oferta Técnica corresponderá al promedio de a), b), c), d), e), f) y g), calculado con un decimal.",
+    "debe_decir": "El resultado de la evaluación para cada Oferta Técnica corresponderá a la suma de los valores que resulten de multiplicar la nota final de cada documento por los factores indicados en a), b), c), d), e), f) y g), calculado con un decimal.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.5.2",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P17"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "b) Cuando cualquiera de los documentos evaluados como nota final, a excepción del documento Nº11, haya obtenido un promedio aritmético, de las notas colocadas por los integrantes de la Comisión de Evaluación, un valor inferior a 3,0.",
+    "debe_decir": "b) Cuando cualquiera de los documentos evaluados como nota final, a excepción del documento Nº11, haya obtenido un valor inferior a 3,0.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.5.2",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P18"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "c)Cuando el documento Nº11 haya obtenido una nota final promedio inferior a 5.0 como calificación.",
+    "debe_decir": "c) Cuando el documento Nº11 haya obtenido una nota final inferior a 5.0 como calificación.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.5.2",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P19"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "d) Cuando la nota final promedio de la oferta técnica haya sido inferior a 4.0.",
+    "debe_decir": "d) Cuando la nota final de la oferta técnica haya sido inferior a 4.0.",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:16",
+ "costo": 0.000625,
+ "usage": {
+  "completion_tokens": 920,
+  "prompt_tokens": 4413,
+  "total_tokens": 5333,
+  "completion_tokens_details": {
+   "reasoning_tokens": 483
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"EL PROYECTO EN CIFRAS\", \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Eje Oriente-Poniente\", \"35,26 Km.\"], [\"Velocidad\", \"100 \\u2013 80 Km./hora\"], [\"\\u00c1reas verdes\", \"400.000 m2\"], [\"Nuevos puentes sobre el r\\u00edo Mapocho\", \"12\"], [\"Capacidad hidr\\u00e1ulica del r\\u00edo\", \"1300 m3/seg.\"], [\"Tramo en trinchera cubierta\", \"2,6 Km.\"], [\"Tramo en t\\u00fanel\", \"3,9 Km.\"], [\"Portones de emergencia. vehicular\", \"Cada 200m\"], [\"Portones de emergencia. peatonal\", \"Cada 100 m\"], [\"Salidas Peatonales de emergencia\", \"10\"], [\"Losa superior de hormig\\u00f3n armado\", \"80 / 110 cm.\"], [\"Losa inferior de hormig\\u00f3n armado\", \"85/110 cm.\"], [\"Muros laterales y central de hormig\\u00f3n armado\", \"70 cm.\"], [\"G\\u00e1libo horizontal\", \"11,50 m\"], [\"G\\u00e1libo vertical operativo\", \"4,50 m\"], [\"Pistas por sentido\", \"3\"], [\"Ancho de pistas\", \"3,5 m\"], [\"Pasos superiores\", \"9\"], [\"Pasos inferiores\", \"15\"], [\"Cruces a desnivel\", \"31\"], [\"Defensas Fluviales\", \"64 Km.\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Eje Kennedy\", \"7,4 Km.\"], [\"Velocidad\", \"80 Km./hora\"], [\"\\u00c1reas verdes\", \"150.000 m2\"]], \"notas\": null}]}"
+}

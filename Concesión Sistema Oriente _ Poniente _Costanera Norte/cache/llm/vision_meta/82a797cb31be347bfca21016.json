@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:53",
+ "costo": 0.000559,
+ "usage": {
+  "completion_tokens": 694,
+  "prompt_tokens": 4199,
+  "total_tokens": 4893,
+  "completion_tokens_details": {
+   "reasoning_tokens": 258
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "en el Puente Ventisquero pasa a la ribera sur del Mapocho en Cerro Navia y Pudahuel, extendiéndose hasta el Ac-\nceso al Aeropuerto y a la Ruta 68.\n\n• Eje Kennedy, su longitud de 7,4 Km., divide a las comunas de Las Condes y Vitacura entre Avenida Tabancura\n(Enlace Estoril) y el Puente Lo Saldes.\n\nAmbos ejes integran la red vial estructurante del Plan Regulador Metropolitano de Santiago y cuentan con moder-\nnos sistemas de seguridad vial y de gestión de tráfico que permiten una circulación segura y confortable.\n\nEL PROYECTO EN CIFRAS\n\nEje Oriente-Poniente | 35,26 Km.\nVelocidad | 100 – 80 Km./hora\nÁreas verdes | 400.000 m2\nNuevos puentes sobre el río Mapocho | 12\nCapacidad hidráulica del río | 1300 m3/seg.\nTramo en trinchera cubierta | 2,6 Km.\nTramo en túnel | 3,9 Km.\nPortones de emergencia. vehicular | Cada 200m\nPortones de emergencia. peatonal | Cada 100 m\nSalidas Peatonales de emergencia | 10\nLosa superior de hormigón armado | 80 / 110 cm.\nLosa inferior de hormigón armado | 85/110 cm.\nMuros laterales y central de hormigón armado | 70 cm.\nGálibo horizontal | 11,50 m\nGálibo vertical operativo | 4,50 m\nPistas por sentido | 3\nAncho de pistas | 3,5 m\nPasos superiores | 9\nPasos inferiores | 15\nCruces a desnivel | 31\nDefensas Fluviales | 64 Km.\n\nEje Kennedy | 7,4 Km.\nVelocidad | 80 Km./hora\nÁreas verdes | 150.000 m2\n\n. 46 ."
+}

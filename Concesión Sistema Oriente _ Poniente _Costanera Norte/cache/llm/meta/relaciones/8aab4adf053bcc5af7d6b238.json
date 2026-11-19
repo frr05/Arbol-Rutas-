@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:02",
+ "costo": 0.000274,
+ "usage": {
+  "completion_tokens": 693,
+  "prompt_tokens": 1358,
+  "total_tokens": 2051,
+  "completion_tokens_details": {
+   "reasoning_tokens": 571
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"DFL MOP N\\u00ba850 de 1997, la licitaci\\u00f3n y concesi\\u00f3n que se otorguen,\", \"debe_decir\": \"DFL MOP N\\u00ba 850 de 1997, la licitaci\\u00f3n y concesiones que se otorguen,\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-19 00:21",
+ "costo": 0.00178,
+ "usage": {
+  "completion_tokens": 2234,
+  "prompt_tokens": 13327,
+  "total_tokens": 15561,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1607
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D05.F0006\", \"destino\": \"BL:1.9.1\"}, {\"fragmento\": \"CN.D05.F0007\", \"destino\": \"BL:1.9.1\"}, {\"fragmento\": \"CN.D05.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D47.F0001\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D47.F0002\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D47.F0003\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D47.F0004\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D47.F0005\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D47.F0015\", \"destino\": \"BL:1.6.4.1\"}, {\"fragmento\": \"CN.D47.F0018\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D47.F0019\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D47.F0020\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D47.F0021\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D47.F0022\", \"destino\": \"BL:1.5.6\"}, {\"fragmento\": \"CN.D47.F0023\", \"destino\": \"BL:1.6.2\"}, {\"fragmento\": \"CN.D47.F0025\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D47.F0026\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D47.F0027\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D47.F0028\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D47.F0029\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D47.F0030\", \"destino\": \"BL:1.6.4.2\"}, {\"fragmento\": \"CN.D47.F0031\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D47.F0032\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D47.F0033\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D47.F0034\", \"destino\": \"BL:1.11.3.3\"}]}"
+}

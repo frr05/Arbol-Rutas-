@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:17",
+ "costo": 0.000683,
+ "usage": {
+  "completion_tokens": 1302,
+  "prompt_tokens": 4223,
+  "total_tokens": 5525,
+  "completion_tokens_details": {
+   "reasoning_tokens": 661
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.7,
+ "truncado": false,
+ "texto": "correctamente. En este último caso, si la Sociedad Concesionaria no hubiera\ncorregido los informes satisfactoriamente, se aplicarán las multas establecidas en el\nnúmero vi del presente resuelvo hasta que la Sociedad Concesionaria subsane dichas\nobservaciones.\n\niv. En caso que el Inspector Fiscal no se pronunciare dentro del respectivo plazo máximo\nde revisión de cada uno de los informes y sus correcciones, esto es, no los observare o\nno los rechazare dentro de los plazos máximos señalados en la presente Resolución,\nel informe respectivo se entenderá aprobado.\n\nv. En caso que la fecha de entrega de cualquier informe al Inspector Fiscal, supere el\nplazo máximo para la ejecución y entrega, según se fija en la presente Resolución, se\nentenderá que el informe respectivo está atrasado, en cuyo caso se aplicará una multa\ndiaria de 5 UTM a la Sociedad Concesionaria, por cada uno de los informes que estén\natrasados, cuya aplicación y pago se regularán según lo establecido en las Bases de\nLicitación.\n\nvi. En caso de atrasos en la corrección de cualquier informe por parte de la Sociedad\nConcesionaria, ya sea porque no se cumple los plazos máximos de corrección\nseñalados en la presente Resolución, o bien, porque el contenido del informe\ncorregido en segunda instancia no satisface las observaciones formuladas por el\nInspector Fiscal, se aplicará a la Sociedad Concesionaria una multa equivalente de 5\nUTM, por cada día de atraso, por cada uno de los informes que estén atrasados, cuya\naplicación y pago se regularán según lo establecido en las Bases de Licitación.\n\n3. ESTABLÉCESE que los plazos para la elaboración del denominado “Estudios de\nTránsito y Evaluación Social, Sector Oriente de Santiago” tendrán la siguiente regulación.\n\ni. Cada uno de los informes del estudio deberá ser entregado al Inspector Fiscal y\nrevisado por éste, en los plazos máximos que se singularizan en el Cuadro Nº 2, los\nque deberán elaborarse de acuerdo con los Términos de Referencia que se adjuntan y\nforman parte integrante de la presente Resolución.\n\nLos plazos máximos para la entrega de los informes al Inspector Fiscal serán los que\nse fijan en la columna Plazo Entrega del Cuadro Nº 2 anterior, los que se contarán de\nacuerdo a lo siguiente:\n\na. Respecto del Informe de Estudio de Tráfico e Ingresos y Evaluación Social\nPreliminar, se contará desde la fecha de la total tramitación de la presente\nResolución.\n\nb. Respecto del Informe de calibración de la red del modelo, se contará desde la\nfecha de aprobación por parte del Inspector Fiscal del Informe de Estudio de\nTráfico e Ingresos.\n\nc. Respecto del Informe de Estudio Operacional, se contará desde la fecha de\naprobación por parte del Inspector Fiscal del Informe de calibración de la red del\nmodelo.\n\n8"
+}

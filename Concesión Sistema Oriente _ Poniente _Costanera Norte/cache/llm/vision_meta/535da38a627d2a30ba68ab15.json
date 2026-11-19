@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:09",
+ "costo": 0.000673,
+ "usage": {
+  "completion_tokens": 1158,
+  "prompt_tokens": 4413,
+  "total_tokens": 5571,
+  "completion_tokens_details": {
+   "reasoning_tokens": 248
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ÍTEM\", \"DESCRIPCIÓN\", \"UNIDAD\", \"P. U. (U.F.)\"], \"filas\": [[\"b12\", \"Automático de 3x125 Amp. Legrand\", \"Un\", \"11,920\"], [\"b13\", \"Automático de 3x160 Amp. Legrand\", \"Un\", \"10,440\"], [\"b14\", \"Automático de 3x175 Amp. Legrand\", \"Un\", \"12,460\"], [\"IL-8 c\", \"Gabinete IP-545\", \"Un\", \"4,920\"], [\"IL-8 d\", \"Alambrado y ferretería\", \"Gl\", \"4,820\"], [\"IL-8 e\", \"Montaje y Mano de Obra\", \"Gl\", \"2,100\"], [\"IL-6.2.\", \"Tipo de empalme\", \"\", \"\"], [\"IL-6.2.1\", \"SR-18-25\", \"Un\", \"125,880\"], [\"IL-6.2.2\", \"SR-27-30\", \"Un\", \"138,580\"], [\"IL-6.2.3\", \"SR-27-40\", \"Un\", \"138,580\"], [\"IL-6.2.4\", \"SR-48-50\", \"Un\", \"351,940\"], [\"IL-6.2.5\", \"SR-48-60\", \"Un\", \"351,940\"], [\"IL-7.\", \"Equipos de respaldo UPS\", \"\", \"\"], [\"IL-7.1\", \"UPS  5kVA (4kwatts. 10 minutos P.C.)\", \"Un\", \"231,330\"], [\"IL-7.2\", \"UPS 7.5kVA (6kwatts. 10 minutos P.C.)\", \"Un\", \"308,490\"], [\"IL-7.3\", \"UPS  10kVA (8kwatts. 10 minutos P.C.)\", \"Un\", \"365,420\"], [\"IL-7.4\", \"UPS  12.5kVA (10kwatts. 10 minutos P.C.)\", \"Un\", \"411,810\"], [\"PROYECTOS ESPECIALES\", \"PROYECTOS ESPECIALES\", \"PROYECTOS ESPECIALES\", \"PROYECTOS ESPECIALES\"], [\"PROYECTO PEDRO DE VALDIVIA NORTE\", \"PROYECTO PEDRO DE VALDIVIA NORTE\", \"PROYECTO PEDRO DE VALDIVIA NORTE\", \"PROYECTO PEDRO DE VALDIVIA NORTE\"], [\"1\", \"Muros de Contención\", \"\", \"\"], [\"1.1\", \"Muros de Contención Tipo 1.  H= 1 m.\", \"Ml\", \"12,200\"], [\"1.2\", \"Muros de Contención Tipo 2.  H= 2 m.\", \"Ml\", \"18,250\"], [\"1.3\", \"Muros de Contención Tipo 3.  H= 3 m.\", \"Ml\", \"21,630\"], [\"1.4\", \"Muros de Contención Tipo 4. H=  4 m.\", \"Ml\", \"29,670\"], [\"2\", \"Revestimiento con bloques de absorción\", \"M2\", \"1,340\"], [\"3\", \"Colocación de Taludes de tierra vegetal\", \"M3\", \"0,800\"], [\"4.3\", \"Mallas Antirodados\", \"\", \"\"], [\"4.3.1\", \"Fundación\", \"\", \"\"], [\"\", \"Excavación\", \"M3\", \"0,090\"], [\"\", \"Hormigón H – 20\", \"M3\", \"4,850\"], [\"4.3.2\", \"Pilares\", \"\", \"\"], [\"\", \"Pilares de Fe (100x50x3)\", \"Un\", \"0,440\"], [\"\", \"Grampas Soldadas\", \"Un\", \"0,020\"], [\"4.3.3\", \"Malla H= 1.5 m\", \"Ml\", \"0,070\"]], \"notas\": null}]}"
+}

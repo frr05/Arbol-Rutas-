@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:37",
+ "costo": 0.000536,
+ "usage": {
+  "completion_tokens": 581,
+  "prompt_tokens": 4199,
+  "total_tokens": 4780,
+  "completion_tokens_details": {
+   "reasoning_tokens": 406
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "CONVENIO COMPLEMENTARIO N° 5\nANEXO N° 1\nNUEVAS INVERSIONES PARA LA CONSTRUCCION DEL NUDO ESTORIL - TABANCURA, PARTE DE LA AVENIDA KENNEDY Y PASO SUPERIOR LAS CONDES O KENNEDY Y DEL\nCOLECTOR DE AGUAS DE LLUVIAS ESTORIL - TABANCURA\nITEM N° 5: PLANO DE PLANTA GENERAL DE ENLACE ESTORIL\nMINISTERIO DE OBRAS PUBLICAS\nDIRECCION GENERAL DE OO. PP.\nDEPTO. DE CONCESIONES\nFRANCISCO ROMERO DETTONI\nINSPECTOR FISCAL\nCONTRATO CONCESION\nSISTEMA ORIENTE - PONIENTE"
+}

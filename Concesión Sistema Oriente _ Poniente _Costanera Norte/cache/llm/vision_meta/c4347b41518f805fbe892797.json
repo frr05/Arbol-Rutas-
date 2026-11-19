@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:11",
+ "costo": 0.000731,
+ "usage": {
+  "completion_tokens": 1447,
+  "prompt_tokens": 4413,
+  "total_tokens": 5860,
+  "completion_tokens_details": {
+   "reasoning_tokens": 615
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 12.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Item\", \"Descripci\\u00f3n\", \"2001 / OCT / 1\", \"2001 / NOV / 2\", \"2001 / DEC / 3\", \"2002 / ENE / 4\", \"2002 / FEB / 5\", \"2002 / MAR / 6\", \"2002 / APR / 7\", \"2002 / MAY / 8\", \"2002 / JUN / 9\", \"2002 / JUL / 10\", \"2002 / AUG / 11\"], \"filas\": [[\"F361.2.10.TC\", \"Desv\\u00edo De R\\u00edo Y Canal San Carlos\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.11.TC\", \"Revestimiento Lecho R\\u00edo\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.13.TC\", \"Tajamares Nuevos\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.14.TC\", \"Remoci\\u00f3n De Gaviones\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Item\", \"Descripci\\u00f3n\", \"OCT / 1\", \"NOV / 2\", \"DEC / 3\", \"ENE / 4\", \"FEB / 5\", \"MAR / 6\", \"APR / 7\", \"MAY / 8\", \"JUN / 9\", \"JUL / 10\", \"AUG / 11\"], \"filas\": [[\"F361.2.1,2,3,4,5\", \"Tramo Bellavista - Vivaceta Secci\\u00f3n \\\"D\\\" Secc. \\\"E y F\\\", Secc. \\\"G\\\", Secc. Bajo puentes\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.3.1\", \"Trincheras De Entrada Y Salida\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.2.TB\", \"T\\u00fanel De Entradas Y Salidas\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.4.TB\", \"Salida Peatonal Lateral\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.6\", \"Portales\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.20.TB\", \"Ventilaci\\u00f3n Inv. Y Ext. En T\\u00fanel Obras Civiles\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.9\", \"Remoci\\u00f3n Y Recolocaci\\u00f3n Revestimiento Lecho\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.10.TB\", \"Canalizaci\\u00f3n R\\u00edo Mapocho\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.11.TB\", \"Revestimiento Lecho R\\u00edo\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.13.TB\", \"Tajamares Nuevos\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.14.TB\", \"Remoci\\u00f3n De Gaviones\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"], [\"F361.2.17\", \"Demolici\\u00f3n Tajamares\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\", \"\"]], \"notas\": null}]}"
+}

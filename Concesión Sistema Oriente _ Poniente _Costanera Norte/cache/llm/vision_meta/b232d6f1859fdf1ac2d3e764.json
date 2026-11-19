@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000716,
+ "usage": {
+  "completion_tokens": 1377,
+  "prompt_tokens": 4410,
+  "total_tokens": 5787,
+  "completion_tokens_details": {
+   "reasoning_tokens": 259
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCIÓN\", \"UNIDAD\", \"P. U. (U.F.)\"], \"filas\": [[\"PROYECTO DE ESTRUCTURAS\", \"PROYECTO DE ESTRUCTURAS\", \"PROYECTO DE ESTRUCTURAS\", \"PROYECTO DE ESTRUCTURAS\"], [\"\", \"FUNDACIONES, MUROS, ESTRIBOS, MARCOS, CEPAS\", \"\", \"\"], [\"105\", \"Excavación\", \"M3\", \"0,215\"], [\"156\", \"Relleno Estructural\", \"M3\", \"0,530\"], [\"241\", \"Pilotes D=1.00 m\", \"Un\", \"175,000\"], [\"241\", \"Pilotes D=1.00 m L=6.00 m\", \"Un\", \"106,000\"], [\"241\", \"Pilotes D=1.00 m L=22.00 m\", \"Un\", \"388,667\"], [\"251\", \"Moldaje\", \"M2\", \"0,590\"], [\"261\", \"Acero A 63-42H\", \"Kg\", \"0,036\"], [\"272\", \"Hormigón H5\", \"M3\", \"4,600\"], [\"276\", \"Hormigón H30\", \"M3\", \"5,410\"], [\"\", \"TABLERO\", \"\", \"\"], [\"330\", \"Viga Pretensada L=3.60 m\", \"Un\", \"77,900\"], [\"330\", \"Viga Pretensada L=7.00 m\", \"Un\", \"151,47\"], [\"330\", \"Viga Pretensada L=8.00 m\", \"Un\", \"173,11\"], [\"330\", \"Viga Pretensada L=11.00 m\", \"Un\", \"238,03\"], [\"330\", \"Viga Pretensada L=11.96 m\", \"Un\", \"258,59\"], [\"330\", \"Viga Pretensada L=14.36 m\", \"Un\", \"310,74\"], [\"330\", \"Viga Pretensada L=14.5 m\", \"Un\", \"313,77\"], [\"331\", \"Viga Pretensada L=15.05 m\", \"Un\", \"324,59\"], [\"331\", \"Viga Pretensada L=16.80m\", \"Un\", \"363,54\"], [\"331\", \"Viga Pretensada L=18 m\", \"Un\", \"389,50\"], [\"331\", \"Viga Postensada L=18 m\", \"Un\", \"389,50\"], [\"331\", \"Viga Postensada L=19 m\", \"Un\", \"411,14\"], [\"331\", \"Viga Postensada L=19.5 m\", \"Un\", \"421,96\"], [\"332\", \"Viga Postensada L=22.6 m\", \"Un\", \"489,04\"], [\"333\", \"Viga Postensada L=20 m\", \"Un\", \"432,78\"], [\"333\", \"Viga Postensada L=24 m\", \"Un\", \"519,34\"], [\"333\", \"Viga Postensada L=26.8 m\", \"Un\", \"562,61\"], [\"333\", \"Viga Postensada L=27 m\", \"Un\", \"584,25\"], [\"333\", \"Viga Postensada L=28 m\", \"Un\", \"605,89\"], [\"334\", \"Viga Postensada L=33 m\", \"Un\", \"714,09\"], [\"334\", \"Viga Postensada L=33.8 m\", \"Un\", \"731,40\"], [\"337\", \"Travesaños\", \"M3\", \"5,410\"], [\"590\", \"Losa Postensada\", \"M3\", \"5,410\"], [\"630\", \"Acero de Alta Resistencia\", \"Kg\", \"0,079\"], [\"\", \"ANCLAJES\", \"\", \"\"], [\"820.a\", \"Anclajes L=6.0 m\", \"Un\", \"24,000\"], [\"820.b\", \"Anclajes L=8.0 m\", \"Un\", \"33,400\"], [\"820.c\", \"Anclajes L=10.0 m\", \"Un\", \"44,000\"], [\"820.d\", \"Anclajes L=12.0 m\", \"Un\", \"55,200\"], [\"\", \"VARIOS\", \"\", \"\"], [\"180\", \"Defensas Camineras\", \"Ml\", \"0,960\"], [\"282\", \"Losas de Aproximación\", \"M3\", \"5,410\"], [\"283\", \"Pavimento Asfáltico\", \"M3\", \"6,540\"], [\"338\", \"Pasillos\", \"M3\", \"5,410\"], [\"352\", \"Barandas Metálicas Livianas\", \"Ml\", \"3,900\"], [\"354\", \"Barras Antisísmicas D=1\\\"\", \"Un\", \"4,300\"], [\"357.a\", \"Bajadas de Agua\", \"Un\", \"3,930\"]], \"notas\": null}]}"
+}

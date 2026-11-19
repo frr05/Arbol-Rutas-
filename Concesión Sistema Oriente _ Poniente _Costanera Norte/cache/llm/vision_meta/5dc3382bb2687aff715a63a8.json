@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:24",
+ "costo": 0.000586,
+ "usage": {
+  "completion_tokens": 834,
+  "prompt_tokens": 4196,
+  "total_tokens": 5030,
+  "completion_tokens_details": {
+   "reasoning_tokens": 110
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "B.2 Las partes acuerdan modificar la regulación establecida en el literal ii) del artículo\n1.12.2 de las Bases de Licitación (Sistema Abierto de Cobro de Tarifas), por la\nsiguiente:\n\n“ii) En el Eje Kennedy, sólo se podrán instalar puntos de cobro en los siguientes\ntramos:\n\n• Estoril – Las Tranqueras\n\nSe podrá instalar un punto de cobro por sentido.\n\n• Las Tranqueras – Costanera Norte\n\nSe podrán instalar dos puntos de cobro, en sentido oriente – poniente y cuatro\npuntos de cobro en sentido poniente – oriente”.\n\nB.3 Como consecuencia de la modificación en la tramificación del Eje Av. Kennedy,\nlas partes acuerdan que la tarifa máxima que podrá cobrar la Sociedad\nConcesionaria, por punto de cobro y período, será la que se indica a continuación,\nmodificando, en consecuencia, lo dispuesto en el artículo 1.13.2.2 de las Bases de\nLicitación (Tarifas Máximas Sistema de Cobro Abierto):\n\n• Punto de Cobro Tramo Estoril – Las Tranqueras (denominado Pórtico “P7”)\n\nHasta las 23:59 hrs. del 31 de diciembre de 2013, Tarifa ($)=Tt x 1,85 x Fj\n\nA partir de las 0:00 hrs. del 1 de enero de 2014, Tarifa ($)=Tt x 2,3385 x Fj\n\n• Puntos de Cobro Tramo Las Tranqueras – Costanera Norte\n\nHasta las 23:59 hrs. del 31 de diciembre de 2014, Tarifa ($)=Tt x 3,0 x Fj\n\nA partir de las 0:00 hrs. del 1 de enero de 2015, Tarifa ($)=Tt x 5,4565 x Fj.\n\nB.4 Sin perjuicio de lo dispuesto en el literal B.3 anterior, las partes acuerdan que la\nSociedad Concesionaria deberá habilitar 6 puntos de cobro en el tramo “Las\nTranqueras – Costanera Norte”, de conformidad a lo señalado por el Inspector\nFiscal en la Sección 1.2.5 de su Oficio Ord. N° 640/2013, lo que se dispondrá en el\nDecreto Supremo que apruebe el presente Convenio. Dichos puntos de cobro\ntarificarán conforme a la longitud que se indica en la siguiente Tabla N° 6.\n\nTabla N° 6\n\nN° | Punto de Cobro | Sentido | Tramo que tarifica | Longitud (Km.)\nP8.0 | Kennedy – Costanera Norte | O-P | LT-CN | 5,4565\nP8.1 | Kennedy – Costanera Sur | O-P | LT-CN | 5,4565\nP8.3 | Vitacura – Kennedy | P-O | LT-CN | 5,4565\nP8.2 | Santa María – Kennedy | P-O | LT-CN | 5,4565\nP8.0 | Costanera Norte – Kennedy | P-O | LT-CN | 5,4565\nP8.1 | Costanera Sur – Kennedy | P-O | LT-CN | 5,4565\n\nPágina 57 de 90"
+}

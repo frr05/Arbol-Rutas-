@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:09",
+ "costo": 0.000733,
+ "usage": {
+  "completion_tokens": 1569,
+  "prompt_tokens": 4196,
+  "total_tokens": 5765,
+  "completion_tokens_details": {
+   "reasoning_tokens": 717
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nDebe decir:\n\n“El concesionario estará autorizado para solicitar al usuario de tag a cuenta del cobro de tarifas, por una única vez, un depósito de hasta UTM 0,75 al momento de ...”\n\n• punto iii) donde dice:\n\nEl concesionario deberá llevar el control de todas las cuentas activas con los cargos vigentes y los que se encuentran vencidos a 30, 60 y 90 días y el total adeudado. El concesionario podrá realizar cargos por morosidad, que pueden devengar hasta el interés máximo convencional para operaciones financieras, según la tasa fijada por la Superintendencia de Bancos e Instituciones Financieras o el organismo que lo reemplace. También quedará facultado en el caso que algún usuario de tag incumpla, en al menos dos oportunidades consecutivas, el pago oportuno de la cuenta indicada en el número precedente, de dar aviso por carta certificada de la inhabilitación de su o sus tags al moroso y aplicarle el artículo 42° de la Ley de Concesiones por evasión de pago de peaje.\n\nDebe decir:\n\nEl concesionario deberá llevar el control de todas las cuentas activas con los cargos vigentes y los que se encuentran vencidos a 30, 60 y 90 días y el total adeudado. El concesionario podrá realizar la cobranza por morosidad, con sus respectivos reajuste y podrá aplicar el interés máximo convencional para operaciones financieras, según la tasa vigente fijada por la Superintendencia de Bancos e Instituciones Financieras o el organismo que lo reemplace. El concesionario podrá recargar los gastos de cobranza, sea esta judicial o extrajudicial, siempre que se establezca claramente en el contrato celebrado con el usuario, y/o publicado en el diario oficial, notificando paralelamente en el estado de cuenta más próxima u otro medio escrito antes de la aplicación de dicho cargo. También quedará facultado en el caso de que algún usuario de tag incumpla, en al menos dos oportunidades consecutivas, el pago oportuno de la cuenta indicada en el número precedente, para dar aviso por carta certificada de la inhabilitación de su o sus tags al moroso y aplicarle el artículo 42° de la Ley de Concesiones por evasión de pago de peaje. Sin perjuicio de lo anterior, cualquier acción o cargo que aplique o ejercite el concesionario sobre el usuario, deberá estar dentro del marco de la legalidad vigente al momento de acaecido el hecho.\n\nI.2. BASES TÉCNICAS\n\n61. En 2.2.2.1.2 MECANICA DE SUELOS, se rectifica el articulo de acuerdo a lo siguiente\n\n• En el primer párrafo, primera línea donde dice:\n\n“Los ensayes e informes de Mecánica de Suelos, definirán en forma adecuada los parámetros de ...”\n\ndebe decir:\n\n“Los ensayes e informes de Mecánica de Suelos, definirán en forma precisa los parámetros de ...”\n\n• En el segundo párrafo, último punto donde dice:\n\n“A las muestras obtenidas se le realizarán ensayos de clasificación y/o compresiones no confinadas en el laboratorio. Los resultados de los ensayos de laboratorio más los antecedentes existentes para suelos de idéntica formación geológica y clasificación, permitirán estimar los parámetros de esfuerzo, deformación y resistencia al corte de los estratos de suelo.”\n\nDebe decir:\n\n“A las muestras obtenidas se le realizarán ensayos de clasificación y/o compresiones no confinadas en el laboratorio y todos los ensayos necesarios para definir las características de los suelos. Los resultados de los ensayos de laboratorio más los antecedentes existentes para suelos de idéntica formación geológica y clasificación, permitirán determinar los parámetros de esfuerzo, deformación y resistencia al corte de los estratos de suelo.”\n\n62. En 2.2.2.1.3. HIDROLOGIA E HIDRAULICA, se rectifica el primer párrafo:\n\nCIRCULAR ACLARATORIA N°2 SISTEMA ORIENTE - PONIENTE 23"
+}

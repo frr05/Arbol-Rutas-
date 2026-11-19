@@ -1,0 +1,154 @@
+{
+ "documento": "CN.D01",
+ "pagina": 227,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:03",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Ítem",
+    "Descripción",
+    "Mes 1",
+    "Mes 2",
+    "Mes....",
+    "Mes...."
+   ],
+   "filas": [
+    [
+     "1",
+     "Sistema de Cobro",
+     "",
+     ".",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Subtotal 3.6.2 (UF)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "filas": [],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Ítem",
+    "Descripción",
+    "Unidad",
+    "Cantidad",
+    "Valor UF",
+    "Total UF"
+   ],
+   "filas": [
+    [
+     "1",
+     "Estudios",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1.1",
+     "De Ingeniería Definitiva",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1.2",
+     "Proyecto Sistema de Control y Gestión de Tráfico",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1.3",
+     "Proyecto de Sistema de Cobro",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "1.4",
+     "Proyecto de Estructuras",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "Garantías",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Seguros",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4",
+     "Supervisión Contrato de Construcción",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "Pagos al MOP",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "6",
+     "Medidas de Mitigación de Impacto Ambiental de acuerdo a lo estipulado en la Resolución Ambiental.",
+     "Gl",
+     "",
+     "",
+     ""
+    ],
+    [
+     "7",
+     "Otros",
+     "Gl",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Subtotal 3.7.1 (UF)",
+    ""
+   ],
+   "filas": [],
+   "notas": null
+  }
+ ]
+}

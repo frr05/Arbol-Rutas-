@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 0.000569,
+ "usage": {
+  "completion_tokens": 638,
+  "prompt_tokens": 4413,
+  "total_tokens": 5051,
+  "completion_tokens_details": {
+   "reasoning_tokens": 286
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"28\", \"NORTE\", \"15.010\"], [\"29\", \"SUR\", \"14.980\"], [\"30\", \"SUR\", \"Entrada Baquedano\"], [\"31\", \"NORTE\", \"15.230\"], [\"32\", \"SUR\", \"15.250\"], [\"33\", \"SUR\", \"15.450\"], [\"34\", \"NORTE\", \"15.452\"], [\"35\", \"SUR\", \"15.650\"], [\"36\", \"NORTE\", \"15.667\"], [\"37\", \"SUR\", \"15.820\"], [\"38\", \"NORTE\", \"15.880\"], [\"39\", \"NORTE\", \"Entrada Purísima\"], [\"40\", \"SUR\", \"16.050\"], [\"41\", \"NORTE\", \"16.080\"], [\"42\", \"SUR\", \"16.250\"], [\"43\", \"NORTE\", \"16.300\"], [\"44\", \"SUR\", \"16.450\"], [\"45\", \"NORTE\", \"16.540\"], [\"46\", \"SUR\", \"16.650\"], [\"47\", \"NORTE\", \"16.840\"], [\"48\", \"SUR\", \"16.910\"], [\"48\", \"SUR\", \"En salida Mercado Central\"], [\"49\", \"SUR\", \"17.145\"], [\"50\", \"NORTE\", \"17.145\"], [\"51\", \"NORTE\", \"17.350\"], [\"52\", \"SUR\", \"17.370\"], [\"53\", \"SUR\", \"17.590\"]], \"notas\": null}]}"
+}

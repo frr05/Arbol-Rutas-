@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:40",
+ "costo": 0.000526,
+ "usage": {
+  "completion_tokens": 529,
+  "prompt_tokens": 4199,
+  "total_tokens": 4728,
+  "completion_tokens_details": {
+   "reasoning_tokens": 427
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "y el quinto deberá ser protocolizado ante Notario por la Sociedad Concesionaria\nconjuntamente con la transcripción del decreto supremo que apruebe el presente\nconvenio, por el procedimiento indicado en el artículo 9 de la Ley de Concesiones.\n\nPATRICIO AGUILERA POBLETE\nDirector General de Obras Públicas\n\nDIEGO SAVINO\nSociedad Concesionaria\nCostanera Norte S.A.\n\n24"
+}

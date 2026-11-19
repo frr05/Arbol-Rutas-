@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:17",
+ "costo": 0.000561,
+ "usage": {
+  "completion_tokens": 599,
+  "prompt_tokens": 4413,
+  "total_tokens": 5012,
+  "completion_tokens_details": {
+   "reasoning_tokens": 344
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"Ubicación\", \"Teléfono\", \"Internet\"], \"filas\": [[\"Edificio de Administración y Control\", \"General Prieto 1430, Independencia, Santiago\", \"(56 2) 4 900 900\", \"www.costaneranorte.cl www.cnorte.cl\"], [\"Estación de Servicio E1\", \"Sector Oriente, Km. 7,55, Calzada Norte.\", \"N/A\", \"N/A\"], [\"Estación de Servicio E2\", \"Sector Oriente, Km. 7,55 Calzada Sur\", \"N/A\", \"N/A\"], [\"Estación de Servicio E6\", \"Sector Extensión a Ruta 68, Km. 38,80, Ambas Calzadas.\", \"N/A\", \"N/A\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"Ubicación\", \"Teléfono\"], \"filas\": [[\"Edificio de Administración y Control\", \"General Prieto 1430, Independencia, Santiago\", \"56 2) 4 900 767\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,63 @@
+{
+ "documento": "CN.D68",
+ "pagina": 24,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-18 23:16",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 1: Plazos de elaboración del estudio “Pase Proporcional (PP)”",
+   "encabezados": [
+    "FASE",
+    "INFORMES",
+    "PLAZOS MÁXIMOS (días) / 1ª Entrega Concesionaria",
+    "PLAZOS MÁXIMOS (días) / 1ª Revisión MOP",
+    "PLAZOS MÁXIMOS (días) / 2ª Entrega Concesionaria",
+    "PLAZOS MÁXIMOS (días) / 2ª Revisión MOP"
+   ],
+   "filas": [
+    [
+     "1",
+     "Términos de referencia",
+     "45",
+     "10",
+     "10",
+     "10"
+    ],
+    [
+     "2",
+     "Licitación y adjudicación",
+     "50",
+     "5",
+     "5",
+     "5"
+    ],
+    [
+     "3",
+     "Especificación de metodología",
+     "45",
+     "10",
+     "10",
+     "10"
+    ],
+    [
+     "4",
+     "Primer informe",
+     "60",
+     "20",
+     "20",
+     "10"
+    ],
+    [
+     "5",
+     "Informe final",
+     "15",
+     "10",
+     "10",
+     "10"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

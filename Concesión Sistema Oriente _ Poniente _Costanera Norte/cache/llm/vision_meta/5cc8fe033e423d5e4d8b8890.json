@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:13",
+ "costo": 0.000473,
+ "usage": {
+  "completion_tokens": 266,
+  "prompt_tokens": 4196,
+  "total_tokens": 4462,
+  "completion_tokens_details": {
+   "reasoning_tokens": 145
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.4,
+ "truncado": false,
+ "texto": "4. COMUNÍQUESE la presente Resolución a los interesados, a la Sociedad\nConcesionaria Costanera Norte S.A., a la Coordinación de Concesiones de Obras\nPúblicas, a la División de Construcción de Obras Concesionadas, a la Dirección de\nVialidad, a la Fiscalía MOP, a la División Jurídica, y demás servicios que\ncorrespondan.\n\nANOTESE Y COMUNIQUESE\n\nMaría Eugenia Wagner Brizzi\nDirectora General de Obras Públicas (s)"
+}

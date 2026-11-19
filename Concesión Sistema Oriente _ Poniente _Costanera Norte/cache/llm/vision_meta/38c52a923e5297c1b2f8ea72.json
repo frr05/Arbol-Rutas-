@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:04",
+ "costo": 0.000857,
+ "usage": {
+  "completion_tokens": 2081,
+  "prompt_tokens": 4410,
+  "total_tokens": 6491,
+  "completion_tokens_details": {
+   "reasoning_tokens": 885
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ITEM\", \"DESCRIPCIÓN\", \"UNIDAD\", \"P. U. (U.F.)\"], \"filas\": [[\"\", \"Uniones Gibault completas\", \"\", \"\"], [\"2.55\", \"D= 50 mm\", \"\", \"\"], [\"2.56\", \"D= 75 mm\", \"Nº\", \"0,125\"], [\"2.57\", \"D=100 mm\", \"Nº\", \"0,179\"], [\"2.58\", \"D=125 mm\", \"Nº\", \"0,234\"], [\"2.59\", \"D=150 mm\", \"Nº\", \"0,265\"], [\"2.60\", \"D=200 mm\", \"Nº\", \"0,302\"], [\"2.61\", \"D=250 mm\", \"Nº\", \"0,374\"], [\"2.62\", \"D=300 mm\", \"Nº\", \"0,468\"], [\"2.63\", \"D=350 mm\", \"Nº\", \"0,530\"], [\"2.64\", \"D=400 mm\", \"Nº\", \"0,655\"], [\"2.65\", \"D=450 mm\", \"Nº\", \"0,780\"], [\"\", \"Uniones Brida\", \"Nº\", \"1,123\"], [\"2.66\", \"D= 75 mm\", \"\", \"\"], [\"2.67\", \"D=100 mm\", \"Nº\", \"0,590\"], [\"2.68\", \"D=125 mm\", \"Nº\", \"0,620\"], [\"2.69\", \"D=200 mm\", \"Nº\", \"0,766\"], [\"2.70\", \"D=250 mm\", \"Nº\", \"1,255\"], [\"2.71\", \"D=300 mm\", \"Nº\", \"1,999\"], [\"2.72\", \"D=400 mm\", \"Nº\", \"2,353\"], [\"2.73\", \"D=700 mm\", \"Nº\", \"3,697\"], [\"2.74\", \"D=800 mm\", \"Nº\", \"4,867\"], [\"\", \"Reconexión de arranques\", \"Nº\", \"5,893\"], [\"2.75\", \"Reconexión de arranques\", \"\", \"\"], [\"\", \"3.- OBRAS DE HORMIGÓN\", \"Gl\", \"285,714\"], [\"\", \"Muros de contención pozos\", \"\", \"\"], [\"3.1\", \"Muros de contención\", \"\", \"\"], [\"\", \"Construcción de tubo de hormigón armado de diámetro 1,75 m.\", \"Gl\", \"714,286\"], [\"3.2\", \"Tubo hormigón armado D=1,75 m\", \"\", \"\"], [\"\", \"4.- CÁMARAS DE INSPECCIÓN\", \"Ml\", \"21,770\"], [\"\", \"Cámaras especiales\", \"\", \"\"], [\"4.1\", \"Cámaras hormigón\", \"\", \"\"], [\"4.2\", \"Tapa hormigón\", \"Nº\", \"200,000\"], [\"4.3\", \"Chimenea prefabricada (D=600 mm h=0,6 m)\", \"Nº\", \"4,085\"], [\"4.4\", \"Escalines (3/4\\\")\", \"Nº\", \"1,426\"], [\"\", \"Rotura y reposición de pavimentos\", \"Nº\", \"0,229\"], [\"4.5\", \"Rotura y reposición de pavimentos\", \"\", \"\"], [\"\", \"Losetas de hormigón\", \"M2\", \"1,564\"], [\"4.6\", \"Losetas de hormigón\", \"\", \"\"], [\"\", \"Machones de anclaje\", \"Nº\", \"6,019\"], [\"4.7\", \"Machones de hormigón\", \"\", \"\"], [\"\", \"Tapas para cámaras\", \"Nº\", \"1,950\"], [\"4.8\", \"Tapas para cámaras\", \"\", \"\"], [\"\", \"Afianzamiento de grifos\", \"Nº\", \"10,972\"], [\"4.9\", \"Afianzamiento de grifos\", \"\", \"\"], [\"CAMBIO DE SERVICIO ALCANTARILLADO\", \"CAMBIO DE SERVICIO ALCANTARILLADO\", \"CAMBIO DE SERVICIO ALCANTARILLADO\", \"CAMBIO DE SERVICIO ALCANTARILLADO\"], [\"\", \"1.- MOVIMIENTO DE TIERRAS\", \"\", \"\"], [\"\", \"Excavación en zanja en terreno semiduro\", \"\", \"\"], [\"1.1\", \"Excavación en zanja de 0-2 m de profundidad\", \"M3\", \"0,250\"], [\"1.2\", \"Excavación en zanja de 2-4 m de profundidad\", \"M3\", \"0,347\"], [\"1.3\", \"Excavación en zanja de 4-7 m de profundidad\", \"M3\", \"0,406\"], [\"\", \"Relleno de excavación en zanja\", \"\", \"\"], [\"1.4\", \"Relleno de excavación en zanja compactado a mano con pisón\", \"M3\", \"0,114\"], [\"1.5\", \"Relleno de excavación en zanja compactado a máquina\", \"M3\", \"\"], [\"1.6\", \"Relleno con cama de arena\", \"M3\", \"\"]], \"notas\": null}]}"
+}

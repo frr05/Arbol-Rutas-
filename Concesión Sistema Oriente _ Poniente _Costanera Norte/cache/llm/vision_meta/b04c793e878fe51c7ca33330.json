@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:08",
+ "costo": 0.00093,
+ "usage": {
+  "completion_tokens": 2444,
+  "prompt_tokens": 4410,
+  "total_tokens": 6854,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1105
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla 1-11 Tramos Costanera Norte Afectos a Tarifa\", \"encabezados\": [\"Sector\", \"Tramo\", \"Descripci\\u00f3n\", \"Longitud (Km.)\"], \"filas\": [[\"1\", \"Tramo 0\", \"Puente Padre Arteaga \\u2013 Puente La Dehesa\", \"0,70\"], [\"1\", \"Tramo 1\", \"Puente La Dehesa \\u2013 Puente San Francisco\", \"0,70\"], [\"1\", \"Tramo 2\", \"Puente San Francisco \\u2013 Puente Tabancura\", \"1,98\"], [\"1\", \"Tramo 3\", \"Puente Tabancura \\u2013 Gran V\\u00eda\", \"2,22\"], [\"1\", \"Tramo 4\", \"Gran V\\u00eda \\u2013 Lo Curro\", \"0,80\"], [\"1\", \"Tramo 5\", \"Lo Curro \\u2013 Puente Centenario\", \"3,18\"], [\"1\", \"Tramo 6\", \"Puente Centenario \\u2013 Puente Lo Saldes\", \"2,47\"], [\"2\", \"Tramo 7 a\", \"Puente Lo Saldes \\u2013 Puente Los Leones\", \"0,95\"], [\"2\", \"Tramo 7 b\", \"Puente Los Leones \\u2013 Puente La Concepci\\u00f3n\", \"1,00\"], [\"2\", \"Tramo 8\", \"Puente La Concepci\\u00f3n \\u2013 Puente Torres de Tajamar\", \"0,91\"], [\"2\", \"Tramo 9\", \"Puente Torres de Tajamar \\u2013 Pur\\u00edsima\", \"1,75\"], [\"2\", \"Tramo 10\", \"Pur\\u00edsima \\u2013 Recoleta\", \"0,95\"], [\"2\", \"Tramo 11\", \"Recoleta \\u2013 Vivaceta\", \"1,16\"], [\"3\", \"Tramo 12\", \"Vivaceta \\u2013 Walker Mart\\u00ednez\", \"3,09\"], [\"3\", \"Tramo 13\", \"Walker Mart\\u00ednez \\u2013 Dorsal\", \"1,81\"], [\"3\", \"Tramo 14\", \"Dorsal \\u2013 Carrascal\", \"1,79\"], [\"3\", \"Tramo 15\", \"Carrascal \\u2013 Petersen\", \"2,24\"], [\"3\", \"Tramo 16\", \"Petersen \\u2013 Am\\u00e9rico Vespucio Poniente\", \"3,41\"], [\"4\", \"Tramo 17\", \"Am\\u00e9rico Vespucio Poniente \\u2013 Acceso Aeropuerto\", \"1,05\"], [\"4\", \"Tramo 18\", \"Acceso Aeropuerto \\u2013 Ruta 68\", \"3,95\"]], \"notas\": null}, {\"titulo\": \"Tabla 1-12 Periodos Punta Lunes a Viernes H\\u00e1biles\", \"encabezados\": [\"Eje Vial\", \"Tramo\", \"Sentido\", \"Horario\"], \"filas\": [[\"Costanera Norte\", \"Puente Padre Arteaga - Vivaceta\", \"Oriente - Poniente\", \"7:00-10:00 12:00-15:00\"], [\"Costanera Norte\", \"Puente Padre Arteaga - Vivaceta\", \"Poniente - Oriente\", \"12:00-15:00 18:00-21:00\"], [\"Costanera Norte\", \"Am\\u00e9rico Vespucio Poniente - Lo Saldes\", \"Poniente - Oriente\", \"7:00-10:00 12:00-15:00\"], [\"Costanera Norte\", \"Am\\u00e9rico Vespucio Poniente - Lo Saldes\", \"Oriente - Poniente\", \"12:00-15:00 18:00-21:00\"], [\"Av.Kennedy\", \"Estoril - Padre Hurtado\", \"Oriente - Poniente\", \"7:00-10:00 12:00-15:00\"], [\"Av.Kennedy\", \"Estoril - Padre Hurtado\", \"Poniente - Oriente\", \"12:00-15:00 18:00-21:00\"], [\"Av.Kennedy\", \"Rotonda P\\u00e9rez Z. - C.Norte\", \"Oriente - Poniente\", \"7:00-10:00 12:00-15:00\"], [\"Av.Kennedy\", \"Rotonda P\\u00e9rez Z. - C.Norte\", \"Poniente - Oriente\", \"12:00-15:00 18:00-21:00\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Eje Vial\", \"Tramo\", \"Sentido\", \"Horario\"], \"filas\": [[\"Costanera Norte\", \"Puente Padre Arteaga - Vivaceta\", \"Oriente - Poniente\", \"7:30-8:30\"], [\"Costanera Norte\", \"Puente Padre Arteaga - Vivaceta\", \"Oriente - Poniente\", \"13:00-14:00\"], [\"Costanera Norte\", \"Puente Padre Arteaga - Vivaceta\", \"Poniente - Oriente\", \"13:00-14:00\"], [\"Costanera Norte\", \"Puente Padre Arteaga - Vivaceta\", \"Poniente - Oriente\", \"18:30-19:30\"], [\"Costanera Norte\", \"Vivaceta - Lo Saldes\", \"Poniente - Oriente\", \"7:30-8:30\"], [\"Costanera Norte\", \"Vivaceta - Lo Saldes\", \"Oriente \\u2013 Poniente\", \"18:30-19:30\"], [\"Av.Kennedy\", \"Estoril \\u2013 Padre Hurtado\", \"Oriente \\u2013 Poniente\", \"7:30-8:30\"]], \"notas\": null}]}"
+}

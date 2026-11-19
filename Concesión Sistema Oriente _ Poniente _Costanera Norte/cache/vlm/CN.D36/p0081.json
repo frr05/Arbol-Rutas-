@@ -1,0 +1,21 @@
+{
+ "documento": "CN.D36",
+ "pagina": 81,
+ "archivo": "4_modificacion_obras_convenios/Decreto-Supremo-N_-318-2013.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 506,
+ "segundos": 9.5,
+ "fecha": "2026-11-18 22:26",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 299,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "CONCESIÓN INTERNACIONAL SISTEMA ORIENTE - PONIENTE\n\nCONVENIO AD – REFERÉNDUM N° 2\n\nANEXO N° 4\n\nEJEMPLOS NUMÉRICOS\n\n- Ítem 5: Ejemplo de la forma de cálculo del monto a pagar por el MOP de acuerdo a la\nfecha de pago efectivo, según lo dispuesto en el numeral 5.1 del presente\nConvenio.\n\nAnexo N° 4: Ejemplos Numéricos\nÍtem 5: Ejemplo de la forma de cálculo del monto a pagar por el MOP de acuerdo a la fecha de pago efectivo,\nsegún lo dispuesto en el numeral 5.1 del presente Convenio.\n\nTasa de Interés Anual (Ta) | 5,30%\nTasa de interés Diaria (Td) | 0,0141% Td = (1 + Ta) ^ (1/365) - 1\n\nFecha de Actualización | Total UF\n31/05/2013 | 509.618,27\n\ni) A modo de ejemplo, si el MOP pagase el 31 de diciembre de 2013, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n31/12/2013 | 525.284,73\n\nii) A modo de ejemplo, si el MOP pagase en el plazo máximo, es decir, el 31 de marzo de 2014, entonces el\nmonto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n31/03/2014 | 532.016,45\n\niii) Si el MOP pagase en una fecha posterior al plazo máximo, entonces, el monto adeudado al 31 de marzo de\n2014 (UF 532.016,45) devengará intereses hasta la fecha de su pago efectivo, considerando una tasa de interés\nreal diaria de 0,0198%, de conformidad a lo dispuesto en el numeral 5.16 del presente convenio. A modo de\nejemplo, si el MOP pagase el 30 de abril de 2014, entonces el monto total a pagar será de:\n\nFecha de Pago | Total a Pagar UF\n30/04/2014 | 535.185,72\n\nNota:\nEl cálculo de la Tasa de Interés Diaria considera todos los decimales.\n\nPágina 81 de 90"
+}

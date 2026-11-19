@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:03",
+ "costo": 0.000757,
+ "usage": {
+  "completion_tokens": 1581,
+  "prompt_tokens": 4409,
+  "total_tokens": 5990,
+  "completion_tokens_details": {
+   "reasoning_tokens": 336
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"\", \"3.- OBRAS DE HORMIG\\u00d3N\", \"\", \"\"], [\"\", \"Muros de contenci\\u00f3n pozos\", \"\", \"\"], [\"3.1\", \"Muros de contenci\\u00f3n\", \"Gl\", \"714,286\"], [\"\", \"Construcci\\u00f3n de tubo de hormig\\u00f3n armado de di\\u00e1metro 1,75 m.\", \"\", \"\"], [\"3.2\", \"Tubo hormig\\u00f3n armado D=1,75 m\", \"Ml\", \"21,770\"], [\"\", \"4.- C\\u00c1MARAS DE INSPECCI\\u00d3N\", \"\", \"\"], [\"\", \"C\\u00e1maras especiales\", \"\", \"\"], [\"4.1\", \"C\\u00e1maras hormig\\u00f3n\", \"N\\u00b0\", \"200,000\"], [\"4.2\", \"Tapa hormig\\u00f3n\", \"N\\u00b0\", \"4,085\"], [\"4.3\", \"Chimenea prefabricada (D=600 mm h=0,6 m)\", \"N\\u00b0\", \"1,426\"], [\"4.4\", \"Escalines (3/4\\\")\", \"N\\u00b0\", \"0,229\"], [\"\", \"Rotura y reposici\\u00f3n de pavimentos\", \"\", \"\"], [\"4.5\", \"Rotura y reposici\\u00f3n de pavimentos\", \"M2\", \"1,564\"], [\"\", \"Losetas de hormig\\u00f3n\", \"\", \"\"], [\"4.6\", \"Losetas de hormig\\u00f3n\", \"N\\u00b0\", \"6,019\"], [\"\", \"Machones de anclaje\", \"\", \"\"], [\"4.7\", \"Machones de hormig\\u00f3n\", \"N\\u00b0\", \"1,950\"], [\"\", \"Tapas para c\\u00e1maras\", \"\", \"\"], [\"4.8\", \"Tapas para c\\u00e1maras\", \"N\\u00b0\", \"10,972\"], [\"\", \"Afianzamiento de grifos\", \"\", \"\"], [\"4.9\", \"Afianzamiento de grifos\", \"N\\u00b0\", \"2,469\"], [\"CAMBIO DE SERVICIO ALCANTARILLADO\", \"CAMBIO DE SERVICIO ALCANTARILLADO\", \"CAMBIO DE SERVICIO ALCANTARILLADO\", \"CAMBIO DE SERVICIO ALCANTARILLADO\"], [\"\", \"1.- MOVIMIENTO DE TIERRAS\", \"\", \"\"], [\"\", \"Excavaci\\u00f3n en zanja en terreno semiduro\", \"\", \"\"], [\"1.1\", \"Excavaci\\u00f3n en zanja de 0-2 m de profundidad\", \"M3\", \"0,250\"], [\"1.2\", \"Excavaci\\u00f3n en zanja de 2-4 m de profundidad\", \"M3\", \"0,347\"], [\"1.3\", \"Excavaci\\u00f3n en zanja de 4-7 m de profundidad\", \"M3\", \"0,406\"], [\"\", \"Relleno de excavaci\\u00f3n en zanja\", \"\", \"\"], [\"1.4\", \"Relleno de excavaci\\u00f3n en zanja compactado a mano con pis\\u00f3n\", \"M3\", \"0,114\"], [\"1.5\", \"Relleno de excavaci\\u00f3n en zanja compactado a m\\u00e1quina\", \"M3\", \"0,130\"], [\"1.6\", \"Relleno con cama de arena\", \"M3\", \"0,823\"], [\"\", \"Retiro y transporte de excedentes\", \"\", \"\"], [\"1.7\", \"Retiro y transporte de excedentes\", \"M3\", \"0,187\"], [\"\", \"2.- CONSTRUCCI\\u00d3N COLECTOR\", \"\", \"\"], [\"\", \"Construcci\\u00f3n de caj\\u00f3n de hormig\\u00f3n armado\", \"\", \"\"], [\"2.1\", \"Hormig\\u00f3n H30\", \"M3\", \"5,550\"], [\"2.2\", \"Fierro A-44-28H\", \"M3\", \"0,053\"], [\"2.3\", \"Emplantillado e=0,05 m. Hormig\\u00f3n H5\", \"M3\", \"1,559\"], [\"2.4\", \"Moldaje\", \"M2\", \"0,471\"], [\"\", \"3.- SUMINISTRO PIEZAS ESPECIALES\", \"\", \"\"], [\"\", \"Tap\\u00f3n Gibault\", \"\", \"\"], [\"3.1\", \"Tap\\u00f3n Gibault D=100 mm\", \"N\\u00b0\", \"1,715\"], [\"\", \"Uniones Gibault\", \"\", \"\"], [\"3.2\", \"D=100 mm\", \"N\\u00b0\", \"1,141\"], [\"\", \"Transporte interno, colocaci\\u00f3n y prueba\", \"\", \"\"], [\"\", \"de piezas especiales\", \"\", \"\"], [\"\", \"Uniones Gibault completas\", \"\", \"\"], [\"3.3\", \"D=100 mm\", \"N\\u00b0\", \"0,302\"]], \"notas\": null}]}"
+}

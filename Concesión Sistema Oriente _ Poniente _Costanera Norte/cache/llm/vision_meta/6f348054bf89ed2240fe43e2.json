@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:52",
+ "costo": 0.000559,
+ "usage": {
+  "completion_tokens": 697,
+  "prompt_tokens": 4199,
+  "total_tokens": 4896,
+  "completion_tokens_details": {
+   "reasoning_tokens": 27
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "La organización administrativa que la Sociedad Concesionaria se ha otorgado para el cumplimiento de sus objeti-\nvos se ilustra en el organigrama respectivo contenido en el anexo Numero 1.\n\n3.4 DE LOS PUNTOS DE COBRO Y PAGO DE TARIFAS.\n\n3.4.1 INFORMACIÓN DE INGRESO A LA VÍA CONCESIONADA.\n\nSolo podrán ingresar y circular por la Vía Concesionada, los vehículos que cuenten con Televía habilitado o un pase\ndiario. Para estos efectos, se ubicará una señal en todas las entradas y a lo largo de la vía (Ley de Tránsito Art. 118\nbis).\n\n3.4.2 INFORMACIÓN DE LOS PUNTOS DE COBRO.\n\nA los efectos de efectuar el correspondiente registro para cobro de peaje, se utilizarán Puntos de Cobro sobre la vía,\nque contienen sistemas que permiten su registro sin detención manteniendo las velocidades del flujo vehicular y la\nidentificación de los infractores en tiempo real.\n\nEl sistema de cobro abierto de tarifas está constituido por una serie de Puntos de Cobro ubicados en las calzadas\nde la vía concesionada, en que se cobrará la tarifa vigente fijada en pesos por kilómetros asociada a ese Punto de\nCobro, de acuerdo al tramo, tipo de vehículo de que se trate y monto de la tarifa que corresponde al horario de la\ntransacción.\n\nEl Punto de Cobro está constituido por un controlador del punto y por los controladores de pista, y todos los subsis-\ntemas necesarios para cobrar el peaje, clasificar los vehículos y generar información relativa a los tránsitos, almace-\nnar la información y transmitir al Centro de Control Operativo la información generada.\n\nLos puntos de cobro están diseñados para cumplir cabalmente sus prestaciones para velocidades de 0 a 160 Km./\nHR., sin perjuicio de los límites de velocidad vehicular permitidos y aplicables en cada tramo o sector de la obra.\n\n3.4.3 HORARIO DE LOS PUNTOS DE COBRO.\n\nLos Puntos de Cobro estarán operativos ininterrumpidamente todos los días durante el año calendario que se tra-\nte.\n\n3.4.4 TODOS LOS VEHÍCULOS PAGAN PEAJE.\n\nTodos los vehículos que atraviesen un Punto de Cobro deberán pagar la tarifa vigente, incluyendo ambulancias,\nvehículos policiales, vehículos militares, vehículos de bomberos, vehículos de contratistas de la Sociedad Concesio-\nnaria, vehículos de los organismos públicos y municipales, comitivas, etc.\nLos vehículos de Transporte Especial también pagarán la tarifa correspondiente, aún cuando hayan debido pagar\nlos derechos que establece la legislación vigente.\n\n3.4.5 PAGO DE TARIFAS.\n\nEl pago de tarifas se realizará en conformidad a lo previsto en el Convenio de Televía, en la Guía del Usuario y, es-\npecialmente, en las Condiciones Generales de Uso de Televía y Cobro de Tarifas o Peajes, sin perjuicio de los pactos\nque, al respecto, puedan convenirse entre la Concesionaria y el Usuario.\n\n. 32 ."
+}

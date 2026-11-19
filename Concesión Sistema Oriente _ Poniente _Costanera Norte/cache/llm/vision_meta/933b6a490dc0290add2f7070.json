@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:09",
+ "costo": 0.00066,
+ "usage": {
+  "completion_tokens": 1204,
+  "prompt_tokens": 4196,
+  "total_tokens": 5400,
+  "completion_tokens_details": {
+   "reasoning_tokens": 630
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN GENERAL DE CONCESIONES\n\ndonde dice:\n\n“El concesionario debe obtener todos los datos que sean necesarios tanto para estimar los caudales de …”\n\nDebe decir:\n\n“El concesionario debe obtener todos los datos que sean necesarios tanto para determinar los caudales de\n…”\n\n63. En 2.2.2.1.4. GEOTECNIA PARA EL TUNEL, se rectifica la letra a) ESTUDIOS DE GABINETE:\n\ndonde dice:\n\n• Fotos aéreas de la zona de influencia del proyecto\n\nDebe decir:\n\n• Fotos aéreas actuales y de años anteriores de la zona de influencia del proyecto\n\n64. En 2.2.2.3. DISEÑO DE PAVIMENTOS, se rectifica el artículo de la siguiente manera:\n\ndonde dice:\n\na) Diseños Asfálticos\n\nEl método de diseño utilizado será de acuerdo al AASHTO Interin Guide versión 1993, que introdujo las\nsiguientes modificaciones:\n\n• Factor de confiabilidad en el diseño ligado al concepto de análisis de riesgo para el tipo de camino.\n\n• Uso del \"Módulo Resiliente\" para caracterizar la capacidad de soporte del suelo.\n\n• Uso de factores que afectan a los coeficientes estructurales de las bases granulares en reemplazo del factor\nregional.\n\nb) Diseños de Hormigón\n\nEl método utilizado será el desarrollado por la AASHTO, Interin Guide Versión 1993.\n\nLos parámetros que se utilizarán en la aplicación del método son:\n\n• Módulo de reacción de la subrasante (Kc).\n\n• Conocidos los valores CBR se determinará el módulo de reacción (K) respectivo, utilizando la relación\nCBR-K. Este valor no será susceptible de mejoramientos en presencia de subbases o bases granulares, salvo\nen el caso de mejoramientos de subrasante.\n\nEn todo caso se tendrá presente los criterios básicos para el diseño de pavimento indicados en Oficio Nº 12358 del\n13/12/93 de la Dirección de Vialidad y las últimas investigaciones realizadas por el Comité Técnico \"Diseño y\nEvaluación de Pavimentos\", liderado por la Cámara Chilena de la Construcción - Corporación de Semaforización\nde la Construcción y los antecedentes empleados en el diseño estructural de pavimentos en los proyectos\nreferenciales, desarrollados por el MOP.\n\nDebe decir:\n\na) Diseños Asfálticos\n\nEl método de diseño utilizado será de acuerdo al AASHTO versión 1993, que introdujo las siguientes\nmodificaciones:\n\nCIRCULAR ACLARATORIA Nº2 SISTEMA ORIENTE - PONIENTE\n24"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:29",
+ "costo": 0.000688,
+ "usage": {
+  "completion_tokens": 1343,
+  "prompt_tokens": 4199,
+  "total_tokens": 5542,
+  "completion_tokens_details": {
+   "reasoning_tokens": 429
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.7,
+ "truncado": false,
+ "texto": "ANEXO Nº 1\nITEM 2.a.2\n\nRESUMEN DE CUBICACIONES\nACCESO DEFINITIVO PUENTE LA PAZ - LADO SUR\n\nITEM | DESCRIPCION | UNIDAD | CANTIDAD | P.U. | Total UF | OBSERVACIONES\n5.100 PREPARACIÓN DEL ÁREA DE TRABAJO\n101-3a | Remoción de Pavimento de Hormigón | m2 | 551 | 0,064 | 35 | Cardenal Caro y Puente\n101-5 | Remoción de Obras de Drenaje Sup. (Soleras) | m | 338 | 0,060 | 20 | Cardenal Caro y Puente\n101-8 | Remoción de Señalización Vertical Lateral | Nº | 18 | 0,281 | 5 | \n101-10 | Remoción de Aceras | m2 | 526 | 0,020 | 11 | \n5.200 MOVIMIENTO DE TIERRAS\n201-3 | Excavación de Corte en TCN | m3 | 1.152 | 0,096 | 111 | \n5.300 BASES Y SUBBASES\n302-1 | Base Granular CBR mayor o igual 80% | m3 | 218 | 0,305 | 67 | \n5.400 REVESTIMIENTOS Y PAVIMENTOS\n410-1 | Pavimento de Hormigón de C. H. | m3 | 284 | 3,300 | 936 | \n5.500 ESTRUCTURAS Y OBRAS CONEXAS\n |  |  |  |  |  | \n509-1b | Aceras de baldosas | m3 | 620 | 0,226 | 140 | \n5.600 DRENAJE Y PROTECCION DE PLATAFORMA\n601-1a | Tubos circulares de H.S. (CC) D= 400 mm. | m | 300 | 2,600 | 780 | Evacuación A.Lluvias\n607-1 | Soleras Tipo \"A\" | m | 864 | 0,405 | 350 | \n611-1 | Rejillas para sumideros | Nº | 14 | 19,240 | 269 | Evacuación A.Lluvias\n5.700 ELEMENTOS DE CONTROL Y SEGURIDAD\n703-1 | Señalización vertical lateral | Nº | 31 | 3,359 | 104 | \n704-1 | Demarcación línea central continua | m2 | 20,00 | 0,090 | 1,8 | \n704-2 | Demarcación línea central segmentada | m2 | 65,71 | 0,220 | 14,457 | \n704-4 | Demarcación líneas, símbolos y leyendas | m2 | 85 | 0,634 | 54 | \n705-1 | Tachas reflectantes | Nº | 48 | 0,450 | 22 | \n708-1 | Vallas peatonales | ml | 115 | 0,672 | 77 | \nPAISAJISMO Y MOBILIARIO URBANO\n | Cesped | m2 | 1.500 | 0,233 | 350 | \n | Relleno tierra vegetal ( e = 30 cm ) | m3 | 1.103 | 0,876 | 966 | \n | Solerillas | m | 1.337 | 0,090 | 120 | Borde cesped\n | Arboles nuevos | Nº | 105 | 0,523 | 55 | \n | Asientos | Nº | 10 | 5,225 | 52 | \n | Luminarias peatonales | Nº | 10 | 42,626 | 426 | \nSEMAFORIZACIÓN\n | Semaforización nueva | gl | 1 | 1591,413 | 1.591 | \nTOTAL ITEM 2.A.2 UF 6.558\n\nNota: La reprogramación semafórica no está incluída en este presupuesto.\nLa reubicacion de Hito Historico no está incluida en este presupuesto\n\nGERMAN MILLAN\nInspector Fiscal"
+}

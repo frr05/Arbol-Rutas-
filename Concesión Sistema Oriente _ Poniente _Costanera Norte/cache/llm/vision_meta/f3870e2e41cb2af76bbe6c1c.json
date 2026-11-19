@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:07",
+ "costo": 0.00068,
+ "usage": {
+  "completion_tokens": 1302,
+  "prompt_tokens": 4195,
+  "total_tokens": 5497,
+  "completion_tokens_details": {
+   "reasoning_tokens": 377
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\nÍTEM | DESCRIPCIÓN | UNIDAD | P. U. (U.F.)\n | VARIOS |  | \n180 | Defensas Camineras | Ml | 1,069\n282 | Losas de Aproximación | M3 | 5,410\n283 | Pavimento Asfáltico | M3 | 6,540\n338 | Pasillos | M3 | 5,410\n352 | Barandas Metálicas Livianas | Ml | 3,900\n354 | Barras Antisísmicas D=1\" | Un | 4,300\n357.a | Bajadas de Agua | Un | 3,930\n359 | Barbacanas 1.00 m | Un | 3,930\n360 | Placas de Neopreno | Dm3 | 0,810\n361 | Junta de Dilatación de Policloropreno | Ml | 0,960\n362 | Baranda New Jersey | Ml | 4,800\n570 | Impermeabilización Tablero | M2 | 0,080\n580 | Impermeabilización Muros | M2 | 0,080\n | PROYECTO DE TÚNELES |  | \n | Excavación a Máquina | M3 | 0,452\n | Excavación en zanja | M3 | 0,231\n | Pilotes in situ D = 1.00 m, L = 8 m | Un | 26,544\n | Pilotes in situ D = 1.00 m, L = 9 m | Un | 29,862\n | Pilotes in situ D = 1.00 m, L = 12 m | Un | 39,816\n | Pilotes in situ D = 1.00 m, L = 9 @ 18 m | Un | 44,793\n | Pilotes in situ D = 1.00 m, L = 15 m | Un | 49,770\n | Pilotes in situ D = 1.00 m, L = 18 m | Un | 59,724\n | Pilotes in situ D = 1.00 m, L = 25 m | Un | 82,950\n | Pilotes in situ D = 1.00 m, L = 18 @ 33 m | Un | 84,609\n | Pilotes in situ D = 1.00 m, L = 30 m | Un | 99,540\n | Pilotes in situ D = 1.00 m, L = 33 m | Un | 109,494\n | Suministro Hormigón H30 Para Pilotes | M3 | 6,626\n | Suministro Armaduras Para Pilotes | Kg | 0,038\n | Muros laterales 25 cm. Espesor |  | \n | Hormigón Proyectado | M3 | 6,143\n | Sum. y Coloc. Armaduras | Kg | 0,038\n | Vigas de Apoyo Superiores y Cabezales |  | \n | Hormigón H30 | M3 | 6,172\n | Sum. y Coloc. Armaduras | Kg | 0,038\n | Placa esp. Trans. Hor. y Zonas sobreancho accesos |  | \n | Suministro Hormigón en Vigas | M3 | 15,624\n | Suministro de Hormigón en Losas | M3 | 5,103\n | Acero en Vigas | Kg | 0,038\n | Acero en Losas | Kg | 0,038\n | Suministro elementos Pref. Tipo Alvisa o sim. |  | \n | Tipo 50+5 | M2 | 5,891\n | Tipo 50+10 | M2 | 7,319\n | Colocación hormigón en sitio | M3 | 5,103\n | Suministro y Coloc. Armaduras en sitio | Kg | 0,038\n | Cartelas de apoyo de acero estructural soldado | Kg | 0,063\nBASES DE LICITACIÓN SISTEMA ORIENTE - PONIENTE 236"
+}

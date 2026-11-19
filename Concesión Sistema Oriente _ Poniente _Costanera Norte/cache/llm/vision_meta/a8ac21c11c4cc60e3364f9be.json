@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:25",
+ "costo": 0.000552,
+ "usage": {
+  "completion_tokens": 661,
+  "prompt_tokens": 4196,
+  "total_tokens": 4857,
+  "completion_tokens_details": {
+   "reasoning_tokens": 347
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "CONTRALORÍA GENERAL DE LA REPÚBLICA\nDIVISIÓN DE INFRAESTRUCTURA Y REGULACIÓN\nSUBDIVISIÓN JURÍDICA\n\nAIP\nCURSA CON ALCANCES EL\nDECRETO N° 460, DE 2014, DEL\nMINISTERIO DE OBRAS PÚBLICAS.\n\nSANTIAGO, 28 ENE 15 *007362\n\nLa Contraloría General ha dado curso\nal instrumento del rubro, que modifica por razones de interés público, las\ncaracterísticas de las obras y servicios que indica del contrato de concesión de la\nobra pública fiscal denominada \"Concesión Internacional Sistema Oriente -\nPoniente\".\n\nSin perjuicio de lo anterior, cumple con\nmanifestar que la referencia efectuada en su numeral 4, debe entenderse\nrealizada al N° 5 del decreto N° 318, de 2013, de ese Ministerio, y no como allí se\nindica.\n\nAsimismo, que el oficio del Inspector\nFiscal mencionado en la décima viñeta de su parte considerativa corresponde al\nN° 1.224/2014, y no al que se señala.\n\nCon los alcances que anteceden, se ha\ntomado razón del decreto del epígrafe.\n\nSaluda atentamente a Ud.,\n\nOSVALDO VARGAS ZINCKE\nContralor General Subrogante\n\nAL SEÑOR\nMINISTRO DE OBRAS PÚBLICAS\nPRESENTE"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:48",
+ "costo": 0.000433,
+ "usage": {
+  "completion_tokens": 649,
+  "prompt_tokens": 3032,
+  "total_tokens": 3681,
+  "completion_tokens_details": {
+   "reasoning_tokens": 385
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.7.3\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P1\"], \"texto_nuevo\": [1187, 1197]}, {\"articulo\": \"1.7.3\", \"operacion\": \"elimina\", \"parrafos\": [\"P2\"]}, {\"articulo\": \"1.7.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"El MOP, no otorgar\\u00e1 la autorizaci\\u00f3n de puesta en servicio provisoria de los sectores indicados en 1.8.2.4, si no da cumplimiento a la obligaci\\u00f3n de entregar la garant\\u00eda de explotaci\\u00f3n.\", \"debe_decir\": \"El MOP, no otorgar\\u00e1 la autorizaci\\u00f3n de puesta en servicio provisoria de los sectores indicados en 1.8.2.4, si no se da cumplimiento a la obligaci\\u00f3n de entregar la garant\\u00eda de explotaci\\u00f3n.\"}]}"
+}

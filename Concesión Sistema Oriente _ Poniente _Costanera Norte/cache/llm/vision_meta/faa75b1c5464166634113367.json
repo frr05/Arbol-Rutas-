@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:13",
+ "costo": 0.000618,
+ "usage": {
+  "completion_tokens": 883,
+  "prompt_tokens": 4413,
+  "total_tokens": 5296,
+  "completion_tokens_details": {
+   "reasoning_tokens": 333
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACI\\u00d3N\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"2.1 MUROS DE CONTENCI\\u00d3N EN \\u00c1REAS COMUNES ENTRE SISTEMA NORTE - SUR Y COSTANERA NORTE.\", \"\", \"\", \"\", \"\"], [\"1 CONTINUACI\\u00d3N MURO MESA - PONIENTE\", \"\", \"\", \"\", \"\"], [\"1.1 Suministro y Montaje Muro Mesa\", \"M2\", \"465,00\", \"2,8500\", \"1.325,25\"], [\"1.3 Relleno Compacto sobre Refuerzos\", \"M3\", \"2.790,00\", \"0,4600\", \"1.283,40\"], [\"1.4 Relleno Compacto detr\\u00e1s Refuerzos\", \"M3\", \"744,00\", \"0,4600\", \"342,24\"], [\"1.5 Losa de Nivelaci\\u00f3n\", \"ML\", \"130,00\", \"0,3600\", \"46,80\"], [\"2 MURO ORIENTE\", \"\", \"\", \"\", \"\"], [\"2.1 Suministro y Montaje Muro Mesa\", \"M2\", \"234,00\", \"3,0000\", \"702,00\"], [\"2.2 Suministro y Montaje Muro Sierra\", \"M2\", \"286,00\", \"1,9600\", \"560,56\"], [\"2.3 Relleno Compacto sobre Refuerzos\", \"M3\", \"3.126,00\", \"0,4600\", \"1.437,96\"], [\"2.4 Relleno Compacto detr\\u00e1s Refuerzos\", \"M3\", \"1.042,00\", \"0,4600\", \"479,32\"], [\"2.5 Losa de Nivelaci\\u00f3n\", \"ML\", \"52,00\", \"0,3600\", \"18,72\"], [\"3 Gs Gs Y Uts.\", \"\", \"\", \"\", \"\"], [\"3.1 Gs Gs Y Uts. (35%)\", \"GL\", \"0,35\", \"6.196,2500\", \"2.168,69\"], [\"\", \"\", \"\", \"SUBTOTAL\", \"8.364,94\"]], \"notas\": \"NOTAS: 1.- No se considera ning\\u00fan Cambio de Servicio\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 23:12",
+ "costo": 0.000791,
+ "usage": {
+  "completion_tokens": 1748,
+  "prompt_tokens": 4413,
+  "total_tokens": 6161,
+  "completion_tokens_details": {
+   "reasoning_tokens": 394
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"DESIGNACION\", \"UNI\", \"CANT.\", \"P.U.\", \"TOTAL UF\"], \"filas\": [[\"1       SANEAMIENTO\", \"\", \"\", \"\", \"\"], [\"1.1     COLECTORES\", \"\", \"\", \"\", \"\"], [\"1.1.1   Excavacion En Terreno Semi-Duro De 0-2 M\", \"M3\", \"4.800,00\", \"0,4892\", \"2.348,16\"], [\"1.1.2   Exc. 2 A 4 M Prof. En Terr. Semi-Duro Con Entibac. Y Agotam.\", \"M3\", \"1.183,00\", \"0,5626\", \"665,56\"], [\"1.1.3   Exc. 4 A 6 M Prof. En Terr. Semi-Duro Con Entibac. Y Agotam.\", \"M3\", \"1.546,00\", \"0,6718\", \"1.038,60\"], [\"1.1.4   Preparaci\\u00f3n y colocaci\\u00f3n de cama de apoyo\", \"M3\", \"310,00\", \"1,1176\", \"346,46\"], [\"1.1.5   Relleno Con Grava Y Gravilla D50 = 25 (Relleno Inicial)\", \"M3\", \"1.865,00\", \"0,9857\", \"1.838,33\"], [\"1.1.6   Relleno De Excavaciones (Relleno superior)\", \"M3\", \"4.843,00\", \"0,5753\", \"2.786,18\"], [\"1.1.7   Retiro Y Transporte De Excedentes\", \"M3\", \"2.686,00\", \"0,4804\", \"1.290,35\"], [\"1.1.8   Sum. Y Colocacion Tubo Cc D = 500 Mm Union Enchufe Espiga\", \"ML\", \"936,00\", \"2,1056\", \"1.970,84\"], [\"1.1.9   Tubo de Hormig\\u00f3n Base Plana D=0.70m\", \"ML\", \"135,00\", \"2,3255\", \"313,94\"], [\"1.2     CAMARAS (17)\", \"\", \"\", \"\", \"\"], [\"1.2.1   Suministro De Tapas De Hormigon Y Anillo Fe Fundido\", \"C/U\", \"16,00\", \"4,5473\", \"72,76\"], [\"1.2.2   Escalines\", \"C/U\", \"160,00\", \"0,2336\", \"37,38\"], [\"1.2.3   C\\u00e1mara tipo \\\"a\\\" D=1,3 m hm=2,01 a 2,5 m\", \"C/U\", \"4,00\", \"15,0368\", \"60,15\"], [\"1.2.4   C\\u00e1mara tipo \\\"a\\\" D=1,3 m hm=5,01 a 5,5 m\", \"C/U\", \"1,00\", \"33,0810\", \"33,08\"], [\"1.2.5   C\\u00e1mara tipo \\\"a\\\" D=1,3 m hm=9,51 a 10,0 m\", \"C/U\", \"1,00\", \"60,1472\", \"60,15\"], [\"1.2.6   C\\u00e1mara tipo \\\"a\\\" D=1,3 m hm=10,01 a 10,5 m\", \"C/U\", \"2,00\", \"63,1546\", \"126,31\"], [\"1.2.7   C\\u00e1mara tipo \\\"a\\\" D=1,8 m hm=3,01 a 3,5 m\", \"C/U\", \"1,00\", \"29,1483\", \"29,15\"], [\"1.2.8   C\\u00e1maras tipo \\\"b\\\"\", \"C/U\", \"8,00\", \"40,1410\", \"321,13\"], [\"2       DRENAJE (SUMIDEROS Y DESCARGAS)\", \"\", \"\", \"\", \"\"], [\"2.1     Sum. Y Colocacion Tubo Cc D = 500 Mm Union Enchufe Espiga\", \"ML\", \"509,00\", \"2,5059\", \"1.275,50\"], [\"2.2     Sumidero Tipo R1 (N\\u00b0 1,2,3, 15, 17, 18, 24, 29, 30, 31, 35)\", \"C/U\", \"11,00\", \"19,8765\", \"218,64\"], [\"2.3     Sumidero Tipo R2 (N\\u00b0 4, 16, 26, 32 Y 36)\", \"C/U\", \"5,00\", \"35,7777\", \"178,89\"], [\"2.4     Sumidero Tipo R S1 ( N\\u00ba 14, 19, 27, 28, 33 y 34)\", \"C/U\", \"5,00\", \"39,7532\", \"198,77\"], [\"2.5     Sumidero Tipo R S3 (5, 6, 7, 8, 9, 10, 11, 12, 13, 23 y 25)\", \"C/U\", \"11,00\", \"66,2553\", \"728,81\"], [\"2.6     Rejillas Tipo 60-R\", \"C/U\", \"43,00\", \"5,2965\", \"227,75\"], [\"3       SOLERAS Y CUNETAS\", \"\", \"\", \"\", \"\"], [\"3.1     Suministro Y Colocacion Soleras Tipo A\", \"ML\", \"8.180,00\", \"0,8167\", \"6.680,61\"], [\"3.2     Suministro Y Colocacion cunetas triangulares\", \"ML\", \"915,00\", \"1,4724\", \"1.347,29\"]], \"notas\": null}]}"
+}

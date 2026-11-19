@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:38",
+ "costo": 0.000584,
+ "usage": {
+  "completion_tokens": 823,
+  "prompt_tokens": 4199,
+  "total_tokens": 5022,
+  "completion_tokens_details": {
+   "reasoning_tokens": 471
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "7.2 Nuevo Ducto Kennedy de 1.450 mm entre nudos Hyatt y Luz\n\nEsta parte de la solución consiste en agregar a las obras de trasvases ya descritas, un nuevo\ncolector de aguas lluvias, con un diámetro de 1.450 mm, entre el nudo Hyatt y el nudo Luz,\nbajando por Av. Kennedy, por terrenos del Club de Golf, para luego descargar al río Mapocho.\n\n7.3 Prolongación ducto Riesco en 1.450 mm entre Alonso de Córdova y Américo Vespucio\n\nComo complemento a las obras antes descritas, se agrega un colector de 1.450 mm que\ninterfiere las aguas que bajan por Alonso de Córdova y las desvía a un nuevo colector de aguas\nlluvias que bajará por Presidente Riesco, para empalmar con el colector existente de 1.600 mm\nen Américo Vespucio.\n\n7.4 Ingeniería de los Anteproyectos Proyectos\n\nCorresponde al Anteproyecto e ingeniería de detalle de los proyectos de las tres obras antes\ndescritas.\n\n7.5 Ingeniería de Detalle.\n\nCorresponde a la ingeniería detallada a desarrollar para la ejecución de las obras.\n\nSEGURO.\n\nSeguro de Obras Anexo Nº 2.\n\nConsiste en que las obras del Anexo Nº 2 se encontrarán cubiertas por las pólizas de seguro\nactualmente vigentes, sin embargo, habrá un mayor costo por endosos a esos seguros, el que\nasciende a la suma de UF 1.100 (Mil Cien Unidades de Fomento)."
+}

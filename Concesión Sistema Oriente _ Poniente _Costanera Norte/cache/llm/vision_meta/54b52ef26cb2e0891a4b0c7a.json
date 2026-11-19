@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-18 22:12",
+ "costo": 0.000553,
+ "usage": {
+  "completion_tokens": 665,
+  "prompt_tokens": 4196,
+  "total_tokens": 4861,
+  "completion_tokens_details": {
+   "reasoning_tokens": 356
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN GENERAL DE CONCESIONES\n\nI.2. BASES TÉCNICAS\n\n7. En 2.5.3.2 PAVIMENTOS modificado por las Circulares Aclaratorias Nºs 1 y 5, se agrega el siguiente texto, en\nla letra b), al final del segundo párrafo:\n\nNo más de un 15% de las losas de un grupo de 40, podrán presentar grietas angostas de cualquier tipo.\n\nSaluda atentamente a Ud.,\n\nCCL/IJC/JTC/JAF/JSM\nDISTRIBUCION:\n- Todini Costruzioni Generali S.p.A\n- Groupe GTM\n- Bouygues - Egis Consortium\n- Consorcio Autopistas Urbanas S.A. (Sacyr - ACS)\n- Consorcio Ecorutas (Agroman - Cintra)\n- Fomento de Construcción y Contratas S.A. Agencia en Chile\n- Inpregilo S.p.A\n- Concesiones Viales Acciona\n- Grupo Dragados S.A.\n- Hochtief\n- Coordinación de Proyectos de Concesiones\n\nMINISTERIO DE HACIENDA\nSUBSECRETARIA\nOFICINA\nASESORES\nCHILE\n\nCIRCULAR ACLARATORIA Nº6 SISTEMA ORIENTE - PONIENTE 4\nMOP\nCOORDINACION DE PROYECTOS DE CONCESIONES"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:04",
+ "costo": 0.00059,
+ "usage": {
+  "completion_tokens": 850,
+  "prompt_tokens": 4196,
+  "total_tokens": 5046,
+  "completion_tokens_details": {
+   "reasoning_tokens": 26
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "En la eventualidad que el Ministerio de Obras Públicas modifique sus criterios de\nclasificación de vehículos para efectos del cobro de tarifas, la Sociedad Concesionaria\ndeberá acogerse a la nueva clasificación, manteniendo las restantes condiciones\nestablecidas en las Bases de Licitación, en particular, las tarifas asociadas. Esto no dará\nderecho a la Sociedad Concesionaria a alegar indemnizaciones o compensaciones de\nningún tipo por este concepto.\n\nDe conformidad con lo establecido en el artículo 1.14.3.1 de las Bases de Licitación, el\nConcesionario estará facultado para aplicar la Estructura Tarifaria Inicial que se indica en\nla siguiente Tabla, la cual regirá desde la Puesta en Servicio Provisoria de las obras y\nhasta por un plazo máximo de 12 (doce) meses.\n\nTabla: Estructura Tarifaria Inicial\n\nSentido | Tipo de Día | Período | Tipo de Tarifa\nPríncipe de Gales – Los Presidentes | Laboral | 07:30 a 09:30 | TBP\nLos Presidentes - Príncipe de Gales | Laboral | 07:30 a 09:30 | TBP\nPríncipe de Gales – Los Presidentes | Laboral | 17:30 a 19:30 | TBP\nLos Presidentes - Príncipe de Gales | Laboral | 17:30 a 19:30 | TBP\n\nEl resto de los Bloques Tarifarios, no incluidos en la Tabla anterior, se entenderán afectos\na Tarifa Base Fuera de Punta (TBFP).\n\nLa Sociedad Concesionaria podrá modificar la Estructura Tarifaria Inicial y aplicarla a los\nsiguientes Períodos Temporales (o años calendarios), de conformidad con lo establecido\nen el artículo 1.14.3.2 de las Bases de Licitación.\n\nLa Sociedad Concesionaria podrá modificar la Estructura Tarifaria dentro del Período\nTemporal en vigencia, cada tres meses calendario, de acuerdo a lo establecido en el\nartículo 1.14.3.3 de las Bases de Licitación.\n\nDe conformidad con lo establecido en el artículo 1.14.4 de las Bases de Licitación, se\ndefine la Tarifa Base Máxima (T0), en pesos chilenos, como el monto máximo de la Tarifa\nBase Fuera de Punta (TBFP), que está autorizada a cobrar la Sociedad Concesionaria, a\nlos Vehículos Tipo 1 de la Tabla “Clasificación Según Tipo de Vehículo”, que pasen por\nlos Puntos de Cobro autorizados, a partir de la autorización de la Puesta en Servicio\nProvisoria de las obras, de acuerdo a lo indicado en el artículo 1.10.1 de las Bases de\nLicitación.\n\nEl valor del área afecta a cobro de tarifas, de la Tarifa Base Máxima (T0), corresponderá a\n$120 /km, expresado en pesos chilenos de 31 de diciembre del 2013.\n\nPara la determinación de las Tarifas Base Fuera de Punta (TBFP) máximas, por tipo de\nvehículo, se deberá multiplicar la Tarifa Base Máxima (T0) por los factores\ncorrespondientes al tipo de vehículo, indicados en el artículo 1.14.6 de las Bases de\nLicitación.\n\nEl valor de la Tarifa Base Máxima se reajustará a partir del 1º de enero de cada año de\nexplotación o cada vez que se compruebe una inflación acumulada desde la última\nrevisión tarifaria igual o superior al 15%. En este último caso la Tarifa Base Máxima se\nreajustará en un valor igual a dicha inflación acumulada. Para el cálculo de la Tarifa Base\nMáxima reajustada se usará la siguiente expresión:\n\n22"
+}

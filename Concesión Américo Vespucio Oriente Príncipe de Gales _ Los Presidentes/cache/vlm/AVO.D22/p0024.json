@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D22",
+ "pagina": 24,
+ "archivo": "2_adjudicacion/Decreto-de-Adjudicacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 471,
+ "segundos": 5.3,
+ "fecha": "2026-11-23 12:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 305,
+ "frac_rara_vlm": 0.012,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "De conformidad con lo establecido en el artículo 1.14.6 de las Bases de Licitación, para\nefectos del cobro de Tarifas, se deberá considerar el Factor de Tarifas para cada Tipo de\nVehículos que se indican en la Tabla siguiente:\n\nTabla: Factor de Tarifas para cada Tipo de Vehículo\n\nTipo de Vehículo (V) | Clase de Vehículo | Factor (Fv)\n1 | Autos y camionetas con y sin remolque | 1\n2 | Buses y camiones | 2\n3 | Camiones con remolque | 3\n4 | Motos, cuatrimotos y motonetas | 1\n\nDe conformidad con lo establecido en el artículo 1.14.7 de las Bases de Licitación, la\nSociedad Concesionaria podrá cobrar tarifas diferenciadas en los períodos definidos como\nTarifa Base Fuera de Punta y Tarifa Base Punta. En la Tabla siguiente se indican los\nfactores por período.\n\nTabla: Factor de Tarifas por Período\n\nTARIFAS | Factor por Período (λ)\nTarifa Base Fuera de Punta (TBFP) | 1,0\nTarifa Base Punta (TBP) | 2,0\n\nDe conformidad con lo establecido en el artículo 1.14.8 de las Bases de Licitación, la\ntarifa a cobrar por tipo de vehículo, sentido y horario, se calculará considerando la\ndistancia recorrida por el usuario en el área de la vía afecta a cobro de tarifas, de acuerdo\na lo indicado en el artículo 1.13 de las Bases de Licitación. La tarifa máxima a cobrar será\ndeterminada de la siguiente manera:\n\nTc ≤ Tt *di *Fv *λ si Usuario con Tag\n\ndonde,\n\nTc: Tarifa a cobrar al usuario en pesos ($), en el Área de la vía afecta a cobro de\nTarifas indicada en la letra b) del artículo 1.14.1 de las Bases de Licitación,\npara el tipo de vehículo “V”, de acuerdo a la Tabla “Factor de Tarifas para\ncada Tipo de Vehículo”. Deberá ser redondeada a su entero superior más\n\n24"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000565,
+ "usage": {
+  "completion_tokens": 729,
+  "prompt_tokens": 4196,
+  "total_tokens": 4925,
+  "completion_tokens_details": {
+   "reasoning_tokens": 82
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nde tipo pictograma, se considerará una señal disponible si cuenta con al menos un\n60% de su superficie operativa y funcionando. Esta excepción regirá sólo por un\nperíodo consecutivo máximo de 5 horas. Superado ese plazo, la señal se considerará\ndisponible únicamente si cuenta con el 100% de su superficie operativa y\nfuncionando. Señales de texto y/o de cualquier otro tipo se considerarán disponibles\núnicamente si cuentan con el 100% de su superficie operativa y funcionando\ncorrectamente.\n\nEl contenido desplegado correctamente en las señales variables se verificará a partir\ndel registro en el Centro de Control que comanda las señales variables y se\ncontrastará con lo definido en el Proyecto de Ingeniería de Detalle del Sistema de\nSeñalización Variable, según lo indicado en el artículo 2.2.2.17 de las presentes Bases\nde Licitación.\n\nSi existe discrepancia, incertidumbre o ausencia de la información necesaria para la\nconstatación del cumplimiento del estándar de servicio, el Concesionario deberá\nacreditar mediante sus propios medios de control, el cumplimiento del estándar de\nservicio. En caso que el Concesionario no lo pueda acreditar, se entenderá que no\ncumple con este estándar de servicio.\n\n2.4.4.3 COMPONENTE 3: CONTROL DE ACCESO\n\nEl objetivo del control de acceso es regular la entrada de vehículos hacia los túneles y\ntrincheras, en situaciones especiales justificadas, de acuerdo a lo definido en el Plan de\nMedidas de Control de Accidentes o Contingencias durante la Etapa de Explotación,\nseñalado en el artículo 2.6.2 de las presentes Bases de Licitación.\n\nLos dispositivos de control de acceso corresponden a cada una de las barreras de cierre,\nsemáforos y otros dispositivos que se instalen en todas los accesos de entrada de túneles y\ntrincheras.\n\na) Estándar de Servicio [ES4]: que, al menos, el 99,7% de los dispositivos de control\nde acceso se encuentren operativos, para los protocolos de emergencia, gestión de\nincendio y gestión de tráfico definidos para la operación de los túneles y trincheras.\n\nIndicador 4 [I4]: porcentaje mensual de tiempo en que los dispositivos de control de\nacceso se encuentran operativos [ACC].\n\nEl indicador será calculado por la siguiente ecuación:\n\nACCm = 1 / j*n Σ OPEi x100 (9)\nn\ni=1\n\ndonde:\nACCm : Porcentaje mensual de operatividad de los dispositivos de control de\nacceso.\n\nOPEi : Corresponde a los minutos del mes “m” en que un dispositivo de\ncontrol de acceso “i” se encuentra operativo.\n\ni : Es el subíndice que representa el contador de los dispositivos de\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 378"
+}

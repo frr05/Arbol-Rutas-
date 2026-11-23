@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 858,
+  "prompt_tokens": 4196,
+  "total_tokens": 5054,
+  "completion_tokens_details": {
+   "reasoning_tokens": 155
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ne) Registro de todos los eventos, acciones y alarmas ocurridas en una base de datos\núnica, con sistema de auditoría que permita al Inspector Fiscal detectar\nmodificaciones a los registros, así como las acciones realizadas por el Centro de\nControl. Se registrarán adicionalmente las mediciones del Sistema de Detección\nde Concentraciones de Gases y Opacidad indicado en el artículo 2.2.2.20 de las\npresentes Bases de Licitación.\n\nf) Envío de vehículos de emergencia y asistencia a los usuarios, activando los\nprotocolos de emergencia.\n\ng) El Sistema de Control deberá tener planes de contingencia prefijados (automáticos) y\nque el operador activará manualmente según sea la situación, con sistemas de Control\nde Supervisión y Adquisición de Datos (SCADA) mediante interfaces HMI o\nsimilares que permitan un eficaz monitoreo en el Área de Concesión.\n\nDicha interface deberá permitir obtener en todo momento una visión general del\nestado de funcionamiento de todos los sistemas con énfasis en los sistemas ante\nemergencia, con capacidad de revisar sus parámetros más relevantes de\nfuncionamiento y modificar su estado de operación.\n\nComplementariamente el sistema debe emitir señales de atención o alarma, según sea\nel caso, para los operadores sugiriéndole los protocolos predefinidos para dicho\nevento. Además permitirá registrar estadísticas, suministrar informes y gráficas de\ncontrol.\n\nh) Coordinación de labores de rescate efectuadas tanto por la Sociedad Concesionaria\ncomo por Servicios de Emergencias (Bomberos, SAMU, Carabineros, etc.).\n\nAdicionalmente la Sociedad Concesionaria deberá implementar un enlace de datos e\nimágenes con la oficina del Inspector Fiscal que permita revisar en tiempo real imágenes\nde las cámaras instaladas en toda el Área de Concesión, incluyendo túneles y trincheras,\nasí como verificar el estado y funcionamiento de los sistemas al interior de las vías\nsubterráneas. Para lo anterior, el Inspector Fiscal deberá disponer, como mínimo, de la\nvisualización de cuatro cámaras de manera simultánea. Este enlace deberá ser\nimplementado y mantenido a entero cargo, costo y responsabilidad de la Sociedad\nConcesionaria.\n\n2.2.2.22 ANTECEDENTES DE EXPROPIACIONES\n\nPara la realización de las expropiaciones o adquisiciones de los terrenos requeridos por las\nobras contenidas en los Proyectos de Ingeniería de Detalle aprobados por el Inspector\nFiscal y para cualquier otra obra que forme parte del Contrato de Concesión, la Sociedad\nConcesionaria deberá obtener y preparar los Antecedentes de Expropiaciones.\n\nLos Antecedentes de Expropiaciones comprenden todos los antecedentes legales y\nplanimétricos necesarios para perfeccionar el proceso de adquisición de terrenos privados\npor parte del Fisco, sea a través de la expropiación según el procedimiento establecido en\nel D.L. Nº 2186 de 1978, que aprueba Ley Orgánica de Procedimiento de Expropiaciones,\no de alguno de los otros medios que contempla la normativa vigente.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n248"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.000543,
+ "usage": {
+  "completion_tokens": 615,
+  "prompt_tokens": 4196,
+  "total_tokens": 4811,
+  "completion_tokens_details": {
+   "reasoning_tokens": 210
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nc) Políticas y procedimientos.\n\nLa Sociedad Concesionaria deberá proporcionar al MOP un conjunto de políticas y\nprocedimientos operativos, los que deberán tener una cobertura de todos los aspectos\noperacionales de la gestión con clientes considerando, como mínimo:\n\n• El tratamiento de las cuentas.\n\n• Los procedimientos de auditoría.\n\n• Los protocolos de solución a problemas operacionales.\n\n• Los procesos diarios de conciliación de datos.\n\n• La información financiera.\n\n• Las relaciones con clientes.\n\n• El marketing y promociones.\n\n• Las relaciones públicas.\n\nd) Cuentas de clientes.\n\nLa Sociedad Concesionaria deberá considerar las funciones de establecimiento,\nmantenimiento y cierre de cuentas comerciales y privadas de cobro en su Sistema de\nAtención a Clientes.\n\nEl Sistema de Atención a Clientes deberá crear una nueva cuenta, cuando se reciba una\nsolicitud completa, conforme y aprobada. Estas solicitudes contendrán una serie de datos\nobligatorios y otros opcionales, incluyendo la forma de pago.\n\nEl mantenimiento de cuentas se deberá considerar, a lo menos, las siguientes actividades:\n\n• Mantención de cuentas de abonos a futuros cargos.\n\n• Realizar cambios en la información de clientes.\n\n• Suspender, rehabilitar o revocar cualquier cuenta.\n\n• Cierre de contratos de medio de pago electrónicos, a solicitud del cliente.\n\n• Información no financiera.\n\n• Mantención de cuentas de pago vencido.\n\ne) Reclamos de clientes\n\nEl sistema deberá también permitir el manejo eficaz de reclamos o solicitudes de clientes\na través del sistema de respuesta por voz, Internet o de un ejecutivo del Sistema de\nAtención a Clientes. Todas las consultas y reclamos de clientes deberán quedar\ndocumentadas, para fines de auditoría y seguimiento.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n283"
+}

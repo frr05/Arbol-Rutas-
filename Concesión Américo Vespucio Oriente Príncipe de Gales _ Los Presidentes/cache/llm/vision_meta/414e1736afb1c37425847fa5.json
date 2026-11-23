@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000609,
+ "usage": {
+  "completion_tokens": 948,
+  "prompt_tokens": 4196,
+  "total_tokens": 5144,
+  "completion_tokens_details": {
+   "reasoning_tokens": 243
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n1.11.2.7 EXTINCIÓN ANTICIPADA DURANTE LA ETAPA DE\nCONSTRUCCIÓN POR SOBRECOSTOS DERIVADOS\nDE MEDIDAS AMBIENTALES\n\nEl MOP tendrá la facultad de extinguir anticipadamente la Concesión en caso que las\nmedidas ambientales individualizadas en la RCA del EIA del proyecto, que deban\nimplementarse durante la Etapa de Construcción y que sean adicionales a las establecidas\nen las presentes Bases de Licitación y/o en los Antecedentes Referenciales, excedan o\nexcedieren el valor de UF 700.000 (setecientas mil Unidades de Fomento) de\nconformidad a la metodología de valorización contemplada en el artículo 1.12.7.2 de las\npresentes Bases de Licitación.\n\nPara estos efectos, el DGOP con el visto bueno del Ministro de Hacienda, calificará la\nnecesidad de extinguir anticipadamente la Concesión por esta causal, lo que será\ncomunicado mediante carta certificada a la Sociedad Concesionaria y a los acreedores\nprendarios, en la cual se informará la fecha en que la Sociedad Concesionaria deberá dejar\nde desarrollar las actividades de estudios u obras asociadas a la Etapa de Construcción.\n\nEl MOP pagará a la Sociedad Concesionaria una indemnización (IND), en UF, dentro de\nun plazo no superior a los 18 (dieciocho) meses contados desde la calificación de\nextinción anticipada de la concesión por parte del DGOP. Este monto de indemnización\nse entiende como avaluación anticipada de perjuicios, no teniendo derecho la Sociedad\nConcesionaria a indemnizaciones o compensaciones adicionales por este concepto.\n\nPara dicho efecto, dentro de los 20 (veinte) días siguientes a la fecha de comunicación a\nque se refiere el párrafo segundo del presente artículo, el Concesionario presentará\nmediante carta certificada dirigida al Director General de Obras Públicas los antecedentes\nfidedignos, que disponga a esa fecha, que permitan justificar el monto de la\nindemnización, los que deberán presentarse respaldados en registros contables. Estos\nantecedentes deberán ser completados a la fecha en que el Concesionario deje de\ndesarrollar las actividades de estudios u obras asociadas a la Etapa de Construcción de la\nconcesión.\n\nEn caso que el Concesionario no cumpliere en tiempo y forma con lo dispuesto en el\npárrafo anterior, el monto de la indemnización se determinará por el MOP en base a los\nantecedentes disponibles con que este ministerio contare.\n\nLos antecedentes deberán incluir lo siguiente:\n\nA) Valor Futuro de las Inversiones\n\nPara la definición del Valor Futuro de las inversiones, deberá considerar:\n\nINV_i = CC_i + PSC_i - PMOP_i\n\nDonde:\n\nINV_i: Corresponderá a las inversiones que efectivamente se hayan realizado en el mes\n“i” para la prestación del servicio de construcción conforme al Contrato de\nConcesión, valorizadas en UF, excluidos los gastos financieros.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n160"
+}

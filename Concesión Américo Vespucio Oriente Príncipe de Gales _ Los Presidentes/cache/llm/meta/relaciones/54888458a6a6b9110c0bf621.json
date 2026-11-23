@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:36",
+ "costo": 0.000459,
+ "usage": {
+  "completion_tokens": 362,
+  "prompt_tokens": 3870,
+  "total_tokens": 4232,
+  "completion_tokens_details": {
+   "reasoning_tokens": 245
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.6.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P17\"], \"donde_dice\": \"haciendo entrega, cuando corresponda, de las denuncias que se hubieran producido Este informe deber\\u00e1 ser entregado dentro\", \"debe_decir\": \"haciendo entrega, cuando corresponda, de las denuncias que se hubieran producido. Este informe deber\\u00e1 ser entregado dentro\"}]}"
+}

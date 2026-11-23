@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.000577,
+ "usage": {
+  "completion_tokens": 785,
+  "prompt_tokens": 4196,
+  "total_tokens": 4981,
+  "completion_tokens_details": {
+   "reasoning_tokens": 169
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 34: Exigencias para la Integridad y Funcionalidad de los Sistemas de\nContención\n\nE_i | Exigencias | | Consideraciones\nE1 | Sistema de Contención | Íntegro | Todos los elementos que forman parte del sistema de contención deberán estar presentes, de acuerdo a lo registrado en el Sistema BIM. Los elementos deben estar alineados, limpios, y con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, óxido, grietas, deformaciones ni pérdidas de material.\nE2 | Barreras de contención | Funcional | La cara de la plancha de la barrera que da hacia las pistas de circulación deberá tener su recubrimiento de protección en buen estado y limpio, sin rayas u otro elemento que impida una buena visión de la barrera. Sus partes reflectantes deberán estar completas, limpias y en buen estado.\n\nTodas las exigencias establecidas en la Tabla N° 34 anterior deben ser cumplidas por\nel Concesionario, en toda el Área de Concesión y durante toda la explotación. Si la\nexigencia “i” ha sido cumplida adoptará el valor 1, en caso contrario adoptará el valor\n0.\n\nIndicador 7 [I7]: porcentaje mensual de cumplimiento de las exigencias de\nintegridad y funcionalidad de los sistemas de contención [CON].\n\nEl valor del indicador será calculado por la siguiente ecuación:\n\nCON_m = sum_{k=1}^{g} sum_{h=1}^{n} prod_{i=1}^{e} E_{i,h,k} / g * n x100 (7)\n\ndonde:\n\nCON_m : Porcentaje mensual de integridad y funcionalidad de los sistemas de\ncontención.\n\nE_{i,h,k} : Corresponde al valor adoptado por la exigencia “i” de los elementos de\ncontención en cada hectómetro fijo “h”, durante la hora “k”.\n\ni : Es el sub índice que representa el contador de las exigencias.\n\nk : Es el sub índice que representa el contador de las horas del mes “m”.\n\nh : Es el sub índice que representa el contador de los hectómetros fijos.\n\ng : Número total de horas del mes “m”.\n\ne : Número total de exigencias definidas para este indicador.\n\nn : Número total de hectómetros fijos.\n\nEl resultado que se obtiene al aplicar la ecuación (7) descrita anteriormente se\ndenominará “valor del indicador CON” [V CON] y será expresado con un decimal. A\npartir del valor de este indicador, durante el mes “m”, se determinará el nivel de\ncumplimiento del estándar de servicio.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 351"
+}

@@ -1,0 +1,50 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 248,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 19: Valores Máximos Permitidos de Contaminante",
+   "encabezados": [
+    "Contaminante",
+    "Parámetro",
+    "Tiempo de Observación",
+    "Valores Máximos Permitidos",
+    "Valores Máximos Permitidos"
+   ],
+   "filas": [
+    [
+     "Monóxido de Carbono CO",
+     "Contenido promedio en todo el túnel",
+     "15 minutos",
+     "70 ppm",
+     "103 mg/m³"
+    ],
+    [
+     "Monóxido de Carbono CO",
+     "Contenido promedio en todo el túnel",
+     "30 minutos",
+     "50 ppm",
+     "57 mg/m³"
+    ],
+    [
+     "Dióxido de Nitrógeno NO₂",
+     "Contenido promedio en todo el túnel",
+     "15 minutos",
+     "0,4 ppm",
+     "752 µg/m³"
+    ],
+    [
+     "Opacidad",
+     "Contenido en cualquier punto del túnel",
+     "Valor Instantáneo",
+     "5×10⁻³m⁻¹",
+     "≈ 500 µg/m³ (PM 10)"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:47",
+ "costo": 0.000576,
+ "usage": {
+  "completion_tokens": 783,
+  "prompt_tokens": 4195,
+  "total_tokens": 4978,
+  "completion_tokens_details": {
+   "reasoning_tokens": 168
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN DE CONCESIONES\n\n4. REQUISITOS DE LOS INTERESADOS\n\n4.1. Requisitos Generales de los Interesados\n\nPodrán solicitar la inscripción en el REI las personas naturales o jurídicas, nacionales o\nextranjeras, individualmente o formando parte de un grupo, que hayan adquirido las\npresentes Bases de Precalificación y que cumplan los requisitos exigidos en ellas.\n\nEn caso de un grupo de interesados bastará con que uno de los integrantes del grupo\nadquiera las presentes Bases.\n\nPara todos los efectos del proceso de precalificación se les dará la denominación de\n\"Interesado\" o \"Grupo Interesado\", según corresponda.\n\nSi precalifica un grupo interesado y posteriormente participa en la licitación de los\nproyectos de concesiones de Américo Vespucio Oriente, éste deberá presentarse a la\nlicitación como \"Grupo Licitante\" entendiéndose por tal, un conjunto de personas\nnaturales o jurídicas que se presentan a un licitación acompañando una sola oferta,\nsiendo la responsabilidad de cada uno de ellos indivisible y solidaria.\n\nUna misma persona natural o jurídica no podrá formar parte directa o indirecta de más de\nun grupo, ni presentarse individualmente y formando parte de un grupo simultáneamente.\nAsimismo, dos o más personas, naturales o jurídicas, relacionadas, no podrán presentar\nindividualmente más de una solicitud de precalificación.\n\n4.2. Requisitos Económicos y Financieros de los Interesados\n\nLos interesados o grupos interesados que soliciten su inscripción en el Registro Especial\nInternacional deberán acreditar, en el último ejercicio contable anterior a la fecha de\nsolicitud, un patrimonio contable mínimo de $110.000.000.000 (ciento diez mil millones de\npesos chilenos).\n\nLas agencias chilenas de sociedades extranjeras debidamente constituidas en Chile que\nse presenten individualmente a la precalificación o formando parte de un grupo\ninteresado, podrán acreditar su patrimonio a través de la matriz.\n\nCuando se trate de empresas que preparan estados financieros individuales y\nconsolidados, el cálculo del Patrimonio se basará en los estados financieros consolidados\ncon las notas explicativas correspondientes.\n\nSi se trata de empresas de reciente formación (menos de tres años) creadas para\nproyectos de inversión de infraestructura, o cuyo objeto social sea la inversión en\nproyectos de concesión de obra pública, que no puedan acreditar por sí mismas dicho\npatrimonio, se tendrán en cuenta los estados financieros de sus socios directos, quienes\ndeberán acreditar el patrimonio mínimo. La misma norma se aplicará a aquellas filiales\n\nBASES DE PRECALIFICACIÓN. PROYECTOS DE CONCESIONES DE AMÉRICO VESPUCIO ORIENTE\nMINISTERIO DE HACIENDA DIRECCION DE PRESUPUESTOS DIVISION FINANZAS PUBLICAS"
+}

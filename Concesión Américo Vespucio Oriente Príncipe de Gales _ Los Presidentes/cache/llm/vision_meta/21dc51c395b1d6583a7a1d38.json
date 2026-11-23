@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:01",
+ "costo": 0.000621,
+ "usage": {
+  "completion_tokens": 1008,
+  "prompt_tokens": 4196,
+  "total_tokens": 5204,
+  "completion_tokens_details": {
+   "reasoning_tokens": 516
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "319. En general con las compensaciones por plazo:\n\nToda extensión de plazo tiene un costo de operación asociado, por lo que las compensaciones deben ser ajustadas con un factor de riesgo.\n\nAclarar tratamiento contable y tributario, la compensación se trata como ingreso adicional o como cuenta por cobrar, si es lo segundo, el factor de ajuste también debiese considerar los impuestos de ese ingreso adicional.\n\nRespuesta:\n\nPara el tratamiento contable y tributario, remítase a las Normas Internacionales de Información Financiera (NIIF) que se encuentran vigentes en Chile. Su sugiere revisar NIC 12, referida al Impuesto a las ganancias. También se sugiere revisar documento “Normativa del Sistema de Contabilidad General de la Nación”.\n\n320. Tasa descuento VPI muy baja, en AVO1 era 7%.\n\nEsto es una preocupación mayor si se genera compensación por riesgo de sobrecosto, se remunera el 5% real un sobrecosto en capex cuando la tasa exigida al proyecto es mayor. Proponemos bajar el ITC y subir la tasa de descuento\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.7.6.1 de las Bases de Licitación.\n\n321. General:\n\nAjuste VPI por riesgo sobrecosto: dependiendo de la estimación de tráfico, ver la posibilidad de extender el plazo para alcanzar el ITC ajustado.\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.7.6.1 de las Bases de Licitación.\n\n322. Artículo 1.7.7.3\nSe solicita aclarar si puede haber cambios en la composición del Grupo Licitante Adjudicatario.\n\nRespuesta:\n\nRemítase a lo establecido en los artículos 21 de la Ley de Concesiones de Obras Públicas, 30 y 65 de su Reglamento, y a lo dispuesto en el artículo 1.7.7.3 de las Bases de Licitación.\n\n323. Artículo 1.7.7.4\nSugerimos limitar la discrecionalidad para aceptar la reducción del capital de la Sociedad Concesionaria.\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.7.7.4 de las Bases de Licitación.\n\n324. Artículo 1.7.8\nPrecisar si proveedores de cobertura también son considerados como financistas para efectos de constituir la prenda.\n\n81"
+}

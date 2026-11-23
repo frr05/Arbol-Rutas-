@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:01",
+ "costo": 0.000593,
+ "usage": {
+  "completion_tokens": 866,
+  "prompt_tokens": 4196,
+  "total_tokens": 5062,
+  "completion_tokens_details": {
+   "reasoning_tokens": 21
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "Respuesta:\n\nLos planos señalados corresponden a antecedentes de carácter informativo puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en tal carácter, y no forman parte de ninguno de los Antecedentes Referenciales señalados en el artículo 1.4.3 de las Bases de Licitación, ni de los documentos que forman parte del contrato de concesión.\n\n453. Artículo 1.4.3\nCon relación a las Secciones Transversales en Ramales de Conectividad, se solicita aclaración de cuales secciones tipo se deberán considerar para este proyecto, ya que existe información contradictoria en diferentes fuentes:\n\na. En Artículo 3.5 del documento Memoria Técnica - Septiembre 2016 señala que el perfil tipo es de 6,2 m, y consiste en una calzada de 5,2 m + berma de 0,5 m = 5,7 m, + 0,5 m pasillo peatonal. En la Figura W 3 que acompaña al texto se indica que dicho perfil sería un perfil único ya que se aplicará en Ramales de Conexión HACIA o DESDE la superficie.\n\nb. En antecedentes proporcionados del proyecto elaborado por Geoconsult + Amec, en grupo de planos códigos 2644-PLA-021 al 2644-PLA-033 se identifican diversos perfiles tipo, pero hace una distinción :\n\ni. Si el ramal corresponde a un ingreso al túnel el perfil mide 7,15 m (calzada 5,5 m + 2 bermas de 0,5 = 6,5 m, +pasillo 0,65 m).\nii. Si el ramal es de salida del túnel el perfil mide 8,65 m (calzada en 2 pistas de 3,5 m + 2 bermas de 0,5 m = 8,0 m, + 0,65 m de pasillo peatonal).\n\nc. En antecedentes correspondientes al proyecto de AVO 1, en revisión O aprobado por el MOP, se aprecia una situación mixta:\n\ni. Existen ramales de ingreso y salida que poseen una sección tipo de 6,35 m consistente en calzada en 3,5 m + berma interna de 0,6 m + berma externa de 1,5 m = 5,6 m, + pasillo peatonal de 0,75 m.\nii. Existe salida del túnel en DM 8.100 que posee una sección de 7,5 m, que consiste en 2 pistas de 3,25 m + 2 bermas de 0,50 = 7,5 m, no posee pasillo peatonal.\n\nSolicitamos aclarar la sección tipo a considerar en el proyecto.\n\nRespuesta:\n\nRemítase a lo establecido en las Bases de Licitación, en especial a lo indicado en el artículo 2.2.2.3 y al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017. En relación al Estudio de Amec Cade y de AVO 1 corresponden a antecedentes de carácter informativo y que no forman parte de ninguno de los Antecedentes Referenciales señalados en el artículo 1.4.3 de las Bases de Licitación, ni de los documentos que forman parte del contrato de concesión.\n\n454. Artículo 1.4.3\nSe menciona la continuidad de Av. El Valle con estructura sobre la línea 4 del Metro. Solicitamos el mayor detalle posible con respecto al gálibo vertical mínimo resultante exigido para Línea 4 por Metro.\n\nRespuesta:\n\nRemítase a la información disponible en Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.\n\n108"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.00054,
+ "usage": {
+  "completion_tokens": 493,
+  "prompt_tokens": 4410,
+  "total_tokens": 4903,
+  "completion_tokens_details": {
+   "reasoning_tokens": 202
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Dm Base\", \"Longitud Ramal\", \"Sentido\", \"Descripci\\u00f3n\"], \"filas\": [[\"9.176,10\", \"507,90\", \"Norte-Sur\", \"Entrada desde Tobalaba/Rosita Renard\"], [\"9.430,50\", \"672,10\", \"Sur-Norte\", \"Salida hacia Tobalaba\"], [\"9.440,50\", \"733,20\", \"Norte-Sur\", \"Salida hacia superficie de A. Vespucio, cercana a Estrella Solitaria\"], [\"11.411,10\", \"626,90\", \"Norte-Sur\", \"Entrada desde superficie de A. Vespucio, cercana a Blest Gana\"], [\"10.868,00\", \"532,00\", \"Sur-Norte\", \"Entrada desde superficie de A. Vespucio, cercana a Los Orientales\"]], \"notas\": \"Nota: Los Dm Base son aproximados y corresponden al punto de empalme del ramal con la calzada expresa, esto es, el punto de inicio de la pista de cambio de velocidad para el caso de las entradas, y el t\\u00e9rmino de \\u00e9stas para el caso de las salidas.\"}]}"
+}

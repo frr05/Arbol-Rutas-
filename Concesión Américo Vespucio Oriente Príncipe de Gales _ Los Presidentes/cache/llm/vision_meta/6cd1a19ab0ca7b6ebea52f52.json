@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000503,
+ "usage": {
+  "completion_tokens": 308,
+  "prompt_tokens": 4410,
+  "total_tokens": 4718,
+  "completion_tokens_details": {
+   "reasoning_tokens": 163
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 6: Plazos M\\u00e1ximos y Porcentajes M\\u00ednimos de las Declaraciones de Avance de Obras\", \"encabezados\": [\"Plazo M\\u00e1ximo meses (1)\", \"Porcentaje de Avance\"], \"filas\": [[\"10\", \"5%\"], [\"24\", \"40%\"], [\"32\", \"60%\"], [\"39\", \"80%\"]], \"notas\": \"Nota: (1) Los plazos antes indicados se contabilizar\\u00e1n a partir del inicio de las obras.\"}]}"
+}

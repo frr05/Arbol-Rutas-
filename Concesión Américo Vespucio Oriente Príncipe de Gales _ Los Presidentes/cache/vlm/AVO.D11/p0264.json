@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 264,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 677,
+ "segundos": 5.4,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 429,
+ "frac_rara_vlm": 0.014,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEn cualquier caso, el Concesionario será el único responsable que el Sistema de Cobro de\nPeaje a utilizar cumpla con los requisitos establecidos en las presentes Bases de\nLicitación.\n\n• Sistema de Comunicaciones: El Sistema de Comunicaciones será el encargado de\ntransportar toda la información entre los distintos niveles. Las labores del Sistema\nde Comunicación deberán abarcar también las necesidades de los servicios\nGestión de Tráfico, Funcionamiento y Operación del Área de Atención de\nEmergencias y Asistencia en Ruta, señalados en los artículos 2.4.4 , 2.4.5.1 y\n2.4.5.2 de las presentes Bases de Licitación, respectivamente. El Sistema de\nComunicaciones deberá asegurar un nivel de confiabilidad e independencia para la\nTecnología de Cobro de Peaje Electrónico, de manera que sea lo más inmune\nposible a los agentes externos.\n\n2.2.3.3 REQUERIMIENTOS MÍNIMOS DE OPERACIÓN\n\nLos requerimientos generales que a continuación se describen son los mínimos aceptables\npara la Tecnología de Cobro de Peaje Electrónico a desarrollar.\n\n2.2.3.3.1 RESPECTO A LA TECNOLOGÍA DE\nCOMUNICACIONES “ANTENA – TRANSPONDER”\n\nPara la identificación automática de vehículos se deberá utilizar una tecnología de\ncomunicaciones de corto alcance o DSRC (Dedicated Short Range Communication),\ncaracterizada por un limitado rango de acción, circunscrito al lugar en que se encuentra el\nPunto de Cobro y que garantice la compatibilidad con otras instalaciones con igual\nTecnología de Cobro de Peaje Electrónico, es decir, que con el mismo TAG o\nTransponder se pueda efectuar el cobro de peaje en dichas instalaciones.\n\nEl protocolo de este tipo de comunicación deberá ser abierto, entendiéndose por tal, aquél\nen que el acceso y uso de la comunicación completa Antena - Transponder es de dominio\npúblico, incluyendo los comandos y mensajes definidos, sin pago de licencias, derechos o\nalguna otra clase de contribución, para los TAG o Transponders, antenas e interrogadores.\n\nSolamente serán aceptables las tecnologías abiertas que cumplan con lo indicado a\ncontinuación:\n\n• Las condiciones de aplicación de la tecnología DSRC, en la Tecnología de Cobro de\nPeaje Electrónico especificado, debe cumplir en su totalidad con lo estipulado en el\ndocumento ST1 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Especificación\npara la Interoperabilidad en la Transacción Antena-Transponder”.\n\n• La tecnología de comunicaciones Antena - Transponder deberá contar, al momento de\nsu implementación, a lo menos, con dos fabricantes no relacionados entre sí, capaces de\nsuministrar equipos compatibles al momento de su implementación.\n\n• Deberá considerar la existencia de un vínculo directo entre un determinado vehículo y\nun TAG o Transponder; y\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 255"
+}

@@ -1,0 +1,51 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 203,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:08",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 15: Porcentaje de Cobro de Tarifa en el/los Puntos de Cobro",
+   "encabezados": [
+    "Fila",
+    "Disminución de la Velocidad de Circulación (%)",
+    "Rugosidad de las pistas de las calzadas IRI (m/km)",
+    "% de cobro máximo de la tarifa vigente"
+   ],
+   "filas": [
+    [
+     "1",
+     "Condiciones en que operaba la concesión previa a la ocurrencia de la Catástrofe",
+     "Condiciones en que operaba la concesión previa a la ocurrencia de la Catástrofe",
+     "100%"
+    ],
+    [
+     "2",
+     "10 – 40",
+     "3,6 – 4,5",
+     "75%"
+    ],
+    [
+     "3",
+     "41 – 60",
+     "4,6 – 5,0",
+     "50%"
+    ],
+    [
+     "4",
+     "61 – 80",
+     "5,1 – 5,4",
+     "25%"
+    ],
+    [
+     "5",
+     "81 – 100",
+     "5,5 o superior",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

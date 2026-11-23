@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 293,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 666,
+ "segundos": 9.1,
+ "fecha": "2026-11-23 11:54",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 458,
+ "frac_rara_vlm": 0.008,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nf) Estado de cuentas.\n\nEl sistema deberá contar con una aplicación que permita visualizar en la pantalla un\nnúmero de cuenta o un rango de números de cuentas. La pantalla deberá mostrar las\ntransacciones del mes en curso, tanto de cargos como de pagos, de las cuentas\nespecificadas. Dicho sistema deberá contar con una aplicación que permita gestionar las\ncuentas de los usuarios.\n\nLas modificaciones serán marcadas con las alteraciones, identificando al operador, pero\nlos datos originales deberán permanecer respondiendo al principio de no-alterabilidad de\nla información.\n\ng) Procesamiento de transacciones.\n\nSe deberá considerar que el Sistema de Atención a Clientes tendrá que verificar\nautomáticamente la validez de todos los pares las transacciones provenientes del Nivel\nCentral. Cualquier transacción que sea invalidada por procesos automáticos, será marcada\npara su posterior análisis en los procesos de conciliación de datos, la marca deberá\ncontener el código específico de la falla. Para las transacciones aprobadas, el sistema\ndeberá continuar procesándola hasta completar el ciclo.\n\nLas transacciones que correspondan a TAG o Transponders perdidos, robados o inválidos,\ndeberán ser registradas en una cuenta especial pero sin perder la identidad de la cuenta a\nla que pertenecían, dicha cuenta especial deberá contener todos los cargos, pero no se\nprocederá a su facturación. Sólo personal del MOP podrá conciliar dicha cuenta.\n\nLas transacciones de infractores, deberán ser discriminadas por causa, y contener las\nimágenes del infractor. Las transacciones que sean irrecuperables por cualquier motivo,\ncomo vehículo robado, vehículo sin placa patente, etc., deberán ser ingresadas a otra\ncuenta especial, que al igual que la anterior, deberá contener todos los cargos, pero no se\nprocederá a su facturación, solo personal del MOP podrá conciliar dicha cuenta.\n\nEn todo caso, ninguna transacción podrá ser borrada del sistema en forma automática o\nmanual, cada transacción deberá ser asociada a una cuenta normal o especial. Las\ntransacciones de Usuarios Poco Frecuentes, deberán ser cargadas en sus respectivas\ncuentas, que no tendrán asignado un TAG o Transponder.\n\nLas transacciones no deben presentar anomalías que puedan ocurrir en las pistas como\ntransacciones duplicadas, transacciones sin origen trazable, transacciones casi\nsimultáneas, etc., las cuales deben ser resueltas a Nivel de Punto de Cobro y Nivel\nCentral.\n\nh) Procesamiento de avisos de cobranza.\n\nSe deberá considerar que los avisos de cobranza y/o facturación, así como los estados de\ncuenta se realizarán en forma programada. Sin embargo, el sistema deberá considerar la\nfacilidad de emitir una factura o un estado para una o más cuentas a solicitud.\n\nLos procesos de avisos o facturación deberán generar archivos inalterables, para auditoría\ntanto por parte del MOP como de la Sociedad Concesionaria. Se deberá considerar\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n284"
+}

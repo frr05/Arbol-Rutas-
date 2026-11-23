@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:42",
+ "costo": 0.000462,
+ "usage": {
+  "completion_tokens": 319,
+  "prompt_tokens": 3980,
+  "total_tokens": 4299,
+  "completion_tokens_details": {
+   "reasoning_tokens": 166
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.3.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"texto_nuevo\": null, \"donde_dice\": \"en el Sistema BIM, de acuerdo a lo establecido en el art\\u00edculo 1.9.1.2.3 de las presentes Bases de Licitaci\\u00f3n.\", \"debe_decir\": \"en el Sistema BIM, de acuerdo a lo establecido en el art\\u00edculo 1.9.1.3 de las presentes Bases de Licitaci\\u00f3n.\", \"numero_nuevo\": null}]}"
+}

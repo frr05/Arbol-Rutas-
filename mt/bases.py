@@ -52,10 +52,14 @@ def leer_estructura(p: Proyecto) -> dict:
 
 
 def documento_bases(p: Proyecto) -> Documento:
-    for d in p.documentos:
-        if d.subtipo.lower().startswith("bases licitacion"):
-            return d
-    raise ValueError(f"{p.id}: el INDICE no tiene un documento 'bases licitacion'")
+    """Las Bases de Licitación. Si el INDICE también rotula como 'bases licitacion' las bases de precalificación
+    (AVO), se saltan: son otro procedimiento (`actos.es_precalificacion`)."""
+    from .actos import es_precalificacion
+
+    candidatos = [d for d in p.documentos if d.subtipo.lower().startswith("bases licitacion")]
+    if not candidatos:
+        raise ValueError(f"{p.id}: el INDICE no tiene un documento 'bases licitacion'")
+    return next((d for d in candidatos if not es_precalificacion(d)), candidatos[0])
 
 
 def paginas_bases(p: Proyecto, doc_id: str) -> tuple[int, int]:

@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 411,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 535,
+ "segundos": 5.1,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 288,
+ "frac_rara_vlm": 0.02,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 61: Factores de Ponderación del Nivel de Cumplimiento de\nlos Estándares de Servicio de Gestión de Tráfico\n\nComponente | N°\nEstándar\nde Servicio\n(ESi) | Factor de\nPonderación\n(PEi)\nComponente 1: Disponibilidad de la Vía | ES1 | PE1 = 100%\nComponente 2: Señalización Variable | ES2 | PE2 = 50%\n | ES3 | PE3 = 50%\nComponente 3: Control de Acceso | ES4 | PE4 = 100%\n\nc) Nivel de Prestación del Servicio de Gestión de Tráfico: se calculará mediante\nla siguiente ecuación.\n\nNPSG= (C1xPC1)+(C2xPC2)+(C3xPC3) (4)\n\nd) Factores de Ponderación de cada Componente\n\nLa Tabla N° 62 muestra los factores de ponderación de cada componente\nasociado al Servicio de Gestión de Tráfico. Estos factores permiten establecer\nla importancia relativa de cada componente con respecto al cálculo del Nivel\nde Prestación del Servicio de Gestión de Tráfico.\n\nTabla N° 62: Factores de Ponderación del Nivel de Prestación del Servicio de Gestión de\nTráfico\n\nNivel de Prestación del Servicio | Componente\n(Ci) | Factor de\nPonderación\n(PCi)\n[NPSG]: Nivel de Prestación del\nServicio de Gestión de Tráfico | C1: Disponibilidad de la Vía | PC1 = 50%\n | C2: Señalización Variable | PC2 = 35%\n | C3: Control de Acceso | PC3 = 15%\n\n2.4.6.4 NIVEL DE PRESTACIÓN DE LOS SERVICIOS\nESPECIALES OBLIGATORIOS\n\nEl Nivel de Prestación de los Servicios Especiales Obligatorios, se determinará\nmensualmente a partir del Nivel de Prestación del Servicio de Asistencia en Ruta, del\nServicio de Atención de Usuarios y del Servicio de Gestión de Cobro y Facturación a\ntravés de la siguiente ecuación:\n\nNPSE = 0,45xNPSR + 0,30xNPSU + 0,25xNPSF (5)\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 402"
+}

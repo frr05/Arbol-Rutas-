@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 402,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 498,
+ "segundos": 4.4,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 344,
+ "frac_rara_vlm": 0.041,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 54: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V DOA] (%) | Nivel de cumplimiento del estándar de servicio [CE8]\nDOA = 100 | 100%\nDOA < 100 | 0%\n\nMétodo de Constatación [MC8]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N° 4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de apertura y cierre de los sistemas de atención de público de cada una de las oficinas.\n\nh) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de los días del mes.\n\nIndicador 9 [I9]: porcentaje mensual de disponibilidad del canal telefónico [DCT].\n\nEl indicador será calculado por la siguiente ecuación:\n\nDCT = NDCT / n9 *100\n\ndonde:\n\nNDCT : Es el total de días que se cumplió con la disponibilidad definida para el canal telefónico\n\nn9 : Es el total de días del mes “j”\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DCT” [V DCT] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 99,5%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 98,0% y a su vez inferior al 99,5%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 98,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N° 55 se detalla los valores que puede alcanzar el estándar de servicio.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 393"
+}

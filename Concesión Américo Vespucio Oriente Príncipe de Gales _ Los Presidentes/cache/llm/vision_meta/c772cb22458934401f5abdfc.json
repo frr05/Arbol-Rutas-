@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.00055,
+ "usage": {
+  "completion_tokens": 651,
+  "prompt_tokens": 4196,
+  "total_tokens": 4847,
+  "completion_tokens_details": {
+   "reasoning_tokens": 64
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Detección de Vehículos: deberá tener una precisión de detección superior al 99,9%\n\n• Resolución de Espaciado: deberá distinguir entre dos vehículos que viajan hasta a\n100 km/hr con el segundo vehículo 0,6 m. detrás del primero, con un mínimo de\n25 cm a 40 km/hr\n\n• Detección de Barra de Remolque: deberá ser capaz de detectar una barra de\nremolque de 5 cm. de ancho entre un vehículo y un remolque separados por un\nmínimo de 61 cm. para velocidades de hasta 160 km por hora.\n\n• Espaciado Paralelo de los Vehículos: deberá distinguir entre vehículos que viajan\nparalelos con una separación mínima de 50 cm a 60 km/hr y de 1,0 m para 100\nkm/hr.\n\n• Detección bajo cruce: deberá ser capaz de detectar correctamente vehículos que se\nmuevan con un ángulo de +/- 40° de su eje central a 60 km/hr y de +/- 10° para 160\nkm/hr.\n\n• Detección de Inicio del Vehículo: deberá proporcionar un disparador de detección\ndel parachoques delantero para obtener automáticamente una imagen de la placa\nde patente del vehículo.\n\n• Detección de Fin del Vehículo: deberá proporcionar un disparador de detección\ndel parachoques trasero para obtener automáticamente una imagen de la placa de\npatente del vehículo.\n\n• Detección de Altura Mínima: deberá omitir los objetos detectados con altura\ninferior a 0,5 m.\n\n• Posición en la Pista: deberá proporcionar datos de la posición del vehículo.\n\n• Velocidad Vehicular: deberá proporcionar la velocidad del vehículo con un +/-\n10% de error.\n\n• Autoprueba: deberá tener la capacidad continua de autoverificación.\n\n• Calibración Automática: deberá tener la capacidad de calibración automática al ser\nencendido.\n\n- Subsistema de Infracciones\n\n• El equipamiento necesario para hacer uso de imágenes optimizadas y/o múltiples,\nque sirvan para la captura y persecución de infractores de tráfico. El subsistema\ndeberá asegurar una captura superior al 99% en la captación de placas patentes\nlegibles para revisión humana.\n\n• El subsistema deberá contar con las herramientas de reconocimiento de placas de\npatentes, como algoritmos de OCR (reconocimiento de caracteres) capaces de leer\nautomáticamente más del 70% de las patentes de todos los vehículos en todas las\ncondiciones de iluminación.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 294"
+}

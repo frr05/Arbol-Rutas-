@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.000528,
+ "usage": {
+  "completion_tokens": 529,
+  "prompt_tokens": 4223,
+  "total_tokens": 4752,
+  "completion_tokens_details": {
+   "reasoning_tokens": 280
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.5,
+ "truncado": false,
+ "texto": "En el artículo 3.2. “Fecha Máxima de Recepción de Solicitudes y Cierre del Registro”,\npreviamente modificado por las Circulares Aclaratorias N° 1 y N° 2, se reemplaza el primer\npárrafo por el siguiente:\n\n“El Ministerio de Obras Públicas recibirá solicitudes de inscripción en el Registro Especial\nInternacional de aquellos interesados que deseen postular, desde la fecha de apertura\nindicada en el artículo 3.1 de las presentes Bases de Precalificación, hasta el día 28 de\noctubre de 2011.”\n\nII. COMUNÍQUESE a los interesados, a la Oficina de Partes de la DGOP y a los demás\nServicios correspondientes.\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE\n\nJORGE ALE YARAD\nIngeniero Civil Industrial\nDirector General de Obras Públicas\n\nSusana Cáceres Araya\nAbogado\n\nLUIS G. VARELA ZAPALA - ING. CIVIL\nDPTO. FISCALIZACION DE CONTRATOS\nDE OBRAS Y CONSULTORIAS DGOP\n\n3"
+}

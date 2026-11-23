@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:42",
+ "costo": 0.000319,
+ "usage": {
+  "completion_tokens": 525,
+  "prompt_tokens": 2141,
+  "total_tokens": 2666,
+  "completion_tokens_details": {
+   "reasoning_tokens": 397
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.7.1.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P11\"], \"donde_dice\": \"lo dispuesto en la Ley N\\u00b019.821 y sus modificaciones; el art\\u00edculo 3 del D.S. N\\u00b0 351\", \"debe_decir\": \"lo dispuesto en la Ley N\\u00b019.821; el art\\u00edculo 3 del D.S. N\\u00b0351\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.000548,
+ "usage": {
+  "completion_tokens": 644,
+  "prompt_tokens": 4196,
+  "total_tokens": 4840,
+  "completion_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Se modifica el Anexo N°5 \"Formulario de Identificación de Aportes\", de la siguiente manera:\n\nANEXO N°5\n\n\"PRECALIFICACIÓN PROYECTOS DE CONCESIONES DE AMÉRICO VESPUCIO ORIENTE\"\n\nFORMULARIO DE IDENTIFICACIÓN DE APORTES ¹\n(Los montos deben ser expresados en moneda nacional al 31 de diciembre del año respectivo)\n\nNOMBRE DEL INTERESADO / GRUPO INTERESADO: ________________________________________\n\nNombre del Integrante del Grupo | Participación (%) (A) | Patrimonio Ponderado (millones de pesos) (B) | Patrimonio Total Individual (millones de pesos) (C)\n1 |  |  | \n2 |  |  | \n3 |  |  | \n4 |  |  | \n5 |  |  | \n6 |  |  | \n7 |  |  | \n8 |  |  | \n9 |  |  | \nTOTALES |  |  | \nNOTAS:\n\n(A) Corresponde al porcentaje del patrimonio total que cada uno de los integrantes aporta al grupo interesado, la suma de todos los asociados debe ser un 100%.\n\n(B) Corresponde a la multiplicación de (A) por $110.000.000.000 (Ciento diez mil millones de pesos chilenos).\n\n(C) Corresponde al patrimonio total individual de cada uno de los integrantes del grupo interesado. Se deberá cumplir para cada asociado que (C) sea mayor o igual a (B).\n\n________________________________________\nRepresentante ante el MOP ²\n\n¹ Formulario a utilizar por los grupos interesados y por aquellas sociedades constituidas especialmente para proyectos de inversión en infraestructura o cuyo objeto social sea la inversión en proyectos de concesión que no puedan acreditar por sí mismas los requisitos patrimoniales exigidos por las presentes Bases.\n² Firma del Representante ante el MOP designado conforme al artículo 5.1 Documento N°6 de las presentes Bases.\n\nCIRCULAR ACLARATORIA N°1. REGISTRO ESPECIAL DE PRECALIFICACIÓN PROYECTOS DE CONCESIONES DE AMÉRICO VESPUCIO ORIENTE.\n3"
+}

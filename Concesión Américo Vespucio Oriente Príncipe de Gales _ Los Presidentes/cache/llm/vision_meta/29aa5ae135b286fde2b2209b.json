@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 858,
+  "prompt_tokens": 4196,
+  "total_tokens": 5054,
+  "completion_tokens_details": {
+   "reasoning_tokens": 332
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Especificaciones técnicas para tratamiento de suelos sueltos, removidos, rellenos\nartificiales si existen, mejoramientos de suelos y rellenos estructurales.\n\n• Cálculo de asentamientos de fundaciones para solicitaciones permanentes y\neventuales.\n\n• Determinación de asentamientos instantáneos y diferenciales de las fundaciones,\nindicando los estados de carga considerados y los criterios ocupados.\n\n• Determinación del nivel freático en la zona.\n\n• Determinación de constantes de balasto del suelo ante deformaciones horizontales,\nverticales y al giro.\n\n• Empujes de suelos sobre estructuras, para los casos estáticos y sísmicos, indicando\nlos criterios ocupados.\n\n• Diseños de tirantes anclados o sistemas de tierra reforzada si es conveniente para\ntaludes de relleno.\n\n• Análisis de estabilidad de taludes de cortes en terreno natural para los casos de obras\ntemporales (durante la construcción) y de obras permanentes.\n\n• Recomendaciones sobre pendientes máximas de terrenos compactados.\n\n• Recomendaciones de construcción generales (excavaciones y precauciones a tomar\npara detectar derrumbes, rellenos y su control, etc.).\n\nPara el análisis de los pavimentos existentes, la Sociedad Concesionaria podrá emplear\nmétodos no destructivos como el Falling Weigth Deflectometer (FWD) y la medición del\nÍndice de Rugosidad Internacional (IRI). Dichos ensayos deberán tener una antigüedad no\nmayor a 6 (seis) meses a la fecha de presentación al Inspector Fiscal de los proyectos de\nIngeniería de Detalle. Con estos ensayos, se podrán determinar algunos de los siguientes\naspectos:\n\n• Identificación de las secciones del pavimento que son estructuralmente uniformes.\n\n• Identificación de las zonas débiles o que se encuentran deterioradas.\n\n• Cálculo de la capacidad estructural.\n\n• Predicción de la vida remanente.\n\n• Selección de la estrategia apropiada para la Recuperación del Estándar.\n\n• Diseño de recarpeteos.\n\n• Caracterización de la subrasante para el diseño de repavimentaciones.\n\n• Cálculo de módulos elásticos de los componentes de la estructura de pavimento.\n\n• Evaluación de la transferencia de carga en las juntas en pavimentos rígidos.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n215"
+}

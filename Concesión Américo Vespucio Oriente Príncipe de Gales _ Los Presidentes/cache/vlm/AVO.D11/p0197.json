@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 197,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 665,
+ "segundos": 4.6,
+ "fecha": "2026-11-23 11:52",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 431,
+ "frac_rara_vlm": 0.047,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nLa tarifa máxima a cobrar será determinada de la siguiente manera:\n\nT_c ≤ T_t *d_i *F_v *λ si Usuario con Tag\n\n• Donde,\n\nT_c: Tarifa a cobrar al usuario en pesos ($), en el Área de la vía afecta a cobro\nde Tarifas indicada en la letra b) del artículo 1.14.1 de las presentes Bases\nde Licitación, para el tipo de vehículo “V”, de acuerdo a la Tabla N° 13.\nDeberá ser redondeada a su entero superior más cercano para el caso que la\nfracción sea igual o superior a cinco décimas, o a su entero inferior más\ncercano para el caso que la fracción sea menor a cinco décimas.\n\nT_t: Tarifa determinada de acuerdo a lo señalado en el artículo 1.14.4 de las\npresentes Bases de Licitación, para el Área de la vía afecta a cobro de\nTarifas indicada en la letra b) del artículo 1.14.1 de las presentes Bases de\nLicitación, redondeada a su entero superior más cercano para el caso que la\nfracción sea igual o superior a cinco décimas, o a su entero inferior más\ncercano para el caso que la fracción sea menor a cinco décimas.\n\nd_i: Distancia recorrida por el usuario en el Área de la vía afecta a cobro de\ntarifas, determinada según lo indicado en los artículos 1.13 y 1.14.1 letra b)\nde las presentes Bases de Licitación.\n\nF_v: Factor de Tarifa por Tipo de Vehículo, de acuerdo a lo indicado en el\nartículo 1.14.6 de las presentes Bases de Licitación.\n\nλ: Factor por período, de acuerdo a lo indicado en la Tabla N° 14 del artículo\n1.14.7 de las presentes Bases de Licitación.\n\nPara los Usuarios Poco Frecuentes, el Concesionario deberá implementar un sistema de\ncobro alternativo fijo por día denominado “Pase Diario”. Este sistema, dará derecho a\naquellos Usuarios Poco Frecuentes, a transitar cuantas veces quieran durante un día\ncalendario por el área de la vía afecta a cobro de Tarifas y en cualquier sentido de tránsito,\nconforme a lo establecido en el artículo 2.2.3.3.2 de las presentes Bases de Licitación.\n\nEste cobro quedará definido de la siguiente manera:\n\nT_d ≤ T_t *F_v *5,2*12\n\nDonde:\n\nT_d: Tarifa por día denominado “Pase Diario”, a cobrar a los Usuarios Poco\nFrecuentes en pesos ($), redondeada a su entero superior más cercano para\nel caso que la fracción sea igual o superior a cinco décimas, o a su entero\ninferior más cercano para el caso que la fracción sea menor a cinco\ndécimas.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 188"
+}

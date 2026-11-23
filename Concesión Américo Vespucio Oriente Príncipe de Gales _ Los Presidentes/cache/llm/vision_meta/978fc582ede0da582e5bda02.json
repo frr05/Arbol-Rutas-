@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:59",
+ "costo": 0.000561,
+ "usage": {
+  "completion_tokens": 707,
+  "prompt_tokens": 4196,
+  "total_tokens": 4903,
+  "completion_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "1.8.11 de las presentes Bases de Licitación, sin perjuicio del cobro de las garantías\nestablecidas en el artículo 1.8.1 de las presentes Bases de Licitación.”\n\n26. En 1.12.4 “ASPECTOS TRIBUTARIOS”, se rectifica el primer párrafo del artículo,\ndonde dice:\n\n“ $P_{construcción} = 37\\% - 35\\% \\times S$ ”\n\ndebe decir:\n\n“ $P_{construcción} = 27,4\\% + 10,3\\% \\times S$ ”\n\n27. En 1.12.7.1 “DISTRIBUCIÓN DE RIESGOS DE DEMANDA Y DE COBRO ENTRE\nEL CONCESIONARIO Y EL ESTADO”, se rectifica el artículo reemplazando la \"Tabla\nNº 8: Ingresos Mínimos Garantizados por el Estado (IMG)\" por la siguiente:\n\n“ Tabla Nº 8: Ingresos Mínimos Garantizados por el Estado (IMG)\n\nAño Calendario Explotación(*) | Ingresos Mínimos Garantizados (UF)\n1 | 1.505.835\n2 | 1.520.894\n3 | 1.536.103\n4 | 1.551.464\n5 | 1.566.978\n6 | 1.582.648\n7 | 1.598.474\n8 | 1.614.459\n9 | 1.630.604\n10 | 1.646.910\n11 | 1.663.379\n12 | 1.680.013\n13 | 1.696.813\n14 | 1.713.781\n15 | 1.730.919\n16 | 1.748.228\n17 | 1.765.710\n18 | 1.783.367\n19 | 1.801.201\n20 | 1.819.213\n21 | 1.837.405\n22 | 1.855.779\n23 | 1.874.337\n24 | 1.893.080\n\nNota (*): Año calendario a partir de la Puesta en Servicio Definitiva de las obras ”\n\n28. En 1.14.1 “CONCEPTOS BÁSICOS”, se rectifica el artículo, reemplazando el segundo\npárrafo de la letra g) por el siguiente:\n\n“Para los días festivos que coincidan con un sábado o domingo, la Estructura\nTarifaria a aplicar será la del sábado o domingo, según corresponda; para los días\nfestivos, distintos de sábado o domingo, se deberá aplicar la Estructura Tarifaria\ncorrespondiente a un día domingo.\n\n27"
+}

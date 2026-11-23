@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 340,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 679,
+ "segundos": 6.5,
+ "fecha": "2026-11-23 11:55",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 460,
+ "frac_rara_vlm": 0.01,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\nTabla N° 21: Detalle de las Mediciones por Componentes de la Conservación\nComponente | Indicador | Descripción | Unidad de medición | Periodicidad de la medición\n1. Pavimentos | PAV | Integridad de pavimentos | hectómetro fijo – día | Anual\n2. Sistema de iluminación | ILUT | Iluminación en túneles y trincheras | sectores túnel y trinchera – día | Trimestral\n| ILUE | Iluminación zona exterior | hectómetro fijo – día | Trimestral\n3. Sistema de ventilación | VEN | Contaminantes en condiciones normales de operación | túnel y/o trinchera – intervalo de 5 min | Medición continua y automática\n| SEV | Integridad y funcionalidad de la señalización vertical | Señal – día | Trimestral\n4. Elementos de seguridad | DEM | Integridad y funcionalidad de las demarcaciones planas y elevadas | hectómetro fijo – día | Trimestral\n| CON | Integridad y funcionalidad de los sistemas de contención | hectómetro fijo – hora | Trimestral\n| SOS | Integridad y funcionalidad de los sistemas de citofonía de emergencia | Poste SOS – día | Trimestral\nAutorizada la Puesta en Servicio Provisoria de las obras, el mecanismo para determinar mensualmente los indicadores del servicio, de los estándares definidos en los artículos 2.4.3.1.1, 2.4.3.1.2 y 2.4.3.1.4 de las presentes Bases de Licitación, es el siguiente:\n• Durante el tiempo que trascurre desde que se autoriza la Puesta en Servicio Provisoria de las obras hasta que se realizan las primeras mediciones y se ingresan en la Bitácora del SIC-NS a que se refiere el Anexo N°4 de las presentes Bases de Licitación, se entenderá que todas las exigencias de estos estándares se encuentran en cumplimiento, salvo cuando el Inspector Fiscal o el Concesionario registren lo contrario en la Bitácora. Asimismo, se entenderá que durante el lapso que transcurre entre mediciones, si las exigencias establecidas para los estándares de servicio se cumplieron en la última medición, este estado de cumplimiento se extiende hasta la medición siguiente, salvo cuando el Inspector Fiscal o el Concesionario registren lo contrario en la Bitácora.\n• Si las exigencias establecidas para los estándares de servicio de las presentes Bases de Licitación, en cada unidad de medición, se cumplen, éstas adoptarán el valor 1, en caso contrario adoptarán el valor 0; este cálculo se hará diariamente. Dado que las exigencias para cada estándar de servicio deben cumplirse copulativamente, basta que una de ellas no cumpla, para que el conjunto de exigencias en esa unidad de medición sea 0.\n• Si el Inspector Fiscal informa que alguna de las exigencias establecidas para los estándares de servicio no cumple con lo exigido, entonces la exigencia adoptará el\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 331"
+}

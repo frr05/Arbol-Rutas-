@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000593,
+ "usage": {
+  "completion_tokens": 866,
+  "prompt_tokens": 4196,
+  "total_tokens": 5062,
+  "completion_tokens_details": {
+   "reasoning_tokens": 82
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• El Concesionario asumirá a su entero cargo y costo hasta UF 200.000\n(doscientas mil Unidades de Fomento) por concepto de dichas medidas. En\nel caso que los costos producto de medidas adicionales resulten en un monto\ninferior a las UF 200.000 (doscientas mil Unidades de Fomento), el\ndiferencial entre los costos asumidos por la Sociedad Concesionaria y dichas\nUF 200.000 (doscientas mil Unidades de Fomento) será reinvertido en el\nproyecto de acuerdo a las instrucciones que formule el Inspector Fiscal\nmediante el Libro de Obras.\n\n• En el evento que los costos adicionales superen las UF 200.000 (doscientas\nmil Unidades de Fomento) anteriormente señaladas y sean inferiores a UF\n700.000 (setecientas mil Unidades de Fomento), el monto adicional sobre las\nUF 200.000 antes señaladas, será incorporado en el cálculo del valor del\nVPIm según lo establecido en el artículo 1.7.6.1 de las presentes Bases de\nLicitación.\n\n• En el evento que los costos adicionales superen las UF 700.000 (setecientas\nmil Unidades de Fomento), la Sociedad Concesionaria deberá concurrir al\npago de dicho excedente, el cual será reembolsado por el MOP dentro de los\n120 (ciento veinte) días siguientes a la fecha en que el Inspector Fiscal\napruebe la correcta ejecución de todas las medidas ambientales adicionales\nderivadas de la RCA a que se refiere el presente artículo. Lo anterior sin\nperjuicio de la facultad del MOP de extinguir anticipadamente la concesión,\nseñalada en el artículo 1.11.2.7 de las presentes Bases de Licitación.\n\nPara la valorización de estas medidas, se deberán contratar dos (2) estudios con\ninstituciones vinculadas a alguna de las universidades que hayan obtenido su\nacreditación institucional por un período de, a lo menos, cuatro años, de\nconformidad con lo dispuesto en la ley Nº 20.129, los que serán financiados\níntegramente por la Sociedad Concesionaria. Una de las Instituciones a contratar\nserá definida por el Concesionario y la otra será seleccionada por el MOP a partir\nde una terna que será propuesta por la Sociedad Concesionaria. El valor de las\nmedidas ambientales será determinado de común acuerdo entre las partes,\nconsiderando los valores determinados por ambos estudios. A falta de acuerdo, los\nvalores a considerar serán sometidos a consideración del Panel Técnico.\n\nEn caso que la Sociedad Concesionaria no se pronuncie en el plazo de 60 (sesenta)\ndías contados desde que se notifique la RCA del EIA del proyecto, se entenderá\nque el Concesionario optó por implementar, a su entero cargo y costo, todas las\nmedidas asociadas a dicha RCA.\n\n1.13 SISTEMA DE COBRO DE TARIFAS\n\nSe exigirá al Concesionario adoptar un sistema de cobro cerrado de tarifas, también\nconocido como sistema de cobro por uso efectivo.\n\nEste sistema, debe ser capaz de cobrar al usuario de la vía según la distancia total o parcial\nque haya recorrido por el área de la vía que esté afecta a cobro, para lo cual se deberá\nidentificar el lugar en que el usuario ha ingresado al área de la vía afecta a cobro de tarifas\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 178"
+}

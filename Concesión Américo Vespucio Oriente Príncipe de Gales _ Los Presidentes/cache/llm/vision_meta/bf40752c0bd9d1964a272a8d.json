@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.000617,
+ "usage": {
+  "completion_tokens": 989,
+  "prompt_tokens": 4196,
+  "total_tokens": 5185,
+  "completion_tokens_details": {
+   "reasoning_tokens": 167
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nIRI puntual medidos en un kilómetro fijo. Por su parte el valor IRI puntual es el\nvalor representativo de 200 metros fijos.\n\n2. Agrietamiento en pista de pavimento flexible: se constatará mediante inspección\nvisual asistida por regla, cinta métrica u odómetro o bien mediante equipo de alto\nrendimiento y de acuerdo a lo establecido en Anexo Catálogo de Deterioro de\nPavimento del Manual de Carreteras, Volumen 7.\n\n3. Ahuellamiento por huella en pista de pavimento flexible: se constatará mediante\ninspección visual y mediciones con regla graduada respecto de una regla rígida\nque materializa la superficie teórica del pavimento, o bien con equipo de alto\nrendimiento, o sistema perfilométrico transversal, o perfilómetro láser. La\nmedición con regla graduada consiste en medir el ahuellamiento con regla\nindeformable de 1,5 m, apoyando la regla desde los bordes de la pista hacia el\ncentro, midiendo con escuadra (medición perpendicular a la regla), de acuerdo al\ntópico 8.502.11 del Manual de Carreteras, Volumen N° 8. Se deberá efectuar, al\nmenos, una medida cada 200 m por pista y en ambas huellas. El mayor valor\nentre ambas huellas para una determinada medición, corresponderá al valor de\nahuellamiento de dicha medición en el tramo de 200 m. Las medidas se deben\nexpresar con precisión al milímetro.\n\n4. Baches cerrados en pista de pavimento flexible: se constatará mediante\ninspección visual asistida con odómetro y cinta métrica o bien con equipo de alto\nrendimiento.\n\n5. Ondulaciones en pavimento flexible: se constatará colocando una regla\nhorizontal (nivel de burbuja) de 100 cm sobre la calzada en sentido longitudinal y\nmidiendo el desnivel con pie de metro para determinar la inclinación\nlongitudinal. Luego se colocará dicha regla horizontal sobre el punto más alto de\nla ondulación y se medirá el desnivel con pie de metro respecto de un punto\nsituado sobre la calzada a 30 cm del pie de la ondulación. De ambos desniveles\nresultará la altura máxima de la ondulación. La constatación también podrá\nrealizarse mediante equipo de alto rendimiento o bien equipo topográfico.\n\n6. Número de losas agrietadas en pista de pavimento de hormigón: se constatará\nmediante inspección visual asistida por regla u odómetro o bien mediante equipo\nde alto rendimiento.\n\n7. Escalonamiento de juntas y grietas en pista de pavimento de hormigón: el\ndesnivel entre losas o trozos de losa se constatará colocando una regla de 50 cm o\nmás sobre la losa o trozo más alto, de manera que dicha regla prolongue sobre la\notra losa o trozo el plano de la anterior, y se medirá el desnivel con un pie de\nmetro dispuesto verticalmente sobre la losa o trozo inferior en un punto\ninmediato a la junta o grieta en una zona cuya superficie esté ausente de\ndeterioros o elementos que alteren la medición. La constatación también podrá\nrealizarse mediante equipo de alto rendimiento o bien equipo topográfico.\n\n8. Fricción por pista: se constatará con equipo SCRIM, de acuerdo al método\ndescrito en 8.502.17 del MC-V8, con valores promedio cada 200 metros-pista.\nAlternativamente se podrá usar el equipo Grip Tester u otro validado por la\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n336"
+}

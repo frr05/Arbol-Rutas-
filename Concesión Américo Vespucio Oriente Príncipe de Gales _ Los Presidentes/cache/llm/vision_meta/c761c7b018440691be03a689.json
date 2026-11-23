@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:08",
+ "costo": 0.000529,
+ "usage": {
+  "completion_tokens": 441,
+  "prompt_tokens": 4410,
+  "total_tokens": 4851,
+  "completion_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 11: Clasificación Según Tipo de Vehículo(1)\", \"encabezados\": [\"Tipo de Vehículo (V)\", \"Clase de Vehículo\"], \"filas\": [[\"1\", \"Autos y camionetas con y sin remolque\"], [\"2\", \"Buses y Camiones\"], [\"3\", \"Camiones con remolque\"], [\"4\", \"Motos, cuatrimotos y motonetas\"]], \"notas\": \"Nota: (1) En la vía concesionada regirán las normas de dimensiones máximas de los vehículos establecidas para los caminos públicos y contenidas en la Resolución N° 1 de 1995 del MTT y sus modificaciones, que establece dimensiones máximas a vehículos que indica.\"}, {\"titulo\": \"Tabla N° 12: Estructura Tarifaria Inicial\", \"encabezados\": [\"Sentido\", \"Tipo de Día\", \"Período\", \"Tipo de Tarifa\"], \"filas\": [[\"Príncipe de Gales – Los Presidentes\", \"Laboral\", \"07:30 a 09:30\", \"TBP\"], [\"Los Presidentes - Príncipe de Gales\", \"Laboral\", \"17:30 a 19:30\", \"TBP\"]], \"notas\": null}]}"
+}

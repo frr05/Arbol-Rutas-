@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.000561,
+ "usage": {
+  "completion_tokens": 707,
+  "prompt_tokens": 4196,
+  "total_tokens": 4903,
+  "completion_tokens_details": {
+   "reasoning_tokens": 356
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "truncado": false,
+ "texto": "RESUELVO:\nDGOP N° 012 /\nTRAMITADA\n14 FEB 2013\nOFICINA DE PARTES\nDIREC. GRAL. DE OBRAS PUBLICAS\n\nI. APRUÉBASE la Circular Aclaratoria N° 8 de las Bases de Precalificación del Registro Especial\nInternacional “Proyectos de Concesiones de Américo Vespucio Oriente” cuyo texto es el\nsiguiente:\n\nEn el artículo 3.2 “Fecha Máxima de Recepción de Solicitudes y Cierre del Registro”,\npreviamente modificado por las Circulares Aclaratorias N° 1, N° 2, N° 3, N° 5, N° 6 y N°7 se\nreemplaza el primer párrafo por el siguiente:\n\n“El Ministerio de Obras Públicas recibirá solicitudes de inscripción en el Registro Especial\nInternacional de aquellos interesados que deseen postular, desde la fecha de apertura indicada\nen el artículo 3.1 de las presentes Bases de Precalificación, hasta el día 28 de marzo de 2013”.\n\nII. COMUNÍQUESE a los interesados, a la Oficina de Partes de la DGOP y a los demás Servicios\nque correspondan.\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE\n\nSusana Cáceres Araya\nAbogado\nDepto. Fiscalización de Contratos\nDGOP\n\nClaudio Pérez Sanhueza\nIng. Civil Ind.\nDepto. Fiscalización de Contratos\nDGOP\n\nMariana Concha Mathiesen\nDirectora General de Obras Públicas\n\n3"
+}

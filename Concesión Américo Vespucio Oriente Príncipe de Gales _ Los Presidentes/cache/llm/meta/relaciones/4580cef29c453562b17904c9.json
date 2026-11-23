@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:38",
+ "costo": 0.000376,
+ "usage": {
+  "completion_tokens": 452,
+  "prompt_tokens": 2851,
+  "total_tokens": 3303,
+  "completion_tokens_details": {
+   "reasoning_tokens": 189
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.7\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"Se excluye de esta obligaci\\u00f3n, la infraestructura bajo la tuici\\u00f3n de Metro S.A., as\\u00ed como el costo de iluminaci\\u00f3n de las aceras, los que no formar\\u00e1n parte del contrato de concesi\\u00f3n.\", \"debe_decir\": \"Se excluye de esta obligaci\\u00f3n, la infraestructura bajo la tuici\\u00f3n de Metro S.A., as\\u00ed como los costos de consumo el\\u00e9ctrico para la iluminaci\\u00f3n de las aceras y los costos de operaci\\u00f3n y mantenci\\u00f3n de los sem\\u00e1foros y de las c\\u00e1maras de supervisi\\u00f3n del uso de v\\u00edas exclusivas, los que no formar\\u00e1n parte del contrato de concesi\\u00f3n.\"}]}"
+}

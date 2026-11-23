@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 416,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 824,
+ "segundos": 7.9,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 519,
+ "frac_rara_vlm": 0.032,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nLa contabilización del Incentivo al Desempeño Operacional y el Costo al Desempeño\nOperacional Insuficiente comenzarán a operar una vez que se autorice la Puesta en\nServicio Provisoria de la obra.\n\nPara estos efectos, el MOP mantendrá en el SIC-NS, durante toda la Etapa de\nExplotación, un registro de los ISPt,n y del cálculo de los montos del IDO y del CDO,\nsegún corresponda, y creará un Fondo al Desempeño Operacional (FDO) anual en\nunidades de fomento. Este fondo tendrá el valor cero (0) al inicio de la Etapa de\nExplotación. En el FDO se registrarán trimestralmente los montos calculados para el IDO\ncomo un abono al fondo y los montos calculados para el CDO como un cargo para dicho\nfondo, durante el año “n” de la Etapa de Explotación.\n\nAl 31 de diciembre de cada año se cerrará el FDO de ese año y se obtendrá su saldo\ncorrespondiente, utilizando la siguiente ecuación:\n\nSaldo_FDOn = ∑ IDOt,n - ∑ CDOt,n (8)\nt=1 t=1\n4 4\n\nPara el primer y/o último año(s) de la Etapa de Explotación, y en caso que existan\ntrimestres que abarquen períodos fuera de dicha etapa, los valores para las variables\nIDOt,n y CDOt,n de los citados trimestres, serán completados con los promedios obtenidos\nen los trimestres del año correspondiente para las mencionadas variables, íntegramente\ncomprendidos en la Etapa de Explotación. Si no hubiese ningún trimestre que presentase\ndicha condición, el Saldo_FDOn tomará el valor cero (0).\n\nCalculado el saldo del FDO del año “n”, se procederá de acuerdo a lo siguiente:\n\n• Si el saldo del Fondo al Desempeño Operacional es cero (0) no procederá pago\nalguno para el Concesionario ni para el MOP y se abrirá el Fondo de Desempeño\nOperacional para el año siguiente FDOn+1 con un saldo inicial igual a cero (0).\n\n• Si el saldo del Fondo al Desempeño Operacional es mayor que cero (0) significa\nque el Concesionario dispone de un monto por el Incentivo al Desempeño\nOperacional a su favor. En este caso el Concesionario deberá, a través del Libro de\nExplotación de la Obra, comunicar al Inspector Fiscal si requiere que ese monto le\nsea pagado o bien que sea asignado como un abono para el Fondo de Desempeño\nOperacional del año siguiente FDOn+1.\n\ni) Si el Concesionario opta por recibir el pago, el MOP pagará este monto\ndurante los diez (10) primeros días del mes de marzo del año siguiente al\nperíodo de evaluación. Este monto será pagado en pesos, para lo cual se\nconsiderará el valor de la unidad de fomento del último día hábil del mes\nanterior al pago, ello sin perjuicio de lo previsto en el artículo 1.12.6 de las\npresente Bases de Licitación.\n\nii) Si el Concesionario opta por abonar el saldo del Fondo al Desempeño\nOperacional FDOn al fondo del año siguiente FDOn+1, este último fondo\nserá abierto con este abono inicial. Este abono inicial tiene como tope\nmáximo el monto de UF 120.000. En caso de existir excedentes sobre este\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 407"
+}

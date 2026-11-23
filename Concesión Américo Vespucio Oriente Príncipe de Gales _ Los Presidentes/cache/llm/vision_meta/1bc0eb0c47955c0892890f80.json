@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000711,
+ "usage": {
+  "completion_tokens": 1352,
+  "prompt_tokens": 4410,
+  "total_tokens": 5762,
+  "completion_tokens_details": {
+   "reasoning_tokens": 150
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ÍTEM\", \"DESIGNACIÓN\", \"UNID.\", \"P.U. (UF)\"], \"filas\": [[\"101-1\", \"Remoción de Estructura\", \"M³\", \"0,65\"], [\"101-1.a\", \"Demolición de Construcciones\", \"M²\", \"0,20\"], [\"101-2\", \"Remoción de Ductos\", \"M\", \"0,40\"], [\"101-3\", \"Remoción de Pavimentos De Hormigón\", \"M²\", \"0,16\"], [\"101-4\", \"Remoción de Pavimentos De Asfalto\", \"M²\", \"0,07\"], [\"101-5\", \"Remoción de Obras De Drenaje Superficial\", \"M\", \"0,14\"], [\"101-6\", \"Remoción de Barreras De Seguridad Simples\", \"M\", \"0,23\"], [\"101-7\", \"Remoción de Barreras De Seguridad Dobles\", \"M\", \"0,23\"], [\"101-8\", \"Remoción de Señalización Vertical\", \"Nº\", \"0,53\"], [\"101-9\", \"Remoción de Señalización Vertical Sobre Calzada\", \"Nº\", \"32,24\"], [\"101-10\", \"Remoción de Aceras\", \"M²\", \"0,14\"], [\"101-11\", \"Remoción de Cercos\", \"M\", \"0,08\"], [\"101-12\", \"Remoción de Portones\", \"Nº\", \"0,36\"], [\"101-13\", \"Remoción de Casetas de Locomoción Colectiva\", \"Nº\", \"9,10\"], [\"101-18.a\", \"Remoción Soleras\", \"Nº\", \"0,06\"], [\"101-29\", \"Remoción de Construcciones\", \"M²\", \"0,61\"], [\"102-1\", \"Despeje y Limpieza de La Faja\", \"KM\", \"205,21\"], [\"201-1\", \"Excavación de Escarpe\", \"M³\", \"0,094\"], [\"201-2\", \"Remoción de Material Inadecuado\", \"M³\", \"0,300\"], [\"201-3\", \"Excavación de Corte En Terreno Cualquier Naturaleza\", \"M³\", \"0,100\"], [\"201-4\", \"Excavación de Corte En Roca\", \"M³\", \"0,300\"], [\"201-4.A\", \"Excavación de Corte En Roca Meteorizada\", \"M³\", \"0,265\"], [\"202-1\", \"Excavación en TCN para Drenaje y Estructuras\", \"M³\", \"0,215\"], [\"202-2\", \"Excavación con Agotamiento en TCN para Drenaje y Estructuras\", \"M³\", \"0,279\"], [\"202-3\", \"Excavación en Roca para Drenajes y Estructuras\", \"M³\", \"0,404\"], [\"202-4\", \"Excavación con Agotamiento en Roca para Drenajes y Estructuras\", \"M³\", \"0,520\"], [\"202-5\", \"Excavación a Máquina para Puentes y Estructuras\", \"M³\", \"0,15\"], [\"202-6\", \"Excavación a Mano en Seco Para Puentes y Estructuras\", \"M³\", \"0,27\"], [\"202-6.b\", \"Excavación a Mano en Seco Para Pilotes\", \"M³\", \"0,52\"], [\"202-7\", \"Excavación Directa Con Agotamiento en Puentes y Estructuras\", \"M³\", \"0,24\"], [\"202-8\", \"Limpieza y Perfiladura Taludes de Corte en TCN\", \"M²\", \"0,100\"], [\"203-1\", \"Excavación en Túnel\", \"M³\", \"\"], [\"203-1a\", \"Roca Tipo I\", \"M³\", \"2,521\"], [\"203-1b\", \"Roca Tipo II\", \"M³\", \"2,702\"], [\"203-1c\", \"Roca Tipo III\", \"M³\", \"2,808\"], [\"203-1d\", \"Roca Tipo IV\", \"M³\", \"2,969\"], [\"203-1e\", \"Roca Tipo V\", \"M³\", \"3,226\"], [\"203-2\", \"Retiro de Material de Derrumbe\", \"M³\", \"0,100\"], [\"204-1\", \"Geotextil para Estabilización De Suelos\", \"M²\", \"0,078\"], [\"204-2\", \"Geotextil para Separación De Materiales\", \"M²\", \"0,05\"], [\"204-3\", \"Geotextil para Drenaje\", \"M²\", \"0,078\"], [\"204-4\", \"Geotextil para Control De Erosión\", \"M²\", \"0,05\"], [\"204-5\", \"Geotextil para Relleno Estructural Liviano\", \"M²\", \"0,05\"], [\"205-1\", \"Formación y Compactación de Terraplenes\", \"M³\", \"0,180\"], [\"205-1.A\", \"Formación y Conformación de Pedraplenes\", \"M³\", \"0,080\"], [\"206-1\", \"Relleno Estructural\", \"M³\", \"0,450\"]], \"notas\": null}]}"
+}

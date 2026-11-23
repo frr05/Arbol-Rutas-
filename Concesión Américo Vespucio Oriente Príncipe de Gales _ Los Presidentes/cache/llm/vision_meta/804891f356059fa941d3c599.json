@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:10",
+ "costo": 0.000501,
+ "usage": {
+  "completion_tokens": 300,
+  "prompt_tokens": 4413,
+  "total_tokens": 4713,
+  "completion_tokens_details": {
+   "reasoning_tokens": 189
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 6 BALI modificada Plazos Máximos y Porcentajes Mínimos de las Declaraciones de Avance de las Obras\", \"encabezados\": [\"Plazo Máximo\", \"Porcentaje de Avance\"], \"filas\": [[\"12 meses\", \"5%\"], [\"28 meses\", \"40%\"], [\"40 meses\", \"60%\"], [\"50 meses\", \"80%\"]], \"notas\": null}]}"
+}

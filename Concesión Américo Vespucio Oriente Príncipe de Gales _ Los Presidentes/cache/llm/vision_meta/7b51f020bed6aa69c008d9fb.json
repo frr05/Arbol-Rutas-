@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:08",
+ "costo": 0.000595,
+ "usage": {
+  "completion_tokens": 768,
+  "prompt_tokens": 4410,
+  "total_tokens": 5178,
+  "completion_tokens_details": {
+   "reasoning_tokens": 171
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"128\", \"2.4.3.2.6 N\\u00b03\", \"6-10\", \"Incumplimiento por parte de la Sociedad Concesionaria de cualquiera de las exigencias establecidas para los elementos constitutivos que forman parte de los nichos con equipamiento de rescate, una vez vencido el plazo para subsanar el (los) incumplimiento(s).\", \"Cada d\\u00eda\", \"\", \"Leve\"], [\"129\", \"2.4.4\", \"150-200\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"130\", \"2.4.4\", \"80-100\", \"Incumplimiento del plazo establecido en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"131\", \"2.4.5.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo, exceptuando las contenidas en el art\\u00edculo 2.4.3.2.5 que hace referencia a la Conservaci\\u00f3n del \\u00c1rea de Atenci\\u00f3n de Emergencias.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"132\", \"2.4.5.3\", \"80-100\", \"Incumplimiento de las obligaciones establecidas en el art\\u00edculo\", \"Cada vez\", \"\", \"Menos Grave\"], [\"133\", \"2.4.5.3\", \"80-100\", \"Incumplimiento de los plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"134\", \"2.4.6.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"135\", \"2.4.6.1\", \"80-100\", \"Incumplimiento de cualquiera de los plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"136\", \"2.4.7.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"137\", \"2.4.7.2\", \"80-100\", \"Incumplimiento de la obligaci\\u00f3n establecida en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"]], \"notas\": null}]}"
+}

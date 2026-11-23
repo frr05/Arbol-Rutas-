@@ -243,13 +243,16 @@ def transcribir_json(p: Proyecto, limite: int | None = None) -> int:
         return f, _leer_respuesta(texto), modelo, round(time.time() - inicio, 1)
 
     hechas = 0
+    inicio_total = time.time()
+    avance = lambda i: config.avance(i, len(trabajos), inicio_total)
     with ThreadPoolExecutor(config.env_int("VLM_HILOS", 6)) as pool:
         for i, fut in enumerate([pool.submit(una, t) for t in trabajos], 1):
             f = trabajos[i - 1][0]
             try:
                 f, pagina, modelo, segundos = fut.result()
             except Exception as e:                      # sin modelos, tope de gasto, JSON inválido en todos
-                print(f"  [{i}/{len(trabajos)}] {f['documento']} p{f['pagina']:04d} · sin tablas JSON: {str(e)[:140]}")
+                print(f"  {avance(i)} {f['documento']} p{f['pagina']:04d} · sin tablas JSON: {str(e)[:140]}",
+                      flush=True)
                 if "inválida" in str(e) or "rechazada" in str(e):
                     # la respuesta quedó en *.rechazada.json: se marca para no reintentarla (su texto ya está en el
                     # árbol desde cache/vlm); si un validador posterior la acepta, se toma de ahí sin pagar
@@ -267,8 +270,8 @@ def transcribir_json(p: Proyecto, limite: int | None = None) -> int:
                                         "tablas": [t.model_dump() for t in pagina.tablas]},
                                        ensure_ascii=False, indent=1), encoding="utf-8")
             hechas += 1
-            print(f"  [{i}/{len(trabajos)}] {f['documento']} p{f['pagina']:04d} · {len(pagina.tablas)} tablas · "
-                  f"{sum(len(t.filas) for t in pagina.tablas)} filas · {segundos}s · {modelo}")
+            print(f"  {avance(i)} {f['documento']} p{f['pagina']:04d} · {len(pagina.tablas)} tablas · "
+                  f"{sum(len(t.filas) for t in pagina.tablas)} filas · {segundos}s · {modelo}", flush=True)
     detectar(p)                         # refresca la columna json de paginas_tabla.csv (si / rechazada)
     return hechas
 

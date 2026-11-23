@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 287,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 653,
+ "segundos": 8.7,
+ "fecha": "2026-11-23 11:54",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 485,
+ "frac_rara_vlm": 0.006,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEl Centro de Operaciones podrá ser auditado completamente por el MOP y la Sociedad Concesionaria deberá incorporar en sus sistemas, las herramientas para hacer factible dicha auditoría.\n\n2.2.3.7.10 PROCESAMIENTO DE INFRACCIONES\n\nUna vez capturada una posible infracción en el Punto de Cobro, deberá ser procesada a Nivel Central. Asimismo, una vez que los datos han llegado a la estación de trabajo de infracciones, un operador deberá contar con varias opciones para la revisión y/o el procesamiento preliminar de la posible infracción. Adicionalmente a la imagen, la transacción de la posible infracción deberá contener datos mínimos, tales como Punto de Cobro, número de pista, número de cámara, nombre del lugar, fecha, hora y tipo de infracción, etc.\n\nEl formato de los archivos de las imágenes deberá ser de tipo estándar. Adicionalmente, deberá garantizar que la imagen capturada y comunicada al Centro de Operaciones no se pueda manipular. Los datos de las imágenes deben asegurarse contra cualquier intento de fraude. Se podrá, para estos efectos, utilizar técnicas de encriptación de datos a través de un algoritmo u otro sistema de protección. También se deberá asegurar que tanto las imágenes como los datos de la transacción de la infracción no puedan ser confundidos cuando se combinen ambos.\n\nEl software de revisión de imágenes deberá estar provisto de características de seguridad que no permitan la modificación de estos archivos. Cada una de las estaciones de trabajo deberá permitir el procesamiento adicional de las imágenes y datos de la infracción. El operador sólo podrá activar una aplicación en la estación de trabajo bajo la utilización de una contraseña. En la pantalla de la aplicación deberá aparecer una serie de imágenes y datos. En el caso en que la placa no fuera leída automáticamente, o que el porcentaje de confiabilidad de lectura del OCR se encuentre bajo lo establecido, el operador, deberá disponer de herramientas de procesamiento de imágenes para mejorar la visibilidad de la placa patente. Una vez identificada y leída la placa patente en forma visual, el operador deberá ingresar dicha lectura al sistema o indicar que es imposible su reconocimiento.\n\nEl subsistema deberá contener algoritmos que permitan identificar al infractor de acuerdo al viaje realizado, minimizando la posibilidad de reconocimiento de los infractores. Además, el operador deberá tener la opción de insertar información adicional en la transacción de infracción.\n\nEl proceso deberá terminar cuando el operador de la estación de trabajo indique que la información debe ser almacenada. Todas las herramientas y algoritmos necesarios para los procesos manuales y automáticos deberán ser provistos y detallados por la Sociedad Concesionaria.\n\n2.2.3.8 NIVEL DE GESTIÓN O SISTEMA DE ATENCIÓN A CLIENTES\n\n2.2.3.8.1 INTRODUCCIÓN\n\nEl Sistema de Atención a Clientes es el punto de interacción entre la Sociedad Concesionaria y el Usuario. Dicho sistema se alimenta tanto de la información\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 278"
+}

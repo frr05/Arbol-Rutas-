@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.000523,
+ "usage": {
+  "completion_tokens": 503,
+  "prompt_tokens": 4223,
+  "total_tokens": 4726,
+  "completion_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n- OHL Concesiones Chile S.A.\n- Abertis Infraestructuras Chile Limitada.\n- Empresa Constructora Brotec S.A.\n- Techint Chile S.A.\n- Construtora Queiroz Galvao S.A. suc. Chile\n- Vinci Construction Grands Projects\n- Iecsa Chile S.A.\n- Astaldi Sucursal Chile\n- Constructoras I C A Chile S.A.\n- OHL Concesiones S.L.\n- Construtora OAS Ltda.\n- Sacyr Concesiones Chile S.A.\n- Global Via Infraestructuras S.A.\n- Companhia de Concessoes Rodoviarias.\n- Consorcio 2B (Empresa Constructora Belfi S.A.y Besalco Concesiones S.A).\n- Grupo Licitante Autopista Do Pacifico Impregilo-Tecsa-Fe Grande (Autopista Do Pacifico - Impregilo - Tecsa -\nFe Grande).\n- Acciona Concesiones Vespucio Oriente (Acciona Infraestructuras S.A. Agencia Chile y Acciona Concesiones\nChile S.A.).\n- Vespucio Oriente (Cintra Concesiones de Infraestructuras de Transportes S.A. y Skanska Infrastructure\nDevelopment (Chile) S.A.\n- Vespucio Oriente Express (Iridium Concesiones De Infraestructuras S.A., Concesiones Viarias Chile S.A.,\nHochtief PPP Solutions Chile Ltda. y Hochtief AG Agencia En Chile).\n- Archivo.\nPROCESO Nº 4696548\nCircular Aclaratoria Nº3. Bases de Precalificación para el Registro Especial Internacional para los \"Proyectos de Concesiones de Américo Vespucio Oriente\"."
+}

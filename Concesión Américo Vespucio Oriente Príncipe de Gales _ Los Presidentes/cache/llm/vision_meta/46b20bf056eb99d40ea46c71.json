@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000595,
+ "usage": {
+  "completion_tokens": 768,
+  "prompt_tokens": 4410,
+  "total_tokens": 5178,
+  "completion_tokens_details": {
+   "reasoning_tokens": 449
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 59: Factores de Ponderaci\\u00f3n del Nivel de Cumplimiento de los Est\\u00e1ndares de Servicio de Conservaci\\u00f3n\", \"encabezados\": [\"Componente\", \"N\\u00b0 Est\\u00e1ndar de Servicio (ESi)\", \"Factor de Ponderaci\\u00f3n(PEi)\"], \"filas\": [[\"Componente 1: Pavimentos\", \"ES1\", \"PE1 = 100%\"], [\"Componente 2: Sistema de Iluminaci\\u00f3n\", \"ES2\", \"PE2 = 50%\"], [\"Componente 2: Sistema de Iluminaci\\u00f3n\", \"ES3\", \"PE3 = 50%\"], [\"Componente 3: Sistema de Ventilaci\\u00f3n\", \"ES4\", \"PE4 = 100%\"], [\"Componente 4: Elementos de Seguridad\", \"ES5\", \"PE5 = 40%\"], [\"Componente 4: Elementos de Seguridad\", \"ES6\", \"PE6 = 30%\"], [\"Componente 4: Elementos de Seguridad\", \"ES7\", \"PE7 = 20%\"], [\"Componente 4: Elementos de Seguridad\", \"ES8\", \"PE8 = 10%\"]], \"notas\": null}]}"
+}

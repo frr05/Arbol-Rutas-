@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000629,
+ "usage": {
+  "completion_tokens": 942,
+  "prompt_tokens": 4410,
+  "total_tokens": 5352,
+  "completion_tokens_details": {
+   "reasoning_tokens": 256
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"CONTINGENCIAS\", \"ACCIONES\"], \"filas\": [[\"\", \"• Asegurarse que las compañías de seguros involucradas sean avisadas. • Restablecer las condiciones de tránsito normales cuando corresponda. • De ser necesario, implementar los desvíos de tránsito para permitir la circulación de los vehículos. • El supervisor de faenas deberá evaluar si es necesario requerir el auxilio de servicios externos (Carabineros, Bomberos, Servicio Médico de Urgencia u otros). • Registrar el accidente en un formulario previamente definido. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa. • Se organizará el equipo previamente entrenado para estos efectos.\"], [\"Explosión\", \"• Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar. • Aislar y asegurar el lugar del accidente. • Asegurarse que Bomberos, Carabineros, y/o el Servicio Médico de Urgencia que corresponda, haya(n) sido inmediatamente informados. • Si hay personas heridas, se procederá a darle atención de urgencia y enviarlas de inmediato al hospital, clínica o consultorio más cercano. • Se prohibirá el paso a personas no involucradas en las labores de salvamento al área afectada. • Si producto de la explosión ocurre un incendio o derrames, se procederá a aplicar los planes de contingencia detallados específicamente para estos riesgos. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\"], [\"Accidentes de trabajadores\", \"• Aislar y asegurar el lugar del accidente. • Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar. • Dar atención de primeros auxilios en el área del accidente por el personal preparado específicamente para dicho efecto. • Se dará el aviso correspondiente a la mutual de seguridad. • Si el accidente es mayor, se trasladará al herido hasta el centro asistencial más cercano. • Registrar el accidente, para efectos de lo establecido en artículo 1.8.6.1, letra i) de las presentes Bases de Licitación. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\"], [\"Eventos naturales\", \"• Dar aviso inmediato al Inspector Fiscal. • Si hay personas heridas, se procederá a darles atención de urgencia y enviarlas de inmediato al hospital, clínica o consultorio más cercano. • Se prohibirá el paso a personas no involucradas en las labores de salvamento al área afectada. • Si producto del evento ocurre un incendio o derrames, se procederá a aplicar los planes de contingencia detallados específicamente para estos riesgos. • Las oficinas deberán contar con un equipo de generación eléctrica y teléfono satelital o similar, debidamente instalados y operativos que permitan mantener el funcionamiento normal de las instalaciones del Inspector Fiscal en caso de suceder desastres naturales o similares. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\"]], \"notas\": null}]}"
+}

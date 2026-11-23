@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:47",
+ "costo": 0.000545,
+ "usage": {
+  "completion_tokens": 629,
+  "prompt_tokens": 4195,
+  "total_tokens": 4824,
+  "completion_tokens_details": {
+   "reasoning_tokens": 145
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nCOORDINACIÓN DE CONCESIONES\n\nANEXO N°2\n\n“PRECALIFICACIÓN\nPROYECTOS DE CONCESIONES DE\nAMÉRICO VESPUCIO ORIENTE”\n\nIDENTIFICACIÓN DEL INTERESADO O GRUPO INTERESADO\n\nA. INTERESADO (INDIVIDUAL):\n1. NOMBRE O RAZON SOCIAL: ________________________________________\n2. CONSTITUCIÓN LEGAL: (marque con una cruz)\nSociedad de Personas: ________\nSociedad Anónima: ________\nPersona Natural: ________\n3. DOMICILIO: ____________________________________________________\n4. REPRESENTANTE LEGAL: __________________________________________\n5. REPRESENTANTE DESIGNADO PARA EFECTOS DE LA PRECALIFICACIÓN: (Debe\nindividualizar al representante único designado en Documento N°6 del artículo 5.1)\nNombre: ________________________________________\nDomicilio: ________________________________________\nTeléfono: ________________________________________\nFax: ________________________________________\nCorreo Electrónico: ________________________________________\n\nB. GRUPO INTERESADO:\n(1, 2, 3, 4 deben completarse para cada uno de los integrantes del grupo interesado)\n1. NOMBRE O RAZON SOCIAL DEL INTEGRANTE DEL GRUPO: ________________________\n2. CONSTITUCIÓN LEGAL DEL INTEGRANTE: (marque con una cruz)\nSociedad de Personas: ________\nSociedad Anónima: ________\nPersona Natural: ________\n3. DOMICILIO DEL INTEGRANTE: ________________________________________________\n4. REPRESENTANTE LEGAL DEL INTEGRANTE: ______________________________________\n5. NOMBRE DE FANTASIA CON QUE SE IDENTIFICARÁ AL GRUPO (conforme al Documento\nN°4 del artículo 5.1): ________________________________________________________\n6. REPRESENTANTE DESIGNADO PARA EFECTOS DE LA PRECALIFICACIÓN: (Debe\nindividualizar al representante único designado en Documento N°6 del artículo 5.1)\nNombre: ________________________________________\nDomicilio: ________________________________________\nTeléfono: ________________________________________\nFax: ________________________________________\nCorreo Electrónico: ________________________________________\n\nBASES DE PRECALIFICACIÓN. PROYECTOS DE CONCESIONES DE AMÉRICO VESPUCIO ORIENTE\n15"
+}

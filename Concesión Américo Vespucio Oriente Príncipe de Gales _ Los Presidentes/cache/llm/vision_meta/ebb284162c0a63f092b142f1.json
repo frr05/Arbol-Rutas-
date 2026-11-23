@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:03",
+ "costo": 0.000589,
+ "usage": {
+  "completion_tokens": 848,
+  "prompt_tokens": 4196,
+  "total_tokens": 5044,
+  "completion_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "concepto de facturación del servicio de construcción\".\n\nEn su defecto, solicitamos confirmar expresamente que los pagos de la Concesionaria\ncontenidos en el artículo 1.12.2 de las BALI, están incluidos dentro del valor PSExi o\ndentro del valor INVi. Lo anterior, teniendo especialmente en cuenta que el derecho de\nterminación puede ser ejercido por el propio MOP por la no obtención de la RCA de A VO\nI, caso en el cual la Concesionaria de AVO II no tiene ninguna injerencia.\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.11.2.8 de las Bases de Licitación.\n\nEl monto pagado a Metro por ser un gasto necesario para la construcción de la obra, y\ndicho pago se realiza dentro de la Etapa de Construcción forma parte del costo de\nconstrucción que el concesionario debe facturar al MOP y por ende es amortizable en su\n100% durante la etapa de explotación.\n\nCabe señalar que la fórmula de Extinción Anticipada, incluye entre otros, un factor \"CCi\",\ndefinido como:\nCCi: Corresponderá al total de la inversión facturada al MOP en el mes \"i\" por el servicio\nde construcción que haya realizado la Sociedad Concesionaria, valorizados en UF.\n\n679. BALI, Artículos 1.11.2.6 y 1.11.2.7, Extinción Anticipada por Interés Público y\nSobrecostos Derivados de Medidas Ambientales, respectivamente.\n\nAsimismo, solicitamos modificar los artículos 1.11.2.6 y 1.11.2.7 de las BALI,\nsustituyendo el actual factor \"PSCi\", por uno consistente en: \"Pagos de la Sociedad\nConcesionaria al MOP y a Empresa de Transporte de Pasajeros Metro S.A. realizados el\nmes \"i \", según lo establecido en las presentes Bases de Licitación, valorizados en UF, y\nque no sean parte del concepto de facturación del servicio de construcción\".\n\nEn su defecto, solicitamos aclarar expresamente si los pagos de la Concesionaria a Metro\ncontenidos en el artículo 1.12.2 de las BALI, están incluidos dentro del valor PSCi.\n\nRespuesta:\n\nEl monto pagado a Metro por ser un gasto necesario para la construcción de la obra, y\ndicho pago se realiza dentro de la etapa de construcción forma parte del costo de\nconstrucción que el concesionario debe facturar al MOP y por ende es amortizable en su\n100% durante la etapa de explotación.\nEn cuanto a que los pagos del numeral 1.12.2 forman parte del costo de construcción y por\nende deben ser incorporados en la fórmula del 1.11.2.6 y del 1.11.2.7 de las Bali.\nEn cuanto a precisar el factor \"PSCi\", se debe tener en cuenta lo que indica la segunda\ncoma de su definición:\n\"y que no sean parte del concepto de facturación del servicio de construcción\"\nDe lo transcrito, se desprende que deberán incluirse todos aquellos pagos que realice el\nConcesionario al MOP, y que por alguna disposición, sea una norma tributaria, comercial o\nde otra índole, le quite el carácter de costo al desembolso realizado y que por tanto, no\npuede ser incorporado como parte del costo de construcción, a modo de ejemplo tenemos el\npago por Expropiación. En el \"PSCi\" se deberán incorporar los pagos realizados por el\nconcesionario desde el día en que se inicia la concesión.\n\n177"
+}

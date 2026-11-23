@@ -21,7 +21,7 @@ from .actos import actos_citados, es_acto_bases
 from .indice import Proyecto
 from .numerales import clave_numero
 from .relaciones import Procesador, nombre_acto
-from .vincular import TEMAS, leer_vinculos, pendientes
+from .vincular import TEMAS, TEMAS_REGLA, leer_vinculos, pendientes
 
 ESQUEMA = "mt-nodos-v1"
 
@@ -407,7 +407,8 @@ class Constructor:
     def posteriores(self):
         vinculos = leer_vinculos(self.p)
         items = sorted(pendientes(self.pr), key=lambda it: (self.orden_acto[it["acto"]["acto"]], it["frag"]["id"]))
-        temas_usados = [t for t in TEMAS if any(vinculos.get(it["frag"]["id"]) == f"TEMA:{t}" for it in items)]
+        temas = {**TEMAS_REGLA, **TEMAS}            # la precalificación, si existe, va primero (es anterior)
+        temas_usados = [t for t in temas if any(vinculos.get(it["frag"]["id"]) == f"TEMA:{t}" for it in items)]
         hijos: dict[str, list] = {}
         for it in items:
             destino = vinculos.get(it["frag"]["id"], "TEMA:otros")
@@ -419,7 +420,7 @@ class Constructor:
         # temas al final
         for t in temas_usados:
             tid = f"TEMA:{t}"
-            self.agregar({"id": tid, "tipo": "tema", "titulo": TEMAS[t].capitalize(),
+            self.agregar({"id": tid, "tipo": "tema", "titulo": temas[t].capitalize(),
                           "ruta": f"Otros contenidos de los actos › {t.replace('_', ' ')}"}, None)
             self._fragmentos(hijos.get(tid, []), tid, "acto_posterior")
         # destinos inválidos o artículos inexistentes → otros

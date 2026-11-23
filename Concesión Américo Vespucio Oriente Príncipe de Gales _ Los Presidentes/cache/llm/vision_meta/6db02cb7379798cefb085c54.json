@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 855,
+  "prompt_tokens": 4196,
+  "total_tokens": 5051,
+  "completion_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.5 Propiedad del SIC-NS\n\nEl SIC-NS, su código fuente y su documentación de desarrollo y explotación, así como la\ninformación que allí sea almacenada, serán de propiedad del MOP, debido a que es un\nbien afecto a la concesión de acuerdo a lo dispuesto en el artículo 15 de la Ley de\nConcesiones. El Concesionario deberá registrar la aplicación denominada Sistema\nInformático de Constatación del Nivel de Servicio versión AVO (SIC-NS), sus programas\nfuente, su descripción, su documentación de desarrollo y de explotación y sus manuales\nen el Registro de Propiedad Intelectual a nombre del Ministerio de Obras Públicas y\nacreditar dicho registro, mediante el respectivo certificado, como condición para la\nobtención de la PSP. El antedicho proceso de registro deberá realizarse a entero cargo,\ncosto y responsabilidad del Concesionario.\n\n3 EXPLOTACIÓN DEL SIC-NS\n\nEl Concesionario deberá explotar el sistema SIC-NS en todo momento, desde el inicio de\nla marcha blanca hasta el término de la concesión. Lo anteriormente referido se entenderá\npor lo siguiente:\n\ni. Mantenerlo disponible para las partes, a través de Internet y/o Intranet, de\nacuerdo a lo previsto en el artículo 2.2.1 del presente Anexo.\n\nii. Monitorear mediante una empresa externa dicha disponibilidad, acreditarla y\nregistrar automáticamente en el SIC-NS los períodos de indisponibilidad, todo\nello, de acuerdo a lo establecido en el artículo 2.2.1 del presente Anexo.\n\niii. Asegurar tiempos de respuesta que no superen la tolerancia establecida en el\nartículo 2.2.2 del presente Anexo.\n\niv. Realizar el respaldo diario de la base de datos y reconstruir fielmente la base de\ndatos, de acuerdo a lo previsto en el artículo 2.2.3 del presente Anexo.\n\nv. Mantener en línea la información de contabilización del servicio de conectividad\ndurante, al menos, los últimos cinco años.\n\nvi. Entregar al MOP informes de disponibilidad del Sistema SIC-NS, respaldo de la\nbase de datos y copias de los documentos de ingreso de información provistos de\nfirma electrónica avanzada en la forma y en los plazos establecidos en el artículo\n2.2.4 del presente Anexo.\n\nvii. Entregar los datos de registro en los formatos y frecuencia requeridos por el\nMOP a través del Sistema SICE, o el sistema que lo reemplace para tales efectos.\n\nviii. Entregar, cuando procediere, el Informe de Correcciones a los Tiempos de\nRespuesta, dentro del plazo establecido en el artículo 2.2.2 del presente Anexo.\n\nEl Concesionario deberá mantener el sistema, esto es, realizar todas las acciones\nnecesarias para que éste opere de acuerdo a sus especificaciones. Si se detectare\nanomalías respecto a las especificaciones o errores de especificación que afecten la debida\ncontabilización del Nivel de Servicio de la Concesión o dificulten o impidan la\nfiscalización, el Concesionario deberá corregir dichas anomalías o errores y rectificar el\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 472"
+}

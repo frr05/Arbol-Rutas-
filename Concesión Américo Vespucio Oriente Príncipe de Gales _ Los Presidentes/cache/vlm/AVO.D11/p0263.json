@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 263,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 760,
+ "segundos": 7.7,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 512,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ndenomina \"Servidor de Punto de Cobro\" y por el Equipamiento del Punto de\nCobro. Al Servidor de Punto de Cobro convergerá la información de los vehículos\ncapturada por el Equipamiento del Punto de Cobro; por su parte el Servidor de\nPunto de Cobro será la interface de información y comunicación entre el Nivel de\nPunto de Cobro y el nivel inmediatamente superior denominado Nivel Central,\ndebiendo ordenar todas las transacciones u otra información antes de ser enviadas\na las computadoras del \"Centro de Operaciones\", que componen el Nivel Central.\n\nEl Equipamiento del Punto de Cobro se compone, básicamente, de tres\nsubsistemas que corresponden a los siguientes:\n\ni. Subsistema de Identificación Automática de Vehículos: Es aquel que\npermite que la comunicación TAG – Antena, pueda llevarse a cabo.\n\nii. Subsistema de Detección y Clasificación Vehicular: Es aquél que permite\nla detección y clasificación de los vehículos, siendo el encargado de recibir\nla información con respecto a la clase del vehículo y corroborar si es la\ncorrecta.\n\niii. Subsistema de Infracciones: Es aquel que permite la fiscalización de los\nposibles infractores, discrepancias o violaciones al cobro, por medio de la\ncaptura de imágenes.\n\n• Nivel Central: El Nivel Central agrupa todas las transacciones realizadas en todos\nlos Puntos de Cobro, procesándolas, de tal forma que al Nivel de Gestión llegue\ntoda la información consolidada para proceder a su facturación. A este nivel fluye\ntoda la información generada en el Nivel de Punto de Cobro. En este Nivel se\nrealizarán las tareas de validación de las transacciones, procesamiento de los\ninfractores, homogenización de la información, tablas de tarifas, labores de\nmantenimiento en línea, y toda la información necesaria para la correcta operación\ndel sistema. Este Nivel será el encargado de enviar a los Servidores de Punto de\nCobro, la información necesaria para su operación y, adicionalmente, alimentará al\nNivel de Gestión, de toda la información referente a las transacciones y cuentas.\n\n• Nivel de Gestión: El Nivel de Gestión deberá ser el encargado de la mantención de\ncuentas de clientes particulares y comerciales, de la facturación, recaudación y\ncobro a los morosos e infractores, etc. El Nivel de Gestión estará equipado con\nservidores autónomos, conectados con los servidores del Centro de Operaciones\ndel Nivel Central. Al Nivel de Gestión, por su estrecha relación con los clientes, se\ndenominará “Sistema de Atención a Clientes” y deberá contar con los más\nmodernos sistemas para la atención expedita de clientes, como: conexiones a\nInternet, atención telefónica de clientes automática, etc.\n\nEl Concesionario podrá subcontratar actividades propias de los tres niveles jerárquicos\nque componen la Tecnología de Cobro de Peaje Electrónico, en cualquiera de sus\ncomponentes, en la medida que éstas no perjudiquen la identificación y trazabilidad de las\ntransacciones. Respecto a los niveles Central y de Gestión, el Concesionario podrá\nsubcontratarlos en su totalidad, siempre y cuando, dicha externalización se realice con una\nconcesionaria que cuente con la aprobación del MOP para ofrecer este tipo de servicios.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n254"
+}

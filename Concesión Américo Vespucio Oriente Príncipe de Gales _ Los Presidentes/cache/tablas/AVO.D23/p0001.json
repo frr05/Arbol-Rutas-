@@ -1,0 +1,45 @@
+{
+ "documento": "AVO.D23",
+ "pagina": 1,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:10",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Campo",
+    "Valor"
+   ],
+   "filas": [
+    [
+     "NOMBRE DEL LICITANTE O GRUPO LICITANTE: (Completar)",
+     "GRUPO COSTANERA SpA"
+    ],
+    [
+     "TRAMO DE LICITACIÓN AL QUE POSTULA: (Completar con A o B según el Tramo de Licitación al que postula)",
+     "A"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Factor de Licitación (Completar):",
+   "encabezados": [
+    "TRAMO DE LICITACIÓN",
+    "FACTOR DE LICITACIÓN"
+   ],
+   "filas": [
+    [
+     "A",
+     "Ingresos Totales de la Concesión ITC 27.822.637.-"
+    ],
+    [
+     "B",
+     "Factor de Subsidio S"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

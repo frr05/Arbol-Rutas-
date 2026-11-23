@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 164,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 664,
+ "segundos": 4.9,
+ "fecha": "2026-11-23 11:51",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 381,
+ "frac_rara_vlm": 0.017,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nextinción anticipada de la concesión por parte del DGOP. Este monto de indemnización se\nentiende como avaluación anticipada de perjuicios, no teniendo derecho la Sociedad\nConcesionaria a indemnizaciones o compensaciones adicionales por este concepto.\n\nEl monto de indemnización por extinción anticipada de la concesión (IND), en el mes\n“m” de explotación, se calculará de acuerdo a la siguiente fórmula:\n\nIND = (ITC - VPI_{m-1}) × (1+r)^{(m/12)} × F + ∑_{i=m}^{n} [ SFC_{i} / (1+r)^{(i-m)/12} ] (1)\n\ndonde:\n\nr = 0,07 (7% real anual). (2)\n\nF = Min {M;0,8} (3)\n\nITC : Corresponde al monto solicitado por el Licitante o Grupo Licitante\nAdjudicatario en su Oferta Económica, por concepto de Ingresos Totales de la\nConcesión, según lo señalado en los artículos 3.1.1, 3.2.1 y 3.2.2 de las\npresentes Bases de Licitación.\n\nVPI_{m-1} : Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m-1” de explotación contado desde\nla fecha de la autorización de Puesta en Servicio Provisoria de las obras\nseñalada en el artículo 1.10.1 de las presentes Bases de Licitación (el mes\ndonde se autoriza dicha Puesta en Servicio Provisoria de las obras es m=1), y\nactualizado al mes anterior al de ésta.\n\nn : Mes en el que se paga la última cuota de Subsidio Fijo a la Construcción,\ncontado desde la fecha de la autorización de Puesta en Servicio Provisoria de\nlas obras señalada en el artículo 1.10.1 de las presentes Bases de Licitación.\n\nSFC_{i}: Subsidio Fijo a la Construcción solicitado por la Sociedad Concesionaria y\ncuyas cuotas estén pendientes de pago al momento de la extinción de la\nconcesión.\n\nM : Corresponde al margen promedio de los últimos 12 trimestres, que resulte de la\ndivisión entre: i) Los “Ingresos de Actividades Ordinarias” más “Otros\nIngresos, por naturaleza” menos los “Gastos por Beneficios a los Empleados”\nmenos “Otros Gastos, por Naturaleza”; y ii) Los “Ingresos de Actividades\nOrdinarias”. El cálculo de cada una de estas partidas, será de acuerdo a la\ndefinición de éstas en los Estados Financieros bajo IFRS del Concesionario,\npero considerando para los efectos del cálculo del factor M, los IMG como\n\"Ingresos de Actividades Ordinarias\".\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 155"
+}

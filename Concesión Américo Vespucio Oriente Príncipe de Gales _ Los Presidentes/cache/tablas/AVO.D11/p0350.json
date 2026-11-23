@@ -1,0 +1,31 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 350,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 25: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V ILUT] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE2]"
+   ],
+   "filas": [
+    [
+     "ILUT ≥ 99,9",
+     "100%"
+    ],
+    [
+     "ILUT = 99,8",
+     "50%"
+    ],
+    [
+     "ILUT < 99,8",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

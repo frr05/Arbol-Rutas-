@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000582,
+ "usage": {
+  "completion_tokens": 812,
+  "prompt_tokens": 4196,
+  "total_tokens": 5008,
+  "completion_tokens_details": {
+   "reasoning_tokens": 91
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n$\\overline{v_i}$ : Corresponde a la velocidad media de la sección “i” perteneciente al sub-área\n“k”, en el Período Horario “t”.\n\n$n_i$ Corresponde al número de vehículos que circulan por la sección “i”\nperteneciente al sub-área “k”, en el Período Horario “t”.\n\n$s$ : Número total de sección “i” para el sub-área “k”.\n\nPara el cálculo de la velocidad de operación de las sub-áreas definidas, el Concesionario\ndeberá mantener operativos todos los equipos de medición de acuerdo a sus características\ntécnicas en todas las sub-áreas. En caso de pérdida de información o cualquier falla en los\nequipos de medición, el Concesionario no podrá determinar la velocidad de operación\npara el sub-área que presenta problemas en los equipos y en el período horario en que se\nproduce la falla, por lo que no serán aplicables las modificaciones tarifarias indicadas en\nlos artículos 1.14.3.2 y 1.14.3.3 de las presentes Bases de Licitación.\n\nDel mismo modo, no serán aplicables las modificaciones tarifarias indicadas en los\nartículos 1.14.3.2 y 1.14.3.3 de las presentes Bases de Licitación, en los siguientes casos:\n\ni) Cuando la velocidad de operación en un determinado período horario, no fuese\nposible de calcular por no presentarse durante todo el período horario, condiciones\nnormales de operación.\n\nii) Cuando las velocidades de operación consideren períodos en que el patrón de\nviajes no sea el usual, lo cual incluye feriados, vacaciones de invierno o períodos\nque estén fuera del rango comprendido entre la segunda quincena de marzo y el\nmes de noviembre de cada año.\n\n2.4.9.2 INFORMES MENSUALES\n\nDentro de los primeros 8 (ocho) días de cada mes el Concesionario entregará al Inspector\nFiscal, un informe de seguimiento mensual, con al menos, la siguiente información:\n\n▪ Para cada uno de los puntos de conteo de tránsito, la siguiente información: Flujo\nvehicular, horario, diario y mensual, clasificado por sentido, pista y por tipo de\nvehículos. Este informe debe contener los datos medidos hasta el último día del mes\nanterior al de la fecha de entrega.\n\n▪ Información de los llamados recibidos a través de los teléfonos de emergencia\nseñalados en el artículo 2.3.1.12 de las presentes Bases de Licitación, indicando los\nrecursos asignados, tiempo de respuesta y copia de las grabaciones de los llamados\nrelacionados con la emergencia.\n\n▪ Información acerca de la asistencia prestada a los usuarios y de los accidentes de\ntránsito en la obra concesionada ocurridos en el mes anterior, indicando localización\ndel accidente, sentido, croquis de la situación final de los vehículos, descripción del\nmotivo o causas, número de víctimas fatales y clasificación por edad y género,\nnúmero de heridos graves y leves con la respectiva clasificación según edad y género,\nnúmero de vehículos involucrados, fecha y hora del accidente.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 415"
+}

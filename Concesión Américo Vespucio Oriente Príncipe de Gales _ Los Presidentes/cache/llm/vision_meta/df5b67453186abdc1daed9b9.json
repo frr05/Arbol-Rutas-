@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.00069,
+ "usage": {
+  "completion_tokens": 1354,
+  "prompt_tokens": 4196,
+  "total_tokens": 5550,
+  "completion_tokens_details": {
+   "reasoning_tokens": 759
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\t\tDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ninformación que dicho nivel maneja. Las consultas que deberán estar incluidas dentro de\nesta opción son, sin ser taxativas, las siguientes:\n\n• Reclamos activos realizados a la Sociedad Concesionaria\n\n• Reclamos cerrados por la Sociedad Concesionaria\n\n• Tiempos de cierre de reclamos\n\n• Consultas realizadas a la Sociedad Concesionaria\n\n• Documentos de Cobro asociados a un usuario\n\n• Información que surja de todos los canales de comunicación entre el usuario y la\nSociedad Concesionaria.\n\n• Otra información que solicite el Inspector Fiscal del contrato.\n\n2.2.3.9\tINTERRELACIÓN CON LOS SISTEMAS DEL MOP\n\nSe deberá considerar una interfaz inteligente para entregar datos instantáneos y/o\nconsolidados a los sistemas del MOP, los cuales son los siguientes:\n\n• Registro Nacional de Usuarios de Telepeaje: Constituye un repositorio único para\nalmacenar la información de todos los usuarios de telepeaje de las Concesiones\nViales Urbanas en que opere el sistema de cobro electrónico interoperable. Sirve\nde canal de comunicación entre las Sociedades Concesionarias y entre las\nSociedades Concesionarias y el MOP. Este sistema permite fundamentalmente el\nmanejo e intercambio de información de los clientes del Sistema de Cobro de\nPeaje y sus contratos, con toda la información que éste contiene, además de\npermitir el manejo de listas y sus actualizaciones. La Sociedad Concesionaria\ndeberá regirse de acuerdo a lo establecido en el Documento Técnico ST5 -\nSistemas de Cobro Electrónico y Otras Aplicaciones: “Especificaciones Registro\nNacional de Usuarios de Telepeaje”.\n\n• Sistema de Denuncios: Este sistema corresponde al canal de información donde\nuna Sociedad Concesionaria informa al MOP sobre los usuarios infractores del\nsistema.\n\n• Sistema de Auditoría: Es el encargado de realizar auditoría transaccional al\nSistema de Cobro de Peaje de la Sociedad Concesionaria. Esta auditoría se realiza\nmediante archivos de Parámetros Mínimos, que deberán ser proporcionados por la\nSociedad Concesionaria, de acuerdo al documento técnico ST4 - Sistemas de\nCobro Electrónico y Otras Aplicaciones: “Especificación para los Parámetros\nMínimos de la Transacción de Interoperabilidad”\n\nLos sistemas del MOP sólo ejercerán una labor de observación sobre el sistema durante la\nmayor parte del tiempo, pero podrán ejercer labores de auditoría en cualquier momento.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\t\t289"
+}

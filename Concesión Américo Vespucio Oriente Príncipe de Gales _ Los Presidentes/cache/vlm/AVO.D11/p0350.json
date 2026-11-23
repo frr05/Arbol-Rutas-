@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 350,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 679,
+ "segundos": 6.2,
+ "fecha": "2026-11-23 11:55",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 457,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nj : Es el sub índice que representa el contador de los días del mes “m”.\n\nz : Es el sub índice que representa el contador de las zonas de los túneles y\ntrincheras.\n\nd : Número total de días del mes “m”.\n\ne : Número total de exigencias definidas para este indicador.\n\nn : Corresponde al número total de zonas de túneles y trincheras, definidas en\nel Proyecto de Ingeniería de Detalle de Iluminación.\n\nEl resultado que se obtiene al aplicar la ecuación (2) descrita anteriormente se\ndenominará “valor del indicador ILUT” [V ILUT] y será expresado con un decimal.\nA partir del valor de este indicador, durante el mes “m”, se determinará el nivel de\ncumplimiento del estándar de servicio.\n\nSi el valor calculado es igual o superior al 99,9%, entonces, el estándar de servicio\nalcanza un nivel de cumplimiento de 100%. Asimismo, si el valor del indicador\ncalculado es igual a 99,8%, entonces, el estándar de servicio se encuentra dentro de la\nholgura permitida y por consiguiente alcanza un nivel de cumplimiento de 50%. En\ntodo caso, si el valor del indicador en inferior a 99,8% el estándar de servicio se\nencuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N° 25\nse detalla los valores que puede alcanzar el estándar de servicio.\n\nTabla N° 25: Nivel de Cumplimiento del Estándar de Servicio\nValor del indicador [V ILUT] (%) | Nivel de cumplimiento del estándar de servicio [CE2]\nILUT ≥ 99,9 | 100%\nILUT = 99,8 | 50%\nILUT < 99,8 | 0%\n\nMétodo de constatación [MC2]: a continuación se establece el método que utilizará\nel Inspector Fiscal para constatar el cumplimiento de las exigencias establecidas para\neste estándar de servicio. Los registros obtenidos de las constataciones realizadas por\nel Inspector Fiscal serán ingresados por él o su asesoría en la Bitácora que está\ndefinida como parte del SIC-NS, según lo señalado en el Anexo N°4 de las presentes\nBases de Licitación.\n\n1. Se medirá la iluminancia en cada zona de los túneles y trincheras a través del\ninstrumento de medición luxómetro y el método de medición por grilla de 9\npuntos, salvo que el Concesionario proponga un método de constatación\nalternativo aprobado por el Inspector Fiscal, que sea compatible con la tecnología\nutilizada en el Proyecto de Ingeniería de Detalle de Iluminación en los túneles y\ntrincheras.\n\n2. Para el control de la operación de los grupos de luminarias de acuerdo a protocolo\nde diseño y las fallas de circuitos eléctricos, se obtendrá la información desde el\nCentro de Control, a través del sistema de suministro eléctrico.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n341"
+}

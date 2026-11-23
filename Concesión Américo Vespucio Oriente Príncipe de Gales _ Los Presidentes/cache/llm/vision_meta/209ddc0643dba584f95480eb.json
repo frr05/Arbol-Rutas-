@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:51",
+ "costo": 0.000564,
+ "usage": {
+  "completion_tokens": 721,
+  "prompt_tokens": 4196,
+  "total_tokens": 4917,
+  "completion_tokens_details": {
+   "reasoning_tokens": 54
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n1.10.7 ESTADÍSTICAS, MEDICIONES Y CONTROLES\n\nEl Concesionario deberá realizar las mediciones y controles que se requieran para los efectos de la información estadística a que se refiere el artículo 2.4.9 de las presentes Bases de Licitación, respondiendo de la veracidad de dicha información. Debe permitir el acceso del Inspector Fiscal a las dependencias o sistemas de información donde están establecidos los sistemas de control estadístico a fin de imponerse de ellos, verificar y controlar los resultados.\n\nLa entrega de información con errores atribuibles a negligencia de la Sociedad Concesionaria, la reincidencia en la entrega de información incompleta y la entrega de información con datos o antecedentes notoriamente no fidedignos en aquellos casos en que dichos datos o antecedentes alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión, hará incurrir a la Sociedad Concesionaria en la multa que en cada caso se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. Para efectos de este artículo se entenderá por \"reincidencia\" la entrega de información incompleta por segunda vez, habiendo sido previamente observada por el Inspector Fiscal.\n\nSin perjuicio de lo anterior, el MOP se reserva el derecho a efectuar, en forma independiente, cualquier control o medición que estime conveniente, para lo cual podrá utilizar las instalaciones y equipos del Concesionario que tengan relación con los sistemas de control o bien instalaciones y equipos propios, sin afectar el funcionamiento de la concesión.\n\n1.10.8 SUBCONTRATOS EN LA EXPLOTACIÓN\n\nEl Concesionario podrá celebrar subcontratos para la explotación de la obra o la conservación. No obstante, para el cumplimiento del Contrato de Concesión, el Concesionario será el único responsable ante el Ministerio de Obras Públicas.\n\nSi el Concesionario decide celebrar subcontratos, las empresas contratistas o subcontratistas de proyecto o construcción deberán estar inscritas y vigentes en Primera Categoría o Superior del Registro de Consultores o Contratistas del Ministerio de Obras Públicas, según sea el caso, en la especialidad que corresponda al tipo de estudios y obras a ejecutar, la que será definida por el Inspector Fiscal. En casos fundados y previa aprobación del DGOP, el Inspector Fiscal podrá autorizar la subcontratación de empresas inscritas en una categoría inferior.\n\nEl incumplimiento de la obligación señalada en este artículo hará incurrir a la Sociedad Concesionaria en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n1.10.9 SERVICIOS BÁSICOS, ESPECIALES OBLIGATORIOS Y COMPLEMENTARIOS\n\n1.10.9.1 SERVICIOS BÁSICOS\n\nEl Concesionario estará obligado, desde la Puesta en Servicio Provisoria de las obras y hasta la extinción de la concesión, a proporcionar los siguientes Servicios Básicos:\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 144"
+}

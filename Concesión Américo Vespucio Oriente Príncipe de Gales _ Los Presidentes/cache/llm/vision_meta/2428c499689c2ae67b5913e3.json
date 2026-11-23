@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000606,
+ "usage": {
+  "completion_tokens": 930,
+  "prompt_tokens": 4196,
+  "total_tokens": 5126,
+  "completion_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.4.6.1 DE LA OBLIGACIÓN DE INFORMAR AL MOP\nACERCA DEL NIVEL DE SERVICIO\n\nEl Concesionario tiene la obligación mensual de calcular e informar al MOP cada\nIndicador de Servicio, mediante la entrega mensual al Inspector Fiscal de un informe que\nse denominará \"Informe de Nivel de Servicio Mensual\" que contendrá los resultados y la\nmemoria de cálculo correspondiente a cada uno de los Indicadores de Servicio, los\nNiveles de Prestación de cada Servicio y el Nivel de Servicio de la Concesión. Para ello,\ndurante los primeros cinco (5) días del mes siguiente al mes evaluado el Concesionario\nhará entrega al Inspector Fiscal del precitado informe.\n\nSin perjuicio de lo anterior, el Concesionario deberá entregar dentro del primer trimestre\nde cada año un informe de auditoría que se pronuncie acerca de la exactitud y precisión\ncon que informó al MOP sobre sus niveles de servicio mensuales durante el año\ncalendario anterior. El informe de auditoría deberá confeccionarse en base a cada\n\"Informe de Nivel de Servicio Mensual\" junto con la base de datos del Concesionario y la\nbase de datos que se encuentra en poder del MOP como respaldo activo del período\nauditado y deberá certificar que cada \"Informe de Nivel de Servicio Mensual\" fue\nelaborado por la Sociedad Concesionaria respetando las metodologías de cálculo definidas\nen las presentes Bases de Licitación, indicando detalladamente los cálculos realizados, los\nresultados obtenidos y adjuntando un análisis exhaustivo de las diferencias encontradas, si\nlas hubiere. Adicionalmente, el Inspector Fiscal podrá solicitar que se audite en forma\nunitaria cualquier Informe de Nivel de Servicio Mensual presentado por el Concesionario,\ncuando, a juicio del Inspector Fiscal, su contenido genere dudas sobre la veracidad de los\ndatos o la correcta aplicación de los procedimientos de cálculo.\n\nPara cumplir con la obligación a que se refiere el párrafo precedente, el Concesionario\ndeberá contratar, a su entero cargo, costo y responsabilidad, a una empresa auditora de\nreconocido prestigio, que haya auditado, durante los dos años anteriores a la fecha del\ninforme de auditoría, los estados financieros de, a lo menos, tres sociedades anónimas\nabiertas cuyas acciones tengan una presencia bursátil superior al 50%. Esta obligación\nregirá por toda la vigencia de la Concesión y cualquier cambio respecto de la empresa que\nefectúe dichas funciones de auditoría deberá ser aprobado previamente por el MOP. Sin\nperjuicio de lo anterior, la misma empresa auditora no podrá ejercer tal función por más\nde tres años consecutivos.\n\nEl incumplimiento de cualquiera de las obligaciones y plazos establecidos en el presente\nartículo, hará incurrir a la Sociedad Concesionaria en la multa que en cada caso se\nestablezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n2.4.6.2 DEL CÁLCULO DEL NIVEL DE SERVICIO DE LA\nCONCESIÓN\n\nEl Nivel de Servicio de la Concesión, se determinará mensualmente a partir del Nivel de\nPrestación de los Servicios Básicos y de los Servicios Especiales Obligatorios a través de\nla siguiente ecuación:\n\nNSC = 0,8xNPSB + 0,2xNPSE (1)\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Galés - Los Presidentes\n398"
+}

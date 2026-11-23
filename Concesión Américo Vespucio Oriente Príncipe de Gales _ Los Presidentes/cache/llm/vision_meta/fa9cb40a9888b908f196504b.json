@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.00056,
+ "usage": {
+  "completion_tokens": 700,
+  "prompt_tokens": 4196,
+  "total_tokens": 4896,
+  "completion_tokens_details": {
+   "reasoning_tokens": 85
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.2.3.10 AUDITORÍA DE SISTEMAS POR PARTE DEL MOP\n\nComo parte del diseño del Sistema Electrónico de Cobro y del Servicio de Atención de\nUsuarios, el Concesionario deberá considerar el acceso a los sistemas por parte del\nInspector Fiscal, durante toda la Etapa de Explotación, en uno de los dos computadores\npersonales indicados en el artículo 1.10.10 de las presentes Bases de Licitación. Para\nmaterializar dicho acceso, la Sociedad Concesionaria deberá configurarlo y ponerlo a\ndisposición del Inspector Fiscal o de quien éste designe.\n\nEl objetivo de dicho requerimiento es realizar labores de auditoría a nivel de los diferentes\nsistemas y subsistemas que componen el Sistema Electrónico de Cobro y el Sistema de\nAtención a Clientes, los cuales pueden ser, sin ser taxativos:\n\n- Módulo de Validación de Transacciones, ya sea electrónicas como de imagen.\n\n- Módulo de Validación Manual de Transacciones.\n\n- Módulo de Tarificación de Transacciones.\n\n- Módulo de Infractores.\n\n- Módulo de Facturación.\n\n- Módulo de Conciliación de Cuentas de Usuarios.\n\n- Módulo de Recaudación y Cobranza.\n\n- Módulo de Gestión a Usuarios (reclamos, consultas, solicitudes, etc.)\n\nCabe señalar, que el perfil de acceso creado para esta finalidad, debe poseer permisos de\nsólo lectura, debiendo poder visualizar toda la información de los sistemas sin ninguna\nexclusión.\n\nAdemás, el Concesionario deberá poner a disposición del Inspector Fiscal, los manuales\nde usuario de los módulos componentes del Sistema Electrónico de Cobro y Sistema de de\nAtención a Clientes, y su actualización cada vez que se realice una modificación a dichos\nsistemas.\n\nEl incumplimiento de las obligaciones establecidas en el presente artículo, hará incurrir a\nla Sociedad Concesionaria en la multa que se establezca según el artículo 1.8.11 de las\npresentes Bases de Licitación.\n\n2.2.3.11 REQUERIMIENTO DE SEGURIDAD EN EL MANEJO\nDE CLAVES\n\nLas condiciones y manejo de las claves de seguridad en todos los niveles del Sistema de\nCobro de Peaje, deberá cumplir a cabalidad con lo establecido en los documentos ST3 -\nSistemas de Cobro Electrónico y Otras Aplicaciones: “Gestión de las Claves de\nSeguridad” y ST6 - Sistemas de Cobro Electrónicos y Otras Aplicaciones: “Generación de\nClaves Maestras, Interfaz de Exportación de Claves”.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n290"
+}

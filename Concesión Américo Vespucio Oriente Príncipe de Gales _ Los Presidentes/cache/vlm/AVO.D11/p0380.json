@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 380,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 544,
+ "segundos": 5.5,
+ "fecha": "2026-11-23 11:55",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 329,
+ "frac_rara_vlm": 0.023,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nh) Eventos de fuerza mayor o caso fortuito, definidos en el numeral 15 del artículo 1.2.2\nde las presentes Bases de Licitación.\n\ni) Realización de mediciones, debidamente informadas al Inspector Fiscal, de las\nexigencias establecidas en el artículo 2.4.3.1 en las periodicidades señaladas en la\nTabla N° 21 del mismo artículo de las presentes Bases de Licitación.\n\na) Estándar de servicio [ES1]: para cada kilómetro fijo, se debe cumplir que la vía esté\ndisponible en, a lo menos, un 95,0%, durante el mes “m”, y además, se debe cumplir\nque el promedio mensual de la disponibilidad de la vía, de todos los kilómetros fijos,\nsea, al menos, un 97,0%.\n\nSe definen tres tipos de vías:\n\ni. Vía túnel: se refiere a la vía que está circunscrita al interior de túneles y\ntrincheras.\nii. Vía acceso: se refiere a las vías de entrada y salida de túneles y trincheras.\niii. Vía superficie: se refiere a los sectores de empalme con la vialidad existente en\nsuperficie.\n\nSe entenderá como indisponibilidad de la vía, los casos que se identifican en la\nsiguiente Tabla N° 39.\n\nTabla N° 39: Nivel de Indisponibilidad de la Vía\n\n| | N° de pistas obstruidas |\n| N° de pistas de la vía | 1 | 2 | 3 |\n| 1 | Alta | ¬ | ¬ |\n| 2 | Media | Alta | ¬ |\n| 3 | Baja | Media | Alta |\n\nIndicador 1 [I1]: porcentaje mensual de disponibilidad de la vía [VIA].\n\nEl indicador será calculado por las siguientes ecuaciones:\n\nVIAm { VIAk = 100% - sum j=1 3 sum i=1 e (FIAt,i,j,k + FIMi,j,k + FIBi,j,k) (1)\nVIA TOT = 1/n sum k=1 n VIAk (2)\n\ndonde:\n\nVIAm : Porcentaje mensual de disponibilidad de la vía\n\nVIAk : Porcentaje mensual de disponibilidad de la vía en el kilómetro k.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 371"
+}

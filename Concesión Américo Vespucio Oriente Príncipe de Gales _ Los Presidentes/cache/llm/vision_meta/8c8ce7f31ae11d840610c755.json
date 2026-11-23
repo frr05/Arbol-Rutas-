@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:58",
+ "costo": 0.000756,
+ "usage": {
+  "completion_tokens": 1684,
+  "prompt_tokens": 4196,
+  "total_tokens": 5880,
+  "completion_tokens_details": {
+   "reasoning_tokens": 943
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.9,
+ "truncado": false,
+ "texto": "entregar una nueva versión corregida. A su vez, el Inspector Fiscal se pronunciará\nsobre esta entrega en un plazo máximo de 60 (sesenta) días. El procedimiento\nanterior se repetirá todas las veces que sea necesario hasta que el Inspector Fiscal\napruebe el Prototipo BIM a su entera conformidad.\n\nUna vez aprobado el Prototipo BIM por parte del Inspector Fiscal, la Sociedad\nConcesionaria podrá iniciar la construcción del Modelo Tridimensional para\nGestión de Datos para Infraestructura junto con su sistema de información; siendo\neste Prototipo la base de todas las funcionalidades y características que serán\nreplicadas en los Modelos Tridimensionales que deberá desarrollar el\nConcesionario para todo el proyecto de acuerdo al uso señalado en el artículo\n1.9.1.3.2 de las presentes Bases de Licitación.\n\nEl incumplimiento de las obligaciones o plazos establecidos en el presente artículo\nhará incurrir a la Sociedad Concesionaria en la multa que, en cada caso, se\nestablezca de conformidad con lo dispuesto en el artículo 1.8.11 de las presentes\nBases de Licitación.\n\n1.9.1.3.9 ESPECIFICACIONES TÉCNICAS DEL SISTEMA\n\nSerá responsabilidad de la Sociedad Concesionaria operar el Sistema BIM durante\ntoda la Concesión, manteniendo actualizado sus soportes físicos de tipo electrónico;\ntecnologías de telecomunicaciones destinadas al acceso de todos sus usuarios;\nprotecciones de seguridad para evitar accesos y usos no autorizados y la\nplataforma de software que lo administra, asegurando que los datos del Sistema\nBIM estén permanentemente actualizados durante toda la Concesión.\n\nA objeto de lo anterior la Sociedad Concesionaria, deberá considerar para el\ndesarrollo del Sistema BIM los siguientes criterios y especificaciones.\n\n1.9.1.3.9.1 CRITERIOS DE DISEÑO PARA EL SISTEMA BIM\n\nLa Sociedad Concesionaria deberá a su entero cargo, costo y responsabilidad,\ndiseñar el Sistema BIM (Modelos Tridimensionales, Usos de BIM, sistema de\ninformación y bases de datos, entre otros) sujeto a las siguientes condiciones:\n\n• Disponibilidad efectiva de acceso al sistema de un 99,5% de los minutos de cada\nmes, durante toda la Concesión, para todos los módulos de trabajo y sus\nrespectivos accesos, tales como aplicativos web, aplicativos de escritorio,\naplicativos móviles o cualquier otro.\n\n• Permitir el ingreso al Sistema BIM para el Inspector Fiscal y su asesoría. Los\npermisos de ingreso deberán quedar disponibles desde la entrega de dichos\nmodelos y durante toda la Concesión. Este acceso implica la posibilidad de\nvisualizar y modificar los archivos de datos contenidos en la web, en cualquier\nformato. La asesoría del Inspector Fiscal tendrá acceso al Sistema BIM, solo\npara visualizar.\n\n• Permitir la creación, modificación y eliminación de cuentas de acceso al Sistema\nBIM, a requerimiento del Inspector Fiscal.\n\n• Permitir el ingreso de los usuarios del sistema por medio de un navegador con\nacceso a la Web, desde cualquier lugar con acceso a Internet,\nindependientemente de otras interfaces propias del software soportante del\nSistema BIM.\n\n• Integrarse con el Sistema Informático para la Constatación del Nivel de Servicio\n(SIC-NS) para que aporte la información sobre eventos gestionados por el\nSistema BIM y cuya ocurrencia deba registrarse en la Bitácora del Sistema SIC-\nNS.\n\n18"
+}

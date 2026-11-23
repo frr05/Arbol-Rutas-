@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.000623,
+ "usage": {
+  "completion_tokens": 1016,
+  "prompt_tokens": 4196,
+  "total_tokens": 5212,
+  "completion_tokens_details": {
+   "reasoning_tokens": 290
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 24: Exigencias para la Funcionalidad de la Iluminación en túneles y trincheras\n\nE_i | Exigencias | | Consideraciones\nE1 | Uniformidad general (Uo) | ≥ 0,5 | La uniformidad general (Uo) corresponde al cociente entre la luminancia mínima y la luminancia media, para cada zona del túnel y trinchera definidos en el Proyecto de Ingeniería de Detalle de Iluminación.\nE2 | Uniformidad longitudinal (Ul) | ≥ 0,7 | La uniformidad longitudinal (Ul) corresponde al cociente entre la luminancia mínima y la luminancia máxima, medida sobre la línea central de cada pista, para cada zona del túnel y/o trinchera definidos en el Proyecto de Ingeniería de Detalle de Iluminación.\nE3 | Funcionalidad de circuitos eléctricos | Falla eléctrica por zonas de los túneles y trincheras menor a 60 segundos por día. | El Proyecto de Ingeniería de Detalle de Iluminación desarrollará el correspondiente proyecto de instalación eléctrica destinada a alimentar el sistema de iluminación de los túneles y trincheras. Los circuitos eléctricos definidos en las especificaciones técnicas, no deberán presentar fallas eléctricas por más de 60 segundos en cada zona específica del túnel. Por sobre este valor se considera que esta exigencia no se cumple para ese día, en la respectiva zona de la falla.\nE4 | Funcionalidad de las luminarias | Operativa de acuerdo a protocolo | El Proyecto de Ingeniería de Detalle de Iluminación indicará el orden de encendido y apagado de grupos de luminarias de acuerdo a las mediciones de luminancia ambientales externas. Se exige que los grupos de luminarias siempre cumplan con su protocolo de operación.\n\nTodas las exigencias establecidas en la Tabla N° 24 anterior deben ser cumplidas por el Concesionario, en toda el Área de Concesión y durante toda la explotación. Si la exigencia “i” ha sido cumplida adoptará el valor 1, en caso contrario adoptará el valor 0.\n\nLas uniformidades de la iluminancia en las zonas de túneles y trincheras serán medidas y calculadas de manera aleatoria. En caso de incumplimiento en la uniformidad de una zona para ciertas condiciones climáticas, el Concesionario, luego de realizar las acciones de conservación pertinentes, deberá realizar mediciones en la misma zona en condiciones climáticas equivalentes. Si las nuevas mediciones dan como resultado el cumplimiento de las exigencias establecidas en el presente artículo, el indicador adoptará el valor 1.\n\nIndicador 2 [I2]: porcentaje mensual de la funcionalidad de la iluminación en túneles y trincheras [ILUT].\n\nEl valor del indicador será calculado por la siguiente ecuación:\n\nILUTm = ∑j=1d ∑z=1n ∏i=1e Ei,z,j / d * n ×100 (2)\n\ndonde:\n\nILUTm : Porcentaje mensual de la funcionalidad de la iluminación en túneles y trincheras.\n\nEi,z,j : Corresponde al valor adoptado por la exigencia “i” en la zona “z”, durante el día “j”.\n\ni : Es el sub índice que representa el contador de las exigencias.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 340"
+}

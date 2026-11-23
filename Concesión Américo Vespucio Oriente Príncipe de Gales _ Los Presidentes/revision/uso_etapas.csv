@@ -1,0 +1,18 @@
+fecha;etapa;segundos;proveedor;modelo;llamadas;tokens_entrada;tokens_salida;tokens_razonamiento;costo_usd
+2026-11-23 12:05;vlm;1104.6;meta;meta:muse-spark-1.3-contributor;928;3894147;942797;271188;0.577968
+2026-11-23 12:07;texto;1.9;-;-;0;0;0;0;0
+2026-11-23 12:10;tablas;142.2;meta;meta:muse-spark-1.3-contributor;119;524780;77920;31700;0.068055
+2026-11-23 12:10;actos;22.1;meta;meta:muse-spark-1.3-contributor;6;3622;1538;1365;0.00067
+2026-11-23 12:10;bases;0.5;-;-;0;0;0;0;0
+2026-11-23 12:15;actos;0.8;-;-;0;0;0;0;0
+2026-11-23 12:15;bases;0.8;-;-;0;0;0;0;0
+2026-11-23 12:16;actos;0.5;-;-;0;0;0;0;0
+2026-11-23 12:36;fragmentos;0.2;-;-;0;0;0;0;0
+2026-11-23 12:48;relaciones;719.8;meta;meta:muse-spark-1.3-contributor;315;1544883;160903;130850;0.186685
+2026-11-23 12:48;relaciones;719.8;openrouter;qwen/qwen3.7-flash;4;13081;13890;13281;0.002131
+2026-11-23 12:48;relaciones;719.8;openrouter;deepseek/deepseek-v4-flash;1;3483;76;0;0.000491
+2026-11-23 12:49;vincular;86.4;meta;meta:muse-spark-1.3-contributor;8;128194;12396;7418;0.015299
+2026-11-23 12:49;arbol;8.2;-;-;0;0;0;0;0
+2026-11-23 12:49;ensamblar;4.8;-;-;0;0;0;0;0
+2026-11-23 12:50;chunks;0.9;-;-;0;0;0;0;0
+2026-11-23 12:50;verificar;2.0;-;-;0;0;0;0;0

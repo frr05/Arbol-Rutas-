@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D19",
+ "pagina": 117,
+ "archivo": "1_licitacion/AVOII-Circular-aclaratoria-N_8.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 806,
+ "segundos": 8.5,
+ "fecha": "2026-11-23 12:02",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 522,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Al respecto dada la amplitud de la afirmación: ¿Es posible conocer el alcance de dichas\nfuncionalidades y plazos para aviso e implementación de las modificaciones?\nRespuesta:\nRemítase a lo establecido en el artículo 2.2.3.8.1 de las Bases de Licitación.\n484. Artículo 2.2.3.12\n\"El sistema de comunicaciones debe asegurar un nivel de confiabilidad y seguridad para el\nSistema de Cobro de Peaje, que lo proteja ante agentes externos. Se entenderá por agente\nexterno a cualquier elemento, circunstancia o perturbación que pueda afectar las\noperaciones normales del Sistema de Comunicaciones.\"\nLos sistemas de comunicaciones poseen un modelo de interconexionado separados por\ncapas, cada capa posee diferentes tipos de agentes externos que pueden afectar su\nfuncionamiento.\n¿A qué agentes externos se refiere y cuál será el impacto de este sobre cada capa de\ninterconexionado? Por ejemplo: En la capa física se puede tomar un incendio como agente\nexterno, esto implica que los medios de transporte de la información deberán poseer las\ncualidades para soportar o repeler estas condiciones de trabajo?\nRespuesta:\nRemítase a lo establecido en el artículo 2.2.3.12 de las Bases de Licitación, en cuanto se\nestablece qué se entenderá por agente externo.\n485. Artículo 2.2.3.12.2\n\"La red deberá ser de alta velocidad. El recorrido de las comunicaciones deberá viajar por\nel mismo camino físico interconectando los nodos, considerados para concentrar los\nservicios de datos de los Puntos de Cobro y del sistema de citofonía de emergencia.\"\nEl punto \"Topología\" es contradictorio con el punto 2.2.3.12.5 REDUNDANCIA DE RED,\ncomo se describe anteriormente la red deberá poseer una topología de bus, pero en el punto\n\"Redundancia de Red\" describe un anillo lógico, que define posteriormente que la\ncomunicaciones viajaran por distintos elementos físicos, convirtiendo el bus de datos en un\nanillo físico con más de un camino de convergencia. Para poder tener claridad en estos\npunto es necesario determinar que topología física y lógica es requerida, ya que esto es\nfundamental para cumplir con los requerimientos descritos en el punto 2.2.3.12.5\nREDUNDANCIA DE RED.\nSolicitamos revisar y esclarecer lo antes indicado.\nRespuesta:\nRemítase a lo establecido en los artículos 2.2.3.12.2 y 2.2.3.12.5 de las Bases de Licitación,\nen cuanto no exigen una topología específica, sino requerimientos básicos, con el objetivo\nde que los oferentes diseñen y presenten la mejor solución de acuerdo a su esquema de\noperación.\n486. Artículo 2.4.3.2.1\nEn el penúltimo párrafo se señala que el Plazo de Restauración de la estructura dañada por\ncualquier evento será de 15 días, y para el caso de los puentes o estructuras la Sociedad\nConcesionaria podrá solicitar justificadamente por una sola vez al Inspector Fiscal, durante\nla vigencia del plazo de restauración, un aumento de dicho plazo por un máximo de 90\n(noventa) días. El Inspector Fiscal resolverá dicha solicitud sobre la base de los\nantecedentes disponibles.\nConsideramos pertinente señalar que frente a eventos catastróficos, como por ejemplo el\nTerremoto que aconteció el 27 de febrero de 2010, un plazo máximo de 90 días es\ninsuficiente para realizar la reparación de las estructuras dañadas, debido a la existencia de\nuna gran demanda de materiales y servicios en toda la región, sin que haya como\n117"
+}

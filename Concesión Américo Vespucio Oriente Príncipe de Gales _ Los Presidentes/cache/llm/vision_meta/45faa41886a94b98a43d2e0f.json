@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000606,
+ "usage": {
+  "completion_tokens": 936,
+  "prompt_tokens": 4185,
+  "total_tokens": 5121,
+  "completion_tokens_details": {
+   "reasoning_tokens": 524
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "9. En 1.9.2.1 “PROGRAMA DE INFORMACIÓN A LOS USUARIOS”, se rectifica el\nprimer párrafo del artículo de la siguiente manera:\n\nDonde dice:\n\n“… el Plan de Desvíos de Tránsito previsto para los diferentes sectores o subsectores del\nproyecto que afecten directamente…”\n\nDebe decir:\n\n“… el Plan de Desvíos de Tránsito previsto para los diferentes sectores del proyecto que\nafecten directamente…”\n\n10. En 1.11.2.6 “EXTINCIÓN ANTICIPADA DURANTE LA CONSTRUCCIÓN POR\nINTERÉS PÚBLICO”, se rectifica la cuarta viñeta del tercer párrafo del artículo de la\nsiguiente manera:\n\nDonde dice:\n\n“…por extinción por interés público (INDIND), se calculará de acuerdo…”\n\nDebe decir:\n\n“…por extinción por interés público (IND), se calculará de acuerdo…”\n\n11. En 1.11.2.7 “EXTINCIÓN ANTICIPADA DURANTE LA ETAPA DE\nCONSTRUCCIÓN POR SOBRECOSTOS DERIVADOS DE MEDIDAS\nAMBIENTALES”, se rectifica en letra C) Monto de Indemnización (IND), del artículo de la\nsiguiente manera:\n\nDonde dice:\n\n“z: Número de meses entre la fecha de calificación de extinción anticipada…”\n\nDebe decir:\n\n“z: Número de meses entre la fecha de calificación de extinción anticipada…”\n\n12. En 1.11.3 “RECEPCIÓN DE LA CONCESIÓN EN EL CASO DE SU EXTINCIÓN\nPOR CUMPLIMIENTO DEL PLAZO O DEL VPI”, se rectifica el segundo párrafo del\nartículo de la siguiente manera:\n\nDonde dice:\n\n“Al menos, 24 (doce) meses…”\n\nDebe decir:\n\n“Al menos, 24 (veinticuatro) meses…”\n\n5"
+}

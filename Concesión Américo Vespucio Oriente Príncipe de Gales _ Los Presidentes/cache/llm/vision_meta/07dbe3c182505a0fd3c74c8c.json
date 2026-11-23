@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:50",
+ "costo": 0.000584,
+ "usage": {
+  "completion_tokens": 820,
+  "prompt_tokens": 4196,
+  "total_tokens": 5016,
+  "completion_tokens_details": {
+   "reasoning_tokens": 278
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n96 | 1.14.8 | 350-490 | El cobro de tarifas superiores a las máximas autorizadas. | Por.cada vehículo que se cobre tarifa superior a la máxima autorizada . |  | Grave\n97 | 1.14.9 letra c) | 12-20 | Incumplimiento de cualquiera de los plazos señalados en el artículo. | Cada día |  | Leve\n98 | 1.14.10.1 | 2.000-3.000 | Cobrar tarifas superiores a las establecidas mediante Decreto Supremo MOP. | Cada vez. |  | Grave\n99 | 1.14.10.1 letra a) | 2.000-3.000 | Incumplimiento de la obligación de suspensión de la tarifa de acuerdo a lo establecido en el artículo. | Cada vez. |  | Grave\n100 | 1.14.10.1 letra b) | 350-500 | Incumplimiento del plazo para realizar la inspección del estado de las obras de acuerdo a lo establecido en el artículo. | Cada día |  | Menos Grave\n101 | 1.14.10.1 letra b) | 800-1.000 | Realizar la inspección sin los especialistas exigidos en el artículo. | Cada vez |  | Grave\n102 | 1.14.10.1 letra c) | 350-500 | Incumplimiento de la obligación señalada en el artículo. | Cada vez |  | Grave\n103 | 1.14.10.1 letra c) | 200-300 | Incumplimiento del plazo de entrega del Informe Inicial. | Cada día |  | Menos Grave\n104 | 1.14.10.1 letra e) | 800-1.000 | Incumplimiento del plazo de entrega del Informe Detallado. | Cada día |  | Grave\n105 | 1.14.10.1 letra e) | 800-1.000 | Incumplimiento de la obligación que el Informe Detallado sea preparado por los especialistas señalados en el artículo. | Cada vez |  | Grave\n106 | 1.14.10.1 letra g) | 800-1.000 | Incumplimiento de los plazos señalados en el artículo. | Cada día |  | Grave\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 83"
+}

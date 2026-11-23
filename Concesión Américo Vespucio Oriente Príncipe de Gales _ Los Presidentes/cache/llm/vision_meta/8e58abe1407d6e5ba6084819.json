@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.00058,
+ "usage": {
+  "completion_tokens": 803,
+  "prompt_tokens": 4196,
+  "total_tokens": 4999,
+  "completion_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nE_i | Exigencias | Consideraciones\nE2 | Retrorreflexión | Según tabla 6.302.305 A y B, Vol 6 MC | Para señales verticales nuevas y todos sus elementos, tales como fondo, caracteres, orlas, símbolos, leyenda, pictogramas, entre otros, deberán cumplir con los niveles mínimos de retrorreflexión para cada color de acuerdo a lo señalado en la tabla 6.302.305.A del Manual de Carreteras, Volumen 6. Para señales en uso se deberá cumplir en todo momento con la retrorreflexión mínima indicada en la tabla 6.302.305.B del Manual de Carreteras, Volumen 6.\nE3 | Funcionalidad | Funcional | Las señales verticales se encuentran presente de acuerdo a la posición definida en el Sistema BIM y son inequívocamente legibles por un conductor que se desplace a la velocidad máxima permitida.\n\nTodas las exigencias establecidas en la Tabla N° 30 anterior deben ser cumplidas por el Concesionario, en toda el Área de Concesión y durante toda la explotación. Si la exigencia “i” ha sido cumplida adoptará el valor 1, en caso contrario adoptará el valor 0.\n\nIndicador 5[I5]: porcentaje mensual de integridad y funcionalidad de la señalización vertical [SEV].\n\nEl valor del indicador será calculado por la siguiente ecuación:\n\nSEV_m = ∑_{j=1}^{d} ∑_{s=1}^{n} ∏_{i=1}^{e} E_{i,s,j} / d * n ×100 (5)\n\ndonde:\n\nSEV_m : Porcentaje mensual de integridad y funcionalidad de la señalización vertical.\n\nE_{i,s,j} : Corresponde al valor adoptado por la exigencia “i” de la señal vertical “s”, durante el día “j”.\n\ni : Es el sub índice que representa el contador de las exigencias.\n\nj : Es el sub índice que representa el contador de los días del mes “m”.\n\ns : Es el sub índice que representa el contador de señales.\n\nd : Número total de días del mes “m”.\n\ne : Número total de exigencias definidas para este indicador.\n\nn : Número total de señales verticales.\n\nEl resultado que se obtiene al aplicar la ecuación (5) descrita anteriormente se denominará “valor del indicador SEV” [V SEV] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio.\n\nSi el valor calculado es igual o superior al 99,8%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor del indicador calculado es igual o superior al 99,5% y a su vez inferior al 99,8%, entonces, el\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 347"
+}

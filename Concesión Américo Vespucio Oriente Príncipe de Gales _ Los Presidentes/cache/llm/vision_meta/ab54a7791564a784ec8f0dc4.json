@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:59",
+ "costo": 0.000642,
+ "usage": {
+  "completion_tokens": 1114,
+  "prompt_tokens": 4196,
+  "total_tokens": 5310,
+  "completion_tokens_details": {
+   "reasoning_tokens": 581
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "debe decir:\n\n“...en la posición definida en el Sistema BIM indicado en el artículo 1.9.1.3 de las\npresentes Bases de Licitación,...”\n\n49. En 2.4.4.1 “COMPONENTE 1: DISPONIBILIDAD DE LA VÍA”, se rectifica el\nsegundo párrafo de la letra a) Estándar de Servicio [ES1], del artículo donde dice:\n\n“Se definen tres tipos de vías:\ni. Vía túnel: se refiere a la vía que está circunscrita al interior de túneles y\ntrincheras.\nii. Vía acceso: se refiere a las vías de entrada y salida de túneles y trincheras.\niii. Vía superficie: se refiere a los sectores de empalme con la vialidad existente en\nsuperficie.”\n\ndebe decir:\n“Se definen tres tipos de vías:\ni. Vía túnel: se refiere a la vía que está circunscrita al interior de túneles y\ntrincheras.\nii. Vía acceso: se refiere a las vías de entrada y salida de túneles y trincheras.\niii. Vía superficie: se refiere al sector 3 indicado en la Tabla N°1 del artículo 1.3\nde las presentes Bases de Licitación.”\n\n50. En 2.4.4.3 “COMPONENTE 3: CONTROL DE ACCESO” se rectifica el artículo,\nreemplazando el segundo párrafo por el siguiente:\n\n“Los dispositivos de control de acceso corresponden a cada una de las barreras de cierre,\nsemáforos y otros dispositivos que se instalen en todos los accesos de entrada de túneles y\ntrincheras desde superficie, incluidos los portales.”\n\n51. En 2.4.5.3 “SERVICIO DE ATENCIÓN DE USUARIOS”, modificado previamente por\nCircular Aclaratoria N°1 y N°2, se rectifica la letra h) Estándar de servicio [ES9] del\nartículo, donde dice:\n\n“NDCT : Es el total de días que se cumplió con la disponibilidad definida\npara el canal telefónico\n\nn9 : Es el total de días del mes “j” ”\n\ndebe decir:\n“NDCT : Es el total de horas del mes que se cumplió con la disponibilidad\ndefinida para el canal telefónico\n\nn9 : Es el total de horas del mes “j” ”\n\n34"
+}

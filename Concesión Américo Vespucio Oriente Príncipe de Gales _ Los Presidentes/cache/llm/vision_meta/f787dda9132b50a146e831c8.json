@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000541,
+ "usage": {
+  "completion_tokens": 608,
+  "prompt_tokens": 4196,
+  "total_tokens": 4804,
+  "completion_tokens_details": {
+   "reasoning_tokens": 91
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nNúmero de Calzadas | 1\nAncho de Pistas | 3,5 m.\nN° de Pistas | 3 por sentido.\nAncho Berma exterior | 0,5 m.\nAncho Berma interior | 0,5 m.\nVereda Lateral (ambos lados) | 0,75 m de ancho\nGálibo libre Vertical mínimo | 4,5 m. (pistas circulación)\n\nSalvo en aquellos casos en que se indique expresamente algo distinto en el Antecedente\nReferencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación, para\nlos diseños de los ramales de entrada y salida se deberá considerar lo siguiente:\n\n• Perfil con una pista con posibilidad de adelantamiento.\n\n• Debe incluir un pasillo de escape en caso de emergencia, emplazado bajo la\ncalzada del ramal, según lo indicado en el artículo 2.2.2.5 de las presentes Bases\nde Licitación.\n\n• Deben incluir sección especial para albergar jet fan del sistema de ventilación, de\nacuerdo a lo indicado en el artículo 2.2.2.13 de las presentes Bases de Licitación.\n\n• Las pendientes máximas para las pistas expresas y para los ramales de salida y\nentrada, no podrán ser superiores a las indicadas en el Antecedente Referencial N°\n2.\n\nEl Concesionario deberá proyectar las conectividades establecidas en los Antecedentes\nReferenciales y demás conexiones que formen parte de su Oferta Técnica en las siguientes\nzonas:\n\nDm Base | Longitud Ramal | Sentido | Descripción\n9.176,10 | 507,90 | Norte-Sur | Entrada desde Tobalaba/Rosita Renard\n9.430,50 | 672,10 | Sur-Norte | Salida hacia Tobalaba\n9.440,50 | 733,20 | Norte-Sur | Salida hacia superficie de A. Vespucio, cercana a Estrella Solitaria\n10.785,20 | 626,90 | Norte-Sur | Entrada desde superficie de A. Vespucio, cercana a Blest Gana\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 223"
+}

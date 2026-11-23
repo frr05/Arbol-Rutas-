@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:37",
+ "costo": 0.00038,
+ "usage": {
+  "completion_tokens": 399,
+  "prompt_tokens": 3003,
+  "total_tokens": 3402,
+  "completion_tokens_details": {
+   "reasoning_tokens": 292
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P27\"], \"donde_dice\": \"Informar a la SMA de incumplimientos, por parte de la Sociedad Concesionaria, de las medidas establecidas\", \"debe_decir\": \"Denunciar a la SMA de incumplimientos, por parte de la Sociedad Concesionaria, de las medidas establecidas\"}]}"
+}

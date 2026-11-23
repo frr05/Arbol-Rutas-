@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:51",
+ "costo": 0.000639,
+ "usage": {
+  "completion_tokens": 1099,
+  "prompt_tokens": 4196,
+  "total_tokens": 5295,
+  "completion_tokens_details": {
+   "reasoning_tokens": 545
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nDonde:\n\nTCCn: Tasa de Costo de Capital Ponderado mensual relevante en UF, para\nel mes “n” de la Etapa de Construcción en que se declara la\nextinción por interés público contado desde la publicación en el\nDiario Oficial del Decreto Supremo de Adjudicación.\n\n▪ De esta forma, el monto de indemnización por extinción por interés público\n(INDIND), se calculará de acuerdo a la siguiente fórmula:\n\nIND = [VFinv + VPBu] × (1 + r)z/12\n\nDonde,\n\nr = rf + θ\n\nEn que,\n\nrf: Tasa Fija, que para efectos del presente cálculo corresponde a 0,03\n(3,0% real anual).\n\nθ: Premio por riesgo, que para efectos del presente cálculo corresponde a\n0,01 (1% real anual).\n\nz: Número de meses entre la declaración de extinción por interés público y\nla fecha acordada de pago.\n\nDe conformidad a lo dispuesto en el artículo 28 ter de la Ley de Concesiones de Obras\nPúblicas, a falta de acuerdo, total o parcial, sobre el monto de la indemnización o de\ncualquiera de sus factores de cálculo, la controversia será llevada a la recomendación del\nPanel Técnico establecido en el artículo 36, dentro de los 10 días siguientes al\nvencimiento del plazo establecido para fijar el monto por mutuo acuerdo. Si la\nrecomendación no fuese acogida por las partes, la controversia será resuelta por la\nComisión Arbitral, conforme al procedimiento del artículo 36 bis, siempre que el\nConcesionario requiera por escrito su intervención dentro de un plazo de 10 días contados\ndesde la notificación de la recomendación del Panel Técnico. Si se produjere acuerdo en\nun monto parcial, la forma de pago de ese monto podrá ser acordada inmediatamente por\nescrito, reservándose el conocimiento de lo disputado para la Comisión Arbitral. No\nhabiéndose alcanzado acuerdo, si el Concesionario no recurriere al Panel Técnico, o a la\nComisión Arbitral dentro de los plazos establecidos en este párrafo, se entenderá aceptado\npor el Concesionario el monto más alto que el Ministerio de Obras Públicas le hubiere\nofrecido en la forma contemplada en el Reglamento de la Ley de Concesiones durante el\ncurso de la negociación.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n159"
+}

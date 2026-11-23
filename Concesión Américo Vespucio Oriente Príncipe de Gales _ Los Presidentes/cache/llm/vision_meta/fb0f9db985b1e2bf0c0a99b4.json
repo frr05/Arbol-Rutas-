@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:50",
+ "costo": 0.000525,
+ "usage": {
+  "completion_tokens": 526,
+  "prompt_tokens": 4196,
+  "total_tokens": 4722,
+  "completion_tokens_details": {
+   "reasoning_tokens": 63
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n74 | 1.9.2.12 | 80-100 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |  | Menos Grave\n75 | 1.10.2 | 150-200 | Incumplimiento del plazo para solicitar la autorización de Puesta en Servicio Definitiva de las obras. | Cada día |  | Menos Grave\n76 | 1.10.2 | 150-200 | No subsanar las omisiones o defectos establecidos en el Acta, a satisfacción de la Comisión, en los plazos que se establezcan conforme al artículo. | Cada día |  | Menos Grave\n77 | 1.10.3 | 80-100 | Incumplimiento de las instrucciones impartidas en el Libro de Explotación de Obra por el Inspector Fiscal. | Cada vez |  | Menos Grave\n78 | 1.10.3 | 12-20 | Incumplimiento del plazo señalado en el artículo. | Cada día |  | Leve\n79 | 1.10.4 | 80-100 | La no publicación del extracto del Reglamento de Servicio de la Obra, la no disposición gratuita a los usuarios de copia de dicho extracto o la no disposición del Reglamento de Servicio de la Obra para consulta de los usuarios en las oficinas de la Sociedad Concesionaria. | Cada vez |  | Menos Grave\n80 | 1.10.6 | 150-200 | El no informar al Inspector Fiscal o a los usuarios en los plazos señalados. | Cada día |  | Menos Grave\n81 | 1.10.6 | 150-200 | Interrupción parcial o total del servicio prestado sin previa autorización del Inspector Fiscal o la no adopción por parte de la Sociedad Concesionaria de las medidas conducentes a ocasionar las mínimas interferencias en el uso normal de la obra. | Cada vez |  | Menos Grave\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 80"
+}

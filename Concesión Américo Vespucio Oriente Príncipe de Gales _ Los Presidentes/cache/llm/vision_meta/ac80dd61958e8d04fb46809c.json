@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000691,
+ "usage": {
+  "completion_tokens": 1356,
+  "prompt_tokens": 4196,
+  "total_tokens": 5552,
+  "completion_tokens_details": {
+   "reasoning_tokens": 678
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\npresentes Bases de Licitación. Para ello, el Concesionario deberá implementar un\nmecanismo de control electrónico del estado de cada una de las señales variables que\ngenere de forma automática y en tiempo real un registro en la Bitácora. El\nConcesionario deberá desarrollar y mantener operativo un software que, a partir de la\ninformación registrada en la Bitácora, genere un reporte detallado con el porcentaje\nde disponibilidad y funcionalidad de cada señal variable.\n\nPara determinar el porcentaje mensual de disponibilidad de las señales variables de la\nvía expresa DIS2 (ecuación 5) se considerará la señal como \"disponible\" si cuenta\ncon el 100% de su superficie en correcto funcionamiento, con capacidad de desplegar\nun mensaje. Excepcionalmente, y sólo en el caso de señales de tipo pictograma, se\nconsiderará una señal disponible si cuenta con al menos un 60% de su superficie\noperativa y funcionando. Esta excepción regirá sólo por un período consecutivo\nmáximo de 5 horas. Superado ese plazo, la señal se considerará disponible\núnicamente si cuenta con el 100% de su superficie operativa y funcionando. Señales\nde texto y/o de cualquier otro tipo se considerarán disponibles únicamente si cuentan\ncon el 100% de su superficie operativa y funcionando correctamente.\n\nEl contenido desplegado correctamente en las señales variables se verificará a partir\ndel registro en el Centro de Control que comanda las señales variables y se\ncontrastará con lo definido en el Proyecto de Ingeniería de Detalle del Sistema de\nSeñalización Variable, según lo indicado en el artículo 2.2.2.17 de las presentes Bases\nde Licitación.\n\nSi existe discrepancia, incertidumbre o ausencia de la información necesaria para la\nconstatación del cumplimiento del estándar de servicio, el Concesionario deberá\nacreditar mediante sus propios medios de control, el cumplimiento del estándar de\nservicio. En caso que el Concesionario no lo pueda acreditar, se entenderá que no\ncumple con este estándar de servicio.\n\nb) Estándar de Servicio [ES3]: que al menos el 99.6% de las señales variables de los\naccesos a la vía expresa se encuentren disponibles y funcionales.\n\nIndicador 3 [I3]: porcentaje mensual de tiempo en que las señales variables se\nencuentran disponibles y funcionales en los accesos a la vía expresa [VAR3].\n\nEl indicador será calculado por las siguientes ecuaciones:\n\nVAR 3 = Min [FUN 3; DIS 3] (6)\n\ndonde:\n\nFUN3 = 1 / j * n Σ FS_i x100 (7); DIS3 = 1 / j * n Σ DS_i x100 (8)\nn n\ni=1 i=1\n\nFUN3 : Corresponde al porcentaje de contenido desplegado correctamente en\nlas señales variables de los accesos a la vía expresa.\n\nDIS3 : Corresponde al porcentaje de disponibilidad de las señales variables\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 376"
+}

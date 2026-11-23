@@ -1,0 +1,27 @@
+{
+ "documento": "AVO.D21",
+ "pagina": 21,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:10",
+ "tablas": [
+  {
+   "titulo": "Tabla: Garantía de Construcción según Porcentaje de Avance",
+   "encabezados": [
+    "Porcentaje",
+    "40%",
+    "60%",
+    "80%"
+   ],
+   "filas": [
+    [
+     "Montos en UF",
+     "480.000",
+     "320.000",
+     "160.000"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

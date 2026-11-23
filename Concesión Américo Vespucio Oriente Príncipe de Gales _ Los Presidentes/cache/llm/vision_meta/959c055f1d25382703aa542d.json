@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000501,
+ "usage": {
+  "completion_tokens": 414,
+  "prompt_tokens": 4185,
+  "total_tokens": 4599,
+  "completion_tokens_details": {
+   "reasoning_tokens": 120
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.3,
+ "truncado": false,
+ "texto": "“ $AT_i = \\frac{LLA}{n_2}*100$ ”\n\nDebe decir:\n\n“ $AT_i = \\frac{LLA}{n_2}*100$  (1) ”\n\n• En letra a), donde dice:\n\n“ $CE_2 = \\sum_{i=1}^{d} \\frac{CE_i}{d}$ ”\n\nDebe decir:\n\n“ $CE_2 = \\sum_{i=1}^{d} \\frac{CE_i}{d}$ (2) ”\n\n• En letra b), donde dice:\n\n“ $ATO_i = \\frac{LLAO}{n_3}*1$ ”\n\nDebe decir:\n\n“ $ATO_i = \\frac{LLAO}{n_3}*100$ (3) ”\n\n• En letra b), donde dice:\n\n“ $CE_3 = \\sum_{i=1}^{d} \\frac{CE_i}{d}$ ”\n\nDebe decir:\n\n“ $CE_3 = \\sum_{i=1}^{d} \\frac{CE_i}{d}$ (4)”\n\n• En letra c), donde dice:\n\n“ $APO = \\frac{UAO}{n_4}*100$ ”\n\nDebe decir:\n\n“ $APO = \\frac{UAO}{n_4}*100$ (5) ”\n\n• En letra d), donde dice:\n\n10"
+}

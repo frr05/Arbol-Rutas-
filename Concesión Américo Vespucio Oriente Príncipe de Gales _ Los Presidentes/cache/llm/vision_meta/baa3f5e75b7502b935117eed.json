@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000633,
+ "usage": {
+  "completion_tokens": 1065,
+  "prompt_tokens": 4196,
+  "total_tokens": 5261,
+  "completion_tokens_details": {
+   "reasoning_tokens": 461
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 11: Clasificación Según Tipo de Vehículo(1)\nTipo de Vehículo (V) | Clase de Vehículo\n1 | Autos y camionetas con y sin remolque\n2 | Buses y Camiones\n3 | Camiones con remolque\n4 | Motos, cuatrimotos y motonetas\n\nNota:\n(1) En la vía concesionada regirán las normas de dimensiones máximas de los vehículos establecidas para los caminos públicos y contenidas en la Resolución N° 1 de 1995 del MTT y sus modificaciones, que establece dimensiones máximas a vehículos que indica.\n\nEn la eventualidad que el Ministerio de Obras Públicas modifique sus criterios de clasificación de vehículos para efectos del cobro de tarifas, la Sociedad Concesionaria deberá acogerse a la nueva clasificación, manteniendo las restantes condiciones establecidas en las presentes Bases de Licitación, en particular, las tarifas asociadas. Esto no dará derecho a la Sociedad Concesionaria a alegar indemnizaciones o compensaciones de ningún tipo por este concepto.\n\n1.14.3 DETERMINACIÓN DE LA ESTRUCTURA TARIFARIA DURANTE LA ETAPA DE EXPLOTACIÓN DE LA CONCESIÓN\n\n1.14.3.1 ESTRUCTURA TARIFARIA INICIAL\n\nEl Concesionario estará facultado para aplicar la siguiente Estructura Tarifaria Inicial, la cual regirá desde la Puesta en Servicio Provisoria de las obras y hasta por un plazo máximo de 12 (doce) meses.\n\nTabla N° 12: Estructura Tarifaria Inicial\nSentido | Tipo de Día | Período | Tipo de Tarifa\nPríncipe de Gales – Los Presidentes | Laboral | 07:30 a 09:30 | TBP\nLos Presidentes - Príncipe de Gales | Laboral | 17:30 a 19:30 | TBP\n\nEl resto de los Bloques Tarifarios, no incluidos en la tabla anterior, se entenderán afectos a TBFP.\n\n1.14.3.2 ESTRUCTURA TARIFARIA PARA LOS SIGUIENTES PERÍODOS TEMPORALES\n\nLa Sociedad Concesionaria podrá modificar la Estructura Tarifaria Inicial y aplicarla a los siguientes Períodos Temporales (o años calendarios), de acuerdo a lo que a continuación se señala:\n\na) La Sociedad Concesionaria podrá cobrar TBP, en el Período Temporal siguiente, en aquellos Períodos Horarios definidos en 1.14.1 y sub-áreas indicadas en 2.4.9.1, ambos artículos de las presentes Bases de Licitación, en los que se cumpla,\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 182"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 281,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 697,
+ "segundos": 6.3,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 492,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Interfaz de alta velocidad con el computador del Centro de Operaciones para los\ndiversos intercambios de datos tales como: transacciones, tablas de configuración,\nlistas positivas y/o negativas, alarmas, mensajes de control, etc.\n\n• Interfaz con los equipos de prueba y mantenimiento para proporcionar\ninformación sobre el estado del Punto de Cobro. Esto se refiere a los software\n(residentes en el Punto de Cobro o en un computador portátil) que permiten la\ninteracción en terreno entre el Punto de Cobro y el personal de mantenimiento.\n\n• Interfaz hombre – máquina para la operación directa en el Punto de Cobro, con\nteclado y monitor. La operación directa en el Punto de Cobro se refiere, entre\notras, a actividades como la realización de pruebas en terreno previas a la Puesta\nen Servicio Provisoria de las obras, la operación en terreno ante cortes en el\nsistema de comunicaciones de la vía, las operaciones de mantenimiento y el\ntraspaso de claves para la lectura de los Tag.\n\n• Interfaz para unidad externa de extracción y carga de datos en el Punto de Cobro.\n\n• Interfaz de alta velocidad para la comunicación de unidades externas que faciliten\nel monitoreo de todas las unidades en tiempo real. Las unidades externas que\ntienen que ver con las facilidades de monitoreo en tiempo real del Punto de Cobro,\nse refieren específicamente al Centro de Operaciones, el cual además de procesar\nlas transacciones de cobro, debe tener módulos que permitan monitorear las\nalarmas de cada uno de los subsistemas del equipamiento en pista (Punto de\nCobro).\n\n2.2.3.7 NIVEL CENTRAL\n\n2.2.3.7.1 INTRODUCCIÓN\n\nEl Centro de Operaciones es el núcleo del procesamiento de información de las\ntransacciones. Estas transacciones serán creadas por los controladores de los Puntos de\nCobro y enviadas al Centro de Operaciones a través de los servidores de Puntos de Cobro.\nPara una mayor seguridad las transacciones deberán ser mantenidas tanto en los\ncontroladores de Punto de Cobro como en el sistema de almacenamiento del Centro de\nOperaciones. Esta duplicidad deberá ser mantenida por un mes. El Centro de Operaciones\ndeberá contar adicionalmente con estaciones de trabajo para las labores de auditoría y\noperación del propio Sistema de Cobro de Peaje bajo una arquitectura cliente/servidor.\n\nEl Centro de Operaciones deberá generar informes definidos por los usuarios del sistema,\ncomo asimismo, informes financieros por día y por mes, informes de auditoría, informes\nde transacciones de peaje del sistema, etc. Todos los informes deberán ser generados\ndesde un sistema de administración de bases de datos relacionales. Además, deberá\nincorporar los últimos adelantos de la técnica, para efectuar toda la recolección de datos,\nel procesamiento de información, la generación de informes y todos los demás\nrequerimientos especificados para esta plataforma.\n\nSerá responsabilidad del Concesionario dimensionar la plataforma, software y demás\nelementos necesarios para la realización de todas las funcionalidades del Centro de*\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 272"
+}

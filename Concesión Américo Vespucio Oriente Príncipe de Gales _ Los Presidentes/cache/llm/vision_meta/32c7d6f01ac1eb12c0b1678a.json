@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:08",
+ "costo": 0.000583,
+ "usage": {
+  "completion_tokens": 709,
+  "prompt_tokens": 4410,
+  "total_tokens": 5119,
+  "completion_tokens_details": {
+   "reasoning_tokens": 322
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 13: Factor de Tarifas para cada Tipo de Veh\\u00edculo(1)\", \"encabezados\": [\"Tipo de Veh\\u00edculo (V)\", \"Clase de Veh\\u00edculo\", \"Factor (Fv)\"], \"filas\": [[\"1\", \"Autos y camionetas con y sin remolque\", \"1\"], [\"2\", \"Buses y camiones\", \"2\"], [\"3\", \"Camiones con remolque\", \"3\"], [\"4\", \"Motos, cuatrimotos y motonetas\", \"1\"]], \"notas\": \"(1) En la v\\u00eda concesionada regir\\u00e1n las normas de dimensiones m\\u00e1ximas de los veh\\u00edculos establecidos para los caminos p\\u00fablicos contenidas en la Resoluci\\u00f3n N\\u00b0 1 de 1995 del MTT y sus modificaciones, que Establece Dimensiones M\\u00e1ximas a los Veh\\u00edculos que indica.\"}, {\"titulo\": \"Tabla N\\u00b0 14: Factor de Tarifas por Per\\u00edodo\", \"encabezados\": [\"TARIFAS\", \"Factor por Per\\u00edodo (\\u03bb)\"], \"filas\": [[\"Tarifa Base Fuera de Punta (TBFP)\", \"1,0\"], [\"Tarifa Base Punta (TBP)\", \"2,0\"]], \"notas\": \"Nota: \\u03bb corresponde al Factor por per\\u00edodo de las ecuaciones empleadas en el art\\u00edculo 1.14.8 de las presentes Bases de Licitaci\\u00f3n.\"}]}"
+}

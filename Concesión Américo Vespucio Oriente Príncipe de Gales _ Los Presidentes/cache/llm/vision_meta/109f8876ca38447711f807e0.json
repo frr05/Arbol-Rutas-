@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 911,
+  "prompt_tokens": 4196,
+  "total_tokens": 5107,
+  "completion_tokens_details": {
+   "reasoning_tokens": 271
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ndonde:\n\nNREO : Es el número de respuestas emitidas oportunamente durante el mes\n“j”.\n\nn5 : Es el número de reclamos efectuados por los usuarios a través de\nlos canales de comunicación con el Concesionario durante el mes\n“j”. Si el número de reclamos durante el mes “j” es 0 (cero),\nautomáticamente el nivel de cumplimiento del estándar de servicio\npara ese mes será 100%.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se\ndenominará “valor del indicador REO” [V REO] y será expresado con un decimal. A\npartir del valor de este indicador, durante el mes “m”, se determinará el nivel de\ncumplimiento del estándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 99,0%, entonces, el estándar\nde servicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del\nindicador es inferior al 99,0% el estándar de servicio se encuentra en un nivel de\nincumplimiento tomando el valor de 0%. En la Tabla N° 51 se detalla los valores que\npuede alcanzar el estándar de servicio.\n\nTabla N° 51: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V REO] (%) | Nivel de cumplimiento del estándar de servicio [CE5]\nREO ≥ 99,0 | 100%\nREO < 99,0 | 0%\n\nMétodo de Constatación [MC5]: corresponde a los registros efectuados en la\nBitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°\n4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de fecha\nde ingreso y respuesta de reclamos.\n\ne) Estándar de servicio [ES6]: que al menos el 98,0% de las respuestas a las consultas\nrealizadas sean coherentes entre todos los canales disponibles.\n\nPara medir el valor de este indicador, el Concesionario conducirá a su entero cargo,\ncosto y responsabilidad, anualmente un “estudio de coherencia de respuesta”\ndestinado a medir la coherencia mensual de la información entregada a los usuarios a\ntravés de los diferentes canales de comunicación que dispone el concesionario. Este\nestudio considerará anualmente un total de 432 consultas efectivas distribuidas de\nmanera uniforme por canal de comunicación y mes. Las variables a medir serán\npreviamente aprobadas por el Inspector Fiscal.\n\nPara estos efectos, el Concesionario someterá anualmente a la aprobación del\nInspector Fiscal los términos de referencia del “estudio de coherencia de respuesta” a\nejecutar y las empresas especialistas que serán convocadas mediante una licitación\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 389"
+}

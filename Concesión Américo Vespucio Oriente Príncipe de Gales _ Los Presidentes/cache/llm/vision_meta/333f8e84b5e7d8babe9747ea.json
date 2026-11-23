@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:51",
+ "costo": 0.000593,
+ "usage": {
+  "completion_tokens": 865,
+  "prompt_tokens": 4196,
+  "total_tokens": 5061,
+  "completion_tokens_details": {
+   "reasoning_tokens": 182
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nLa Sociedad Concesionaria deberá realizar los Proyectos de Ingeniería respectivos de acuerdo a las instrucciones del DGOP, cuya valoración se efectuará con los Precios Unitarios Oficiales detallados en el Anexo Nº 3. Para la determinación de los Precios Unitarios que no se encuentren dentro del Anexo Nº 3, se procederá de acuerdo a lo indicado en este artículo.\n\nDe acuerdo a lo expresado en las presentes Bases de Licitación, el Concesionario es el responsable de los Antecedentes Referenciales y/o Anteproyectos Alternativos que forman parte de su Oferta Técnica, y de aquellos proyectos desarrollados a nivel de Ingeniería de Detalle, los cuales determinan las obras mínimas y Estándares Técnicos requeridos por el Contrato de Concesión.\n\n1.9.1.2 DE LOS PROYECTOS DE INGENIERÍA DE DETALLE EJECUTADOS POR EL CONCESIONARIO\n\nEl Concesionario deberá realizar los Proyectos de Ingeniería de Detalle de todas las obras que conforman el Contrato de Concesión, de acuerdo a lo señalado en 1.9.1.1, los que deberán ajustarse a lo señalado en 2.2, ambos artículos de las presentes Bases de Licitación.\n\nLos Proyectos de Ingeniería de Detalle a ejecutar por el Concesionario, para efectos de presentación, deberán separarse en los sectores definidos en el artículo 1.3 de las presentes Bases de Licitación o una subdivisión de ellos que deberá ser propuesta por la Sociedad Concesionaria al Inspector Fiscal para su pronunciamiento, y también deberán ser presentados en forma desglosada en los diversos proyectos que lo conforman.\n\nPara efectos de la elaboración y entrega al Inspector Fiscal de los proyectos de Ingeniería de Detalle, el Concesionario deberá considerar los Sectores, así como los plazos máximos que se indican en la Tabla Nº 5 siguiente:\n\nTabla Nº 5: Plazos máximos de entrega de Proyectos de Ingeniería de Detalle(1)\nSector | Descripción | Plazo Máximo de entrega Proyecto Vial (meses) | Plazo Máximo de entrega Otros Proyectos (meses)\n1 | Inicio del Proyecto – Las Crisálidas | 9 | 12\n2 | Las Crisálidas – Juan Nepomuceno Vargas | 9 | 12\n3 | Juan Nepomuceno Vargas – Los Presidentes | 9 | 12\n\nNota:\n(1) Estos Proyectos de Ingeniería de Detalle corresponden a todas las obras incluidas en las presentes Bases de Licitación, en los Antecedentes Referenciales y/o en los Anteproyectos Alternativos que forman parte de la Oferta Técnica.\n\nSe entiende que el Proyecto Vial comprende el desarrollo de la Ingeniería Básica (catastro de elementos existentes dentro de la faja de proyecto, incluidos los subterráneos, mecánica de suelo, topografía, hidrología e hidráulica), la planta geométrica del trazado de las calzadas expresas, el diseño geométrico de los túneles y trincheras, la planta del\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 113"
+}

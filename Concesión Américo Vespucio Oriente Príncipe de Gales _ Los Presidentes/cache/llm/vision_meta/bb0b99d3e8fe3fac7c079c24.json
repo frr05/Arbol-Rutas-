@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:03",
+ "costo": 0.000678,
+ "usage": {
+  "completion_tokens": 1292,
+  "prompt_tokens": 4196,
+  "total_tokens": 5488,
+  "completion_tokens_details": {
+   "reasoning_tokens": 211
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "DIARIO OFICIAL DE LA REPUBLICA DE CHILE\nNúm. 42.024 Jueves 5 de Abril de 2018 Página 4 de 24\n\nEl valor de VPI_m se calculará mensualmente de acuerdo a la siguiente expresión:\n\nVPI_m = Σ_{i=1}^{m} IM_i / ∏_{j=1}^{i} (1+r_j)^{(1/12)} + Σ_{i=1}^{m} IMG_i / ∏_{j=1}^{i} (1+t_j)^{(1/12)} + Σ_{i=1}^{m} |saldo_FDO_i| / ∏_{j=1}^{i} (1+r_j)^{(1/12)} - Σ_{l=1}^{d+m} CS_l - Σ_{l=1}^{d} CA_l (2)\n\ndonde,\n\nr_j = r_F + θ_1 (3)\n\nt_j = r_F + θ_2 (4)\n\nIM_i : Ingresos mensuales por recaudación de peajes o tarifas\n(expresados en UF) en el mes \"i\" de la Etapa de Explotación,\nsobre la base de la información señalada en el artículo 1.8.6.2,\nletra e), de las Bases de Licitación.\n\nIMG_i : Pagos a la Sociedad Concesionaria por concepto de Ingresos\nMínimos Garantizados (expresados en UF), de acuerdo a lo\nindicado en el artículo 1.12.7.1 de las Bases de Licitación, que se\nhubieren pagado en el mes \"i\" de la Etapa de Explotación.\n\nr_F : Tasa Fija, que para efectos del presente cálculo corresponde a\n0,03 (3,0% real anual).\n\nθ_1 : Premio por riesgo, que para efectos del presente cálculo\ncorresponde a 0,02 (2,0% real anual).\n\nθ_2 : Premio por riesgo, que para efectos del presente cálculo\ncorresponde a 0,01 (1,0% real anual).\n\nCS_l : Pagos de la Sociedad Concesionaria, en el mes \"l\" de concesión,\ncontado desde el inicio del plazo de la concesión según lo\nseñalado en el artículo 1.7.5 de las Bases de Licitación\n(expresados en UF a la fecha de facturación), a las Empresas de\nServicios por concepto de Cambios de Servicios durante la\nconstrucción y que corresponda incorporar al valor del VPI_m de\nacuerdo a lo establecido en el artículo 1.8.19 de las Bases de\nLicitación.\n\nd : Mes en el cual se autoriza la Puesta en Servicio Provisoria de las\nobras señalada en el artículo 1.10.1 de las Bases de Licitación,\ncontado desde el inicio de la concesión.\n\nSaldo_FDO_i: Corresponde al saldo del Fondo al Desempeño Operacional\n(expresado en UF), cuando éste sea menor que cero, de acuerdo a\nlo indicado en el artículo 2.4.6.5 de las Bases de Licitación.\n\nCA_l : Pagos de la Sociedad Concesionaria por medidas ambientales\ndurante la Etapa de Construcción por sobre UF 200.000\n(doscientas mil Unidades de Fomento) e inferiores o iguales a UF\n700.000 (setecientas mil Unidades de Fomento), en el mes \"l\" de\nconcesión, contado desde el inicio del plazo de la concesión\nsegún lo señalado en el artículo 1.7.5 de las Bases de Licitación, y\nque son incorporados en el cálculo del valor del VPI_m de acuerdo\na lo establecido en el artículo 1.12.7.2 de las Bases de Licitación.\n\nCon todo, de acuerdo a lo dispuesto en el artículo 1.7.6.2, el Plazo Máximo de la Concesión será\nde 540 (quinientos cuarenta) meses contados desde el inicio del plazo de concesión establecido\nen el artículo 1.7.5 de las Bases de Licitación. Si transcurrido dicho plazo máximo, no se\nhubiere cumplido la ecuación (1) señalada en el presente numeral, la concesión se extinguirá por\ncumplimiento de dicho plazo máximo, conforme a lo establecido en los artículos 1.7.6 y 1.11.2.2,\nambos de las Bases de Licitación.\n\nCVE 1376411 | Director: Juan Jorge Lazo Rodríguez | Mesa Central: +56 2 24863600 E-mail: consultas@diarioficial.cl\nSitio Web: www.diarioficial.cl Dirección: Dr. Torres Boonen N°511, Providencia, Santiago, Chile.\nEste documento ha sido firmado electrónicamente de acuerdo con la ley N°19.799 e incluye sellado de tiempo y firma electrónica\navanzada. Para verificar la autenticidad de una representación impresa del mismo, ingrese este código en el sitio web www.diarioficial.cl"
+}

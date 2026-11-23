@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D19",
+ "pagina": 100,
+ "archivo": "1_licitacion/AVOII-Circular-aclaratoria-N_8.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 711,
+ "segundos": 5.4,
+ "fecha": "2026-11-23 12:01",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 434,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "distinguir entre un vehículo que circula sin TAG o Transponder y un vehículo que circula\ncon TAG o Transponder no homologado, sino que la Tecnología de Cobro de Peaje de\nCobro Electrónico, como mínimo, debe ser capaz de detectar los vehículos que se\nencuentren en dichas situaciones.\n\n417. Artículo 2.2.3.6.6\nSegún lo expresado en la letra c) Subsistema de Infracciones en la Artículo 2.2.3.6.6\n(Subsistemas del Nivel del Punto de Cobro): “El subsistema deberá contemplar, a lo\nmenos, el control de las cámaras y de las fuentes de luz para las diferentes pistas que\ncubren el Punto de Cobro, para la detección, captura y posterior lectura de la placa patente\ndelantera y trasera a través de mecanismos de reconocimiento óptico de caracteres (OCR).\nTambién se deberá especificar la forma de protección para los equipos contra condiciones\nambientales adversas”\nEntendemos que la captura de placa patente trasera es obligatoria. ¿Es correcta esta\ninterpretación?\n\nRespuesta:\n\nEs correcta la interpretación, en cuanto el artículo 2.2.3.6.6 de las Bases de Licitación\nexpresamente lo dispone.\n\n418. Artículo 2.2.3.6.6\nPor lo expuesto en la viñeta “captura de imágenes de infracciones” de la letra c),\nSubsistema de Infracciones, en la Artículo 2.2.3.6.6 (Subsistemas del Nivel del Punto de\nCobro), en los siguientes dos párrafos:\n\n• “El registro o captura de la imagen del posible infractor deberá ser activado por el\nSubsistema de Detección y Clasificación Vehicular. La o las imágenes capturadas se\nalmacenarán temporalmente hasta que el vehículo complete (o no) la transacción, momento\nen que el sistema toma la decisión de descartar la o las imágenes, o almacenarlas para una\nposible penalización”; y\n\n• “El Servidor del Punto de Cobro estructura la transacción, determinando si el vehículo\ncometió o no una posible infracción. En caso de posible infracción, se almacena la imagen\ny los datos de la transacción”\n\nSolicitamos por favor se aclare la posibilidad de:\n\ni) descartar las imágenes de las transacciones si se completan correctamente\nii) descartar las imágenes de un viaje si todas las transacciones que lo arman son\ntransacciones completadas.\n\nRespuesta:\n\nRemítase a la rectificación N°40 de la Circular Aclaratoria N°5.\n\n419. Artículo 2.2.3.7.1\nLas transacciones han de ser mantenidas tanto en los controladores del Punto de Cobro\ncomo en el sistema de almacenamiento del Centro de Operaciones. Conforme a lo\nestipulado en la Artículo 2.2.3.8.5.b, entendemos que en el Centro de Operaciones habrán\nde mantenerse durante al menos 6 años. ¿Es posible aclarar el tiempo en que han de\nmantenerse en los Puntos de Cobro?\n\nRespuesta:\n\nRemítase a lo establecido en el artículo 2.2.3.6.6 de las Bases de Licitación, modificado por\nCircular Aclaratoria N°5.\n\n\n100"
+}

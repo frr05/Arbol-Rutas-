@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:02",
+ "costo": 0.000563,
+ "usage": {
+  "completion_tokens": 715,
+  "prompt_tokens": 4196,
+  "total_tokens": 4911,
+  "completion_tokens_details": {
+   "reasoning_tokens": 20
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "Respuesta:\n\nEl Antecedente Referencial N°1, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°1192 de 16 de agosto de 2016, contiene la Ingeniería Básica, la cual fue desarrollada por Amec - Cade. El Antecedente Informativo entregado mediante ORD. N°1312 de 09 de septiembre de 2016, contiene otras materias del estudio de Amec - Cade que no forman parte de los Antecedentes Referenciales señalados en el artículo 1.4.3 de las Bases de Licitación.\n\n510. Artículo 1.7.6.1\nPor favor aclarar si en caso de haber cambios de servicios durante la etapa de explotación, éstos también podrán ser incorporados al valor del VPIm. Esto, considerando que la sumatoria de CSI en la fórmula de cálculo del VPIm considera un superíndice \"d+m\" que incluye tanto la etapa de construcción como la de explotación.\n\nRespuesta:\n\nRemítase a lo indicado en el artículo 1.7.6.1 de las Bases de Licitación, conforme al cual el valor de CS_t se refiere a los pagos “durante la construcción”, y que corresponde incorporar en el valor de VPI_m de acuerdo a lo indicado en el artículo 1.8.19 de las Bases de Licitación.\n\n511. Artículo 1.8.19.2\nPor favor confirmar que en caso que los costos asociados a los cambios de servicios existentes superen el monto total de UF 500.000, la diferencia entre el costo y UF 500.000 será incorporada en el valor del VPIm, y la diferencia entre UF 500.000 y UF 400.000 será reembolsada en un 50% por el MOP (UF 50.000), siendo de cargo de la Sociedad Concesionaria el restante 50% (UF 50.000).\n\nRespuesta:\n\nSe confirma.\n\n512. Artículo 1.11.2.6\nPor favor aclarar si las inversiones a compensar en caso de una extinción anticipada durante la construcción por interés público incluyen los gastos generales y de estructura de la Sociedad Concesionaria así como los gastos de mantención de la infraestructura preexistente.\n\nRespuesta:\n\nLos gastos por concepto de mantención de la infraestructura preexistente corresponde compensar. En cuanto a los gastos generales y de estructura del concesionario dependerá si estos fueron necesarios para la inteligente administración del contrato.\n\n513. Artículo 1.11.2.7\nPor favor aclarar si las inversiones a compensar en caso de una extinción anticipada durante la etapa de construcción por sobrecostos derivados de medidas ambientales incluyen los gastos generales y de estructura de la Sociedad Concesionaria así como los gastos de mantención de la infraestructura preexistente.\n\nRespuesta:\n\nEn relación a si corresponde compensar los gastos generales y de estructura del Concesionario, dependerá si estos fueron necesarios para la inteligente administración del contrato.\n\n514. Artículo 1.12.2.1.1\nPor favor aclarar cómo se aplica el pago al estado por concepto de administración y control del contrato de concesión del último año de explotación, en caso que el último año calendario de la concesión se explote durante menos que 12 meses.\n\n124"
+}

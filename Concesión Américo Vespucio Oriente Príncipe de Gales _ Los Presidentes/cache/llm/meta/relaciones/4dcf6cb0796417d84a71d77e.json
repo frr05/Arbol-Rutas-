@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:43",
+ "costo": 0.000488,
+ "usage": {
+  "completion_tokens": 780,
+  "prompt_tokens": 3316,
+  "total_tokens": 4096,
+  "completion_tokens_details": {
+   "reasoning_tokens": 615
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.4.1\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P12\"], \"texto_nuevo\": [325, 326]}, {\"articulo\": \"2.4.4.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P44\"], \"donde_dice\": \"el factor de indisponibilidad alta descrito en la Tabla N\\u00b0 40 precedente, para alg\\u00fan\", \"debe_decir\": \"los factores de indisponibilidad alta y media descritos en las tablas N\\u00b0 40 y N\\u00b0 41 precedentes, para alg\\u00fan\"}]}"
+}

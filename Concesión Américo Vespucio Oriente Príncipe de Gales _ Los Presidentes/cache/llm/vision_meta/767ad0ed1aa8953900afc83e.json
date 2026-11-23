@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000611,
+ "usage": {
+  "completion_tokens": 958,
+  "prompt_tokens": 4196,
+  "total_tokens": 5154,
+  "completion_tokens_details": {
+   "reasoning_tokens": 166
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ndatos deberá realizarse entre los sistemas informáticos del Concesionario y una copia del\nSIC-NS dispuesto, con infraestructura y soporte del Concesionario, en las instalaciones\nque el Inspector Fiscal defina, lo que servirá como respaldo de los datos a disposición del\nInspector Fiscal para que realice los análisis y verificaciones que estime necesarias.\n\nTodos los dispositivos e instrumentos que el Concesionario utilice para la medición de\nvariables físicas o ambientales, cuyo resultado sea requerido en el cálculo o verificación\ndel nivel de prestación de cada servicio, deberán tener la capacidad de almacenar un\nregistro digital con todas las mediciones realizadas, seriado con fecha y hora y con la\ncapacidad de ser transferido a la Bitácora del Sistema SIC-NS, en forma automática, sin\npérdida de precisión en los datos ni en el tamaño de la muestra generada por el dispositivo\nde medición.\n\n1.3.4 Registro de Datos en Tiempo Real\n\nEs un requisito estructural de la arquitectura del SIC-NS que el mecanismo de registro de\nactividades unitarias incorporado en los sistemas informáticos del Concesionario, según lo\nespecificado en el artículo 1.3.7 del presente Anexo, permita el registro de dichas\nactividades unitarias en tiempo real, salvo que en la especificación del Indicador de\nServicio se indique un método alternativo. Lo anterior se justifica porque este registro es\nnecesario para que el Sistema SIC-NS construya la constatación del Nivel de Prestación\ndel Servicio. Esta restricción implica que la Sociedad Concesionaria deberá desplegar\nsistemas operacionales que apoyen los procesos de negocios de sus funcionarios y\nsubcontratistas. Estos sistemas operacionales deberán crear Bitácoras en forma automática\ny en tiempo real que registren el inicio, cambio de estado y término de las actividades\nunitarias sobre las que se construye la prestación del servicio. Bajo ninguna condición\nserá aceptado que estos datos sean objeto de transcripción o modificación posterior a la\nocurrencia del evento que pretenden registrar.\n\n1.3.5 Auditabilidad de los Sistemas Informáticos y sus Datos\n\nLos sistemas informáticos operacionales del Concesionario deberán ser completamente\nauditables por el MOP, tanto en su estructura de datos, como en el contenido de dichas\nestructuras. También deberá ser auditable el código fuente de dichas aplicaciones,\nexcepto en aquellos elementos que sean de software de base o de infraestructura y que se\nencuentren licenciados por sus respectivos proveedores.\n\nLa Sociedad Concesionaria y el Inspector Fiscal dispondrán de los mismos mecanismos\nde monitoreo, control y constatación del Nivel de Servicio. Bajo ninguna condición será\naceptable para el MOP que el Inspector Fiscal no tenga todos los privilegios de acceso a\nlos sistemas de control del Concesionario, que sean necesarios, a juicio del Inspector\nFiscal, para constatar el Nivel de Servicio de la Concesión, en cualquier momento y para\ncualquier período dentro de la vigencia de la concesión.\n\nAl SIC-NS podrán acceder el Inspector Fiscal y todas las personas que éste autorice, con\nsus respectivos privilegios de acceso, los que se denominarán usuarios SIC-NS. Dichos\nprivilegios no tendrán limitaciones respecto a la información a que estos usuarios SIC-NS\npuedan tener acceso, pudiendo existir restricciones para la modificación o cambio de la\ninformación ya registrada. El Inspector Fiscal informará al Concesionario cada vez que\nsea necesario crear, modificar o eliminar un usuario SIC-NS, el Concesionario deberá\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n463"
+}

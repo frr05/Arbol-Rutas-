@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 273,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 714,
+ "segundos": 6.0,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 474,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.2.3.5.3 ADMINISTRACIÓN SISTÉMICA DE LAS TARIFAS DE\nPEAJE\n\nLa Tecnología de Cobro de Peaje Electrónico deberá tener la capacidad de implementar\ntodos los métodos necesarios de tarificación autorizados por el MOP, de acuerdo a lo\nindicado en los artículos 1.14 y 1.15 de las presentes Bases de Licitación.\n\nLa Tecnología de Cobro de Peaje Electrónico deberá permitir, como mínimo,\nimplementar estructuras tarifarias de peaje para cualquier período predefinido. Estas\nestructuras tarifarias deberán poder ser configuradas por operadores autorizados por la\nSociedad Concesionaria, teniendo la libertad de crear diversas tablas de estructura\ntarifaria. Una vez que se haya aplicado la tabla de estructura tarifaria, a ésta se le dará una\nidentificación única y no podrá ser modificada ni borrada. Cuando se requiera hacer\nalguna modificación a la estructura tarifaria utilizada, se deberá generar una nueva tabla\nde estructura tarifaria en reemplazo de la anterior.\n\nLa Tecnología de Cobro de Peaje Electrónico deberá registrar automáticamente cualquier\ncambio de tarifa con los datos, a lo menos, de hora, fecha, tarifa y que tarea y/u operador\nlo puso en servicio.\n\nAdicionalmente, se deberá cumplir lo siguiente:\n\n• Las tarifas y programas de peaje se mantendrán en el Centro de Operaciones.\n• Se debe considerar un medio alternativo para el transporte de la información en los\ncasos que el sistema de comunicación se encuentre fuera de servicio.\n\nEn todo caso el Concesionario podrá proponer formas diferentes que cumplan con el\nobjetivo planteado, así como las facilidades adicionales que está ofreciendo.\n\nLa Tecnología de Cobro de Peaje Electrónico, deberá considerar la anulación manual de\nlas tablas de tarifas automáticas basada en el Área de Vía Afecta a Cobro, horarios, tráfico\no categoría de vehículo. Dicha opción manual deberá contemplar que el operador puede\nactivar otras tablas de tarifas.\n\n2.2.3.6 NIVEL DE PUNTO DE COBRO\n\n2.2.3.6.1 INTRODUCCIÓN\n\nLa Tecnología de Cobro de Peaje Electrónico debe asegurar que el usuario podrá transitar\npor los Puntos de Cobro manteniendo su forma de conducción habitual, es decir, que el\nSistema de Cobro de Peaje no interfiera de ninguna forma con el tráfico de la ruta.\n\nEl Punto de Cobro estará constituido por un servidor y controladores de cada uno de los\nsubsistemas de pista necesarios para el cobro de peaje, detección y clasificación de\nvehículos y generación de información relativa al tráfico, almacenamiento de la\ninformación y comunicación con la Central de Operaciones para la entrega de la\ninformación generada.\n\nLos Puntos de Cobro deberán ser diseñados para cumplir cabalmente sus prestaciones\npara velocidades de operación de hasta 160 km/hr. Adicionalmente, se deberá considerar\nque los Puntos de Cobro proporcionarán, para cada uno de sus subsistemas, una cobertura\nhomogénea en el ancho total de la ruta, no permitiendo dejar lagunas o situaciones de\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 264"
+}

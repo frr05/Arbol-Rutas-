@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D22",
+ "pagina": 23,
+ "archivo": "2_adjudicacion/Decreto-de-Adjudicacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 537,
+ "segundos": 5.0,
+ "fecha": "2026-11-23 12:04",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 318,
+ "frac_rara_vlm": 0.042,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "$T_t = T_{t-1} \\times (1 + IPC_{t-1}) \\times (1 + RR_{t-1})$\n\ndonde,\n\n$T$ : Año calendario de explotación contabilizado desde el 1º de\nenero del año de la Puesta en Servicio Provisoria de las\nObras.\n\n$T_0$ : Tarifa Base Máxima.\n\n$T_t$ : Tarifa Base Máxima expresada en pesos chilenos en el\nperíodo t.\n\n$T_{t-1}$ : Es la Tarifa Base Máxima, determinada para el período\ninmediatamente anterior al año $t$, en pesos, redondeada a su\nentero superior más cercano para el caso de fracción igual\no superior a cinco décimas y para el caso contrario, o al\nentero inferior (más cercano) cuando la fracción sea menor\na cinco décimas.\n\n$IPC_0$ : Corresponde a la variación del Índice de Precios al\nConsumidor cobertura nacional entre el 1º de enero del año\n2013 y el 31 de diciembre del año anterior al comienzo de\nla explotación de la Concesión, en fracción, publicado por\nel Instituto Nacional de Estadísticas (INE).\n\n$IPC_{t-1}$ : Para valores de “$t$” mayores que “1”, es la variación del\nÍndice de Precios al Consumidor cobertura nacional entre\nla fecha del IPC considerada para el último reajuste y el 30\nde noviembre del año $t$-1 de explotación de la Concesión,\nen fracción, publicado por el Instituto Nacional de\nEstadísticas (INE). En caso que dicho indicador deje de\nexistir como índice relevante de reajustabilidad de costos,\nse aplicará el mecanismo que lo reemplace.\n\n$RR_{t-1}$ : Reajuste Máximo Real anual de las Tarifas, que deberá\naplicar la Sociedad Concesionaria, sólo a partir del 1º de\nenero de cada año, de acuerdo a lo siguiente:\n\nRR$_0$ = 0 para t = 1\nRR$_{t-1}$ = 0,01 para t $\\ge$ 2\n\nPara estos efectos, la Sociedad Concesionaria deberá informar el reajuste anual al\nInspector Fiscal con, a lo menos, 20 (veinte) días de anticipación al término de cada año\ncalendario de operación, mediante carta indicando la tarifa que aplicará en el próximo\nperíodo.\n\n23"
+}

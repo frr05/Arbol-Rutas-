@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000547,
+ "usage": {
+  "completion_tokens": 635,
+  "prompt_tokens": 4196,
+  "total_tokens": 4831,
+  "completion_tokens_details": {
+   "reasoning_tokens": 58
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• CEi = Nivel de Cumplimiento del Estándar de Servicio i, i: 1 al 8\n\n• PEi = Factor de Ponderación del Nivel de Cumplimiento del Estándar i: 1 al 8\nde Servicio i,\n\n• PCi = Factor de Ponderación de la Componente i, i: 1 al 4\n\na) Nivel de Prestación por Componente\n\nC1 = CE1xPE1\nC2 = CE2xPE2 + CE3xPE3\nC3 = CE4xPE4\nC4 = CE5xPE5 + CE6xPE6 + CE7xPE7 + CE8xPE8\n\nb) Factores de Ponderación del Nivel de Cumplimiento de los Estándares de\nServicio\n\nLa Tabla N° 59 muestra los factores de ponderación asociado a cada\ncomponente:\n\nTabla N° 59: Factores de Ponderación del Nivel de Cumplimiento de\nlos Estándares de Servicio de Conservación\n\nComponente | N° Estándar de Servicio (ESi) | Factor de Ponderación(PEi)\nComponente 1: Pavimentos | ES1 | PE1 = 100%\nComponente 2: Sistema de Iluminación | ES2 | PE2 = 50%\nComponente 2: Sistema de Iluminación | ES3 | PE3 = 50%\nComponente 3: Sistema de Ventilación | ES4 | PE4 = 100%\nComponente 4: Elementos de Seguridad | ES5 | PE5 = 40%\nComponente 4: Elementos de Seguridad | ES6 | PE6 = 30%\nComponente 4: Elementos de Seguridad | ES7 | PE7 = 20%\nComponente 4: Elementos de Seguridad | ES8 | PE8 = 10%\n\nc) Nivel de Prestación del Servicio de Conservación: se calculará mediante la\nsiguiente ecuación.\n\nNPSC = (C1xPC1) + (C2xPC2) + (C3xPC3) + (C4xPC4) (3)\n\nd) Factores de Ponderación de cada Componente\n\nLa Tabla N° 60 muestra los factores de ponderación de cada componente\nasociada al Servicio de Conservación. Estos factores permiten establecer la\nimportancia relativa de cada componente con respecto al cálculo del Nivel de\nPrestación del Servicio de Conservación.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 400"
+}

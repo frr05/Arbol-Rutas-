@@ -1,0 +1,45 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 353,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 28: Exigencias para la Funcionalidad del Sistema de Ventilación",
+   "encabezados": [
+    "E_i",
+    "Exigencias",
+    "Exigencias",
+    "Consideraciones"
+   ],
+   "filas": [
+    [
+     "E_1",
+     "Monóxido de Carbono CO",
+     "70 ppm máximo",
+     "El valor máximo de 70 ppm para el monóxido de carbono es permitido cuando la velocidad promedio de operación del túnel es superior a los 40 km/h. La medición del monóxido de carbono se realizará con los instrumentos de monitoreo instalados a lo largo del túnel, de acuerdo al Proyecto de Ingeniería de Detalle del Sistema de Ventilación, durante intervalos de 5 minutos. Para cada intervalo de tiempo se determinará el valor máximo de las mediciones, en cada estación de monitoreo. Estos valores máximos serán promediados en el mismo intervalo de tiempo para la verificación de la exigencia."
+    ],
+    [
+     "E_2",
+     "Monóxido de Carbono CO",
+     "50 ppm máximo",
+     "El valor máximo de 50 ppm para el monóxido de carbono es permitido cuando la velocidad promedio de operación del túnel es inferior o igual a los 40 km/h. La medición del monóxido de carbono se realizará con los instrumentos de monitoreo instalados a lo largo del túnel, de acuerdo al Proyecto de Ingeniería de Detalle del Sistema de Ventilación, en intervalos de 5 minutos. Para cada intervalo de tiempo se determinará el valor máximo de las mediciones, en cada estación de monitoreo. Estos valores máximos serán promediados en el mismo intervalo de tiempo para la verificación de la exigencia."
+    ],
+    [
+     "E_3",
+     "Dióxido de Nitrógeno NO2",
+     "0,4 ppm máximo",
+     "La medición del dióxido de nitrógeno se realizará con los instrumentos de monitoreo instalados a lo largo del túnel, de acuerdo al Proyecto de Ingeniería de Detalle del Sistema de Ventilación, en intervalos de 5 minutos. Para cada intervalo de tiempo se determinará el valor máximo de las mediciones, en cada estación de monitoreo. Estos valores máximos serán promediados en el mismo intervalo de tiempo para le verificación de la exigencia."
+    ],
+    [
+     "E_4",
+     "Opacidad (coeficiente de extinción lumínica K)",
+     "5x10-3 m-1 máximo",
+     "La medición continua del grado de visibilidad (opacidad) al interior del túnel se realizará con los instrumentos de monitoreo (opacímetros) instalados a lo largo del túnel, de acuerdo al Proyecto de Ingeniería de Detalle del Sistema de Ventilación. Se determinará K como la pérdida de la intensidad (E) después de recorrer una longitud (L). (PIARC Technical Committee on Road Tunnel Operation). El valor de K corresponderá al máximo valor medido, en bloque de mediciones de 5 minutos, en cualquier punto del túnel."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

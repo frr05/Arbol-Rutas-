@@ -1,0 +1,105 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 82,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:08",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 4: Infracciones y Multas",
+   "encabezados": [
+    "N° Multa",
+    "Artículo Bases de Licitación",
+    "Rango Multa (UTM)",
+    "Tipo de Infracción",
+    "Criterio de Aplicación",
+    "Otros",
+    "Tipo Multa"
+   ],
+   "filas": [
+    [
+     "CONSTRUCCIÓN",
+     "CONSTRUCCIÓN",
+     "CONSTRUCCIÓN",
+     "CONSTRUCCIÓN",
+     "CONSTRUCCIÓN",
+     "CONSTRUCCIÓN",
+     "CONSTRUCCIÓN"
+    ],
+    [
+     "1",
+     "1.7.7.4",
+     "350-490",
+     "No invertir capital de la Sociedad Concesionaria en la Obra y/o en instrumentos con liquidez suficiente.",
+     "Cada vez",
+     "",
+     "Grave"
+    ],
+    [
+     "2",
+     "1.7.7.4",
+     "350-490",
+     "Reducir capital social de la Sociedad Concesionaria.",
+     "Cada vez",
+     "",
+     "Grave"
+    ],
+    [
+     "3",
+     "1.8.1.1",
+     "100-150",
+     "Incumplimiento de los plazos establecidos en el artículo.",
+     "Cada día",
+     "",
+     "Menos Grave"
+    ],
+    [
+     "4",
+     "1.8.1.1",
+     "250-300",
+     "Incumplimiento de las obligaciones establecidas en el artículo.",
+     "Cada vez",
+     "",
+     "Menos Grave"
+    ],
+    [
+     "5",
+     "1.8.6",
+     "60-80",
+     "No informar al MOP, tan pronto tenga noticia de su ocurrencia, de cualquier hecho o circunstancia relevante que afecte o pueda afectar el normal desarrollo de las obras o sus Estándares Técnicos.",
+     "Cada vez.",
+     "Adicionalmente si el hecho o circunstancia afecta la seguridad o integridad de las obras o de los usuarios, se aplicará una multa adicional de UTM 1.000.",
+     "Menos Grave"
+    ],
+    [
+     "6",
+     "1.8.6.1",
+     "80-100",
+     "Incumplimiento de las obligaciones establecidas en el artículo.",
+     "Cada vez.",
+     "",
+     "Menos Grave"
+    ],
+    [
+     "7",
+     "1.8.6.1",
+     "40-60",
+     "Incumplimiento de los plazos señalados en el artículo.",
+     "Cada día",
+     "",
+     "Leve"
+    ],
+    [
+     "8",
+     "1.8.6.1",
+     "200-300",
+     "La entrega de información con errores atribuibles a negligencia del Concesionario.",
+     "Cada vez",
+     "Si se comprobare, posteriormente a la aplicación de esta multa, que los errores se debían a la entrega de antecedentes notoriamente no fidedignos, se aplicará una multa adicional conforme a lo establecido en la multa N° 10.",
+     "Menos Grave"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

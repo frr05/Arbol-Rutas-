@@ -1,0 +1,35 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 249,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 20: Parámetros de Diseño para ventilación en caso de incendio.",
+   "encabezados": [
+    "Características",
+    "Parámetro de Diseño"
+   ],
+   "filas": [
+    [
+     "Dimensiones del Vehículo (camión)",
+     "2,5 x 10 m (ancho x largo)"
+    ],
+    [
+     "Potencia térmica",
+     "30 MW"
+    ],
+    [
+     "Emisión de humos",
+     "80 m³/s."
+    ],
+    [
+     "Temperatura",
+     "800° C"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

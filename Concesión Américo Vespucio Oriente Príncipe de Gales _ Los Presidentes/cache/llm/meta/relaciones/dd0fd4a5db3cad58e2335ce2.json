@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:41",
+ "costo": 0.000398,
+ "usage": {
+  "completion_tokens": 154,
+  "prompt_tokens": 3671,
+  "total_tokens": 3825,
+  "completion_tokens_details": {
+   "reasoning_tokens": 131
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 1.9,
+ "texto": "{\"operaciones\": [{\"operacion\": \"anexo\"}]}"
+}

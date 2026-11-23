@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.000569,
+ "usage": {
+  "completion_tokens": 749,
+  "prompt_tokens": 4196,
+  "total_tokens": 4945,
+  "completion_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.2.3.12 SISTEMA DE COMUNICACIONES\n\nEl sistema de comunicaciones es el encargado de transportar toda la información entre los\nNiveles de Punto de Cobro, Nivel Central y Nivel de Gestión. Las labores del sistema de\ncomunicación podrán abarcar también las necesidades de vigilancia, así como del sistema\nde citofonía y megafonía de emergencia señalado en el artículo 2.2.2.15 y del servicio de\nGestión de Tráfico señalado en el artículo 2.4.4 de las presentes Bases de Licitación. El\nsistema de comunicaciones debe asegurar un nivel de confiabilidad y seguridad para el\nSistema de Cobro de Peaje, que lo proteja ante agentes externos. Se entenderá por agente\nexterno a cualquier elemento, circunstancia o perturbación que pueda afectar las\noperaciones normales del Sistema de Comunicaciones.\n\n2.2.3.12.1 REQUERIMIENTOS\n\nSe deberá instalar una red WAN (World Area Network), utilizando protocolos de\ncomunicación en red tipo TCP/IP entre los Puntos de Cobro. Esta red deberá correr a un\nlado o ambos lados de la ruta en toda su extensión y se conectará con el Centro de\nOperaciones. Este sistema de comunicaciones deberá incluir los teléfonos S.O.S.\n\nEl sistema de comunicaciones deberá ser un elemento integrador de todos los\nrequerimientos de comunicaciones de los diferentes sistemas y subsistemas. La solución\ndeberá considerar el transporte de información entre los Puntos de Cobro, o teléfonos\nS.O.S. y el Centro de Operaciones, satisfaciendo las necesidades de datos, video y voz.\n\nLa red deberá posibilitar comunicaciones de alta velocidad, con disponibilidad para todos\nlos tipos de información, incluyendo, sin ser taxativo:\n\n• Los datos de transacciones electrónicas.\n\n• Imágenes de las placas patente.\n\n• Comunicación entre aplicaciones del Centro de Operaciones y el Punto de Cobro.\n\n• Transferencia de archivos de datos.\n\n• Administración remota de los Puntos de Cobro.\n\n• Video de las cámaras de vigilancia continua.\n\n• Voz.\n\n• Citofonía de emergencia o teléfonos S.O.S.\n\nSerá responsabilidad del Concesionario dimensionar las labores del Sistema de\nComunicaciones y elementos necesarios para la realización de todas sus funcionalidades,\nactuales y durante toda la concesión, además de su implementación a su entero cargo y\ncosto.\n\nEl Sistema de Comunicaciones deberá tener una confiabilidad superior al 99,5% y\ndisponibilidad superior al 99,8%, con un MTTR de 30 min.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n291"
+}

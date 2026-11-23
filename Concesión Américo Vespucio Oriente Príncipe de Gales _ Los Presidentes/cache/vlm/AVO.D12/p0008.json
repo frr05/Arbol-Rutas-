@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D12",
+ "pagina": 8,
+ "archivo": "1_licitacion/AVOII-Resolucion-DGOP-N_147-2016.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 497,
+ "segundos": 4.2,
+ "fecha": "2026-11-23 11:57",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 302,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "21. En 2.2.3.3.1 “RESPECTO A LA TECNOLOGÍA DE COMUNICACIONES\n“ANTENA - TRANSPONDER””, se rectifica el último párrafo del artículo de la siguiente\nmanera:\n\nDonde dice:\n\n“...en que se realizan las transacciones entre un antena y los TAG o Transponders.\nBasándose...”\n\nDebe decir:\n\n“...en que se realizan las transacciones entre una antena y los TAG o Transponders.\nBasándose...”\n\n\n22. En 2.2.3.7.8 “TRANSFERENCIA DE DATOS A LOS PUNTOS DE COBRO”, se\nrectifica el artículo, reemplazando el primer párrafo por el siguiente:\n\n“Se deberá considerar que todos los datos son cargados desde y hacia el Centro de\nOperaciones, el cual enviará o recibirá información desde el servidor de Puntos de Cobro.\nPara efectos de operación se deberán considerar, a lo menos, dos formas de transmisión:\n\n• A solicitud.\n\n• Automático o en línea.”\n\n\n23. En 2.2.3.8.3 “CAPACIDAD”, se rectifica el artículo, reemplazando la cuarta viñeta del\núltimo párrafo por la siguiente:\n\n“• Ingresar en Lista Negra (robados y perdidos) un transponder dentro de los 10 (diez)\nminutos de recibida y confirmada la solicitud; dentro de dicho lapso deberá informarse de\nesta situación al Nivel de Punto de Cobro.”\n\n\n24. En 2.2.3.8.4 “FUNCIONALIDADES DEL SISTEMA DE ATENCIÓN A\nCLIENTES”, se rectifica el artículo de la siguiente manera:\n\n• En el tercer párrafo de la letra d) Cuentas de clientes, donde dice:\n\n“El mantenimiento de cuentas se deberá considerar, a lo menos,...”\n\nDebe decir:\n\n“El mantenimiento de cuentas deberá considerar, a lo menos,...”\n\n\n• En el primer párrafo de la letra g) Procesamiento de transacciones, donde dice:\n\n“Se deberá considerar que el Sistema de Atención a Clientes tendrá que verificar\nautomáticamente la validez de todos los pares las transacciones provenientes...”\n\nDebe decir:\n\n“Se deberá considerar que el Sistema de Atención a Clientes tendrá que verificar\nautomáticamente la validez de todos los pares de las transacciones provenientes...”\n8"
+}

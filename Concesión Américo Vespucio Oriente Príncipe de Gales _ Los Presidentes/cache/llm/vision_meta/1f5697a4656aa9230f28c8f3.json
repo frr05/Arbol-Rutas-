@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000618,
+ "usage": {
+  "completion_tokens": 887,
+  "prompt_tokens": 4410,
+  "total_tokens": 5297,
+  "completion_tokens_details": {
+   "reasoning_tokens": 583
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla Nº 26: Exigencias para la Integridad y Funcionalidad de la Iluminación en el Exterior\", \"encabezados\": [\"E_i\", \"Exigencias\", \"Exigencias\", \"Consideraciones\"], \"filas\": [[\"E1\", \"Iluminación Exterior\", \"Íntegra\", \"Todos los elementos que forman parte del sistema de iluminación exterior o en la vía en superficie deberán estar presentes en su ubicación original, según el Proyecto de Ingeniería de Detalle de Iluminación. Los elementos deben estar alineados, limpios, funcionales y con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, óxido, grietas, deformaciones ni pérdidas de material. Los postes no deberán sostener publicidad.\"], [\"E2\", \"Uniformidad general (Uo)\", \"Funcional, es decir, ≥ al valor obtenido del Proyecto de Ingeniería de Detalle\", \"La uniformidad general (Uo) corresponde al cociente entre la luminancia mínima y la luminancia media.\"], [\"E3\", \"Uniformidad longitudinal (Ul)\", \"Funcional, es decir, ≥ al valor obtenido del Proyecto de Ingeniería de Detalle\", \"La uniformidad longitudinal (Ul) corresponde al cociente entre la luminancia máxima y la luminancia mínima, medida sobre la línea central de cada pista.\"]], \"notas\": null}]}"
+}

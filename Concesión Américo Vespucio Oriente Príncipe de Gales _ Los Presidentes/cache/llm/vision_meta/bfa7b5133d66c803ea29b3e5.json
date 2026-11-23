@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:47",
+ "costo": 0.000595,
+ "usage": {
+  "completion_tokens": 877,
+  "prompt_tokens": 4196,
+  "total_tokens": 5073,
+  "completion_tokens_details": {
+   "reasoning_tokens": 450
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "- La Resolución DGOP Nº 217 de fecha 12 de Septiembre de 2007, que aprueba las\nBases de Precalificación para el \"Registro Especial Internacional de Precalificación\npara los Proyectos de Concesiones de Américo Vespucio Oriente.\"\n\n- La Circular Aclaratoria Nº 1 de fecha 11 de Diciembre de 2007 del \"Registro Especial\nInternacional de Precalificación para los Proyectos de Concesiones de Américo\nVespucio Oriente\".\n\n- La Resolución Nº 520, de 1996 de la Contraloría General de la República, que fija el\ntexto refundido, coordinado y sistematizado de la Resolución Nº 55, de 1992.\n\nCONSIDERANDO:\n\n- Que de acuerdo a lo dispuesto en el artículo 13º número 1 del Decreto Supremo\nMOP Nº956, de 1997, Reglamento de la Ley de Concesiones de Obras Públicas,\nprevio al llamado a licitación pública nacional o internacional de un proyecto o de un\nconjunto de proyectos, el MOP podrá efectuar un llamado a precalificación de\nlicitantes, cuando a su juicio la obra u obras revistan especiales características de\ncomplejidad, magnitud o costo.\n\n- Que atendida las características de los \"Proyectos de Concesiones de Américo\nVespucio Oriente\", se hace necesario contar con un Registro de Precalificación de\nlicitantes.\n\nRESUELVO:\n\nDGOP Nº 348 /\n\nAPRUÉBASE: La Circular Aclaratoria Nº 1, de fecha 11 de Diciembre de 2007, de las\nBases de Precalificación del \"Registro Especial Internacional de Precalificación para los\nProyectos de Concesiones de Américo Vespucio Oriente\".\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE\n\nPATRICIO AGUILERA POBLETE\nINGENIERO CIVIL\nDirector General de Obras Publicas"
+}

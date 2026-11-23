@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000583,
+ "usage": {
+  "completion_tokens": 708,
+  "prompt_tokens": 4410,
+  "total_tokens": 5118,
+  "completion_tokens_details": {
+   "reasoning_tokens": 339
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 21: Detalle de las Mediciones por Componentes de la Conservación\", \"encabezados\": [\"Componente\", \"Indicador\", \"Descripción\", \"Unidad de medición\", \"Periodicidad de la medición\"], \"filas\": [[\"1. Pavimentos\", \"PAV\", \"Integridad de pavimentos\", \"hectómetro fijo – día\", \"Anual\"], [\"2. Sistema de iluminación\", \"ILUT\", \"Iluminación en túneles y trincheras\", \"sectores túnel y trinchera – día\", \"Trimestral\"], [\"2. Sistema de iluminación\", \"ILUE\", \"Iluminación zona exterior\", \"hectómetro fijo – día\", \"Trimestral\"], [\"3. Sistema de ventilación\", \"VEN\", \"Contaminantes en condiciones normales de operación\", \"túnel y/o trinchera – intervalo de 5 min\", \"Medición continua y automática\"], [\"4. Elementos de seguridad\", \"SEV\", \"Integridad y funcionalidad de la señalización vertical\", \"Señal – día\", \"Trimestral\"], [\"4. Elementos de seguridad\", \"DEM\", \"Integridad y funcionalidad de las demarcaciones planas y elevadas\", \"hectómetro fijo – día\", \"Trimestral\"], [\"4. Elementos de seguridad\", \"CON\", \"Integridad y funcionalidad de los sistemas de contención\", \"hectómetro fijo – hora\", \"Trimestral\"], [\"4. Elementos de seguridad\", \"SOS\", \"Integridad y funcionalidad de los sistemas de citofonía de emergencia\", \"Poste SOS – día\", \"Trimestral\"]], \"notas\": null}]}"
+}

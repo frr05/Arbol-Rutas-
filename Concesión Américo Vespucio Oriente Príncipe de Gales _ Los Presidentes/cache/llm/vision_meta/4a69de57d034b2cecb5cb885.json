@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000632,
+ "usage": {
+  "completion_tokens": 1063,
+  "prompt_tokens": 4196,
+  "total_tokens": 5259,
+  "completion_tokens_details": {
+   "reasoning_tokens": 558
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nabierta para la prestación de este servicio. El primer “estudio de coherencia de respuesta” deberá comenzar junto con la Puesta en Servicio Provisoria de las obras. En caso que el Concesionario no ejecute este estudio, en las oportunidades establecidas, se asumirá que este estándar de servicio se encuentra en incumplimiento hasta que el Concesionario restablezca la ejecución del antedicho “estudio de coherencia de respuesta”.\n\nIndicador 6 [I6]: porcentaje mensual de coherencia de la información entregada [CIE].\n\nEl indicador será calculado por la siguiente ecuación:\n\nCIE = NRC / n6 x100\n\ndonde:\n\nNRC : Es el número de respuestas coherentes entre los distintos canales de comunicación disponible por el Concesionario, durante el mes “j”.\n\nn6 : Es el número total de consultas consideras en el estudio, durante el mes “j”.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador CIE” [V CIE] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 95,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla Nº 52 se detalla los valores que puede alcanzar el estándar de servicio.\n\nTabla Nº 52: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V CIE] (%) | Nivel de cumplimiento del estándar de servicio [CIE6]\nCIE ≥ 98,0 | 100%\n95,0 ≤ CIE < 98,0 | CIE\nCIE < 95,0 | 0%\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 390"
+}

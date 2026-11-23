@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:10",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 805,
+  "prompt_tokens": 4410,
+  "total_tokens": 5215,
+  "completion_tokens_details": {
+   "reasoning_tokens": 458
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla: Costos por desempe\\u00f1o operacional insuficiente.\", \"encabezados\": [\"Rango ISPt,n\", \"Rango ISPt,n\", \"Rango ISPt,n\", \"Rango de CDOt,n [UF]\"], \"filas\": [[\"0,960\", \"< ISPt,n \\u2264\", \"0,980\", \"3.000 \\u2013 4.500\"], [\"0,940\", \"< ISPt,n \\u2264\", \"0,960\", \"4.500 \\u2013 6.000\"], [\"0,920\", \"< ISPt,n \\u2264\", \"0,940\", \"6.000 - 8.500\"], [\"0,900\", \"< ISPt,n \\u2264\", \"0,920\", \"8.500 - 10.000\"], [\"--\", \"ISPt,n \\u2264\", \"0,900\", \"20.000 \\u2013 25.000\"]], \"notas\": null}, {\"titulo\": \"Tabla: Clasificaci\\u00f3n Seg\\u00fan Tipo de Veh\\u00edculo\", \"encabezados\": [\"Tipo de Veh\\u00edculo (V)\", \"Clase de Veh\\u00edculo\"], \"filas\": [[\"1\", \"Autos y camionetas con y sin remolque\"], [\"2\", \"Buses y Camiones\"], [\"3\", \"Camiones con remolque\"], [\"4\", \"Motos, cuatrimotos y motonetas\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:36",
+ "costo": 0.000414,
+ "usage": {
+  "completion_tokens": 541,
+  "prompt_tokens": 3056,
+  "total_tokens": 3597,
+  "completion_tokens_details": {
+   "reasoning_tokens": 416
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.11.2.6\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P40\"], \"donde_dice\": \"por extinci\\u00f3n por inter\\u00e9s p\\u00fablico (INDIND), se calcular\\u00e1 de acuerdo\", \"debe_decir\": \"por extinci\\u00f3n por inter\\u00e9s p\\u00fablico (IND), se calcular\\u00e1 de acuerdo\"}]}"
+}

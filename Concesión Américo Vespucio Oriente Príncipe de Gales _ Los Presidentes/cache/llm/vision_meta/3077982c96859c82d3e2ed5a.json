@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000594,
+ "usage": {
+  "completion_tokens": 872,
+  "prompt_tokens": 4196,
+  "total_tokens": 5068,
+  "completion_tokens_details": {
+   "reasoning_tokens": 175
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nbajo el Sistema de Cobro para Usuarios Poco Frecuentes, de acuerdo a lo indicado en el\nartículo 2.2.3.3.2 de las presentes Bases de Licitación.\n\nLa Sociedad Concesionaria deberá permitir el paso por los Puntos de Cobro de la\nconcesión a todo vehículo poseedor de un TAG o Transponder. En caso de detectarse el\npaso de un vehículo sin TAG; con un dispositivo no homologado, esto es, que no cumple\ncon la normativa técnica indicada en el artículo 2.2.1 de las presentes Bases de Licitación;\ncon TAG inhabilitado; con TAG que no corresponda a la categoría del vehículo portador;\no con TAG asociado a una placa patente que no corresponda al vehículo portador, éste\ndeberá ser clasificado como posible infractor.\n\nConjuntamente con lo indicado en el presente artículo, la Sociedad Concesionaria deberá,\na su entero cargo, costo y responsabilidad, cumplir con todas las especificaciones técnicas\nindicadas en el artículo 2.2.3 de las presentes Bases de Licitación.\n\n1.15.1.2 REQUERIMIENTOS RESPECTO A LA RELACIÓN\nCONCESIONARIO – USUARIO DE LA VÍA\n\nLa Sociedad Concesionaria deberá cumplir con los siguientes requerimientos mínimos en\nsu relación con los usuarios de la vía concesionada:\n\na) El Concesionario tendrá las siguientes obligaciones y derechos:\n\n• Derecho de inhabilitar un TAG o Transponder al propietario de un\nvehículo en caso de darse el supuesto establecido en la letra b)\nsiguiente.\n\n• Obligación de no efectuar cargos al usuario o dueño del vehículo por\nconcepto de cobro de tarifa en caso de deficiencias de los equipos, a\nmenos que él cuente con un sistema de respaldo capaz de demostrar\nque el usuario efectivamente circuló por el o los Puntos de Cobro. Las\nocasiones en se haga uso de dicho sistema deberá quedar indicado en el\nLibro de Explotación de la Obra.\n\n• Obligación de emitir, poner a disposición de todos los usuarios y enviar\nsin costo para los usuarios que se lo soliciten, a lo menos cada tres\nmeses, un informe automático de cada cuenta. En dicho informe se\ndetallará la historia cronológica completa de todas las transacciones\nrelacionadas con esa cuenta para el período de información precedente,\nidentificando claramente su transacción de entrada y transacción de\nsalida de la vía. El informe mostrará el saldo inicial y final de la cuenta.\nTambién mostrará las transacciones y pagos en el orden en que\nocurrieron.\n\n• Obligación de permitir a los usuarios que tengan acceso, por medios\nautomáticos, a sus cuentas todas las veces que deseen. El usuario podrá\nsolicitar sin costo en las dependencias en que se efectúe la atención\ndirecta al cliente, el detalle de cada factura recibida. En caso de\nsolicitarlo nuevamente o solicitar el envío por correspondencia, el\nConcesionario podrá cargar una comisión de procesamiento y/o envío.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 198"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 403,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 569,
+ "segundos": 5.9,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 352,
+ "frac_rara_vlm": 0.034,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 55: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V DCT] (%) | Nivel de cumplimiento del estándar de servicio [CE9]\nDCT ≥ 99,5 | 100%\n98,0 ≤ DCT < 99,5 | DCT\nDCT < 98,0 | 0%\n\nMétodo de Constatación [MC9]: corresponde a los registros efectuados en la\nBitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°\n4 de las presentes Bases de Licitación. Para este caso se utilizará el registro del\nsoftware de gestión telefónica de la empresa prestadora del servicio.\n\n2.4.5.4 SERVICIO DE GESTIÓN DE COBRO Y FACTURACIÓN\n\nLa Sociedad Concesionaria deberá proporcionar a los usuarios de manera oportuna y\neficiente, la información relacionada con el cobro de la Tarifa, de conformidad a lo\nestablecido en el artículo 2.2.3.8 de las presentes Bases de Licitación.\n\nEl nivel de prestación de este servicio se mide a través de tres indicadores, los cuales se\ndetallan a continuación:\n\na) Estándar de servicio [ES10]: que el 100% de las facturas emitidas mensualmente\ncorrespondan a las que efectivamente se deben emitir en el período, según los\ncontratos activos contenidos en el Registro Nacional de Usuarios de Telepeaje.\n\nSe consideran como facturas que efectivamente se deben emitir, aquellas que\ncumplen con el criterio de facturación definido en el artículo 1.15.1.2 de las presentes\nBases de Licitación.\n\nIndicador 10 [I10]: Porcentaje mensual de facturas emitidas [FE].\n\nEl indicador será calculado por la siguiente ecuación:\n\nFE = NFE / n10 *100\n\ndonde:\n\nNFE : Es el número de facturas emitidas en el mes “j”.\n\nn10 : Es el número de facturas que el Concesionario debió emitir\nobligadamente en el mes “j”. Si la cantidad de facturas que debió\nemitir en el mes “j” es 0 (cero), automáticamente el nivel de\ncumplimiento del estándar de servicio para ese mes será 100%.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se\ndenominará “valor del indicador FE” [V FE] y será expresado con un decimal. A\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n394"
+}

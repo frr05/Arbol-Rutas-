@@ -1,0 +1,27 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 382,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 43: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V VIA] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE1]"
+   ],
+   "filas": [
+    [
+     "VIAk ≥ 95,0 y VIATOT ≥ 97,0",
+     "100%"
+    ],
+    [
+     "VIAk < 95,0 o VIATOT < 97,0",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:00",
+ "costo": 0.00069,
+ "usage": {
+  "completion_tokens": 1350,
+  "prompt_tokens": 4196,
+  "total_tokens": 5546,
+  "completion_tokens_details": {
+   "reasoning_tokens": 667
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "Respuesta:\nEn relación a la consulta (a), remítase a los Antecedente Referencial N°2 puesto por el\nMOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el\nORD. N°569 de 27 de abril de 2017, en particular al antecedente denominado Memoria\nTécnica. Respecto a la consulta (b), remítase a la rectificación N°38 de la Circular\nAclaratoria N°5.\n91. Artículo 2.2.2.3.\nDiseño Geométrico. En relación con el diseño de los ramales de entrada y salida, se solicita\naclarar qué se entiende por “perfil con una pista con posibilidad de adelantamiento”. En\nconcreto, se solicita especificar si se requiere que los ramales tengan dos carriles de\ncirculación o un solo carril de circulación, pero que en casos excepcionales, como por\nejemplo accidente o avería de un vehículo, el ancho de la calzada permita el adelantamiento\ndel vehículo en cuestión, evitando así el bloqueo del tráfico.\nRespuesta:\nRemítase a lo establecido en el artículo 2.2.2.3 de las Bases de Licitación, en particular su\nséptimo párrafo, y al Antecedente Referencial N°2, puesto por el MOP a disposición de los\nLicitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril\nde 2017, en especial el documento denominado Memoria Técnica.\n92. Artículo 2.2.2.3.\nDiseño Geométrico. Se solicita confirmar si las longitudes de ramales y los Dm indicados\nen la tabla de conectividades son las longitudes a considerar para conocer la distancia a\ncobrar a cada usuario. Por ejemplo, en el caso de que un usuario ingrese por la entrada\ncercana a Tobalaba/Rosita Renard y salga hacia la superficie de Américo Vespucio, por la\nsalida cercana a Estrella Solitaria, se solicita confirmar si la distancia total a cobrar es la\nsuma de: (i) la longitud del ramal de entrada, 0,5079 km; (ii) el tramo de túnel, es decir\n0,2644 km (diferencia en los Dm 9.176,1 y 9.440,5); y (iii) la longitud del ramal de salida,\ncorrespondiente a 0,7332 km (lo que suma un total de 1,5055 km). En el caso de que la\ndistancia sea distinta, se solicita incluir un ejemplo para despejar cualquier duda.\nRespuesta:\nNo se confirma, remítase a lo indicado en el artículo 1.14.1 de las Bases de Licitación, en\ncuanto la longitud se determinará en kilómetros, en base a los Dm de los proyectos de\nIngeniería de Detalle aprobados por el Inspector Fiscal. Con todo, téngase presente la\nrectificación N°12 de la Circular Aclaratoria N°7.\nA modo meramente informativo, se puede tener en consideración el siguiente ejemplo:\n24"
+}

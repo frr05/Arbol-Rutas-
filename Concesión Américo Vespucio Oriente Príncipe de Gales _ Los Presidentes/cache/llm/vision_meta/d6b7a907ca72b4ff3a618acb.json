@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.000556,
+ "usage": {
+  "completion_tokens": 680,
+  "prompt_tokens": 4196,
+  "total_tokens": 4876,
+  "completion_tokens_details": {
+   "reasoning_tokens": 65
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEl Plan de Autocontrol de Calidad de las Obras debe considerar la forma en que se van a\ntratar y documentar las no conformidades, entendiéndose por éstas los incumplimientos de\nlos requisitos contractuales. El objetivo de este análisis es controlar, registrar, subsanar y\ndarles un seguimiento a eventuales fallas durante la Etapa de Construcción. Para tal efecto\nse deben utilizar formularios que consideren, a lo menos, lo siguiente:\n\ni. Descripción de la no conformidad\n\nii. Definición del grado de importancia de la no conformidad (menor, mayor,\ncrítico), tipificados de la siguiente manera:\n\n• Menor: Ligero defecto con reparación inmediata que no deja\nconstancia permanente en la obra, lo que no exime de completar el\ninforme de no conformidad.\n\n• Mayor: Defecto que puede afectar los requisitos exigidos, aunque no\nimpide necesariamente la continuación de los trabajos en esa actividad\nconcreta. También se aplica a no conformidades que generan impacto\nperceptible en el medio ambiente o un riesgo para la seguridad de la\nobra.\n\n• Crítico: Defecto que afecta a los requisitos y especificaciones, así\ncomo la aptitud del proceso o producto. Supone un gran riesgo, por lo\nque se interrumpe el proceso en tanto no se solucione el problema. Se\naplica de igual modo a aquellos procesos que producen un gran impacto\npara el medio ambiente o un serio riesgo para la seguridad de la obra.\n\niii. Nombre de quien detectó la no conformidad.\n\niv. Nombre y firma de quien propone la solución y de quien la aprueba, la cual a\nsu vez debe ser aprobada por el Inspector Fiscal.\n\nv. Medios necesarios para ejecutar la solución.\n\nvi. Indicación de si la no conformidad implica una acción correctiva.\n\nvii. Parámetros u otros aspectos que se controlarán para verificar la eficiencia de\nla solución.\n\nviii. Tratamiento eficaz de las no conformidades.\n\nix. Verificación y cierre de las no conformidades.\n\nLas no conformidades detectadas durante la Etapa de Construcción pueden ser emitidas\npor el Concesionario, el Inspector Fiscal o su asesoría. Por otra parte, las autoridades,\nespecialistas y auditores podrán detectar y observar no conformidades y documentarlas a\ntravés del Inspector Fiscal. De cualquier forma, cada no conformidad en el trabajo del\nConcesionario es única, por lo que será registrada una sola vez y en el formulario\nrespectivo.\n\nEl Plan de Autocontrol de Calidad de las Obras deberá considerar la forma en que se van\na controlar y documentar las acciones correctivas que garanticen la no repetición de las no\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n321"
+}

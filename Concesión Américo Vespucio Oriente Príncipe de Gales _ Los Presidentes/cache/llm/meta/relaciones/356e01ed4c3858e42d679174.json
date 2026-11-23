@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:42",
+ "costo": 0.000307,
+ "usage": {
+  "completion_tokens": 718,
+  "prompt_tokens": 1635,
+  "total_tokens": 2353,
+  "completion_tokens_details": {
+   "reasoning_tokens": 450
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.4.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"En un plazo m\\u00e1ximo de seis (6) meses despu\\u00e9s de adjudicada la Concesi\\u00f3n, el Concesionario deber\\u00e1 poner a disposici\\u00f3n del Inspector Fiscal las especificaciones funcionales detalladas del SIC-NS. Una vez entregada, el Inspector Fiscal tendr\\u00e1 un plazo de sesenta (60) d\\u00edas para su revisi\\u00f3n.\", \"debe_decir\": \"En un plazo m\\u00e1ximo de 12 (doce) meses despu\\u00e9s de adjudicada la Concesi\\u00f3n, el Concesionario deber\\u00e1 poner a disposici\\u00f3n del Inspector Fiscal las especificaciones funcionales detalladas del SIC-NS. Una vez entregada, el Inspector Fiscal tendr\\u00e1 un plazo de 90 (noventa) d\\u00edas para su revisi\\u00f3n.\"}]}"
+}

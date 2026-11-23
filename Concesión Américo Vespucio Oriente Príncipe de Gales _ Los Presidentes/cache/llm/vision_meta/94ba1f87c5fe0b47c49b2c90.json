@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.000697,
+ "usage": {
+  "completion_tokens": 1386,
+  "prompt_tokens": 4196,
+  "total_tokens": 5582,
+  "completion_tokens_details": {
+   "reasoning_tokens": 771
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nproveniente de los usuarios, como del Registro Nacional de Usuarios de Telepeaje y de la\ndata proveniente del Centro de Operaciones. El Sistema de Atención a Clientes deberá\nofrecer al MOP un diseño con aplicaciones de software sólido, fácil de usar, eficiente y\ncompletamente auditable. El sistema deberá tener incorporado un subsistema\nautomatizado de control interno para los propósitos de auditoría y conciliación de datos.\nEl sistema deberá responder a un diseño flexible, considerando posibles futuros cambios\nen las políticas, procedimientos y operaciones del Sistema de Cobro de Peaje.\n\nLa Sociedad Concesionaria deberá establecer si desarrollará su propio Nivel de Gestión o\nSistema de Atención a Clientes o si externalizará sus funciones mediante un contrato con\notra sociedad concesionaria o multioperador, en este último caso, se deberá presentar\npreviamente al Inspector Fiscal, para su aprobación, un documento con las condiciones de\nfuncionamiento y el diseño con la implementación de dicha externalización. En todo caso,\nel Concesionario será el único responsable de la administración, gestión y mantenimiento\ndiarios de todas las actividades de la gestión de cuentas de clientes y de garantizar la\ncompleta integridad de la información, es decir, no debe existir la pérdida de datos.\n\nEl Sistema de Atención a Clientes deberá ser capaz de, entre otros, lo siguiente:\n\n• Establecer, mantener y administrar cuentas de clientes.\n• Entregar atención a los clientes en persona, correo, sitio web y telefónicamente.\n• Responder a consultas sobre cuentas.\n• Realizar la promoción y marketing del sistema.\n• Realizar la mantención y conciliación de cuentas de clientes.\n• Realizar la auditoría y conciliación del Sistema de Cobro de Peaje.\n• Realizar validaciones de las infracciones.\n• Realizar el envío de los antecedentes de respaldo de eventuales infracciones al\nartículo 114 de la Ley de Tránsito al Inspector Fiscal del Contrato.\n• Mantener el estado de las cuentas.\n• Generar estadísticas de flujo vehicular.\n• Generar estadísticas de recaudación de los documentos de cobros a los usuarios.\n• Emitir y enviar la facturación.\n• Realizar la recaudación.\n• Mantener una contabilidad conciliada.\n• Realizar el cobro a morosos e infractores.\n• Dar respuestas a reclamos y consultas de los usuarios.\n\nEl Nivel de Gestión o Sistema de Atención a Clientes podrá ser auditado completamente\npor el MOP y la Sociedad Concesionaria deberá incorporar en sus sistemas, las\nherramientas para hacer factible dicha auditoría.\n\nLas funcionalidades de la página Web deberán ser modificables completamente por\ninstrucción del MOP mientras dure el Contrato de Concesión.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 279"
+}

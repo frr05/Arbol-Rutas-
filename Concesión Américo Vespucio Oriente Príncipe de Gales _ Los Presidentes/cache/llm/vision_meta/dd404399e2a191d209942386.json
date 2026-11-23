@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:58",
+ "costo": 0.000583,
+ "usage": {
+  "completion_tokens": 815,
+  "prompt_tokens": 4196,
+  "total_tokens": 5011,
+  "completion_tokens_details": {
+   "reasoning_tokens": 67
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "truncado": false,
+ "texto": "- Incorporar en la(s) modelación(es), todas aquellas medidas necesarias, tales\ncomo subdivisión de frentes de excavación, uso de contrabóvedas\ntemporales, cierre temprano de anillos, uso de paraguas de protección,\nmarchiavantis, incorporación de pernos en el frente de excavación,\ninyecciones de compensación, entre otros, de manera que, durante toda la\nconcesión no se afecte la operación de las Líneas 3 y 4 de Metro.\n\nDeberán indicarse los datos de entrada y salida de la(s) modelación(es)\ntridimensional(es) de interacción suelo-estructura, detallando al menos, lo\nsiguiente:\n\na) Descripción datos de Entrada (Input):\n\n- Tamaño de mallas y de los elementos.\n- Condiciones de borde del modelo.\n- Parámetros de suelo utilizados.\n- Modelo constitutivo utilizado (argumentar uso y parámetros\nrepresentativos utilizados).\n- Calibración del modelo – explicar su ejecución, parámetros definitivos\nutilizados, valores históricos considerados, etc.\n- Secuencias constructivas utilizadas y forma de ingreso de éstas al modelo.\n- Utilización de relajaciones – explicar su ejecución.\n\nb) Descripción datos de Salida (Output):\n\n- Deformaciones del suelo e impacto en las obras de Metro.\n- Cumplimiento de limitantes de deformaciones entregadas por Metro.\n- Esfuerzos internos en túneles y obras de Metro.\n- Verificación de la no excedencia de la capacidad resistente de las obras\nde Metro.\n\nLos antecedentes desarrollados y resultados obtenidos de las modelaciones\ntridimensionales de interacción suelo-estructura, deberán consolidarse en una\nMemoria Técnica, la cual se adjuntará a la Metodología de Construcción.\n\nTodos los documentos y antecedentes que formen parte del Documento N°7,\ndeberán ser presentados en papel y formato digital en CD o DVD, previendo que\nlos archivos puedan ser leídos adecuadamente, utilizando formatos PDF o\ncompatible, Microsoft Excel, Word, o compatibles, en sistema operativo Windows\no compatible para tablas, gráficos y textos. En particular, y respecto a la\nMetodología de Construcción, ésta no podrá exceder de 60 (sesenta) páginas, hoja\ntamaño carta.”\n\n4. En 1.7.3 “CONSTITUCIÓN DE LA SOCIEDAD CONCESIONARIA”, se rectifica la\nquinta viñeta del artículo de la siguiente manera:\n\n• Se adiciona como nuevo segundo párrafo:\n\n“En un plazo máximo de 12 (doce) meses contados desde la fecha de escritura\npública de constitución de la Sociedad, la Sociedad Concesionaria deberá pagar\nuna parte del saldo de capital ascendente a $38.500.000.000 (treinta y ocho mil\nquinientos millones de pesos).\n\n• Se reemplaza el nuevo tercer párrafo por el siguiente:\n\n“El saldo del capital para completar los $100.000.000.000 (cien mil millones de pesos),\ndeberá pagarse dentro del plazo máximo de 36 (treinta y seis) meses contados desde la\nfecha de la escritura pública de constitución de la sociedad; o bien dentro de los 7\n(siete) días siguientes a la obtención de la RCA favorable del EIA del Proyecto, lo\nque suceda primero. Cada pago del capital deberá acreditarse mediante certificado\nbancario. El incumplimiento de la obligación de enterar el capital en los plazos\nindicados, será causal de extinción de la concesión por incumplimiento grave de las\n\n5"
+}

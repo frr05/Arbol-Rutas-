@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:47",
+ "costo": 0.00059,
+ "usage": {
+  "completion_tokens": 853,
+  "prompt_tokens": 4195,
+  "total_tokens": 5048,
+  "completion_tokens_details": {
+   "reasoning_tokens": 310
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN DE CONCESIONES\n\nDocumento N°2: “Identificación del Interesado o Grupo Interesado”\n\nDeberá presentar el formulario contenido en el Anexo N°2 adjuntando los siguientes antecedentes:\n\na) Las personas naturales deberán presentar fotocopia autorizada de su Cédula de Identidad, indicando su domicilio, teléfono, fax y correo electrónico.\n\nb) Las personas jurídicas chilenas deberán acompañar los siguientes antecedentes en originales o copia autorizada o fotocopia legalizada:\n\ni Escritura pública de constitución de sociedad o texto refundido vigente.\n\nii Inscripción del extracto en el Registro de Comercio respectivo.\n\niii Publicación del extracto en el Diario Oficial.\n\niv Escrituras de modificaciones de sociedad de los últimos 4 años o del período de existencia de la sociedad en caso que su antigüedad fuere menor, con sus correspondientes inscripciones y publicaciones.\n\nv Escritura pública en la que conste el poder del representante legal de la sociedad con certificación de vigencia con una antigüedad no mayor de 6 meses.\n\nvi Certificado de vigencia de la sociedad con una antigüedad no mayor a 6 meses.\n\nvii Informe jurídico que resuma la vida de la sociedad indicando la fecha de constitución, modificaciones, objeto, capital, administración y representante legal y en que se acredite que se encuentra legalmente constituida. Dicho informe podrá ser realizado por un abogado perteneciente a la misma empresa.\n\nviii En el caso de agencias chilenas de sociedades anónimas extranjeras deberán presentar los documentos que acrediten su constitución en Chile de conformidad con los artículos 121, 122, 123 y 124 de la Ley 18.046 de Sociedades Anónimas y sus modificaciones.\n\nix Domicilio de la sociedad, teléfonos, fax y correo electrónico.\n\nc) Las personas jurídicas extranjeras deberán presentar las escrituras y demás documentos que acrediten su constitución conforme a la legislación del país de origen y el instrumento donde conste el poder del representante legal, con certificación de vigencia con una antigüedad no mayor a 60 días, todos los cuales deberán estar debidamente legalizados conforme al artículo 345 del Código de Procedimiento Civil. Además, deberán acompañar un informe jurídico que resuma la vida de la sociedad indicando la fecha de constitución, modificaciones, objeto, capital, administración y representante legal donde se concluya que se haya legalmente constituida. Dicho informe jurídico podrá ser realizado por un abogado perteneciente a la misma empresa.\n\nBASES DE PRECALIFICACIÓN. PROYECTOS DE CONCESIONES DE AMÉRICO VESPUCIO ORIENTE"
+}

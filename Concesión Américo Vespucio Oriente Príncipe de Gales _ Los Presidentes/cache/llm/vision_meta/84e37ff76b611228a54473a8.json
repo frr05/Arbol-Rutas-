@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000726,
+ "usage": {
+  "completion_tokens": 1530,
+  "prompt_tokens": 4196,
+  "total_tokens": 5726,
+  "completion_tokens_details": {
+   "reasoning_tokens": 767
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nPara el desarrollo de todos y cada uno de los proyectos de Ingeniería de Detalle, el\nConcesionario deberá considerar los Estándares Técnicos definidos en su Oferta Técnica\ny además los que se describen a continuación:\n\n2.2.2.1 INGENIERÍA BÁSICA\n\nPara la elaboración de los estudios de Ingeniería Básica requeridos para el desarrollo de\nlos Proyectos de Ingeniería de Detalle, la Sociedad Concesionaria deberá ceñirse a lo\nindicado en el capítulo 2.300 “Ingeniería Básica Aspectos Geodésicos y Topográficos”,\ncapítulo 2.400 “Ingeniería Básica Aspectos de Hidrología, Hidráulica y Transporte de\nSedimentos” y capítulo 2.500 “Ingeniería Básica - Aspectos Geotécnicos” del Manual de\nCarreteras, Volumen 2.\n\nEn lo que respecta a la Ingeniería Básica para la elaboración de Proyectos de Puentes y\nEstructuras afines, ésta se regirá según lo establecido en la sección 3.1002 del Manual de\nCarreteras, Volumen 3, y deberá ceñirse a los criterios de accesibilidad universal.\nReferente a la Ingeniería Básica para la elaboración de Proyectos de Túneles y Trinchera,\nésta se regirá según lo establecido en el capítulo 3.800 del Manual de Carreteras,\nVolumen 3, en particular en la sección 3.803.\n\nLos estudios a desarrollar por la Sociedad Concesionaria para la elaboración de los\nproyectos deben considerar, como mínimo, lo siguiente:\n\n2.2.2.1.1 TOPOGRAFÍA\n\nEl Concesionario será el único responsable de los trabajos topográficos que realice y de su\ncompatibilidad con los sistemas de coordenadas utilizados por el Instituto Geográfico\nMilitar (IGM).\n\nLos trabajos de topografía deben cumplir con las normas establecidas en el capítulo 2.300:\n“Ingeniería Básica, Aspectos Geodésicos y Topográficos”, del Manual de Carreteras,\nVolumen 2, de acuerdo a la siguiente descripción:\n\na) Sistema de Referencia\n\nEl Sistema de Referencia del levantamiento Topográfico y de toda la cartografía a\nelaborar durante el estudio, deberá estar referido al Sistema de Referencia de la\nconcesión, el cual deberá ser chequeado y corregido de ser necesario, en concordancia\ncon los procedimientos establecidos en este capítulo para levantamientos topográficos.\nAdemás, deberá estar ligado a vértices del IGM Datum WGS-84.\n\nEn caso de no contar con el Sistema de Referencia, el levantamiento Topográfico y\ntoda la cartografía a elaborar durante el estudio, deberá estar referido a vértices del\nIGM Datum WGS-84.\n\nEl sistema de proyección para el estudio será un sistema LTM (Locales Transversales\nde Mercator) y planos PTL (Planos Topográficos Locales), los cuales se determinarán\nen base al área a levantar.\n\nLas cotas asociadas a estas bases se determinarán mediante Nivelación Geométrica de\nPrecisión, tomadas de la red de Puntos de Referencia (PR) construidas especialmente\npara el sistema altimétrico de referencia, o de la que puede generarse con las bases\nGPS y las poligonales de apoyo, de la red. El Concesionario deberá presentar un\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n210"
+}

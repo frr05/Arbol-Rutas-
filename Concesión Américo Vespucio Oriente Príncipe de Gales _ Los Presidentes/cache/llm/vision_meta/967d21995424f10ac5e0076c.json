@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:00",
+ "costo": 0.000605,
+ "usage": {
+  "completion_tokens": 929,
+  "prompt_tokens": 4196,
+  "total_tokens": 5125,
+  "completion_tokens_details": {
+   "reasoning_tokens": 68
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "208. Artículo 1.14.10.1.6\nSe establece que en el cálculo del VPI se descontarán los ingresos que deje de percibir el\nConcesionario en el periodo comprendido entre la aprobación por parte del Inspector Fiscal\ndel Informe Detallado o del Informe de Consideración Tarifaria y la dictación del Decreto\nSupremo correspondiente que establezca el monto de la tarifa a cobrar.\n\nSe solicita, por favor, que se descuenten, igualmente, los ingresos que el Concesionario\ndeje de percibir en el periodo comprendido entre el momento en que el Inspector Fiscal, en\nbase al Informe Inicial, proponga al DGOP el monto de la tarifa a aplicar hasta la Dictación\ndel Decreto Supremo correspondiente que establezca el monto de la tarifa a cobrar.\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.14.10.1.6 de las Bases de Licitación.\n\n\n209. Artículo 1.14.10.2\nSe solicita, por favor, que a efectos del cálculo del VPI para el periodo transitorio con\ntarifas reducidas, se tengan en cuenta las tarifas reducidas pues serán las que efectivamente\nse apliquen en dicho periodo.\n\nRespuesta:\n\nSe mantiene lo establecido en los artículos 1.14.10.1.6 y 1.14.10.2 de las Bases de\nLicitación.\n210. Artículo 1.15.1.2\nPor lo expuesto en el literal k) del Artículo 1.15.1.2, en lo relativo a la entrega de los\nrecibos o comprobantes de pago a los usuarios, se solicita, por favor, aclarar lo siguiente:\n\n1. ¿Se ha de enviar a todos los usuarios o solamente a los usuarios que lo soliciten?\n\n2. ¿Se podrá efectuar un cargo al usuario que lo solicite o es a entero costo del\nConcesionario?\n\nRespuesta:\n\nEn relación al N°1 la Sociedad Concesionaria deberá enviar recibos o comprobantes de\npago de las correspondientes cuentas de cobro a todos los usuarios, de conformidad a lo\nestablecido en la letra k) del artículo 1.15.1.2 de las Bases de Licitación.\n\nEn cuanto al N°2, los únicos cargos permitidos a la Sociedad Cocesionaria en esta materia\ncorresponden a los establecidos explícitamente en el artículo 1.15.1.2 de las Bases de\nLicitación.\n\n211. En el Literal c) del Artículo 1.15.1.2, para el tiempo de almacenamiento de imágenes del\nSistema de Cobro de Peaje Electrónico se indica que: “Transcurridos 180 (ciento ochenta)\ndías desde la fecha en que se haya capturado la información antes descrita, el\nConcesionario podrá borrarla de sus registros, salvo que el usuario se encuentre en mora\nrespecto del pago de la tarifa según lo indicado en la letra b) precedente y/o existan\nacciones legales pendientes en su contra”. Por otra parte, en el Artículo 2.2.3.5.2 se señala\nque: “Para los posibles vehículos infractores, la imagen de la placa patente del vehículo\ncaptada por el sistema de infracción deberá ser guardada para su procesamiento. Si no\nexistiera comunicación entre un TAG o Transponder del vehículo con el o los Puntos de\nCobro, el número de la placa patente deberá ser verificado contra la base de datos de\nclientes, para determinar si el vehículo tiene una cuenta y proceder a revisar si corresponde\na un Usuario Poco Frecuente o de un TAG con problemas. Si el vehículo tiene cuenta, se\ndeducirá o cargará en ella el monto correspondiente al peaje y se cerrará la transacción. Las\nimágenes correspondientes a estos casos deberán ser almacenadas durante seis meses”.\n\nEntendemos que se debe respetar un plazo de ciento ochenta (180) días de almacenaje de la\ninformación de todas las transacciones. Solicitamos, por favor, que el Concesionario pueda\n\n52"
+}

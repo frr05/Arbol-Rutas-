@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:08",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 655,
+  "prompt_tokens": 4410,
+  "total_tokens": 5065,
+  "completion_tokens_details": {
+   "reasoning_tokens": 374
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Número de Calzadas\", \"1\"], [\"Ancho de Pistas\", \"3,5 m.\"], [\"Nº de Pistas\", \"3\"], [\"Ancho Berma exterior\", \"0,5 m.\"], [\"Ancho Berma interior\", \"0,5 m.\"], [\"Vereda Lateral (ambos lados)\", \"0,75 m de ancho\"], [\"Gálibo libre Vertical mínimo\", \"4,5 m. (pistas circulación)\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"Número de Calzadas\", \"1\"], [\"Ancho de Pistas\", \"3,5 m.\"], [\"Nº de Pistas\", \"4 pistas, tres de 3,5 m y una de 3 m\"], [\"Ancho Berma exterior\", \"0,5 m.\"], [\"Ancho Berma interior\", \"0,5 m.\"], [\"Vereda Lateral (ambos lados)\", \"0,75 m de ancho\"], [\"Gálibo libre Vertical mínimo\", \"4,5 m. (pistas circulación)\"]], \"notas\": null}]}"
+}

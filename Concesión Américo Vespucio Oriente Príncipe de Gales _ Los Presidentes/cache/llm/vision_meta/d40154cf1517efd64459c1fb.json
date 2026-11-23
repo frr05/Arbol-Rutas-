@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000625,
+ "usage": {
+  "completion_tokens": 921,
+  "prompt_tokens": 4410,
+  "total_tokens": 5331,
+  "completion_tokens_details": {
+   "reasoning_tokens": 628
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 29: Nivel de Cumplimiento del Estándar de Servicio\", \"encabezados\": [\"Valor del indicador [V VEN] (%)\", \"Nivel de cumplimiento del estándar de servicio [CE4]\"], \"filas\": [[\"VEN ≥ 99,7\", \"100%\"], [\"99,3 ≤ VEN < 99,7\", \"50%\"], [\"VEN < 99,3\", \"0%\"]], \"notas\": null}, {\"titulo\": \"Tabla N° 30: Exigencias para la Integridad y Funcionalidad de la Señalización Vertical\", \"encabezados\": [\"Ei\", \"Exigencias\", \"Exigencias\", \"Consideraciones\"], \"filas\": [[\"E1\", \"Deterioro\", \"5% máximo del área total de la señal\", \"Las señales verticales y sus elementos de apoyo no deben tener ampollas, fisuras, escamas, desgaste, erosión, ni zonas oxidadas o vandalizadas ni pérdida de color o tono por envejecimiento o suciedad. La placa de las señales no debe tener dobleces, torceduras o abolladuras. Los elementos de sujeción de la señalización vertical deben estar presentes, íntegros, firmes y en buen estado.\"]], \"notas\": null}]}"
+}

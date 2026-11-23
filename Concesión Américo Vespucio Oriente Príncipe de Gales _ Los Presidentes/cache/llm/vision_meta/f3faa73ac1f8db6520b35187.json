@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.000613,
+ "usage": {
+  "completion_tokens": 952,
+  "prompt_tokens": 4223,
+  "total_tokens": 5175,
+  "completion_tokens_details": {
+   "reasoning_tokens": 664
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "RESUELVO:\n111\nDGOP N° __________ /\n\nTRAMITADA\n23 JUL 2010\nOFICINA DE PARTES\nDIREC. GRAL. DE OBRAS PUBLICAS\n\nI. APRUÉBASE la Circular Aclaratoria N° 2 de las Bases de Precalificación del Registro\nEspecial Internacional “Proyectos de Concesiones de Américo Vespucio Oriente” cuyo texto\nes el siguiente:\n\n1. En el artículo 3.2. “Fecha Máxima de Recepción de Solicitudes y Cierre del Registro”,\npreviamente modificado por la Circular Aclaratoria N° 1, se reemplaza el primer párrafo\npor el siguiente:\n\n“El Ministerio de Obras Públicas recibirá solicitudes de inscripción en el Registro Especial\nInternacional de aquellos interesados que deseen postular, desde la fecha de apertura\nindicada en el artículo 3.1 de las presentes Bases de Precalificación, hasta el día 29 de abril\nde 2011.”\n\nII. COMUNÍQUESE a los interesados, a la Oficina de Partes de la DGOP y a los demás\nServicios pertinentes.\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE.\n\nJORGE ALE YARAD\nIngeniero Civil Industrial\nDirector General de Obras Públicas\n\n3"
+}

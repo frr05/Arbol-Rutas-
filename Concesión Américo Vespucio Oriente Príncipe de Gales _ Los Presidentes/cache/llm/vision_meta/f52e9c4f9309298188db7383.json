@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:02",
+ "costo": 0.000797,
+ "usage": {
+  "completion_tokens": 1887,
+  "prompt_tokens": 4196,
+  "total_tokens": 6083,
+  "completion_tokens_details": {
+   "reasoning_tokens": 970
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "523. Memoria Técnica, punto 14\n¿Las obras civiles necesarias para que las nuevas instalaciones afectadas en los Hitos urbanos sean de tipo subterráneo, es decir, las excavaciones de las zanjas y la colocación de los bancoductos, forman parte del reparto de la Distribución de riesgos Responsabilidad Pecuniaria que se describe en el artículo 1.8.19.2 de las Bases de Licitación?\n\nRespuesta:\nRemítase a lo dispuesto en los artículos 1.2.2 definiciones 11,12 y 13,1.8.19 de las Bases de Licitación.\n524. Artículo 2.2.2.13 Sistemas de ventilación; Artículo 2.4.3.1 Conservación por niveles de servicio y Artículo 2.4.3.1.3 Componente 3: Sistema de Ventilación\n\nEl artículo 2.2.2.13, al referirse al evento de \"Ventilación Sanitaria en condiciones de Operación Normal\", incluye la Tabla Nº19 \"Valores Máximos Permitidos de Contaminante\". En ésta:\n\na) Se señalan para el Monóxido de Carbono (CO) dos Tiempos de Observación diferentes, 15 y 30 minutos. Pero no se especifica a qué atiende la diferencia, salvo por lo expresado en la Tabla Nº 28 del Artículo 2.4.3.1.3, donde se matiza que cuando la velocidad promedio de operación del túnel pueda ser mayor a 40 km/h se estaría exigiendo 70 ppm y cuando sea inferior o igual a 40 km/h se estaría exigiendo 50 ppm y por tanto, haciendo la analogía con la Tabla Nº19 se entendería que el Tiempo de Observación de 15 minutos aplica cuando fa velocidad promedio de operación supere los 40 km/h, y el Tiempo de Observación de los 30 minutos cuando la velocidad promedio de operación del túnel sea inferior o igual a 40 km/h. Se pide aclarar este entendimiento.\n\nb) Se indican los Tiempos de Observación para cada contaminante, siendo de 15 ó 30 minutos en el caso del Monóxido de Carbono (CO); de 15 minutos en el caso del Dióxido de Nitrógeno (N02); y un valor instantáneo en el caso de la Opacidad. Sin embargo, para el control de cumplimiento de los niveles de servicio, en la Tabla Nº21 del artículo 2.4.3.1 y en la Tabla Nº28 del artículo 2.4.3.1.3 se especifican intervalos de medición diferentes, concretamente de S minutos. Se pide aclarar si esta diferencia entre los Tiempos de Observación y los intervalos de medición se mantendría conforme a las Bases de Licitación, o si ha de ser el mismo intervalo en ambos casos; de ser así, se solicita saber cuál sería el intervalo concreto y uniforme para cada contaminante.\n\nc) Se pide confirmar si tanto los intervalos de medición (expresados en la Tabla Nº28 del Artículo 2.4.3.1.3) como los Tiempos de Observación (expresados en la Tabla Nº19 del Artículo 2.2.2.13) han de cubrir las 24 horas del año (24x7x365) o si se puede elegir un número de intervalos al día.\n\nRespuesta:\nRemítase a lo establecido en las Bases de Licitación, en especial a lo indicado en el artículo 2.4.3.1.3, modificado mediante rectificación Nº14 de la Circular Aclaratoria Nº7.\n\n525. Artículo 2.2.2.13 Sistemas de ventilación y Artículo 2.4.3.1.3 Componente 3: Sistema de Ventilación\n\n1. Artículo 2.2.2.13, evento de \"Ventilación Sanitaria en condiciones de Operación Normal\":\n\na. En la Tabla Nº19 se detecta una incongruencia en los Valores Máximos Permitidos del Monóxido de Carbono (CO) para el tiempo de Observación de 15 minutos respecto a otras Bases de Licitación como por ejemplo la Concesión América Vespucio Oriente, Tramo Av. El Salto- Príncipe de Gales, donde el valor es de 90 ppm en lugar de los 70 ppm señalados\n\n128"
+}

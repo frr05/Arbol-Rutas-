@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:36",
+ "costo": 0.000461,
+ "usage": {
+  "completion_tokens": 689,
+  "prompt_tokens": 3232,
+  "total_tokens": 3921,
+  "completion_tokens_details": {
+   "reasoning_tokens": 570
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.11.2.7\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"z: N\\u00famero de meses entre la fecha de calificaci\\u00f3n de extinci\\u00f3n anticipada\", \"debe_decir\": \"z: N\\u00famero de meses entre la fecha de calificaci\\u00f3n de extinci\\u00f3n anticipada\"}]}"
+}

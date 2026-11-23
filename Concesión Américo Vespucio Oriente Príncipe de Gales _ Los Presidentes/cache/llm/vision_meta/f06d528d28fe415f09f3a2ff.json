@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:58",
+ "costo": 0.000605,
+ "usage": {
+  "completion_tokens": 927,
+  "prompt_tokens": 4196,
+  "total_tokens": 5123,
+  "completion_tokens_details": {
+   "reasoning_tokens": 52
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "truncado": false,
+ "texto": "Este informe deberá ser entregado por el Concesionario dentro los primeros 5\n(cinco) días del mes siguiente al período informado y debe ser presentado en papel\ny formato digital, a través de medios y softwares compatibles con los utilizados por\nel Inspector Fiscal, mediante anotación en el Libro correspondiente.\n\nUna vez presentado el informe mensual \"Estado del Arte de los Usos del BIM\", el\nInspector Fiscal tendrá un plazo de 10 (diez) días para su revisión. En caso de\nexistir observaciones, el Concesionario dispondrá de un plazo de 5 (cinco) días\npara dar respuesta satisfactoria a la totalidad de las observaciones formuladas por\nel Inspector Fiscal y en caso de ser requerido por éste, entregar una nueva versión\ncorregida. A su vez, el Inspector Fiscal se pronunciará sobre esta entrega en un\nplazo máximo de 10 (diez) días. El procedimiento anterior se repetirá todas las\nveces que sea necesario hasta que el Inspector Fiscal apruebe el informe a su\nentera conformidad.\n\nEl incumplimiento de los plazos o de las obligaciones establecidas en el presente\nartículo hará incurrir a la Sociedad Concesionaria en la multa que, en cada caso\nse establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n1.9.1.3.1 OBTENCIÓN DE PLANOS DE LOS PROYECTOS\n\nEste Uso de BIM es una herramienta que bajo un proceso determinado, genera\ntoda la información de planos a partir de los Modelos Tridimensionales del\nproyecto en sus diferentes instancias, para todas las especialidades y en todas las\nentregas. El Concesionario será el único responsable por cualquier falta de\ninformación en dichos planos.\n\nLos planos tales como plantas generales, perfiles longitudinales, perfiles\ntransversales, detalles, diagramas, listados, entre otros, así como los entregables\ndel proyecto, deben ser extraídos de los Modelos Tridimensionales y consistirán en\narchivos en extensión DGN o DWG. Sin perjuicio de lo anterior, la extensión de los\narchivos no dictará qué aplicación será usada para el desarrollo y ejecución de los\nModelos Tridimensionales, debiendo el Concesionario con apoyo de la UBIM\ndefinir un Plan de Implementación, de acuerdo a lo establecido en el artículo\n1.9.1.3.6 de las presentes Bases de Licitación y que permita obtener los documentos\nseñalados en el presente artículo.\n\nEl Concesionario deberá entregar al Inspector Fiscal los planos de los Proyectos de\nIngeniería de Detalle a partir de los Modelos Tridimensionales en los plazos\ndefinidos en la Tabla N°5 del artículo 1.9.1.2 de las presentes Bases de Licitación.\n\nPara los planos de construcción indicados en el artículo 1.9.2.12 de la presentes\nBases de Licitación, la Sociedad Concesionaria deberá obtenerlos a partir de los\nModelos Tridimensionales As-Built de la obra, en las condiciones y plazos\nestablecidos en el referido artículo.\n\n1.9.1.3.2 GESTIÓN DE DATOS PARA INFRAESTRUCTURA\n\nEsta herramienta corresponde a un sistema de información que deberá gestionar\nen forma oportuna y eficiente los elementos viales de la concesión durante la Etapa\nde Explotación, de acuerdo a lo establecido en los artículos 2.4.1, 2.4.2, 2.4.3 y 2.4.4\nde las presentes Bases de Licitación.\n\nEl Concesionario conjuntamente con la solicitud de Puesta en Servicio Provisoria\nde las obras, señalada en el artículo 1.9.2.7 de las presentes Bases de Licitación,\ndeberá entregar el sistema de información que vincule los Modelos\nTridimensionales As-Built de la obra ejecutada con la información completa y\ndetallada de todos los elementos viales.\n\nEl sistema de información a desarrollar por el Concesionario deberá contar con, al\nmenos, las siguientes funcionalidades:\n\n13"
+}

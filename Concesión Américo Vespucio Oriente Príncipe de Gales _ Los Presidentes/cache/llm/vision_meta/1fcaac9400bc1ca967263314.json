@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:10",
+ "costo": 0.000501,
+ "usage": {
+  "completion_tokens": 298,
+  "prompt_tokens": 4413,
+  "total_tokens": 4711,
+  "completion_tokens_details": {
+   "reasoning_tokens": 129
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"N°\", \"EMPRESAS / AVO 2\"], \"filas\": [[\"1\", \"Cintra Infraestructure SE\"], [\"2\", \"Vinci Hyways\"], [\"3\", \"Concesiones Viarias Chile S.A.\"], [\"4\", \"Salini - Impregilo SPA Agencia en Chile\"], [\"5\", \"OHL Concesiones S.A.\"], [\"6\", \"China Harbour Engineering Company LTD.\"], [\"7\", \"Sacyr Concesiones Chile SPA\"], [\"8\", \"Acciona Concesiones Cile Limitada\"], [\"9\", \"Grupo Costanera S.P.A\"], [\"10\", \"Astaldi SPA\"]], \"notas\": null}]}"
+}

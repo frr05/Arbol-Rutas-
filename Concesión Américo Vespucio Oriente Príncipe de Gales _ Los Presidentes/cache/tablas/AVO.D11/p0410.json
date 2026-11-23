@@ -1,0 +1,40 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 410,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 60: Factores de Ponderación del Nivel de Prestación del Servicio de Conservación",
+   "encabezados": [
+    "Nivel de Prestación del Servicio",
+    "Componente (Ci)",
+    "Factor de Ponderación (PCi)"
+   ],
+   "filas": [
+    [
+     "[NPSC]: Nivel de Prestación del Servicio de Conservación",
+     "C1: Pavimentos",
+     "PC1 = 35%"
+    ],
+    [
+     "[NPSC]: Nivel de Prestación del Servicio de Conservación",
+     "C2: Sistema de Iluminación",
+     "PC2 = 20%"
+    ],
+    [
+     "[NPSC]: Nivel de Prestación del Servicio de Conservación",
+     "C3: Sistema de Ventilación",
+     "PC3 = 25%"
+    ],
+    [
+     "[NPSC]: Nivel de Prestación del Servicio de Conservación",
+     "C4: Elementos de Seguridad",
+     "PC4 = 20%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

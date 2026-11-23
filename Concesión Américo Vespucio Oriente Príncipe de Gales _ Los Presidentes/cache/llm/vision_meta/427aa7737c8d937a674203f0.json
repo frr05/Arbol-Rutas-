@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:03",
+ "costo": 0.000633,
+ "usage": {
+  "completion_tokens": 1067,
+  "prompt_tokens": 4196,
+  "total_tokens": 5263,
+  "completion_tokens_details": {
+   "reasoning_tokens": 71
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "Núm. 42.024\nDIARIO OFICIAL DE LA REPUBLICA DE CHILE\nJueves 5 de Abril de 2018\nPágina 17 de 24\n\nTabla: Estructura Tarifaria Inicial\n\nSentido | Tipo de Día | Período | Tipo de Tarifa\nPríncipe de Gales – Los Presidentes | Laboral | 07:30 a 09:30 | TBP\nLos Presidentes - Príncipe de Gales | Laboral | 07:30 a 09:30 | TBP\nPríncipe de Gales – Los Presidentes | Laboral | 17:30 a 19:30 | TBP\nLos Presidentes - Príncipe de Gales | Laboral | 17:30 a 19:30 | TBP\n\nEl resto de los Bloques Tarifarios, no incluidos en la Tabla anterior, se entenderán afectos a Tarifa Base Fuera de Punta (TBFP).\nLa Sociedad Concesionaria podrá modificar la Estructura Tarifaria Inicial y aplicarla a los siguientes Períodos Temporales (o años calendarios), de conformidad con lo establecido en el artículo 1.14.3.2 de las Bases de Licitación.\nLa Sociedad Concesionaria podrá modificar la Estructura Tarifaria dentro del Período Temporal en vigencia, cada tres meses calendario, de acuerdo a lo establecido en el artículo 1.14.3.3 de las Bases de Licitación.\nDe conformidad con lo establecido en el artículo 1.14.4 de las Bases de Licitación, se define la Tarifa Base Máxima (T0), en pesos chilenos, como el monto máximo de la Tarifa Base Fuera de Punta (TBFP), que está autorizada a cobrar la Sociedad Concesionaria, a los Vehículos Tipo 1 de la Tabla “Clasificación Según Tipo de Vehículo”, que pasen por los Puntos de Cobro autorizados, a partir de la autorización de la Puesta en Servicio Provisoria de las obras, de acuerdo a lo indicado en el artículo 1.10.1 de las Bases de Licitación.\nEl valor del área afecta a cobro de tarifas, de la Tarifa Base Máxima (T0), corresponderá a $120 /km, expresado en pesos chilenos de 31 de diciembre de 2013.\nPara la determinación de las Tarifas Base Fuera de Punta (TBFP) máximas, por tipo de vehículo, se deberá multiplicar la Tarifa Base Máxima (T0) por los factores correspondientes al tipo de vehículo, indicados en el artículo 1.14.6 de las Bases de Licitación.\nEl valor de la Tarifa Base Máxima se reajustará a partir del 1° de enero de cada año de explotación o cada vez que se compruebe una inflación acumulada desde la última revisión tarifaria igual o superior al 15%. En este último caso la Tarifa Base Máxima se reajustará en un valor igual a dicha inflación acumulada. Para el cálculo de la Tarifa Base Máxima reajustada se usará la siguiente expresión:\n\nTt = Tt-1 × (1 + IPCt-1) × (1 + RRt-1)\n\ndonde,\n\nT : Año calendario de explotación contabilizado desde el 1º de enero del año de la Puesta en Servicio Provisoria de las Obras.\n\nT0 : Tarifa Base Máxima.\n\nTt : Tarifa Base Máxima expresada en pesos chilenos en el período t.\n\nTt-1 : Es la Tarifa Base Máxima, determinada para el período inmediatamente anterior al año t, en pesos, redondeada a su entero superior más cercano para el caso de fracción igual o superior a cinco décimas y para el caso contrario, o al entero inferior (más cercano) cuando la fracción sea menor a cinco décimas.\n\nIPC0 : Corresponde a la variación del Índice de Precios al Consumidor cobertura nacional entre el 1º de enero del año 2013 y el 31 de diciembre del año anterior al comienzo de la explotación de la Concesión, en fracción, publicado por el Instituto Nacional de Estadísticas (INE).\n\nCVE 1376411 | Director: Juan Jorge Lazo Rodríguez | Mesa Central: +56 2 24863600 E-mail: consultas@diarioficial.cl\nSitio Web: www.diarioficial.cl | Dirección: Dr. Torres Boonen N°511, Providencia, Santiago, Chile.\nEste documento ha sido firmado electrónicamente de acuerdo con la ley N°19.799 e incluye sellado de tiempo y firma electrónica avanzada. Para verificar la autenticidad de una representación impresa del mismo, ingrese este código en el sitio web www.diarioficial.cl"
+}

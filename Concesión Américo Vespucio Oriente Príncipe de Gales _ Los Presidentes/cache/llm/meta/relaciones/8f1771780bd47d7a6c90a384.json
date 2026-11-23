@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:36",
+ "costo": 0.000311,
+ "usage": {
+  "completion_tokens": 452,
+  "prompt_tokens": 2207,
+  "total_tokens": 2659,
+  "completion_tokens_details": {
+   "reasoning_tokens": 337
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.14.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P9\"], \"donde_dice\": \"Tt : Tarifa Base M\\u00e1xima expresada en pesos chilenos al 31 de diciembre de 2013.\", \"debe_decir\": \"$T_t$ : Tarifa Base M\\u00e1xima expresada en pesos chilenos en el per\\u00edodo t.\"}]}"
+}

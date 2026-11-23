@@ -1,0 +1,45 @@
+{
+ "documento": "AVO.D22",
+ "pagina": 22,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:10",
+ "tablas": [
+  {
+   "titulo": "Tabla: Estructura Tarifaria Inicial",
+   "encabezados": [
+    "Sentido",
+    "Tipo de Día",
+    "Período",
+    "Tipo de Tarifa"
+   ],
+   "filas": [
+    [
+     "Príncipe de Gales – Los Presidentes",
+     "Laboral",
+     "07:30 a 09:30",
+     "TBP"
+    ],
+    [
+     "Los Presidentes - Príncipe de Gales",
+     "Laboral",
+     "07:30 a 09:30",
+     "TBP"
+    ],
+    [
+     "Príncipe de Gales – Los Presidentes",
+     "Laboral",
+     "17:30 a 19:30",
+     "TBP"
+    ],
+    [
+     "Los Presidentes - Príncipe de Gales",
+     "Laboral",
+     "17:30 a 19:30",
+     "TBP"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

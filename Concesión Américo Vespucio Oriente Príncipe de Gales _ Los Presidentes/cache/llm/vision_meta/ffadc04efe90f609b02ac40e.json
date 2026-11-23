@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.000577,
+ "usage": {
+  "completion_tokens": 789,
+  "prompt_tokens": 4196,
+  "total_tokens": 4985,
+  "completion_tokens_details": {
+   "reasoning_tokens": 64
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEl resultado que se obtiene al aplicar las ecuaciones (1) y (2) descritas anteriormente se denominará \"valor del indicador VIA\" [V VIA] y será expresado con un decimal. A partir del valor observado para este indicador durante el mes \"m\", se determinará el nivel de cumplimiento del estándar de acuerdo a la siguiente Tabla N° 43.\n\nTabla N° 43: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador | Nivel de cumplimiento\n[V VIA] (%) | del estándar de servicio\n | [CE1]\nVIAk ≥ 95,0 y VIATOT ≥ 97,0 | 100%\nVIAk < 95,0 o VIATOT < 97,0 | 0%\n\nEl DGOP, previa solicitud fundada de la Sociedad Concesionaria y previo informe del Inspector Fiscal, tendrá la facultad de cambiar, dentro de los rangos predefinidos, el factor de indisponibilidad alta descrito en la Tabla N° 40 precedente, para algún evento de indisponibilidad de la vía, en atención a la naturaleza o magnitud de dicho evento y del actuar diligente por parte del Concesionario en la resolución de dicha incidencia. Dicha solicitud deberá presentarse al DGOP dentro de los quince (15) días siguientes a aquel en que ocurrió el evento de indisponibilidad de la vía. Transcurrido dicho plazo sin que el Concesionario haya presentado su solicitud, se entenderá que ha aceptado el factor de indisponibilidad.\n\nMétodo de Constatación [MC1]: la calificación del nivel de indisponibilidad se determinará a partir de la cantidad de pistas cerradas que se informan a través de los mensajes desplegados en los dispositivos de señalización variable respecto de la disponibilidad de las vías.\n\nEl inicio de un evento de indisponibilidad de la vía se determinará a partir del primer registro en cualquiera de los sistemas automatizados de control o canales de comunicación que disponga el Concesionario. Los eventos de indisponibilidad que requieran de la autorización de una autoridad competente previa a la ejecución de las actividades de despeje de la vía, serán medidos a contar del momento en que se cuente con la debida autorización.\n\nEl término del evento de indisponibilidad de la vía se constatará a través del sistema de control de señalización variable y estará determinado por la instrucción de despliegue de los mensajes que informen a los usuarios de la operación normal de la autopista.\n\nAnte la ausencia de alguno de los registros mencionados anteriormente o, ante la ocurrencia simultánea de más de un evento o, ante la presencia de una situación que impida determinar con exactitud el momento de término de uno o más eventos de indisponibilidad, se recurrirá como método alternativo de constatación, en el caso de \"vía túnel\", al DAI (Sistema de Detección Automática de Incidentes), en el caso de \"vía acceso\", a las cámaras de control de los puntos de cobro y en el caso de \"vía superficie\" a las cámaras de circuito cerrado ubicadas en ese tipo de vía.\n\nSi existe discrepancia, incertidumbre o ausencia de la información necesaria para la constatación del cumplimiento de este estándar de servicio, el Concesionario deberá\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 373"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 388,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 647,
+ "segundos": 5.3,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 434,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ncontrol de acceso.\n\nn : Corresponde al total de dispositivos de control de acceso,\ndefinidos en el Sistema BIM.\n\nj : Corresponde al total de minutos del mes \"m\".\n\nEl resultado que se obtiene al aplicar la ecuación (9) descrita anteriormente se\ndenominará \"valor del indicador ACC\" [V ACC] y será expresado con un decimal. A\npartir del valor observado para este indicador durante el mes \"m\", se determinará el\nnivel de cumplimiento del estándar de acuerdo a la siguiente Tabla N° 46.\n\nTabla N° 46: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador | Nivel de cumplimiento\n[V ACC] (%) | del estándar de servicio\n | [CE4]\nACC ≥ 99,7 | 100%\nACC < 99,7 | 0%\n\nMétodo de Constatación [MC4]: para la constatación, por parte del Inspector Fiscal,\nde este estándar de servicio se utilizarán los registros efectuados en la Bitácora que\nestá definida como parte del SIC-NS según lo señalado en el Anexo N° 4 de las\npresentes Bases de Licitación. Para ello, el Concesionario deberá implementar un\nmecanismo de control electrónico del estado de cada uno de los dispositivos de\ncontrol de acceso, que genere de forma automática y en tiempo real un registro en la\nBitácora. El Concesionario deberá desarrollar y mantener operativo un software, que\na partir de la información registrada en la Bitácora, genere un reporte detallado con el\nporcentaje de operación de cada dispositivo de control de acceso.\n\nSi existe discrepancia, incertidumbre o ausencia de la información necesaria para la\nconstatación del cumplimiento del estándar de servicio, el Concesionario deberá\nacreditar mediante sus propios medios de control, el cumplimiento del estándar de\nservicio. En caso que el Concesionario no lo pueda acreditar, se entenderá que no\ncumple con este estándar de servicio.\n\n2.4.4.4 PLAN DE GESTIÓN DE TRÁFICO\n\nEl Concesionario deberá hacer entrega de un Plan de Gestión de Tráfico al Inspector\nFiscal, al menos, 90 (noventa) días antes de la fecha estimada para la solicitud de Puesta\nen Servicio Provisoria de las obras.\n\nLa Sociedad Concesionaria deberá actualizar anualmente dicho Plan, de tal manera de ir\nincorporando situaciones no previstas para la Etapa de Explotación. Posteriormente este\nPlan debe presentarse anualmente el primer día hábil del mes de octubre para la\naprobación del Inspector Fiscal. Para tal efecto, se considerarán tanto los flujos\nvehiculares en la vía, como también en los enlaces, entradas y salidas, observaciones del\nInspector Fiscal, reclamos de los Usuarios y la Coordinación con los Servicios Públicos\nde Emergencia.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 379"
+}

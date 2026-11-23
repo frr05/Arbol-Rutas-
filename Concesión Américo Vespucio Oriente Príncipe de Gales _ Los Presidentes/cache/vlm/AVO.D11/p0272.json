@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 272,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 741,
+ "segundos": 5.4,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 521,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• El equipo de Identificación Automática de Vehículos (AVI) interroga al TAG o\nTransponder cuando éste pasa por el Punto de Cobro.\n• El detector/clasificador de vehículos determina la categoría.\n• La categoría es comparada con la asociada al TAG o Transponder, para verificar si el\ntipo de TAG o Transponder es el correcto para el vehículo en que está instalado.\n• Adicionalmente la identificación del TAG o Transponder es cotejada para determinar si\néste corresponde a un TAG homologado, es decir, que cumple con las especificaciones\ntécnicas del documento ST2 - Sistemas de Cobro Electrónico y Otras Aplicaciones:\n“Pruebas de Conformidad con la Especificación para la Interoperabilidad en la\nTransacción Antena - Transponder”.\n• Si la validación es correcta, no se guarda o no se capta la patente del vehículo, según\nsea el diseño del Concesionario.\n• Si la validación es incorrecta, se capta y se guarda la patente del posible vehículo\ninfractor.\n• Si la lectura es incorrecta, se generará una Transacción Anómala, la cual no podrá ser\ncobrada debido a que no cuenta con la información suficiente del tránsito.\n• En el proyecto se deberá describir el método para la detección de los posibles\ninfractores sin TAG o Transponder.\n\nPara los posibles vehículos infractores, la imagen de la placa patente del vehículo captada\npor el sistema de infracción deberá ser guardada para su procesamiento. Si no existiera\ncomunicación entre un TAG o Transponder del vehículo con el o los Puntos de Cobro, el\nnúmero de la placa patente deberá ser verificado contra la base de datos de clientes, para\ndeterminar si el vehículo tiene una cuenta y proceder a revisar si corresponde a un\nUsuario Poco Frecuente o de un TAG con problemas. Si el vehículo tiene cuenta, se\ndeducirá o cargará en ella el monto correspondiente al peaje y se cerrará la transacción.\nLas imágenes correspondientes a estos casos deberán ser almacenadas durante seis meses.\n\nCada Punto de Cobro deberá contar, a lo menos, con un controlador en un ambiente\noperativo de multiprocesamiento de alta velocidad para la recolección de datos y control\nde dispositivos de pista en tiempo real. Los datos almacenados relativos a las\ntransacciones deberán estar protegidos y/o encriptados, de forma tal que no puedan ser\nalterados por terceros.\n\nEl software del Servidor de Punto de Cobro deberá estar diseñado para operar con listas\nde acción, según lo informado en el RNUT (especificado en el Documento Técnico ST5 -\nSistemas de Cobro Electrónico y Otras Aplicaciones: “Especificaciones Registro\nNacional de Usuarios de Telepeaje”). Estas listas deberán contener todos los atributos\nnecesarios para la correcta operación y auditoría, en todo caso todas las validaciones que\nse realicen en los servidores deberán ser confirmadas en el Centro de Operaciones del\nNivel Central, para evitar problemas con los desfases producto de pérdidas de\ncomunicación y actualización de dichas listas. Los atributos de dichas listas deberán tener\nla capacidad de ser asignadas y variadas dinámicamente, permitiendo la evaluación en\ntiempo real de la transacción de cobro electrónico.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 263"
+}

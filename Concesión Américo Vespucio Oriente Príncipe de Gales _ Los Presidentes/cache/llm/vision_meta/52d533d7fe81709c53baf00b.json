@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000632,
+ "usage": {
+  "completion_tokens": 1060,
+  "prompt_tokens": 4196,
+  "total_tokens": 5256,
+  "completion_tokens_details": {
+   "reasoning_tokens": 539
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTabla N° 53: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V DPW] (%) | Nivel de cumplimiento del estándar de servicio [CE7]\nDPW ≥ 99,5 | 100%\n98,0 ≤ DPW < 99,5 | DPW\nDPW < 98,0 | 0%\n\nMétodo de Constatación [MC7]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N° 4 de las presentes Bases de Licitación. Para este caso se utilizará los informes de Hosting del servicio de monitoreo.\n\ng) Estándar de servicio [ES8]: que durante todos los días del mes, se cumpla con los horarios de atención acordado en todas las oficinas que forman parte del contrato de concesión.\n\nIndicador 8 [I8]: porcentaje mensual de disponibilidad de las oficinas de atención [DOA].\n\nEl indicador será calculado por la siguiente ecuación:\n\nDOA = 1/m ∑_{p=1}^{m} DHA_p / n_p *100\n\ndonde:\n\nDHA_p : Es el total de días durante el mes “j” que la oficina “p” cumplió con el horario de atención de acuerdo al contrato de concesión.\n\nn_p : Es el total de días durante el mes “j” que debe funcionar la oficina “p” de acuerdo al contrato de concesión.\n\nm : Es el número de oficinas de atención que forman parte del contrato de concesión.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DOA” [V DOA] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio.\n\nSi el valor del indicador calculado es igual al 100%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del indicador es inferior al 100% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%, no existiendo holgura para su cumplimiento. En la Tabla N° 54 se detalla los valores que puede alcanzar el estándar de servicio.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n392"
+}

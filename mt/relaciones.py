@@ -19,7 +19,7 @@ from typing import Literal
 from pydantic import BaseModel, Field
 from rapidfuzz import fuzz
 
-from . import llm
+from . import config, llm
 from .actos import es_acto_bases, leer_actos
 from .bases import documento_bases, leer_estructura
 from .consolidar import Estado, Seccion, buscar_en, titulo_y_cuerpo
@@ -428,8 +428,11 @@ class Procesador:
                 if sum(1 for _, fu in precarga.values() if not fu.done()) >= hilos:
                     break
 
+        import time
+        inicio = time.time()
         try:
             for k, (acto, frag) in enumerate(tareas):
+                self._avance = config.avance(k + 1, len(tareas), inicio)   # % y tiempo restante en el registro
                 doc = acto["documento"]
                 if frag["ajeno"] and self._libres(doc, frag["lineas"]):
                     self.ajenos.append(frag)
@@ -438,7 +441,7 @@ class Procesador:
                     self._fila(frag, acto, Operacion(operacion="aclara"), f"copia de {self.copias[frag['id']]}",
                                "regla")
                     if not self.solo_cache:
-                        print(f"    {frag['id']} → copia de {self.copias[frag['id']]} (no se aplica)", flush=True)
+                        print(f"    {self._avance} {frag['id']} → copia de {self.copias[frag['id']]} (no se aplica)", flush=True)
                     continue
                 if pool:
                     precargar(k)
@@ -462,7 +465,7 @@ class Procesador:
                 except llm.SinModelos as e:
                     self.sin_respuesta.append(frag["id"])
                     if not self.solo_cache:
-                        print(f"    {frag['id']}: sin respuesta válida ({str(e)[:140]})")
+                        print(f"    {self._avance} {frag['id']}: sin respuesta válida ({str(e)[:140]})", flush=True)
                     continue
                 self._registrar(frag, acto, doc, ops, prep["lineas"], prep["permitidas"], prep["texto_frag"], origen)
         finally:
@@ -471,7 +474,7 @@ class Procesador:
 
     def _registrar(self, frag, acto, doc, ops, lineas, permitidas, texto_frag, origen):
         if not self.solo_cache:
-            print(f"    {frag['id']} → " + ", ".join(f"{op.operacion} {op.articulo or ''}".strip() for op in ops),
+            print(f"    {getattr(self, '_avance', '')} {frag['id']} → " + ", ".join(f"{op.operacion} {op.articulo or ''}".strip() for op in ops),
                   flush=True)
         modificadas, aclaradas = [], []
         candidatos = [s for s in (self.estado.seccion(op.articulo) for op in ops if op.articulo) if s]

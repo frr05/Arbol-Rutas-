@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.00059,
+ "usage": {
+  "completion_tokens": 747,
+  "prompt_tokens": 4410,
+  "total_tokens": 5157,
+  "completion_tokens_details": {
+   "reasoning_tokens": 198
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 7: Cuotas de Subsidio a la Construcción\", \"encabezados\": [\"N°\", \"Valor Cuota U.F.\", \"Fecha de Pago\"], \"filas\": [[\"1\", \"S x 500.000\", \"Dentro del plazo de ciento ochenta (180) días contados desde que se apruebe la Declaración de Avance correspondiente al 60% de las obras por parte del Inspector Fiscal\"], [\"2\", \"S x 500.000\", \"Dentro del plazo de ciento ochenta (180) días contados desde que se apruebe la Declaración de Avance correspondiente al 80% de las obras por parte del Inspector Fiscal.\"], [\"3\", \"S x 500.000\", \"Dentro del plazo de ciento ochenta (180) días contados desde la Puesta en Servicio Provisoria de las obras.\"], [\"4\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°3.\"], [\"5\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°4.\"], [\"6\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°5.\"], [\"7\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°6.\"], [\"8\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°7.\"], [\"9\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°8.\"], [\"10\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°9.\"], [\"11\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°10.\"], [\"12\", \"S x 500.000\", \"A más tardar el último día hábil del mes de abril del año siguiente al pago de la cuota N°11.\"]], \"notas\": null}]}"
+}

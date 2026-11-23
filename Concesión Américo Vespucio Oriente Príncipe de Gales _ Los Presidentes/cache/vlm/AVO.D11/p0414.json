@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 414,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 562,
+ "segundos": 4.0,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 317,
+ "frac_rara_vlm": 0.08,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nSe definen las siguientes variables:\n\n• NPSF = Nivel de Prestación del Servicio de Gestión de Cobro y Facturación\n\n• CE_i = Nivel de Cumplimiento del Estándar de Servicio i, i: 10 al 12\n\n• PE_i = Factor de Ponderación del Nivel de Cumplimiento del Estándar de i: 10 al 12\nServicio i,\n\na) Nivel de Prestación del Servicio de Gestión de Cobro y Facturación\n\nNPSF = CE_10xPE_10 + CE_11xPE_11 + CE_12xPE_12\n\nb) Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicios\n\nLa Tabla N° 65 muestra los factores de ponderación asociado al servicio:\n\nTabla N° 65: Factores de Ponderación del Nivel de Cumplimiento de los Estándares\nde Servicio de Gestión de Cobro y Facturación\n\nNivel de Prestación del Servicio | N°\nEstándar de\nServicio\n(ES_i) | Factor de\nPonderación\n(PE_i)\n[NPSF]: Nivel de Prestación del Servicio de\nGestión de Cobro y Facturación | ES_10 | PE_10 = 20%\n[NPSF]: Nivel de Prestación del Servicio de\nGestión de Cobro y Facturación | ES_11 | PE_11 = 40%\n[NPSF]: Nivel de Prestación del Servicio de\nGestión de Cobro y Facturación | ES_12 | PE_12 = 40%\n\n2.4.6.5 ÍNDICE DEL SERVICIO PRESTADO Y DESEMPEÑO\nOPERACIONAL\n\nA partir de los valores mensuales obtenidos para el Nivel de Servicio de la Concesión se\ndeterminará el Índice del Servicio Prestado (ISP) el cual será calculado trimestralmente de\nacuerdo a la siguiente ecuación:\n\nISP_t = 1/3 ∑_{j=1}^{3} NSC_j (6)\n\ndonde:\n\nISP_t : Es el índice de servicio prestado en el trimestre “t” que corresponde a un\nnúmero real comprendido entre cero (0) y uno (1), ambas cotas incluidas y\nredondeado al tercer decimal\n\nNSC_j : Es el Nivel de Servicio de la Concesión del mes “j”\n\nj : Es el sub índice que representa el mes del trimestre “t”\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n405"
+}

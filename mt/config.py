@@ -74,3 +74,15 @@ def escribir(ruta: Path, texto: str, encoding: str = "utf-8") -> None:
             if intento == 3:
                 raise
             time.sleep(0.5 * (intento + 1))
+
+
+def avance(i: int, total: int, inicio: float) -> str:
+    """'[i/N] 12.3 % · lleva 0:14 · faltan ~1:38 (fin ~16:52)' para las etapas largas (vlm, tablas): el tiempo
+    restante sale del ritmo medio desde `inicio` (time.time())."""
+    import time
+
+    lleva = time.time() - inicio
+    falta = lleva / i * (total - i)
+    hm = lambda s: f"{int(s // 3600)}:{int(s % 3600 // 60):02d}"
+    fin = time.strftime("%H:%M", time.localtime(time.time() + falta))
+    return f"[{i}/{total}] {100 * i / total:.1f} % · lleva {hm(lleva)} · faltan ~{hm(falta)} (fin ~{fin})"

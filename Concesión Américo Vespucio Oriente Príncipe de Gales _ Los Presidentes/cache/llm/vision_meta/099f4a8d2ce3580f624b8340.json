@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000641,
+ "usage": {
+  "completion_tokens": 1109,
+  "prompt_tokens": 4196,
+  "total_tokens": 5305,
+  "completion_tokens_details": {
+   "reasoning_tokens": 537
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ndonde:\n\nNSC     :    Nivel de Servicio de la Concesión.\n\nNPSB    :    Nivel de Prestación de los Servicios Básicos, de acuerdo a lo establecido\nen el artículo 2.4.6.3 de las presentes Bases de Licitación.\n\nNPSE    :    Nivel de Prestación de los Servicios Especiales Obligatorios, de acuerdo a\nlo establecido en el artículo 2.4.6.4 de las presentes Bases de Licitación.\n\n2.4.6.3     NIVEL DE PRESTACIÓN DE LOS SERVICIOS BÁSICOS\n\nEl Nivel de Prestación de los Servicios Básicos se determinará mensualmente a partir del\nNivel de Prestación del Servicio de Conservación y del Servicio de Gestión de Tráfico, a\ntravés de la siguiente ecuación:\n\nNPSB = 0,6xNPSC + 0,4xNPSG     (2)\n\ndonde:\n\nNPSB    :    Nivel de Prestación de los Servicios Básicos de la Concesión.\n\nNPSC    :    Nivel de Prestación del Servicio de Conservación, de acuerdo a lo\nestablecido en el artículo 2.4.6.3.1 de las presentes Bases de Licitación.\n\nNPSG    :    Nivel de Prestación del Servicio de Gestión de Tráfico, de acuerdo a lo\nestablecido en el artículo 2.4.6.3.2 de las presentes Bases de Licitación.\n\n2.4.6.3.1    NIVEL    DE    PRESTACIÓN    DEL    SERVICIO    DE\nCONSERVACIÓN\n\nEl Nivel de Prestación del Servicio de Conservación se determinará mensualmente a partir\nde la ponderación del nivel de prestación de cada componente, calculado como el valor\nobtenido del nivel de cumplimiento de cada uno de sus estándares de servicio,\nmultiplicado por su respectivo factor de ponderación.\n\nSe definen las siguientes variables:\n\n•   NPSC   =   Nivel de Prestación del Servicio de Conservación\n\n•   C1     =   Nivel de Prestación de la Componente 1: Pavimentos\n\n•   C2     =   Nivel de Prestación de la Componente 2: Sistema de\nIluminación\n\n•   C3     =   Nivel de Prestación de la Componente 3: Sistema de\nVentilación\n\n•   C4     =   Nivel de Prestación de la Componente 4: Elementos de\nSeguridad\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n399"
+}

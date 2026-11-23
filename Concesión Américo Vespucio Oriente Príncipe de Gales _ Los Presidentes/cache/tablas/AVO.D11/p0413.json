@@ -1,0 +1,60 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 413,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 64: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio de Atención a Usuarios",
+   "encabezados": [
+    "Nivel de Prestación del Servicio",
+    "N° Estándar de Servicio (ESi)",
+    "Factor de Ponderación (PEi)"
+   ],
+   "filas": [
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES2",
+     "PE2 = 6,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES3",
+     "PE3 = 15,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES4",
+     "PE4 = 18,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES5",
+     "PE5 = 15,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES6",
+     "PE6 = 6,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES7",
+     "PE7 = 13,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES8",
+     "PE8 = 14,0%"
+    ],
+    [
+     "[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios",
+     "ES9",
+     "PE9 = 13,0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000567,
+ "usage": {
+  "completion_tokens": 736,
+  "prompt_tokens": 4196,
+  "total_tokens": 4932,
+  "completion_tokens_details": {
+   "reasoning_tokens": 60
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.4.6.4.2 NIVEL DE PRESTACIÓN DEL SERVICIO DE ATENCIÓN\nDE USUARIOS\n\nEl Nivel de Prestación del Servicio de Atención de Usuarios se determinará\nmensualmente a partir de los valores obtenidos del nivel de cumplimiento de cada uno de\nsus estándares de servicio, multiplicado por su respectivo factor de ponderación.\n\nSe definen las siguientes variables:\n\n• NPSU = Nivel de Prestación del Servicio de Atención de Usuarios\n\n• CEi = Nivel de Cumplimiento del Estándar de Servicio i, i: 2 al 9\n\n• PEi = Factor de Ponderación del Nivel de Cumplimiento del Estándar de Servicio i, i: 2 al 9\n\na) Nivel de Prestación del Servicio de Atención de Usuarios\n\nNPSU = CE2xPE2 + CE3xPE3 + CE4xPE4 + CE5xPE5 + CE6xPE6 + CE7xPE7 + CE8xPE8 + CE9xPE9\n\nb) Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio\n\nLa Tabla Nº 64 muestra los factores de ponderación para cada estándar asociado al\nservicio:\n\nTabla Nº 64: Factores de Ponderación del Nivel de Cumplimiento de los Estándares\nde Servicio de Atención a Usuarios\n\nNivel de Prestación del Servicio | Nº Estándar de Servicio (ESi) | Factor de Ponderación (PEi)\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES2 | PE2 = 6,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES3 | PE3 = 15,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES4 | PE4 = 18,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES5 | PE5 = 15,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES6 | PE6 = 6,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES7 | PE7 = 13,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES8 | PE8 = 14,0%\n[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios | ES9 | PE9 = 13,0%\n\n2.4.6.4.3 NIVEL DE PRESTACIÓN DEL SERVICIO DE GESTIÓN DE\nCOBRO Y FACTURACIÓN\n\nEl Nivel de Prestación del Servicio de Gestión de Cobro y Facturación se determinará\nmensualmente a partir de los valores obtenidos del nivel de cumplimiento de cada uno de\nsus estándares de servicio, multiplicado por su respectivo factor de ponderación.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n404"
+}

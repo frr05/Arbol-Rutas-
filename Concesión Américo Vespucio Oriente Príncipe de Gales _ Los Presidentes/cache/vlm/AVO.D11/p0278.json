@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 278,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 605,
+ "segundos": 5.4,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 411,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\na) Subsistema de Identificación Automática de Vehículos (AVI)\n\nEl subsistema será instalado en los Puntos de Cobro, y será capaz de operar con los\ndispositivos TAG o Transponders de los vehículos que circulan por él. La antena deberá\nproporcionar el enlace operativo entre los TAG y el controlador de pista. Esta deberá\ncontar con toda la electrónica necesaria para controlar el módulo de radiofrecuencia,\ndecodificar los códigos de identificación de los transponders y comunicarse con el\ncontrolador de pista.\n\nEl subsistema AVI deberá operar independiente de las condiciones ambientales o\ncircunstanciales que se interpongan entre la unidad lectora y/o interrogadora y el TAG o\nTransponder. La comunicación con el transponder deberá contemplar las formas de\nprotección de fraude. La detección y lectura exacta de cada transponder deberá ser\ngarantizada, indicando claramente la forma en que se garantizará.\n\nEl Punto de Cobro deberá tener la capacidad de almacenar datos en todo momento,\nincluso en el caso de falla en el suministro de energía eléctrica.\n\nb) Subsistema de Detección y Clasificación Vehicular\n\nSe deberá especificar el subsistema con el cual se detectarán y clasificarán los vehículos,\npara esto se deberá indicar claramente la forma en que lo realizará. El sistema deberá\ncontar con capacidades de autocalibración de modo de eliminar necesidades de ajustes en\nterreno cada vez que sean encendidos. En caso de fallas de uno o más sensores que se\nutilicen para la clasificación, se recomienda que el subsistema pueda ser capaz de seguir\noperando en forma degradada con los sensores remanentes.\n\nEl Subsistema de Detección y Clasificación Vehicular deberá contener facilidades en su\nsoftware que permitan variar las especificaciones de clasificación en forma fácil y\nejecutiva. Adicionalmente deberá tener la capacidad de almacenar, a lo menos, los\nparámetros de dos configuraciones.\n\nEl subsistema propuesto deberá efectuar, a lo menos, las siguientes funciones:\n\n• Detección de presencia de vehículo.\n\n• Detección de barra de remolque.\n\n• Detección de vehículos muy poco espaciados (separación de vehículos).\n\n• Clasificación de cada uno de los tipos de vehículos indicados en el artículo 1.14.2\nde las presentes Bases de Licitación.\n\n• Detectar la velocidad del vehículo.\n\n• Identificar posición del vehículo dentro de la calzada.\n\n• Enviar una señal de disparo a la cámara del subsistema de Infracciones para la\ncaptura de imágenes.\n\n• Adicionalmente deberá contener facilidades para el monitoreo del flujo de tráfico.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n269"
+}

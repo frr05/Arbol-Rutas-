@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 397,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 604,
+ "segundos": 5.0,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 386,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nSi el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar\nde servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor\ncalculado es igual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el\nestándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de\ncumplimiento igual al valor calculado. De igual manera si el valor calculado es igual\no superior al 90,0% y a su vez inferior al 95,0% el estándar de servicio se encuentra\ndentro de la holgura permitida y alcanza un nivel de cumplimiento de 50%. En todo\ncaso si el valor del indicador es inferior al 90,0% el estándar de servicio se encuentra\nen un nivel de incumplimiento tomando el valor de 0%. En Tabla N° 50 se detalla los\nvalores que puede alcanzar el estándar de servicio.\n\nTabla N° 50: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V APO] (%) | Nivel de cumplimiento del estándar de servicio [CE4]\nAPO ≥ 98,0 | 100%\n95,0 ≤ APO < 98,0 | APO\n90,0 ≤ APO < 95,0 | 50%\nAPO < 90,0 | 0%\n\nMétodo de Constatación [MC4]: corresponde a los registros efectuados en la\nBitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°\n4 de las presentes Bases de Licitación. Para este caso se utilizará el registro horario de\natención de ticket.\n\nd) Estándar de servicio [ES5]: que al menos el 99,0% de las respuestas a los reclamos\nefectuados por los usuarios a través de los canales de comunicación con el\nConcesionario (web, presencial y telefónico), sean respondidas oportunamente, es\ndecir, en un plazo máximo de cinco (5) días hábiles.\n\nEl plazo es contado desde el día hábil siguiente al ingreso del reclamo en cualquiera\nde los canales de comunicación del Concesionario, hasta el día en que el\nConcesionario envía una respuesta por escrito a la dirección registrada en el reclamo.\nSi los reclamos no registran dirección no serán contabilizados en el cálculo.\n\nIndicador 5 [I5]: porcentaje mensual de respuestas emitidas oportunamente [REO].\n\nEl indicador será calculado por la siguiente ecuación:\n\nREO = NREO / n5 x100\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n388"
+}

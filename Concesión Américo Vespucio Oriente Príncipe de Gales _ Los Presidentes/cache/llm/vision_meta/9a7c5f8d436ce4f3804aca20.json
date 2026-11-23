@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.00057,
+ "usage": {
+  "completion_tokens": 753,
+  "prompt_tokens": 4196,
+  "total_tokens": 4949,
+  "completion_tokens_details": {
+   "reasoning_tokens": 190
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nTodas las exigencias establecidas en la Tabla N° 36 anterior deben ser cumplidas por\nel Concesionario, en toda el Área de Concesión y durante toda la explotación. Si la\nexigencia “i” ha sido cumplida adoptará el valor 1, en caso contrario adoptará el valor\n0.\n\nIndicador 8 [I8]: porcentaje mensual de integridad y funcionalidad de los sistemas de\ncitofonía de emergencia (teléfonos S.O.S.) [SOS].\n\nEl valor del indicador será calculado por la siguiente ecuación:\n\nSOSm = ∑j=1d ∑s=1n ∏i=1a Ei,s,j / d * n ×100 (8)\n\ndonde:\n\nSOSm : Porcentaje mensual de integridad y funcionalidad del sistema de citofonía\nemergencia.\n\nEi,s,j : Corresponde al valor adoptado por la exigencia “i” del teléfono S.O.S. “s”,\ndurante el día “j”.\n\ni : Es el sub índice que representa el contador de las exigencias.\n\nj : Es el sub índice que representa el contador de los días del mes “m”.\n\ns : Es el sub índice que representa el contador de los teléfonos S.O.S.\n\nd : Número total de días del mes “m”.\n\ne : Número total de exigencias definidas para este indicador.\n\nn : Número total de teléfonos S.O.S.\n\nEl resultado que se obtiene al aplicar la ecuación (8) descrita anteriormente se\ndenominará “valor del indicador SOS” [V SOS] y será expresado con dos decimales.\nA partir del valor de este indicador, durante el mes “m”, se determinará el nivel de\ncumplimiento del estándar de servicio.\n\nSi el valor calculado es igual o superior al 99,97%, entonces, el estándar de servicio\nalcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual\no superior al 99,95% y a su vez inferior al 99,97%, entonces, el estándar de servicio\nse encuentra dentro de la holgura permitida y por consiguiente alcanza un nivel de\ncumplimiento de 50%. En todo caso si el valor del indicador es inferior a 99,95% el\nestándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de\n0%. En la Tabla N° 37 se detallan los valores que puede alcanzar el estándar de\nservicio.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n353"
+}

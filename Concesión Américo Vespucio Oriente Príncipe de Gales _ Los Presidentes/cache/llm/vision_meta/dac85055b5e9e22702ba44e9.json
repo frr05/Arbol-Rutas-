@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:04",
+ "costo": 0.000748,
+ "usage": {
+  "completion_tokens": 1640,
+  "prompt_tokens": 4196,
+  "total_tokens": 5836,
+  "completion_tokens_details": {
+   "reasoning_tokens": 810
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.5,
+ "truncado": false,
+ "texto": "• Esquema de Pista para Equipo Estadístico de Peso.\n• Manual de Vallas Camineras del MOP.\n• Documentos Técnicos asociados al Sistema Electrónico de Cobro del MOP. Entre éstos\nse encuentran:\n- ST1 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Especificación para la\nInteroperabilidad en la Transacción Antena-Transponder”.\n- ST2 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Pruebas de Conformidad\ncon la Especificación para la Interoperabilidad en la Transacción Antena –\nTransponder”.\n- ST3 – Sistemas de Cobro Electrónico y Otras Aplicaciones: “Gestión de las Claves de\nSeguridad”.\n- ST4 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Especificación para los\nParámetros Mínimos de la Transacción de Interoperabilidad”.\n- ST5 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Especificaciones\nRegistro Nacional de Usuarios de Telepeaje”.\n- ST6 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Generación de Claves\nMaestras. Interfaz de Exportación de Claves”.\n\nLas normas técnicas, manuales, instructivos recomendaciones de diseño y demás\ndocumentos antes señalados, deberán ser consultados en su versión vigente al momento de\nelaborar los Proyectos de Ingeniería de Detalle, incluyendo todas las actualizaciones hasta\ndicha fecha, a menos que expresamente se señale una versión distinta o la utilización de los\nAntecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación.\n\nAdemás, el MOP podrá, durante el desarrollo de los Proyectos de Ingeniería de Detalle,\nsolicitar al Concesionario precisar, acotar y/o corregir la información de dichos proyectos,\ncon el objetivo de que se cumplan las condiciones de suficiencia para definir adecuadamente\nlas obras objeto de la concesión, debiendo el Concesionario desarrollar a su entero cargo,\ncosto y responsabilidad todos los Proyectos de Ingeniería que sean necesarios.\n\n15. De acuerdo a lo establecido en el artículo 2.3 de las Bases de Licitación, la Sociedad\nConcesionaria deberá ejecutar a su entero cargo, costo y responsabilidad, todas las obras que\nresulten de los Proyectos de Ingeniería de Detalle aprobados por el Inspector Fiscal, entre las\ncuales se encuentran, al menos, las siguientes:\n\n• Distintos tipos de estructuras para albergar las pistas de circulación expresas del proyecto\ny permitir su operación segura, así como las pistas para el tránsito desde dichas vías\nexpresas, hacia o desde la superficie, de acuerdo a lo establecido en el artículo 2.3.1.1 de\nlas Bases de Licitación. Los diseños de estas estructuras deberán considerar lo indicado en\n2.2.2.2.1, 2.2.2.2.2, 2.2.2.2.3, 2.2.2.2.4 y 2.2.2.2.5 todos artículos de las Bases de\nLicitación. Asimismo, las estructuras indicadas en 2.2.2.2.6, 2.2.2.2.7 y 2.2.2.2.8, todos\nartículos de las Bases de Licitación;\n\n• Dos calzadas expresas subterráneas de, al menos, tres pistas cada una, de acuerdo a lo\nestablecido en el artículo 2.3.1.2 de las Bases de Licitación;\n\n• Sistema de evacuación de emergencia, de acuerdo a lo establecido en el artículo 2.3.1.3 de\nlas Bases de Licitación;\n\n• Corredor de transporte público, de acuerdo a lo establecido en el artículo 2.3.1.4 de las\nBases de Licitación;\n\n10"
+}

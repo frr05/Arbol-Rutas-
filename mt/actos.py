@@ -45,6 +45,18 @@ def es_acto_bases(a: dict) -> bool:
     return a["tipo"].lower().startswith("bases")
 
 
+# Precalificación: procedimiento previo a la licitación, con bases y circulares propias que no modifican las Bases
+# de Licitación (sus circulares repiten la numeración N°1, N°2… de las de licitación). Se reconoce por el nombre del
+# archivo o el título del INDICE ("Bases-de-Precalificacion-…", "…-Precal-Circular-…"); sus actos llevan el tipo
+# "precalificacion": no son Bases, `relaciones` no los aplica y `vincular` los manda a un tema propio.
+TIPO_PRECAL = "precalificacion"
+_RE_PRECAL = re.compile(r"precalifica|(?<![a-z])precal(?![a-z])", re.I)
+
+
+def es_precalificacion(doc: Documento) -> bool:
+    return bool(_RE_PRECAL.search(f"{Path(doc.archivo).stem} {doc.titulo}"))
+
+
 # "N°900 de 1996": cita a otro cuerpo legal, no el número del acto
 _RE_CITA_ANIO = re.compile(r"\s*,?\s*del?\s+((?:19|20)\d\d)\b", re.I)
 _RE_SANTIAGO = re.compile(r"santiago\s*,?", re.I)
@@ -125,7 +137,8 @@ def detectar(p: Proyecto, doc: Documento, usar_llm: bool = True) -> list[dict]:
     lineas = leer_lineas(p, doc.id)
     inicios = _inicios(lineas, dividir="circular" in doc.subtipo)
     embebidos: set[int] = set()
-    if doc.subtipo.lower().startswith("bases") and inicios:
+    precal = es_precalificacion(doc)
+    if doc.subtipo.lower().startswith("bases") and inicios and not precal:
         for ln in lineas:
             if not ln["marginal"] and ln["pag"] > inicios[0] and _RE_APRUEBA_OTRO.match(ln["texto"]):
                 embebidos.add(ln["pag"])
@@ -145,7 +158,7 @@ def detectar(p: Proyecto, doc: Documento, usar_llm: bool = True) -> list[dict]:
         cuerpo = [ln for ln in lineas if pag <= ln["pag"] < fin and not ln["marginal"]]
         cabeza = "\n".join(ln["texto"] for ln in cuerpo[:30])
         # el subtipo del INDICE es más confiable que el texto (que cita otros actos), salvo en las circulares
-        tipo = doc.subtipo
+        tipo = TIPO_PRECAL if precal else doc.subtipo
         m = _RE_NUMERO_ARCHIVO.search(f"{Path(doc.archivo).stem} {doc.titulo}")
         numero = m[1] if m and "circular" not in doc.subtipo else None
         if pag in embebidos and actos:   # parte resolutiva de la misma resolución: misma fecha, sin número propio

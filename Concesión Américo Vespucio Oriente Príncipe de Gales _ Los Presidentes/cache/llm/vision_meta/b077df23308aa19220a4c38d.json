@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000582,
+ "usage": {
+  "completion_tokens": 706,
+  "prompt_tokens": 4410,
+  "total_tokens": 5116,
+  "completion_tokens_details": {
+   "reasoning_tokens": 380
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\"], \"filas\": [[\"11.400,00\", \"532,00\", \"Sur-Norte\", \"Entrada desde superficie de A. Vespucio, cercana a Los Orientales\"]], \"notas\": \"Nota: Los Dm Base son aproximados y corresponden al punto de empalme del ramal con la calzada expresa, esto es, el punto de inicio de la pista de cambio de velocidad para el caso de las entradas, y el t\\u00e9rmino de \\u00e9stas para el caso de las salidas.\"}, {\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"N\\u00famero de Calzadas\", \"2\"], [\"Ancho de Pistas\", \"3,5 m.\"], [\"N\\u00b0 de Pistas\", \"2 pistas por sentido.\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"Campo\", \"Valor\"], \"filas\": [[\"N\\u00famero de Calzadas\", \"1\"], [\"Ancho de la Calzada\", \"7 m\"], [\"N\\u00b0 de Pistas\", \"2 pistas\"], [\"Ancho de Pistas\", \"3.5 m\"], [\"Paraderos y bah\\u00edas\", \"De acuerdo a lo indicado en el Antecedente Referencial N\\u00b02\"]], \"notas\": null}]}"
+}

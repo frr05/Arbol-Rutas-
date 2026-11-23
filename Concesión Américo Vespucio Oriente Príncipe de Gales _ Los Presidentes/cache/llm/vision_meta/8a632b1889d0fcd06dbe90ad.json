@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:51",
+ "costo": 0.000577,
+ "usage": {
+  "completion_tokens": 787,
+  "prompt_tokens": 4196,
+  "total_tokens": 4983,
+  "completion_tokens_details": {
+   "reasoning_tokens": 69
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Integrar las especificaciones técnicas y funcionales de todos los componentes de la obra construida.\n\n• Generar planos; inventarios con ubicación física georreferenciada de los elementos viales; reporte de seguimiento del Plan y Programa Anual de Conservación vigente; historial de los elementos de la obra y análisis comparativo de su estado pasado y presente, así como también su proyección en el tiempo, tanto en representaciones gráficas del tipo 2D (bidimensional) como 3D (tridimensional).\n\n• Permitir la coordinación entre el MOP y la Sociedad Concesionaria, para el cumplimiento de las obligaciones relacionadas con el diseño, construcción y conservación de las obras de la Concesión.\n\n• Facilitar la supervisión y control del diseño, la construcción y conservación de las obras de la Concesión por parte del Inspector Fiscal y su asesoría.\n\n• Permitir el ingreso al Sistema BIM para el Inspector Fiscal y su asesoría. Los permisos de ingreso deberán quedar disponibles desde la entrega del Sistema BIM y durante toda la Concesión. Este acceso implica la posibilidad de visualizar y modificar los archivos de datos contenidos en el Sistema, en cualquier formato. La asesoría del Inspector Fiscal tendrá acceso al Sistema BIM, solo para visualizar.\n\n• Permitir la creación, modificación y eliminación de cuentas de acceso al Sistema BIM, a requerimiento del Inspector Fiscal.\n\n• Permitir el ingreso de los usuarios del sistema por medio de un navegador con acceso a la Web, desde cualquier lugar con acceso a Internet, independientemente de otras interfaces propias del software soportante del sistema BIM.\n\n• Integrarse con el Sistema Informático para la Constatación del Nivel de Servicio (SIC-NS) para que aporte la información sobre eventos gestionados por el Sistema BIM y cuya ocurrencia deba registrarse en la Bitácora del Sistema SIC-NS.\n\n• Permitir la extracción masiva de datos, para que el Inspector Fiscal pueda usarlos como antecedentes para otros sistemas especializados en diseño, construcción y conservación de obras.\n\nSerá responsabilidad de la Sociedad Concesionaria operar el sistema BIM durante toda la Concesión, manteniendo actualizado sus soportes físicos de tipo electrónico; tecnologías de telecomunicaciones destinadas al acceso de todos sus usuarios; protecciones de seguridad para evitar accesos y usos no autorizados y la plataforma de software que lo administra, asegurando que los datos del Sistema BIM estén permanentemente actualizados durante toda la Concesión. Para estos efectos, la Sociedad Concesionaria deberá, a su entero cargo, costo y responsabilidad, mantener el Sistema BIM operativo y actualizado, sujeto a una disponibilidad efectiva de un 99,5% de los minutos de cada mes, durante toda la Concesión.\n\nRespecto de la información contenida y gestionada por el Sistema BIM, la Sociedad Concesionaria será la única responsable por su autenticidad, veracidad, disponibilidad y actualización. La entrega de información con errores atribuibles a negligencia de la Sociedad Concesionaria, la reincidencia en la entrega de información incompleta y la entrega de información con datos o antecedentes notoriamente no fidedignos en aquellos casos en que dichos datos o antecedentes alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión, hará incurrir a la Sociedad\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 118"
+}

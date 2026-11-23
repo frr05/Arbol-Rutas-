@@ -1,0 +1,27 @@
+{
+ "tarea": "relaciones",
+ "modelo": "qwen/qwen3.7-flash",
+ "fecha": "2026-11-23 12:42",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "2.2.2.13",
+    "operacion": "reemplaza_texto",
+    "parrafos": [],
+    "texto_nuevo": [],
+    "donde_dice": "Los ventiladores y/o extractores deben permitir operar a altas temperaturas con un estándar mínimo de 250° C durante 90 minutos.",
+    "debe_decir": "Los ventiladores y/o extractores deben permitir operar a altas temperaturas con un estándar mínimo de 400° C durante 120 minutos.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.2.2.13",
+    "operacion": "reemplaza_texto",
+    "parrafos": [],
+    "texto_nuevo": [],
+    "donde_dice": "Celosías de ventilación que permitan su operación tanto automática como manualmente con un estándar mínimo de 250° C durante 90 minutos.",
+    "debe_decir": "Celosías de ventilación que permitan su operación tanto automática como manualmente con un estándar mínimo de 400° C durante 120 minutos.",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

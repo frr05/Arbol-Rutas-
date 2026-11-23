@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:36",
+ "costo": 0.000316,
+ "usage": {
+  "completion_tokens": 481,
+  "prompt_tokens": 2198,
+  "total_tokens": 2679,
+  "completion_tokens_details": {
+   "reasoning_tokens": 381
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.7.6.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P14\"], \"donde_dice\": \"inferiores a UF 700.000 (setecientas mil Unidades de Fomento)\", \"debe_decir\": \"inferiores o iguales a UF 700.000 (setecientas mil Unidades de Fomento)\"}]}"
+}

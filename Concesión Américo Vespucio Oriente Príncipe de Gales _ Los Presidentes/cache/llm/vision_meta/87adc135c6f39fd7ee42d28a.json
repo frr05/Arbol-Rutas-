@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000489,
+ "usage": {
+  "completion_tokens": 239,
+  "prompt_tokens": 4410,
+  "total_tokens": 4649,
+  "completion_tokens_details": {
+   "reasoning_tokens": 127
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 6: Plazos Máximos y Porcentajes Mínimos de las Declaraciones de Avance de Obras.\", \"encabezados\": [\"Plazo Máximo meses\", \"Porcentaje de Avance\"], \"filas\": [[\"10 + α\", \"5%\"], [\"24 + α\", \"40%\"], [\"32 + α\", \"60%\"], [\"39 + α\", \"80%\"]], \"notas\": null}]}"
+}

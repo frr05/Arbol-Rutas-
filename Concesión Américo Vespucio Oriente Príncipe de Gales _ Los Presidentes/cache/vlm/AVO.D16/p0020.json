@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D16",
+ "pagina": 20,
+ "archivo": "1_licitacion/AVOII-Circular-aclaratoria-N_5.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 784,
+ "segundos": 12.2,
+ "fecha": "2026-11-23 11:58",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 493,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "y sin generar lentitud de los procesos a nivel de usuarios, más allá de lo\nestablecido en las presentes Bases de Licitación.\n• Mantención y Extensibilidad: facilidad para añadir componentes o modificar\nlos existentes sin que se vean afectados el resto de componentes ni se modifique\nel comportamiento del sistema.\n• Disponibilidad y Estandarización: soporte de arquitecturas tolerantes a fallas,\nsistemas de redundancia y alta disponibilidad, que aseguren que el sistema\nestará siempre disponible. El sistema debe proporcionar interfaces\nestandarizadas para los procesos dentro de la herramienta con el fin de\npromover la estandarización de los mismos.\n• Manejabilidad y Centralización: Los sistemas deben de ser fácilmente\nmanejables y configurables. La información ingresada debe centralizarse en\nun repositorio único sin duplicidad de datos y en tiempo real.\n• Seguridad y Trazabilidad: Debe tener sistemas de seguridad tanto a nivel de\nautenticación, como de autorización, transporte de datos (encriptación), de\nconsistencia de información y protección contra SQL Injection, Cross site\nscripting, XSS y otras técnicas que pudieran proporcionar un punto de\nvulnerabilidad a nivel de aplicación.\n• Rendimiento: Debe ofrecer mecanismos que permitan aumentar el\nrendimiento automáticamente, de manera transparente al usuario.\n• Interoperabilidad: Debe interactuar con diferentes sistemas de softwares,\nprotocolos, dispositivos e integrar los procesos que interactúan. Se deben\nconsiderar integraciones mediante una interfaz de programación de\naplicaciones (API) o un servicio web.\n• Sincronismo Horario: Mantener las características establecidas en el artículo\n2.2.2.24 de las presentes Bases de Licitación.\n\n1.9.1.3.10 PROPIEDAD DEL SISTEMA BIM\n\nEl Sistema BIM y toda la información contenida en él es propiedad del MOP, no\npudiendo la Sociedad Concesionaria establecer ninguna limitación a la propiedad\nmaterial o intelectual de los datos e información contenida en el Sistema BIM, que\nes un bien afecto a la Concesión de acuerdo a lo dispuesto en el artículo 15 de la\nLey de Concesiones.\nLos sistemas informáticos desarrollados deberán ser entregados con su código\nfuente y documentación completa de desarrollo. Asimismo, y sin perjuicio de la\nforma en que sean visualizados los Modelos Tridimensionales, el Concesionario\ndeberá entregar toda la información y todos los archivos con sus correspondientes\nextensiones que dieron lugar a la generación de dicho modelo.\nEl Concesionario deberá registrar el “Sistema BIM AVO 2”, sus programas\nfuente, su descripción, su documentación de desarrollo y de explotación y sus\nmanuales en el Registro de Propiedad Intelectual a nombre del Ministerio de\nObras Públicas y acreditar dicho registro, mediante el respectivo certificado, como\ncondición para la obtención de la PSP. El antedicho proceso de registro deberá\nrealizarse a entero cargo, costo y responsabilidad del Concesionario.\n\n1.9.1.3.11 LICENCIAS DE SOFTWARE PARA EL BIM\n\nAprobado el Plan de Implementación del BIM, el Concesionario dispondrá de 30\n(treinta) días para instalar todos los softwares que requiera el Inspector Fiscal,\npara la utilización, visualización, explotación y uso de los Modelos\nTridimensionales y sistema de información descritos en los artículos 1.9.1.3.1,\n1.9.1.3.2, 1.9.1.3.3, 1.9.1.3.4 y 1.9.1.3.7 de las presentes Bases de Licitación, y todos\n\n20"
+}

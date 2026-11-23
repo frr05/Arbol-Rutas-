@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.00076,
+ "usage": {
+  "completion_tokens": 1701,
+  "prompt_tokens": 4196,
+  "total_tokens": 5897,
+  "completion_tokens_details": {
+   "reasoning_tokens": 867
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Completa y absoluta interoperabilidad y compatibilidad con los Sistemas de\nConcesiones Viales Urbanas, así como también con el resto de los Sistemas Viales\nInterurbanos.\n\nEl Concesionario deberá poner a disposición del MOP información detallada y completa\nsobre la forma en que se realizan las transacciones entre un antena y los TAG o\nTransponders. Basándose en la propuesta del Concesionario, el MOP definirá en conjunto\ncon éste, los elementos de las transacciones entre la antena y el TAG o Transponder que\nno se encuentren estandarizados en la tecnología ofrecida y que sean necesarios para\nlograr compatibilidad entre los Sistemas de Cobro de Peaje con Tecnología de Cobro de\nPeaje Electrónico de las diferentes concesiones que utilicen este sistema.\n\n2.2.3.3.2 SISTEMA DE COBRO PARA USUARIOS POCO\nFRECUENTES\n\nUn porcentaje de los usuarios de la ruta corresponde al tipo de Usuario Poco Frecuente.\nPara este tipo de usuarios el Concesionario deberá disponer de Pases Diarios a objeto que\nlos habiliten para transitar por los Puntos de Cobro de la concesión durante un día\ncalendario, los cuales podrán ser adquiridos tanto en forma previa al tránsito por la ruta,\ncomo en forma posterior, sin ser catalogado como infractor. El Concesionario deberá\nestablecer las condiciones de uso de estos instrumentos de pago de peaje, las cuales\npodrán ser aprobadas o rechazadas por el Inspector Fiscal, siendo responsabilidad del\nConcesionario plantear nuevas condiciones.\n\nLa Sociedad Concesionaria deberá construir, implementar, operar y mantener a su entero\ncargo, costo y responsabilidad, una o más áreas, con toda su infraestructura, equipamiento\ny recursos asociados, donde opere una Caseta de Venta de Pases Diarios. Este servicio\ndeberá estar operativo con anterioridad a la Puesta en Servicio Provisoria de las obras, de\nacuerdo a lo indicado en el artículo 1.9.2.7 de las presentes Bases de Licitación. La\nubicación de estas casetas deberá someterse a la aprobación del Inspector Fiscal.\n\nSerá de cargo, costo y responsabilidad de la Sociedad Concesionaria instalar la\ncorrespondiente señalización que informe al usuario que en caso de no contar con TAG,\ndeberá adquirir el Pase Diario para no incurrir en una infracción de tránsito.\n\nLa Sociedad Concesionaria deberá presentar, para la aprobación del Inspector Fiscal, un\nProyecto de Ingeniería de Detalle de la Caseta de Ventas de Pases Diarios, el cual deberá\nser entregado como parte de los Proyectos de Ingeniería de Detalle a ejecutar por el\nConcesionario, de acuerdo a la forma y plazos indicados en el artículo 1.9.1.2 de las\npresentes Bases de Licitación. En el mismo documento, la Sociedad Concesionaria deberá\npresentar, para la revisión del Inspector Fiscal, hasta la obtención de su respectiva\naprobación, el Plan de Atención de las Casetas de Ventas de Pases Diarios, el que deberá\ncontar con la información de demanda que lo justifique, el cual podrá ser modificado por\nel Inspector Fiscal o a solicitud de la Sociedad Concesionaria, para los efectos de mejorar\nel nivel de atención a los usuarios.\n\nAdicionalmente, el Concesionario deberá disponer de canales de venta de Pases Diarios,\ndentro de los cuales deberán considerarse, al menos, venta a través del Sitio Web de la\nSociedad Concesionaria, oficinas comerciales de la Sociedad Concesionaria y otros\nlugares de venta establecidos de masiva concurrencia y cercanos a la ruta concesionada.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n256"
+}

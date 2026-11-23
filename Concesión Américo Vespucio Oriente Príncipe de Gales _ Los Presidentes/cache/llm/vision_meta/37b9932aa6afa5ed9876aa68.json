@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000629,
+ "usage": {
+  "completion_tokens": 1046,
+  "prompt_tokens": 4196,
+  "total_tokens": 5242,
+  "completion_tokens_details": {
+   "reasoning_tokens": 282
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\nCONTINGENCIAS | ACCIONES\n | afectadas en el más breve plazo –una vez autorizado por Carabineros- para efectos de restaurar el tránsito vehicular, si corresponde.\n• Asegurarse que las compañías de seguros involucradas hayan sido avisadas.\n• Registrar el accidente en un formulario previamente definido.\n• Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\nDerrame de sustancias peligrosas – Transporte | Se aplican las mismas acciones de contingencia que para accidentes en el Área de Concesión y además:\n• Aislar la zona del derrame, debiendo disponer el corte del tráfico en ambos sentidos, mientras se determina la gravedad del incidente.\n• Determinar dentro de lo posible, la sustancia derramada.\n• El supervisor correspondiente deberá trasladar al lugar del derrame todos los equipos y maquinarias que permitan limpiar el derrame, en forma rápida y segura para los trabajadores y el medio ambiente, una vez que Carabineros lo autorice.\n• Si el derrame ha afectado algún curso o masa de agua, deberá diseñarse un plan de monitoreo de contingencia, a fin de revisar la calidad de las aguas a futuro.\nDerrame de sustancias peligrosas- Almacenamiento | Si el derrame es menor (menos de un tambor)- se procederá a:\n• Aislar y asegurar el lugar del accidente.\n• Determinar dentro de lo posible, la sustancia derramada.\n• Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto.\n• Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar.\n• Se avisará al supervisor de operaciones, quien determinará las acciones a seguir para limpiar el área afectada.\n• Si existe un derrame hacia algún curso o masa de agua se deberá diseñar un plan de monitoreo de contingencia, a fin de revisar la calidad de las aguas a futuro.\n• Se mantendrá un registro –ficha-, indicando la información mínima que permita dimensionar el derrame producido.\n• Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán información oficial a la prensa.\n• El supervisor comunicará semanalmente a la gerencia del proyecto y al Inspector Fiscal, la estadística de estos derrames.\nSi el derrame es mayor (igual o más de un tambor)- se procederá a:\n• Adoptar las medidas antes señaladas para derrames menores en cuanto procedan, verificando previamente que no se encuentren personas afectadas por el derrame ni trabajadores que hayan estado laborando en el área del accidente.\n• Si hay personas afectadas o trabajadores en la zona, se procederá a utilizar los elementos apropiados para resguardar primero la vida y salud de dichas personas.\n• El supervisor de operaciones determinará la necesidad de requerir servicios externos para contener el derrame (Bomberos, Carabineros, contratistas, etc.).\n• Registrar el accidente en un formulario previamente definido.\nIncendio en el Área de Concesión | Se aplican las mismas acciones de contingencia que para accidentes en el Área de Concesión y se organizará el equipo previamente entrenado para estos efectos.\nExplosión | • Dar aviso inmediato al Inspector Fiscal de lo ocurrido y las medidas a implementar.\n• Aislar y asegurar el lugar del accidente, debiendo disponer el corte de tráfico en ambos sentidos, mientras se determina la gravedad del incidente.\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 426"
+}

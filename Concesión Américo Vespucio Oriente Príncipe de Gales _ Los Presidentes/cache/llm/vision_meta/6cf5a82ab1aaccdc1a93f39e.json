@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 751,
+  "prompt_tokens": 4223,
+  "total_tokens": 4974,
+  "completion_tokens_details": {
+   "reasoning_tokens": 477
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n- Constructora Nacional S.A.\n- Skanska Vespucio Oriente Limitada\n- Sociedad Anónima De Obras Y Servicios Copasa\n- Ferrovial Agroman S.A.\n- Skanska Infrastructure Development (Chile) S.A.\n- Consorcio 2B (Empresa Constructora Belfi S.A.y Besalco Concesiones S.A.).\n- Grupo Licitante Autopista Do Pacifico Impregilo-Tecsa-Fe Grande (Autopista Do Pacifico - Impregilo - Tecsa -\nFe Grande).\n- Acciona Concesiones Vespucio Oriente (Acciona Infraestructuras S.A. Agencia Chile y Acciona Concesiones\nChile S.A.).\n- Vespucio Oriente Express (Iridium Concesiones De Infraestructuras S.A., Concesiones Viarias Chile S.A.,\nHochtief PPP Solutions Chile Ltda. y Hochtief AG Agencia En Chile).\n- Archivo.\n\nPROCESO Nº 5 0 4 3 5 2 6 /\n\nCircular Aclaratoria Nº4. Bases de Precalificación para el Registro Especial Internacional para los “Proyectos de Concesiones de Américo Vespucio Oriente”."
+}

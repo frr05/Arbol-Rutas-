@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 268,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 523,
+ "segundos": 5.8,
+ "fecha": "2026-11-23 11:53",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 357,
+ "frac_rara_vlm": 0.004,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Trasladar datos desde una ubicación de una base de datos a otra.\n• Tener la capacidad de traspaso de un subconjunto de datos para operación en una estación de trabajo o una computadora portátil.\n• Tener estructuras de tablas definidas automáticamente.\n• Tener grabación redundante, migración y almacenamiento de bases de datos.\n• Tener seguridad e inalterabilidad de la información original.\n\n2.2.3.5 CONDICIONES ESPECÍFICAS REQUERIDAS\n\n2.2.3.5.1 CONDICIONES DE DISEÑO FUNCIONAL Y ARQUITECTURA\n\nLas características funcionales del Sistema de Cobro de Peaje, deberán mantener como premisas fundamentales el rendimiento, la confiabilidad, la protección y la seguridad tanto de la información como de la operación. Para este fin es necesario considerar ciertas características funcionales, las cuales permitirán evaluar diferentes aspectos. Algunas de éstas son:\n\nInteroperabilidad: Deberá ser capaz de operar e interactuar con todas las concesiones urbanas e interurbanas que utilicen el mismo sistema de pago con telepeaje.\n\nConfiabilidad: Tanto los equipos, como el software del sistema, deberán ser productos comprobados, asegurando un bajo riesgo técnico y una operación segura.\n\nSeguridad: El sistema deberá poseer las protecciones tanto de hardware como de software con el fin de evitar fraudes. Al respecto, se enumeran a continuación, y sin ser taxativos, los elementos que pueden contribuir a evitar posibles fraudes o alteración de datos del sistema:\n\n- Existencia de archivos de auditoría donde se registren todos los accesos al sistema y las intervenciones en operaciones delicadas.\n- Identificación de los usuarios del sistema por medio de claves dependientes del rango jerárquico.\n- Definición de niveles de acceso de información, para lo cual deberá poseer niveles de acceso de acuerdo al nivel jerárquico del usuario del sistema, identificándose con una clave personal de su sólo conocimiento y de la cual será el único responsable. Dichas claves de acceso deberán tener una duración definida, no permitiéndose la repetición de ésta.\n\nEn todo caso, el Concesionario será responsable de la seguridad de sus sistemas y, por ende, de implementar, a su entero cargo y costo, todas las medidas necesarias para su protección.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n259"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:37",
+ "costo": 0.000731,
+ "usage": {
+  "completion_tokens": 1100,
+  "prompt_tokens": 5111,
+  "total_tokens": 6211,
+  "completion_tokens_details": {
+   "reasoning_tokens": 578
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"en que se suscriba, y ser debidamente legalizado en Chile seg\\u00fan el art\\u00edculo 345 del C\\u00f3digo de Procedimiento Civil.\", \"debe_decir\": \"en que se suscriba. En este \\u00faltimo caso, el documento deber\\u00e1 presentarse conforme a lo se\\u00f1alado en los art\\u00edculos 345 o 345 bis del C\\u00f3digo de Procedimiento Civil, seg\\u00fan corresponda.\"}, {\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P9\"], \"donde_dice\": \"en que se suscriba. En este \\u00faltimo caso, el documento deber\\u00e1 ser legalizado conforme al art\\u00edculo 345 del C\\u00f3digo de Procedimiento Civil.\", \"debe_decir\": \"en que se suscriba. En este \\u00faltimo caso, el documento deber\\u00e1 presentarse conforme a lo se\\u00f1alado en los art\\u00edculos 345 o 345 bis del C\\u00f3digo de Procedimiento Civil, seg\\u00fan corresponda.\"}, {\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P36\"], \"donde_dice\": \"en que se otorgue. En este \\u00faltimo caso, el documento deber\\u00e1 ser legalizado conforme el art\\u00edculo 345 del C\\u00f3digo de Procedimiento Civil.\", \"debe_decir\": \"en que se otorgue. En este \\u00faltimo caso, el documento deber\\u00e1 presentarse conforme a lo se\\u00f1alado en los art\\u00edculos 345 o 345 bis del C\\u00f3digo de Procedimiento Civil, seg\\u00fan corresponda.\"}, {\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P37\", \"P38\"], \"texto_nuevo\": [134, 143]}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:58",
+ "costo": 0.0006,
+ "usage": {
+  "completion_tokens": 904,
+  "prompt_tokens": 4196,
+  "total_tokens": 5100,
+  "completion_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "A. BASES ADMINISTRATIVAS\n\n1. En 1.2.2 “DEFINICIONES” previamente modificado por Circular Aclaratoria N°1, se\nrectifica el artículo de la siguiente manera:\n\n• Se reemplaza la definición N° 40 por la siguiente:\n\n“40. Hectómetro fijo o HMF: Corresponde a un hectómetro por calzada y sentido\nde circulación, limitado transversalmente por los límites de ésta y\nlongitudinalmente por dos balizas del tipo IV–6. En el caso de que un sector\nno comience en un hectómetro entero, se entenderá que el segmento entre la\nbaliza que marca el comienzo del sector y la que señala el primer hectómetro\nentero se agrega al sector inmediatamente siguiente. Asimismo, si uno de sus\nsectores no termina en un hectómetro entero, su segmento final se agrega al\núltimo hectómetro.”\n\n• Se reemplaza la definición N° 42 por la siguiente:\n\n“42. Kilómetro fijo o KMF: Corresponde a un kilómetro por calzada y sentido de\ncirculación, limitado transversalmente por los límites de ésta y\nlongitudinalmente por dos balizas del tipo IV–5, o por una baliza tipo IV–5 y\nuna baliza tipo IV–4, o por una baliza tipo IV–5 y una baliza combinada de\nlos tipos IV–4 y IV–6, utilizadas para marcar el inicio y fin de los sectores\nkilométricos. En el caso de que un sector no comience en un kilómetro entero\nse entenderá que el segmento entre la baliza que marca el comienzo del sector\ny la que señala el primer kilómetro entero se agrega al kilómetro\ninmediatamente siguiente. Asimismo, si uno de sus sectores no termina en un\nkilómetro entero, su segmento final se agrega al último kilómetro.”\n\n• Se adiciona la definición N° 92, cuyo texto es el siguiente:\n\n“92. Modelo Tridimensional: Es una representación matemática de un objeto\ntridimensional ficticio o real por medios digitales. Se logra su\nrepresentación al utilizar una colección de puntos en el espacio\ntridimensional, los cuales son unidos mediante la utilización de diversas\nentidades geométricas. Para la creación de un Modelo Tridimensional se\nutilizan software de diseños adecuados para ello.”\n\n2. En 1.3 “DESCRIPCIÓN DEL PROYECTO”, se rectifica el artículo de la siguiente\nmanera:\n\n• Se reemplaza la Tabla N°1: Sectores del Proyecto, por la siguiente:\n\n“Tabla N° 1: Sectores del Proyecto\n\nSector | Descripción | Dm inicial | Dm Final | Longitud (metros)\n1 | Inicio del Proyecto – Las Crisálidas | 8.278,5 | 8.588 | 309,5\n2 | Las Crisálidas – El Litoral | 8.588 | 12.900 | 4.312\n3 | El Litoral – Los Presidentes | 12.900 | 13.480 | 580\nNota: Las distancias métricas son aproximadas. ”\n\n• Se reemplazan las viñetas primera y segunda del último párrafo por las siguientes:\n\n“• Corredor de Transporte Público, incluidos los paraderos, señalización, demarcación,\nsemaforización, drenaje y saneamiento, seguridad vial, equipamiento, entre otros,\nde acuerdo a lo indicado en el artículo 2.3.1.4 de las presentes Bases de Licitación.\n\n3"
+}

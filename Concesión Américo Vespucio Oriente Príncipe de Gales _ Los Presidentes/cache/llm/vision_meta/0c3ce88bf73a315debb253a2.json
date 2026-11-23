@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:51",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 825,
+  "prompt_tokens": 4196,
+  "total_tokens": 5021,
+  "completion_tokens_details": {
+   "reasoning_tokens": 161
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nPSC_i: Pagos de la Sociedad Concesionaria al MOP realizados el mes \"i\", según\nlo establecido en las presentes Bases de Licitación, valorizados en UF, y\nque no sean parte del concepto de facturación del servicio de\nconstrucción.\n\nPMOP_i: Pagos del MOP a la Sociedad Concesionaria realizados el mes \"i\" por\nconcepto de IVA del servicio de construcción, de cuotas de subsidio a la\nconstrucción o de cualquier otro concepto contemplado en las presentes\nBases de Licitación, valorizados en UF.\n\n■ El Valor Futuro de inversiones (VF_inv) a la fecha en que se declare la extinción por\ninterés público se calculará de acuerdo a lo siguiente:\n\nVF_inv = ([suma desde i=1 hasta n-1 (INV_i x producto desde j=i hasta n-1 (1+TCC_j))] + INV_n)\n\nDonde:\n\nn: Mes durante la Etapa de Construcción en que se declara la extinción por\ninterés público contado desde la publicación del Decreto Supremo de\nAdjudicación en el Diario Oficial.\n\nTCC_j: Tasa de Costo de Capital Ponderado mensual relevante en UF en el mes\n\"j\", que para estos efectos se calculará de la siguiente manera:\n\nTCC_j = D_j / D_j + K_j x i_D + (1 - D_j / D_j + K_j) x r_K\n\nDonde:\n\nD_j: Corresponde al monto de deuda utilizado por la Sociedad Concesionaria\npara el financiamiento de las inversiones realizadas el mes \"j\", de acuerdo\na sus registros contables.\n\nK_j: Corresponde al monto de capital de la Sociedad Concesionaria en el mes\n\"j\", de acuerdo a sus registros contables.\n\ni_D: Corresponde a la tasa de interés mensual de la deuda contraída por la\nSociedad Concesionaria en UF, que equivale a los intereses pagados y/o\ndevengados sobre la deuda en porcentaje. En caso que el Concesionario\ncuente con más de un tipo de financiamiento, corresponderá al total de los\nintereses pagados y/o devengados sobre el total de la deuda, en\nporcentaje. Para efectos de su determinación, tanto la deuda como los\nintereses deberán transformarse primero a pesos chilenos, en caso que\nestén expresados en otra moneda, de acuerdo a la publicación efectuada\npor el Banco Central de Chile, utilizando el valor de la moneda de la\nfecha correspondiente al día en que se declaró la extinción anticipada de\nla Concesión o la última disponible anterior a esa fecha. Posteriormente,\nla deuda y los intereses, en caso que corresponda, deberán transformarse a\nUF de acuerdo a la información publicada por el Banco Central de Chile,\npara el día en que se declaró la extinción anticipada de la Concesión.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n157"
+}

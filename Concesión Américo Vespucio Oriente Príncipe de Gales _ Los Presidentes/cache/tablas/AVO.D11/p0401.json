@@ -1,0 +1,31 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 401,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 53: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V DPW] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE7]"
+   ],
+   "filas": [
+    [
+     "DPW ≥ 99,5",
+     "100%"
+    ],
+    [
+     "98,0 ≤ DPW < 99,5",
+     "DPW"
+    ],
+    [
+     "DPW < 98,0",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

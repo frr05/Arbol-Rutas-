@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 856,
+  "prompt_tokens": 4196,
+  "total_tokens": 5052,
+  "completion_tokens_details": {
+   "reasoning_tokens": 205
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ndonde:\nPAVm : Porcentaje mensual de cumplimiento de las exigencias de integridad de los pavimentos.\nE i,h,j : Corresponde al valor adoptado por la exigencia \"i\" en el hectómetro fijo \"h\", durante el día \"j\".\ni : Es el sub índice que representa el contador de las exigencias.\nj : Es el sub índice que representa el contador de los días del mes \"m\".\nh : Es el sub índice que representa el contador de los hectómetros fijos.\nd : Número total de días del mes \"m\".\ne : Número total de exigencias definidas para este indicador.\nn : Número total de hectómetros fijos.\n\nEl resultado que se obtiene al aplicar la ecuación (1) descrita anteriormente se denominará \"valor del indicador PAV\" [V PAV] y será expresado con un decimal. A partir del valor de este indicador, durante el mes \"m\", se determinará el nivel de cumplimiento del estándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 99,9%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual 99,8%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y por consiguiente alcanza un nivel de cumplimiento de 50%. En todo caso, si el valor del indicador es inferior al 99,8% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N° 23 se detalla los valores que puede alcanzar el estándar de servicio.\n\nTabla N° 23: Nivel de Cumplimiento del Estándar de Servicio\nValor del indicador [V PAV] (%) | Nivel de cumplimiento del estándar de servicio [CE1]\nPAV ≥ 99,9 | 100%\nPAV = 99,8 | 50%\nPAV < 99,8 | 0%\n\nMétodo de constatación [MC1]: a continuación se establece el método que utilizará el Inspector Fiscal para constatar el cumplimiento de las exigencias establecidas para este estándar de servicio. Los registros obtenidos de las constataciones realizadas por el Inspector Fiscal serán ingresados por él o su asesoría en la Bitácora que está definida como parte del SIC-NS, según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. La versión del Manual de Carreteras a utilizar para los siguientes procedimientos, será la vigente a la fecha en que se realice la constatación.\n\n1. Regularidad superficial o IRI en pista (puntual y promedio): se constatará con equipos de alto rendimiento de clasificación clase I, según el Banco Mundial. El procedimiento de medición será el establecido en 8.502.8 de MC-V8. El valor IRI promedio del KMF corresponde a la media aritmética de todos los valores de\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n335"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 422,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 576,
+ "segundos": 5.7,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 367,
+ "frac_rara_vlm": 0.024,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nii) El sistema de iluminación al interior de túnel y trinchera no cumple con los\nEstándares de Servicio exigidos en el artículo 2.4.3.1.2. de las presentes Bases de\nLicitación.\n\niii) El sistema de ventilación al interior de túnel y trinchera no cumple con el Estándar\nde Servicio exigido en el artículo 2.4.3.1.3 de las presentes Bases de Licitación.\n\niv) Cualquier otra situación que afecte al normal desplazamiento de los vehículos en\nla vía.\n\nSe detalla a continuación el procedimiento que deberá utilizar el Concesionario para\ncalcular las velocidades de operación en un Período Horario a las que se refieren los\nartículos 1.14.3.2 y 1.14.3.3 de las presentes Bases de Licitación.\n\nLa velocidad de operación debe ser calculada en cada sección de la vía. Para efectos de\nestos cálculos, se entenderá como sección “i” de la vía a cada una de las zonas donde se\ninstalaron los equipos de medición de flujo vehicular descritos en la letra a) precedente.\nEsta sección de vía considera todo el ancho de la calzada.\n\nEn cada sección de vía se calculará la velocidad promedio por pista en cada Período\nHorario definido en el artículo 1.14.1 de las presentes Bases de Licitación, a través de la\nsiguiente ecuación:\n\nv_i,p,t = sum_j=1^n v_j / n (1)\n\ndonde:\n\nv_i,p,t : Corresponde a la velocidad media de la pista “p”, de la sección “i”, en el\nPeríodo Horario “t”.\n\nv_j : Corresponde a la velocidad medida para cada vehículo “j”, que circula por la\npista “p”, en el Período Horario “t”. La medición se realiza a través de un\nequipo de medición de flujo vehicular ubicado en la sección “i”.\n\nn : Corresponde al número de vehículos que circulan por la pista “p” de la\nsección “i”, en el Período Horario “t”.\n\nj : Es el sub índice que representa el contador de los vehículos que circulan por\nla pista “p” de la sección “i”, en el Período Horario “t”.\n\nA partir de la expresión anterior, se calculará la velocidad de operación en la sección “i”\nde la vía, a través de la siguiente ecuación:\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 413"
+}

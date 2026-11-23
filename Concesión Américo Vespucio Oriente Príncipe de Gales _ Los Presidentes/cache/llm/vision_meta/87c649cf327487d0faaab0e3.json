@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:59",
+ "costo": 0.000641,
+ "usage": {
+  "completion_tokens": 1105,
+  "prompt_tokens": 4196,
+  "total_tokens": 5301,
+  "completion_tokens_details": {
+   "reasoning_tokens": 552
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "donde:\n\nα { \n 18 – TramRCA   si TramRCA < 18\n\n 0   si TramRCA ≥ 18\n\nEn que:\n\nTramRCA: Corresponde al número de meses transcurridos entre el ingreso\nal SEIA del EIA del Proyecto y la obtención de la RCA\nfavorable del EIA del Proyecto. Dicho valor se determinará de\nacuerdo a la siguiente fórmula, la cual será redondeada a su\nentero superior más cercano:\n\nTramRCA (meses) = [ RCA Proyecto (fecha) – Ingreso EIA del Proyecto (fecha) / 30 ]\n”\n\n9. En 1.9.2.7 “PUESTA EN SERVICIO PROVISORIA DE LAS OBRAS”, previamente\nmodificado mediante Circular Aclaratoria N° 5, se rectifica el artículo reemplazando el\nsegundo párrafo por el siguiente:\n\n“El plazo máximo para la Puesta en Servicio Provisoria de las obras se contabilizará a\npartir de la fecha del inicio de las Obras y corresponderá a la suma entre 54 (cincuenta\ny cuatro) meses y el valor de α, calculado de acuerdo a lo indicado en el artículo\n1.9.2.6 de las presentes Bases de Licitación.”\n\n10. En 1.9.2.9 “RESPONSABILIDAD DEL CONCESIONARIO FRENTE A LA\nSUBCONTRATACIÓN”, previamente modificado por Circular Aclaratoria N°5, se\nrectifica el segundo párrafo del artículo, donde dice:\n\n“… En casos fundados y previo informe del DGOP, el Inspector Fiscal podrá autorizar la\nsubcontratación de empresas consultoras, o contratistas o subcontratistas inscritas en una\ncategoría inferior; o bien, respecto de las empresas consultoras, fuera del Registro de\nConsultores. El incumplimiento de cualquiera …”\n\ndebe decir:\n\n“… En casos fundados y previo informe del DGOP, el Inspector Fiscal podrá autorizar la\nsubcontratación de empresas consultoras, o contratistas o subcontratistas inscritas en una\ncategoría inferior; o bien, respecto de las empresas consultoras, fuera del Registro de\nConsultores. Con todo, el proyecto de ingeniería de túneles deberá ser desarrollado\npor una empresa consultora, la cual deberá poseer una facturación anual promedio\nen los años 2014, 2015 y 2016 de, al menos, UF 400.000 (cuatrocientas mil Unidades\nde Fomento. El incumplimiento de cualquiera…”\n\n5"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000743,
+ "usage": {
+  "completion_tokens": 1616,
+  "prompt_tokens": 4196,
+  "total_tokens": 5812,
+  "completion_tokens_details": {
+   "reasoning_tokens": 876
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEl pago por Ingreso Mínimo Garantizado, que corresponde a: ( Ymin,t - Yt ), será\nefectuado por el MOP mediante el procedimiento establecido en el artículo 1.12.6 de las\npresentes Bases de Licitación, el último día hábil del mes de junio del año calendario\nsiguiente, si se cumplen copulativamente las siguientes condiciones:\n\ni) Los ingresos de la Sociedad Concesionaria en al año calendario \"t\" de explotación\n(Yt) sean inferiores al monto Ymin,t definido en este artículo;\n\nii) El Ingreso (Yt) de la Sociedad Concesionaria sea superior al 75% del Ingreso\nPotencial Anual (YPt), el cual corresponde al ingreso, en Unidades de Fomento, que\nhubiese obtenido la Sociedad Concesionaria al cobrar las tarifas máximas autorizadas\nen las presentes Bases de Licitación a los vehículos que efectivamente pasaron por\nel/los Puntos de Cobro de la Concesión.\n\nSi se cumplen las condiciones anteriores en el año calendario \"t\" de explotación de la\nConcesión, el monto a pagar por el MOP a la Sociedad Concesionaria en dicho año, será\nla diferencia entre el Ingreso Mínimo Garantizado indicado en la Tabla N° 8, ajustado en\nel caso del primer y último año de concesión, y los ingresos de la Sociedad Concesionaria\ncalculados de acuerdo a la definición de Yt.\n\nEn el caso que la concesión se extinga antes del término del plazo de cobertura de los\nIngresos Mínimos Garantizados, por alguna de las causas señaladas en el artículo 1.11.2\nde las presentes Bases de Licitación, la Sociedad Concesionaria, a contar de la fecha de\nextinción de la concesión, no tendrá derecho a percibir dichos Ingresos Mínimos.\n\n1.12.7.2 DISTRIBUCIÓN DE RIESGOS POR MEDIDAS\nAMBIENTALES DURANTE LA ETAPA DE\nCONSTRUCCIÓN\n\nEn la presente concesión se estipula un mecanismo de cobertura por parte del MOP de las\nmedidas ambientales individualizadas en la RCA del EIA del proyecto, que deban\nimplementarse durante la Etapa de Construcción, y que sean adicionales a las establecidas\nen las presentes Bases de Licitación y/o en los Antecedentes Referenciales indicados en el\nartículo 1.4.3 de las presentes Bases de Licitación.\n\nEl Concesionario en el plazo máximo de 60 (sesenta) días contados desde que la\nAutoridad Ambiental competente notifique al titular del EIA del proyecto la RCA, podrá\npronunciarse formalmente mediante una carta dirigida al DGOP pudiendo optar por lo\nsiguiente:\n\n1. Implementar todas las medidas asociadas a la RCA, asumiendo los costos\nasociados a dichas medidas a su entero cargo y responsabilidad.\n\n2. Implementar todas las medidas asociadas a la RCA y que los costos asociados a\nlas medidas para la Etapa de Construcción, adicionales a las establecidas en las\npresentes Bases de Licitación y/o en los Antecedentes Referenciales indicados en\nel artículo 1.4.3 de las presentes Bases de Licitación, se distribuyan de acuerdo a\nlo siguiente:\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n177"
+}

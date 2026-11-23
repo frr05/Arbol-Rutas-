@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:03",
+ "costo": 0.000543,
+ "usage": {
+  "completion_tokens": 616,
+  "prompt_tokens": 4196,
+  "total_tokens": 4812,
+  "completion_tokens_details": {
+   "reasoning_tokens": 21
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "la circulación peatonal por el parque y continuidad del mismo\".\n\nAnte la ausencia de información de diseño de rasantes de calles locales y sus conexiones, se ha realizado un análisis de esta obra y podemos señalar que dicha obra es inviable sin la generación de sendos muros de contención que eleven el parque a una cota del orden de +6.0 metros por sobre las cotas de las calles locales para dar cabida a dicha estructura semienterrada. Se agradecerá se informe los siguientes aspectos:\n\nLa Vp que se debe considerar para el diseño del eje que define esa estructura semienterrada. A efectos de cuantificar los muros de contención requeridos para elevar el parque central, se solicita se indique las pendientes máximas a desarrollar en el parque, en sentido longitudinal y transversal, que el MOP espera como resultado en este sector.\n\nRespuesta:\n\nRemítase a la información disponible contenida en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.\n\n651. Artículo 2.3 de la Construcción de las Obras\n\nSe solicita indicar los requisitos a cumplir para la ventilación durante la construcción.\n\nRespuesta:\n\nRemítase a lo establecido en los artículos 1.8.10, 1.9.2.15 y 2.7.1.2, todos de las Bases de Licitación y a lo dispuesto en los Antecedentes Referenciales N° 1 y N° 2 puestos a disposición de los Licitantes y Grupos Licitantes, en los términos señalados en el ORD. N°1192 de 16 de agosto de 2016.y en el ORD. N°569 de fecha 27 de abril de 2017, respectivamente.\n\n652. Artículo 2.8 Plan de Monitoreo Estructural durante la Etapa de Construcción Solicitamos informar sobre los siguientes aspectos asociados al Sistema de Monitoreo:\n\n1) Se requiere saber los requerimientos de instrumentación por parte del proyecto para el Metro a fin de comprobar las restricciones de deformación.\n\n2) Se solicita indicar el sistema de transmisión de datos, el estándar, velocidad y facilidades de comunicación requeridas.\n\n3) Cuáles son las exigencias de instrumentación a infraestructura, distinta del Metro, entiéndase edificios adyacentes, ya sean privados y públicos.\n\n4) Se solicita indicar las especificaciones de instrumentación requerida para la construcción.\n\n5) Se requiere mantener un sistema de instrumentación y monitoreo relacionado con Metro en la etapa de explotación, en caso que esta respuesta sea afirmativa, indicar por cuanto tiempo.\n\n6) ¿El metro tiene actualmente un sistema de monitoreo de deformaciones? Por favor, indicar tipos de instrumento, tecnología y modo de transmisión de datos.\n\n167"
+}

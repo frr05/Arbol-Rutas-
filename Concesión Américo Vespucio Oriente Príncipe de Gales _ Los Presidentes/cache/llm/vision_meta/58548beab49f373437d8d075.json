@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000672,
+ "usage": {
+  "completion_tokens": 1261,
+  "prompt_tokens": 4196,
+  "total_tokens": 5457,
+  "completion_tokens_details": {
+   "reasoning_tokens": 644
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n• Rescate, prestación oportuna y eficaz de primeros auxilios a personas accidentadas.\n\n• Rescate y auxilio de vehículos accidentados o con fallas mecánicas o de\ncombustible, los cuales serán remolcados al Área de Atención de Emergencias, para\nque sean posteriormente retirados por sus propietarios.\n\nPara este servicio se ha definido el siguiente estándar de servicio:\n\na) Estándar de servicio [ES1]: se consideran contingencias y emergencias asistidas\noportunamente cuando el tiempo máximo de respuesta es inferior o igual a 12\nminutos, contados desde el momento en que el Concesionario detecta un evento o es\nnotificado de éste a través de cualquiera de sus sistemas automatizados o canales de\ncomunicación con los usuarios, lo que se define como inicio del tiempo de respuesta,\nhasta que el (los) vehículo(s) y personal especializado llega al lugar de la emergencia,\nlo que se define como fin del tiempo de respuesta.\n\nIndicador 1 [I1]: porcentaje mensual de eventos asistidos oportunamente frente a una\ncontingencia y emergencia [EAO].\n\nEl indicador será calculado por la siguiente ecuación:\n\nEAO = ES / n1 *100\n\ndonde:\n\nES : Es la suma de las contingencias y emergencias asistidas\noportunamente durante el mes “j”.\n\nn1 : Número total de contingencias y emergencias ocurridas en el mes\n“j”. Si el número de contingencias y emergencias en el mes “j” es 0\n(cero), automáticamente el nivel de cumplimiento del estándar de\nservicio para ese día será 100%.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se\ndenominará “valor del indicador EAO” [V EAO] y será expresado con un decimal. A\npartir del valor de este indicador, durante el mes “m”, se determinará el nivel de\ncumplimiento del estándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar\nde servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor\ncalculado es igual o superior al 95,0% y a su vez inferior al 98,0%, entonces, el\nestándar de servicio se encuentra dentro de la holgura permitida y por consiguiente\nalcanza un nivel de cumplimiento de 50%. En todo caso si el valor del indicador es\ninferior al 95,0% el estándar de servicio se encuentra en un nivel de incumplimiento\ntomando el valor de 0%. En la Tabla N° 47 se detalla los valores que puede alcanzar\nel estándar de servicio.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n382"
+}

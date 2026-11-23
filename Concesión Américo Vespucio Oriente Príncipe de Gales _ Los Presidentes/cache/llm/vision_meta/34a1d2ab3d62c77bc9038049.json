@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.00053,
+ "usage": {
+  "completion_tokens": 443,
+  "prompt_tokens": 4410,
+  "total_tokens": 4853,
+  "completion_tokens_details": {
+   "reasoning_tokens": 310
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 39: Nivel de Indisponibilidad de la Vía\", \"encabezados\": [\"N° de pistas de la vía\", \"N° de pistas obstruidas / 1\", \"N° de pistas obstruidas / 2\", \"N° de pistas obstruidas / 3\"], \"filas\": [[\"1\", \"Alta\", \"¬\", \"¬\"], [\"2\", \"Media\", \"Alta\", \"¬\"], [\"3\", \"Baja\", \"Media\", \"Alta\"]], \"notas\": null}]}"
+}

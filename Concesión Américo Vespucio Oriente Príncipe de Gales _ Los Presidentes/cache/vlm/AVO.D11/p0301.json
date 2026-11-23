@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 301,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 675,
+ "segundos": 6.5,
+ "fecha": "2026-11-23 11:54",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 431,
+ "frac_rara_vlm": 0.016,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.2.3.12.2 TOPOLOGÍA\n\nLa red debe ser de alta velocidad. El recorrido de las comunicaciones deberá viajar por el\nmismo camino físico interconectando los nodos, considerados para concentrar los\nservicios de datos de los Puntos de Cobro y del sistema de citofonía de emergencia.\n\nCada nodo deberá tener sus propios circuitos de voz, así como también proporcionar la\ninterfaz a los equipos de llamados de emergencia con la red principal de comunicaciones.\nLos circuitos de video de los Puntos de Cobro se deberán interconectar directamente con\nel Servidor de Punto de Cobro. Con una red de 100 Mbps mínimo para transportar las\nimágenes del subsistema de infracciones junto con los datos de transacciones del\nsubsistema de identificación automática de vehículos al Centro de Operaciones. Toda la\ncomunicación de los Puntos de Cobros se deberá realizar a través de este medio.\n\nPara los requerimientos de video se deberá considerar un ancho de banda, que brinde una\ncalidad similar o superior al video HD (High Definition). Adicionalmente, las cámaras de\nvideo tendrán en su mayoría capacidades para efectuar funciones de giro, inclinación y\nacercamiento real (pan/tilt/zoom=PTZ).\n\nLa red deberá considerar que interconectará todas las redes locales de los Puntos de Cobro\ncon la red del Centro de Operaciones.\n\n2.2.3.12.3 MODULARIDAD\n\nSe deberá dotar al sistema de una modularidad, donde la totalidad del equipamiento tiene\nsus funciones claras y delimitadas. Para los elementos de funcionalidad múltiple, se\ndeberá mantener en los Puntos de Cobro, toda la información para proceder a una\nreconfiguración en caso de reemplazo.\n\n2.2.3.12.4 CAPACIDAD DE EXPANSIÓN\n\nLa solución de comunicaciones proyectada deberá contemplar una capacidad de\nexpansión de un 20%, a lo menos, sobre los propios requerimientos de la solución\nentregada, sin que esto traiga como consecuencia el reemplazo de equipos y/o tecnología.\n\n2.2.3.12.5 REDUNDANCIA DE RED\n\nLa red deberá contar, a lo menos, con un camino alternativo, donde el recorrido de las\ncomunicaciones viaja por el mismo camino físico, pero utilizando distintos elementos\nfísicos, tales como, cable, ducto o fibra. La interconexión a la red en este caso se deberá\nrealizar mediante un nodo a cada elemento de transporte.\n\n2.2.3.12.6 CENTRO DE ADMINISTRACIÓN\n\nEl sistema deberá considerar un centro de supervisión de la red que permita monitorear\ny/o telecontrolar los dispositivos remotos de comunicaciones en tiempo real. Esta\nsupervisión deberá abarcar voz, video y datos. Dicho centro de administración deberá\nestar interconectado con el Sistema de Cobro de Peaje, entregando en tiempo real el\nestado del sistema de comunicaciones.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n292"
+}

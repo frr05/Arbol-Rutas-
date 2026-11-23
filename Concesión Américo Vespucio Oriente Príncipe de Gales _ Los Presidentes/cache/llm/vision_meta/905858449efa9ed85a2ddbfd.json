@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000588,
+ "usage": {
+  "completion_tokens": 840,
+  "prompt_tokens": 4196,
+  "total_tokens": 5036,
+  "completion_tokens_details": {
+   "reasoning_tokens": 352
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\ndonde:\n\nNPSE : Nivel de Prestación de los Servicios Especiales Obligatorios.\n\nNPSR : Nivel de Prestación del Servicio de Asistencia en Ruta, de acuerdo a lo\nestablecido en el artículo 2.4.6.4.1 de las presentes Bases de Licitación.\n\nNPSU : Nivel de Prestación del Servicio de Atención de Usuarios, de acuerdo a lo\nestablecido en el artículo 2.4.6.4.2 de las presentes Bases de Licitación.\n\nNPSF : Nivel de Prestación del Servicio de Gestión de Cobro y Facturación, de\nacuerdo a lo establecido en el artículo 2.4.6.4.3 de las presentes Bases de\nLicitación.\n\n2.4.6.4.1 NIVEL DE PRESTACIÓN DEL SERVICIO DE ASISTENCIA\nEN RUTA\n\nEl Nivel de Prestación del Servicio de Asistencia en Ruta se determinará mensualmente a\npartir del valor obtenido del nivel de cumplimiento del estándar de servicio, multiplicado\npor su respectivo factor de ponderación.\n\nSe definen las siguientes variables:\n\n• NPSR = Nivel de Prestación del Servicio de Asistencia en Ruta\n\n• CE1 = Nivel de Cumplimiento del Estándar de Servicio 1\n\n• PE1 = Factor de Ponderación del Nivel de Cumplimiento del Estándar de Servicio 1\n\na) Nivel de Prestación del Servicio de Asistencia en Ruta\n\nNPSR = CE1xPE1\n\nb) Factor de Ponderación del Nivel de Cumplimiento del Estándar de Servicio\n\nLa Tabla N° 63 muestra el factor de ponderación asociado al servicio:\n\nTabla N° 63: Factor de Ponderación del Nivel de\nCumplimiento del Estándar de Servicio de Asistencia en Ruta\n\nNivel de Prestación del Servicio | N° Estándar de Servicio (ES1) | Factor de Ponderación (PE1)\n[NPSR]: Nivel de Prestación del Servicio Asistencia en Ruta | ES1 | PE1 = 100%\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 403"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:47",
+ "costo": 0.000496,
+ "usage": {
+  "completion_tokens": 384,
+  "prompt_tokens": 4195,
+  "total_tokens": 4579,
+  "completion_tokens_details": {
+   "reasoning_tokens": 266
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "GOBIERNO DE CHILE\nMOP\nCOORDINACION DE CONCESIONES DE OBRAS PUBLICAS\n\nBASES DE PRECALIFICACIÓN\n\nREGISTRO ESPECIAL INTERNACIONAL\nDE PRECALIFICACIÓN\nPROYECTOS DE CONCESIONES DE\nAMÉRICO VESPUCIO ORIENTE\n\nSANTIAGO, SEPTIEMBRE DE 2007\nMINISTERIO DE HACIENDA - DIRECCION DE PRESUPUESTOS\nDIVISION\nFINANZAS\nPUBLICAS"
+}

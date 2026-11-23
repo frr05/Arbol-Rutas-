@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:03",
+ "costo": 0.000739,
+ "usage": {
+  "completion_tokens": 1596,
+  "prompt_tokens": 4196,
+  "total_tokens": 5792,
+  "completion_tokens_details": {
+   "reasoning_tokens": 793
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "Por favor confirmar dicho entendimiento.\n\nRespuesta:\n\nRemítase a lo establecido en el artículo 1.8.9 de las Bases de Licitación, modificado por\nCircular Aclaratoria N°3, N°5 y N°7, en particular su quinto párrafo.\n\n677. BALI, Artículo 1.11.2.5 Extinción Anticipada de la Concesión.\n\nEn dicho artículo se establece que el MOP podrá poner término anticipado a la Concesión\ndurante la fase de explotación por razones de interés público. En relación a lo anterior, se\nsolicita que los eventos en los que se pueda ejercer este derecho sean similares a aquéllos\nestablecidos en bases de licitación más recientes para proyectos de la misma naturaleza\n(por ejemplo, el proyecto de obra pública denominado \"Mejoramiento Ruta Nahuelbuta\"),\nesto es:\n\na. Una vez transcurridos 20 años desde la Puesta en Servicio Provisoria de las obras; o\n\nb. Cuando se haya cumplido que el valor del VPim supere el 70%o del monto del ITC,\nvalorizado\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.11.2.5 de las Bases de Licitación.\n\n678. BALI, Artículo 1.11.2.8 (introducido por la Circular Aclaratoria N° 5),\n\nExtinción Anticipada Durante la Etapa de Construcción por No Obtención de la(s) RCA(s).\n\nCon la actual redacción de las BALI, los pagos que deberá efectuar la Concesionaria al\nMetro y al MOP distintos de los pagos por concepto de expropiaciones no se considerarían\nincluidos dentro del concepto INVi. Lo anterior, dado que el valor PSExi se referirla\nexclusivamente a los pagos a ser efectuados por la Concesionaria al MOP por concepto de\nexpropiaciones, remitiéndose al artículo 1.8.9 de las BALI en que tales pagos están\nregulados (los demás pagos a ser realizados por la Concesionaria se encuentran en el\nArtículo 1.12.2 de las BALI).\n\nSin embargo, cumpliéndose los requisitos establecidos en el artículo 1 .11.2.8 de las BALI,\nla no obtención de la RCA del Proyecto o de la Concesión Américo Vespucio Oriente,\nTramo Av. El Salto-Príncipe de Gales (\"AVO 1\") constituyen eventos fuera del control de\nla Concesionaria y que dependen de la Administración del Estado de Chile. Por ello, la\nindemnización a favor de la Concesionaria por pagos realizados al MOP o al Metro debiera\nser tratada de igual o similar forma que en un evento de extinción anticipada durante la\nconstrucción por interés público o sobrecostos derivados de medidas ambientales (eventos\nregulados en los artículos 1.11.2.6 y 1.11.2. 7 de las BALI, respectivamente).\n\nEn tales casos, por no establecerse una distinción, todos los pagos de la Concesionaria al\nMOP según las BALI, que no sean parte del concepto de facturación del servicio de\nconstrucción, se considerarían incluidos dentro del concepto INV_i.\n\nPor tanto, solicitamos modificar el Artículo 1.11.2.8 de las BALI para sustituir en él el\nfactor \"PSEx_i\", por un factor \"PSC_i\", consistente en: \"Pagos de la Sociedad Concesionaria\n\nal MOP y a Empresa de Transporte de Pasajeros Metro S.A. realizados el mes \"i \", según lo\nestablecido en las presentes Bases de Licitación, valorizados en UF, y que no sean parte del\n\n176"
+}

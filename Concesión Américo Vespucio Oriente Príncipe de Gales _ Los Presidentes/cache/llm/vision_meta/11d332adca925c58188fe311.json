@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.00057,
+ "usage": {
+  "completion_tokens": 754,
+  "prompt_tokens": 4196,
+  "total_tokens": 4950,
+  "completion_tokens_details": {
+   "reasoning_tokens": 237
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nLicitación, y la fecha de calificación de extinción anticipada de la concesión a que\nse hace referencia en el presente artículo.\n\nS: Factor de Subsidio solicitado por el Licitante o Grupo Licitante Adjudicatario en su\nOferta Económica, según lo señalado en los artículos 3.1.2, 3.2.1 y 3.2.2 de las\npresentes Bases de Licitación.\n\nT_d: Tasa de descuento ajustada por riesgo.\n\nPara lo anterior se considerará:\n\nT_d = TCC_n\n\nDonde:\n\nTCC_n: Tasa de Costo de Capital Ponderado mensual relevante en UF, para el mes\n“n” de la Etapa de Construcción en que se califica la extinción por\nsobrecostos derivados de medidas ambientales, contado desde la publicación\nen el Diario Oficial del Decreto Supremo de Adjudicación.\n\nC) Monto de Indemnización (IND)\n\nDe esta forma, el monto de indemnización por sobrecostos derivados de medidas\nambientales (IND), se calculará de acuerdo a la siguiente fórmula:\n\nIND = [VF_inv + VP_Bn] × (1 + r)^{z/12}\n\nDonde,\n\nr = r_f + θ\n\nEn que,\n\nr_f : Tasa Fija, que para efectos del presente cálculo corresponde a 0,03 (3,0% real anual).\n\nθ : Premio por riesgo, que para efectos del presente cálculo corresponde a 0,01 (1% real\nanual).\n\nz : Número de meses entre la fecha de calificación de extinción anticipada de la\nconcesión a que se hace referencia en el presente artículo y la fecha acordada de\npago.\n\nEl DGOP, dentro de los 8 (ocho) meses contados desde la comunicación a que se refiere\nel segundo párrafo del presente artículo, propondrá al Ministro de Obras Públicas\nextinguir anticipadamente el Contrato de Concesión mediante la dictación del\ncorrespondiente Decreto Supremo fundado, en el cual se dejará constancia de las\ncompensaciones económicas que procedan a favor de la Sociedad Concesionaria y que\ncorresponderán al monto IND calculado en virtud de lo dispuesto en el presente artículo.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 163"
+}

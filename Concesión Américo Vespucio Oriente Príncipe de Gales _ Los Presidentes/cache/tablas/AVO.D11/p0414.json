@@ -1,0 +1,35 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 414,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 65: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio de Gestión de Cobro y Facturación",
+   "encabezados": [
+    "Nivel de Prestación del Servicio",
+    "N° Estándar de Servicio (ESi)",
+    "Factor de Ponderación (PEi)"
+   ],
+   "filas": [
+    [
+     "[NPSF]: Nivel de Prestación del Servicio de Gestión de Cobro y Facturación",
+     "ES10",
+     "PE10 = 20%"
+    ],
+    [
+     "[NPSF]: Nivel de Prestación del Servicio de Gestión de Cobro y Facturación",
+     "ES11",
+     "PE11 = 40%"
+    ],
+    [
+     "[NPSF]: Nivel de Prestación del Servicio de Gestión de Cobro y Facturación",
+     "ES12",
+     "PE12 = 40%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

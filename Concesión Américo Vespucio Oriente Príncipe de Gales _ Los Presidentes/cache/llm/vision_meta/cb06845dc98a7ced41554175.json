@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 858,
+  "prompt_tokens": 4196,
+  "total_tokens": 5054,
+  "completion_tokens_details": {
+   "reasoning_tokens": 193
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nPara estos efectos, la Sociedad Concesionaria, deberá presentar su solicitud por escrito al\nInspector Fiscal con un análisis detallado de los antecedentes que justifican la propuesta\nde modificación de las tarifas máximas definidas en el artículo 1.14.4 de las presentes\nBases de Licitación. Dentro de los 45 (cuarenta y cinco) días siguientes, el Inspector\nFiscal emitirá un informe al DGOP, con copia al Ministerio de Hacienda, acompañando\nlos antecedentes de la solicitud, el cual dentro del plazo de 30 (treinta) días aceptará o\nrechazará la propuesta. En caso que sea aceptada la solicitud de la Sociedad\nConcesionaria, las modificaciones se harán mediante Decreto Supremo fundado expedido\npor el MOP, el que deberá llevar, además, la firma del Ministro de Hacienda.\n\n1.14.6 FACTORES DE TARIFA POR TIPO DE VEHÍCULOS\n\nPara efectos del cobro de Tarifas, se deberá considerar el Factor de Tarifas para cada Tipo\nde Vehículos que se indican en la Tabla N° 13 siguiente:\n\nTabla N° 13: Factor de Tarifas para cada Tipo de Vehículo(1)\nTipo de Vehículo (V) | Clase de Vehículo | Factor (Fv)\n1 | Autos y camionetas con y sin remolque | 1\n2 | Buses y camiones | 2\n3 | Camiones con remolque | 3\n4 | Motos, cuatrimotos y motonetas | 1\n\n(1) En la vía concesionada regirán las normas de dimensiones máximas de los vehículos\nestablecidos para los caminos públicos contenidas en la Resolución N° 1 de 1995 del MTT\ny sus modificaciones, que Establece Dimensiones Máximas a los Vehículos que indica.\n\n1.14.7 FACTORES POR PERÍODOS\n\nLa Sociedad Concesionaria podrá cobrar tarifas diferenciadas en los períodos definidos\ncomo Tarifa Base Fuera de Punta y Tarifa Base Punta. En la Tabla N° 14 siguiente se\nindican los factores por período.\n\nTabla N° 14: Factor de Tarifas por Período\nTARIFAS | Factor por Período (λ)\nTarifa Base Fuera de Punta (TBFP) | 1,0\nTarifa Base Punta (TBP) | 2,0\nNota: λ corresponde al Factor por período de las ecuaciones empleadas en el artículo 1.14.8\nde las presentes Bases de Licitación.\n\n1.14.8 TARIFAS A COBRAR AL USUARIO\n\nLa tarifa a cobrar por tipo de vehículo, sentido y horario, se calculará considerando la\ndistancia recorrida por el usuario en el área de la vía afecta a cobro de tarifas, de acuerdo a\nlo indicado en el artículo 1.13 de las presentes Bases de Licitación.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 187"
+}

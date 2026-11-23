@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 855,
+  "prompt_tokens": 4196,
+  "total_tokens": 5051,
+  "completion_tokens_details": {
+   "reasoning_tokens": 125
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n1.15.2 REQUERIMIENTOS RESPECTO A LA TECNOLOGÍA DE\nCOBRO DE PEAJE ELECTRÓNICO O TELEPEAJE\n\nLa Tecnología de Cobro de Peaje Electrónico deberá responder a un diseño que se\nacomode frente a fallas de equipos y de la red de comunicaciones, sin que provoque una\npérdida de datos o de capacidades funcionales; adicionalmente debe garantizar el más alto\ngrado de rendición de cuentas y auditabilidad.\n\nLos componentes que se escojan para la Tecnología de Cobro de Peaje Electrónico\ndeberán ser seleccionados basándose en su funcionamiento comprobado en aplicaciones\nsimilares, que respondan a las exigencias que impongan las condiciones de tránsito del\nproyecto, manteniendo la precisión general del sistema.\n\nDicha tecnología deberá contener características de almacenamiento y respaldo de datos,\nque permitan asegurar que todos los datos críticos de las transacciones sean retenidos\nhasta que estén terminadas las actividades de auditoría y conciliación de peaje.\n\n1.15.3 CAMBIOS EN EL SISTEMA DE COBRO\n\nSi durante el periodo de concesión, la Sociedad Concesionaria decide cambiar la\nTecnología de Cobro de Peaje adoptada según lo señalado en el artículo 1.15.1 de las\npresentes Bases de Licitación, fundando su petición en el avance o evolución que haya\nexperimentado la Tecnología de Cobro respecto de la fecha de presentación de las Ofertas\nTécnicas señalada en el artículo 1.6.1 de las presentes Bases de Licitación, deberá someter\na la aprobación del Inspector Fiscal la nueva Tecnología de Cobro que propone.\n\nLos plazos de revisión, corrección de observaciones y aprobación de esta propuesta, se\nregirán por lo señalado en el undécimo párrafo del artículo 1.9.1.2 de las presentes Bases\nde Licitación.\n\nPara la puesta en operación de la nueva tecnología propuesta por la Sociedad\nConcesionaria y aprobada por el Inspector Fiscal, se exigirá igualmente el cumplimiento\nde las condiciones de servicio mínimas requeridas para el sistema original, siendo el costo\nde su implementación de exclusivo cargo y responsabilidad del Concesionario. En ningún\ncaso se autorizará el uso de una Tecnología de Cobro que permita constituir un monopolio\nen la provisión de los equipos o elementos necesarios para su implementación.\n\nSi a futuro, y sin perjuicio de lo señalado con anterioridad en este artículo, uno o varios\nConcesionarios de obras públicas, fundándose en el avance o evolución de la tecnología\nde cobro, propusieran al MOP un cambio tecnológico del sistema de cobro de tarifas que\nsea incompatible con el que se estuviese utilizando hasta ese momento, y su proposición\nfuese aceptada por dicho Ministerio, el costo de su implementación será de exclusivo\ncargo del o los Concesionarios que lo propusieron. Este cambio tecnológico debe abarcar\na todos aquellos usuarios o dueños de vehículos que ya posean un sistema de cobro no\nmanual, debiendo considerar a todos los proyectos de concesiones viales que posean un\nsistema de cobro de tarifas compatible que hayan sido autorizadas por el MOP u otro\norganismo competente del Estado.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n203"
+}

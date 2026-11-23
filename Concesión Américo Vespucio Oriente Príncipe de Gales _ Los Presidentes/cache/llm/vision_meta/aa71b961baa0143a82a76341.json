@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000577,
+ "usage": {
+  "completion_tokens": 785,
+  "prompt_tokens": 4196,
+  "total_tokens": 4981,
+  "completion_tokens_details": {
+   "reasoning_tokens": 178
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.2.2.18 SISTEMA DE DETECCIÓN DE INCENDIOS\n\nLa Sociedad Concesionaria deberá proyectar un Sistema de Detección de Incendios de\nClase A para los túneles y las trincheras, que permita alertar al Centro de Control en\nforma automática la existencia de fuego, así como indicar su localización.\n\nEste sistema debe estar integrado al Sistema de Detección Automática de Incidencias, el\ncual a través del sistema de CCTV detecte la presencia de humo en el interior de los\ntúneles y trincheras, alertando a los operadores del Centro de Control, para iniciar las\nmedidas previstas en los protocolos de actuación del Plan de Gestión ante Incendios a que\nse refiere el artículo 2.4.3.3 de las presentes Bases de Licitación.\n\nAdicionalmente, la detección de incendios dentro de los túneles y trincheras, se realizará a\ntravés de:\n\n· Incremento de humos con superación de límites normales de opacidad.\n\n· Incremento del nivel de monóxido de carbono en valores superiores a 200 ppm.\n\n· Extracción de algún extintor.\n\n· Aviso desde un teléfono S.O.S.\n\n· Detección de un incremento de la temperatura por medio de un sistema de\ndetección lineal de incendios.\n\n2.2.2.19 SISTEMA DE COMUNICACIONES AL INTERIOR DE\nTÚNELES Y TRINCHERAS.\n\nLa Sociedad Concesionaria deberá proyectar un sistema de comunicaciones al interior de\nlos túneles y trincheras que permita la comunicación entre el Centro de Control y el\npersonal autorizado que efectúe labores al interior de los túneles y las trincheras.\nAdicionalmente, debe permitir el uso de esta red de comunicación por los Servicios de\nEmergencia. Este sistema deberá disponer de un número adecuado de dispositivos para\ncomunicación que puedan ser facilitados a brigadas de rescate y Servicios de\nEmergencias.\n\n2.2.2.20 SISTEMA DE MEDICIÓN DE CONCENTRACIONES DE\nGASES Y OPACIDAD.\n\nLa Sociedad Concesionaria deberá proyectar un sistema de monitoreo que permita\nidentificar la concentración instantánea y promedio de los gases monóxido de carbono\n(CO) y Dióxido de Nitrógeno (NO2) en los túneles y trincheras. Dichos sensores deberán\ninformar en tiempo real al Centro de Control.\n\nAdicionalmente, se deben medir a lo largo de los túneles los niveles de opacidad,\nregistrando los valores en una base de datos, y comunicando en tiempo real dichos valores\nal Centro de Control.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n246"
+}

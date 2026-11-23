@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000731,
+ "usage": {
+  "completion_tokens": 1451,
+  "prompt_tokens": 4410,
+  "total_tokens": 5861,
+  "completion_tokens_details": {
+   "reasoning_tokens": 652
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"E_i\", \"Exigencias\", \"Exigencias\", \"Consideraciones\"], \"filas\": [[\"\", \"\", \"\", \"con se\\u00f1alizaci\\u00f3n de advertencia de diversa \\u00edndole.\"], [\"E_11\", \"Baches cerrados en pista de hormig\\u00f3n\", \"No hay\", \"No se aceptar\\u00e1n reparaciones o bacheos en asfalto y para el caso de reparaciones en hormig\\u00f3n, s\\u00f3lo se aceptar\\u00e1n reparaciones por losas completas.\"], [\"E_12\", \"Separaci\\u00f3n de berma\", \"10 mm m\\u00e1ximo\", \"Se entender\\u00e1 como separaci\\u00f3n de berma el fen\\u00f3meno descrito en el apartado 4.4 de la secci\\u00f3n Deterioros en Pavimentos R\\u00edgidos del Cat\\u00e1logo de Deterioros de Pavimentos anexo al MC-V7. Si la separaci\\u00f3n est\\u00e1 sellada, con el sello \\u00edntegro y totalmente adherido, se considerar\\u00e1 sin separaci\\u00f3n.\"], [\"E_13\", \"Descenso de berma\", \"10 mm m\\u00e1ximo\", \"El descenso de berma es la diferencia de altura entre el borde de la calzada y la berma.\"], [\"E_14\", \"Desnivel de berma\", \"30 mm m\\u00e1ximo\", \"El desnivel de berma es la diferencia de altura entre el borde externo de la berma y el sobre ancho de plataforma.\"], [\"E_15\", \"Escalonamiento en veredas o pasillos\", \"20 mm m\\u00e1ximo\", \"Los desniveles tipo escal\\u00f3n no deber\\u00e1n superar los 20 mm en cualquier direcci\\u00f3n de la vereda o pasillo.\"], [\"E_16\", \"\\u00c1reas con p\\u00e9rdida de material en veredas o pasillos\", \"25 cm\\u00b2 m\\u00e1ximo\", \"\\u00c1reas con p\\u00e9rdida de material o saltaduras no deben ser mayores a 25 cm\\u00b2 por pa\\u00f1o o losa.\"], [\"E_17\", \"N\\u00ba de trozos en veredas o pasillos\", \"2 m\\u00e1ximo\", \"No deber\\u00e1 haber m\\u00e1s de dos trozos por pa\\u00f1o o losa, los trozos se forman a partir de las grietas.\"], [\"E_18\", \"Depresi\\u00f3n o levantamiento en veredas o pasillos\", \"80 mm/cada 3 m m\\u00e1ximo\", \"Las depresiones o levantamientos no deber\\u00e1n ser mayores a 80 mm en 3 m de largo.\"], [\"E_19\", \"Ancho de grietas en veredas o pasillos\", \"6 mm m\\u00e1ximo\", \"El ancho m\\u00e1ximo de grietas no debe superar los 6 mm.\"], [\"E_20\", \"Ancho de juntas en veredas o pasillos\", \"20 mm m\\u00e1ximo\", \"El ancho m\\u00e1ximo de juntas no debe superar los 20 mm.\"]], \"notas\": null}]}"
+}

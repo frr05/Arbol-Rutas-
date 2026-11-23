@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:02",
+ "costo": 0.000667,
+ "usage": {
+  "completion_tokens": 1237,
+  "prompt_tokens": 4196,
+  "total_tokens": 5433,
+  "completion_tokens_details": {
+   "reasoning_tokens": 627
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "Respuesta:\nRemítase a lo indicado en el artículo 1.5 de las Bases de Licitación.\n561. Con respecto a los vehículos del punto 2.3.3.1 de las BALI, considerados para la fase de explotación (a partir de la PSP). Se solicita indicar si existen requerimientos mínimos de vehículos durante la fase de construcción.\nRespuesta:\nRemítase a lo indicado en el artículo 1.8.7 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5, en cuanto el Concesionario deberá entregar un Plan de Mantenimiento de la Infraestructura Preexistente, que asegure las condiciones de operatividad y transitabilidad tanto vehicular como peatonal, a más tardar 15 (quince) días contados desde el día de entrega de la infraestructura preexistente para revisión del Inspector Fiscal. En función de dicho Plan, se determinarán los requerimientos mínimos respecto a la materia consultada.\n562. Se solicita indicar si existe algún límite a la subcontratación de servicios de emergencia durante la fase de construcción previo a la PSP.\nRespuesta:\nBajo el entendido que la consulta dice relación con los servicios requeridos para cumplir con lo indicado en el artículo 1.8.7 de las Bases de Licitación. Sin perjuicio de lo anterior, en relación con la regulación de la subcontratación, remítase al artículo 1.9.2.9 de las Bases de Licitación.\n563. Se solicita indicar si durante la fase de construcción, será exigible un centro de control provisorio.\nRespuesta:\nNo se exige.\n564. Se solicita indicar si la Sociedad Concesionaria deberá emitir informes de accidentes en la infraestructura existente durante la fase de construcción. En caso que así sea, indicar cuál será el plazo máximo de entrega.\nRespuesta:\nRemítase a lo indicado en los artículos 1.8.6.1, letras i), o) y r), y 2.6.1 de las Bases de Licitación.\n565. Se solicita indicar si el MOP pondrá a disposición del concesionario terrenos para ser utilizados por la operadora durante la fase de Construcción.\nRespuesta:\nEn el entendido que la expresión “operadora” se refiere a la Sociedad Concesionaria, remítase a lo indicado en los artículos 1.8.7 y 1.8.8.3 de las Bases de Licitación.\n566. Con respecto a la semaforización existente en faja, ¿serán parte de los activos de la concesión a mantener?, o continuaran siendo de tuición del municipio.\nRespuesta:\nRemítase a la rectificación N°7 de la Circular Aclaratoria N°5.\n567. En caso que la Sociedad Concesionaria tuviera bajo su tuición la semaforización de la vialidad local durante la fase de construcción, ¿se le exigirá contar con un centro de control para monitoreo?\n138"
+}

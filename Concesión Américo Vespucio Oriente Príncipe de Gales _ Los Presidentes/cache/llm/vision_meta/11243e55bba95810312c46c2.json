@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:48",
+ "costo": 0.00052,
+ "usage": {
+  "completion_tokens": 502,
+  "prompt_tokens": 4196,
+  "total_tokens": 4698,
+  "completion_tokens_details": {
+   "reasoning_tokens": 162
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.5,
+ "truncado": false,
+ "texto": "-- RESUELVO:\nDGOP N° 87\n\nTRAMITADA\n16 MAY 2012\nOFICINA DE PARTES\nDIREC. GRAL. DE OBRAS PUBLICAS\n\nI. APRUÉBASE la Circular Aclaratoria N° 6 de las Bases de Precalificación del Registro\nEspecial Internacional \"Proyectos de Concesiones de Américo Vespucio Oriente\" cuyo\ntexto es el siguiente:\n\nEn el artículo 3.2 \"Fecha Máxima de Recepción de Solicitudes y Cierre del\nRegistro\", previamente modificado por las Circulares Aclaratorias N° 1, N° 2, N° 3 y\nN° 5, se reemplaza el primer párrafo por el siguiente:\n\n\"El Ministerio de Obras Públicas recibirá solicitudes de inscripción en el Registro\nEspecial Internacional de aquellos interesados que deseen postular, desde la fecha de\napertura indicada en el artículo 3.1 de las presentes Bases de Precalificación, hasta el\ndía 15 de junio de 2012\".\n\nII. COMUNÍQUESE a los interesados, a la Oficina de Partes de la DGOP y a los demás\nServicios que correspondan.\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE\n\nFernando Prat Ponce\nIngeniero Comercial\nDirector General de Obras Públicas\n\nSusana Cáceres Araya\nAbogado\nDepto. Fiscalización de Contratos\nDGOP\n\nLuis Varela Zabala\nIng. Civil\nDepto. Fiscalización de Contratos\nDGOP"
+}

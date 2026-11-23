@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 423,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 470,
+ "segundos": 4.2,
+ "fecha": "2026-11-23 11:56",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 247,
+ "frac_rara_vlm": 0.164,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n$$\\overline{v_{i,t}} = \\frac{\\sum_{p=1}^{m} \\overline{v_p} * n_p}{\\sum_{p=1}^{m} n_p}$$ (2)\n\ndonde:\n\n$\\overline{v_{i,t}}$ : Corresponde a la velocidad media de la sección “i” en el Período Horario “t”.\n\n$\\overline{v_p}$ : Corresponde a la velocidad media de la pista “p”, de la sección “i” en el Período Horario “t”.\n\n$n_p$ : Corresponde al número de vehículos que circulan por la pista “p” de la sección “i” en el Período Horario “t”.\n\n$m$ : Número total de pistas de circulación en la sección “i”.\n\n$p$ Es el sub índice que representa el contador de las pistas de la sección de la vía “i”.\n\nSe definen las siguientes sub-áreas para el cálculo de la velocidad de operación:\n\nTabla N° 67: Definición de sub-áreas para velocidad de operación\n\nN° | Sub-áreas\n1 | Príncipe de Gales – Los Presidentes (sentido N-S)\n2 | Los Presidentes – Príncipe de Gales (sentido S-N)\n\nA partir de lo descrito en párrafos anteriores se obtiene la velocidad de operación para cada sub-área definida en la Tabla N° 67, como el promedio ponderado de las velocidades de operación de cada sección de la vía “i” que forma parte del sub-área en análisis, es decir:\n\n$$\\overline{Vss_{k,t}} = \\frac{\\sum_{i=1}^{s} \\overline{v_i} * n_i}{\\sum_{i=1}^{s} n_i}$$ (3)\n\ndonde:\n\n$\\overline{Vss_{k,t}}$ : Corresponde a la velocidad media del sub-área “k”, en el Período Horario “t”.\nLas sub-áreas se encuentran definidas en la Tabla N° 67.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n414"
+}

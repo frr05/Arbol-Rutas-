@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:01",
+ "costo": 0.000694,
+ "usage": {
+  "completion_tokens": 1372,
+  "prompt_tokens": 4196,
+  "total_tokens": 5568,
+  "completion_tokens_details": {
+   "reasoning_tokens": 703
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "357. Artículo 1.8.20.2\nLos cargos mencionados no están considerados en el pago por predios ¿aun cuando se cumpla con el proyecto referencial?\n\nRespuesta:\n\nEs correcta la afirmación, en cuanto el artículo 1.8.20.2 de las Bases de Licitación, se refiere a la modificación o constitución de servidumbres.\n\n358. Artículo 1.9.1.1\nSe señala que todos los estudios de ingeniería que realice la Sociedad Concesionaria a petición y aprobación del Inspector Fiscal serán valorizados a los Precios Unitarios Oficiales, según el Anexo 3 de las BALI.\nAgradeceremos aclarar si esta valorización se refiere exclusivamente a la ingeniería básica y de detalle o si también alcanza a la modificación de los antecedentes referenciales y/o anteproyectos.\n\nRespuesta:\n\nSe mantiene lo indicado en el artículo 1.9.1.1 de las Bases de Licitación, en cuanto todos los estudios de ingeniería que realice la Sociedad Concesionaria a petición y aprobación del Inspector Fiscal serán valorados a los Precios Unitarios Oficiales, según el Anexo N° 3.\n\n359. Artículo 1.9.1.1\nEn caso que el MOP proponga introducir modificaciones a los antecedentes referenciales y/o anteproyectos alternativos contenidos en la oferta técnica del concesionario, el Inspector Fiscal entregará a la Concesionaria un diseño conceptual con sus respectivos estándares técnicos, sobre los cuales ésta elaborará a su entero cargo, costo y responsabilidad, el proyecto de ingeniería de detalle.\n\nAgradeceremos aclarar si acaso procederá algún tipo de compensación a la Concesionaria como resultado de estos cambios a los antecedentes referenciales y anteproyectos.\n\nRespuesta:\n\nRemítase a lo establecido en el artículo 1.9.1.1 de las Bases de Licitación, en particular su décimo segundo párrafo.\n\n360. Artículo 1.9.1.1\nEn párrafo quinto, ver la incorporación de panel técnico. Es preocupante una calificación excluyente al Inspector Fiscal.\n\nEl párrafo 10 se contradice con párrafo 11 sobre quien asume el costo, no queda claro quien lo paga si es que hay una valorización a precios unitarios del anexo 3.\n\nEn el régimen económico de las modificaciones no se menciona lo que pasa si la modificación es propuesta por el MOP aun cuando se regula en la ley art 19 y 20.\n\nRespuesta:\n\nSe mantiene lo establecido en el artículo 1.9.1.1, modificado mediante Circular Aclaratoria N°5. Respecto de los párrafos 10 y 11 del mencionado artículo, no se advierte contradicción alguna en la regulación, por cuanto la Sociedad Concesionaria deberá elaborar el Proyecto de Ingeniería de Detalle, a su entero cargo, costo y responsabilidad.\n\n361. Artículo 1.9.1.1\nEsta sección contempla las modificaciones que propongan la Concesionaria y el MOP al Proyecto de Ingeniería de Detalle. Sin embargo, no nos queda claro qué procedimiento debe seguirse en caso que sea necesario introducir estos cambios a raíz de requerimientos o modificaciones exigidas por la Autoridad Ambiental en el marco de la evaluación ambiental del Proyecto.\n\n88"
+}

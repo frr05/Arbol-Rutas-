@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:47",
+ "costo": 0.000524,
+ "usage": {
+  "completion_tokens": 524,
+  "prompt_tokens": 4195,
+  "total_tokens": 4719,
+  "completion_tokens_details": {
+   "reasoning_tokens": 121
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS COORDINACIÓN DE CONCESIONES\n\nc) Tendrá acceso a toda la información del o los proyecto(s) dispuesta por el MOP, así\ncomo a asistir a reuniones periódicas y otras actividades relacionadas con el mismo.\n\nd) Podría realizar consultas y comentarios en relación a los antecedentes entregados\npor el MOP.\n\nLos interesados precalificados e inscritos en el Registro Especial Internacional tendrán\nlas siguientes obligaciones:\n\na) Cumplir con todos los aspectos contenidos en Resolución DGOP de Precalificación\no de Modificación de Precalificación, según sea el caso.\n\nb) Mantener las condiciones y requisitos exigidos en las presentes Bases de\nPrecalificación y sus Circulares Aclaratorias, en las que fue precalificado.\n\nc) Actualizar sus antecedentes en el tiempo y forma en que fuere exigido por el MOP\npor razones fundadas.\n\nd) Presentar la misma estructura de composición del grupo precalificado conforme a la\nResolución DGOP de Precalificación o de Modificación de Precalificación, según sea\nel caso.\n\nEl incumplimiento de las obligaciones establecidas en las letras b) y c) anteriores, será\ncausal de exclusión del Registro.\n\n7. ANEXOS\n\nSe entienden incorporados como parte integrante de las presentes Bases de\nPrecalificación para todos los efectos a que haya lugar los siguientes Anexos:\n\nANEXO 1: Solicitud de Inscripción.\n\nANEXO 2: Identificación del Interesado o Grupo Interesado.\n\nANEXO 3: Declaración Jurada de Responsabilidad y Ausencia de Impedimentos.\n\nANEXO 4: Declaración Jurada de Actuación Conjunta.\n\nANEXO 5: Identificación de Aportes.\n\nBASES DE PRECALIFICACIÓN. PROYECTOS DE CONCESIONES DE AMÉRICO VESPUCIO ORIENTE"
+}

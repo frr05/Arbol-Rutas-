@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:48",
+ "costo": 0.001786,
+ "usage": {
+  "completion_tokens": 913,
+  "prompt_tokens": 16031,
+  "total_tokens": 16944,
+  "completion_tokens_details": {
+   "reasoning_tokens": 348
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"AVO.D12.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D12.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D12.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D12.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D12.F0007\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D12.F0023\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D12.F0041\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D13.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D13.F0002\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D13.F0004\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D13.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D13.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D14.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D14.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D14.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D14.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D14.F0022\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D15.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D15.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D15.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D15.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D15.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D16.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D16.F0002\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"AVO.D16.F0004\", \"destino\": \"FORMALIDAD\"}]}"
+}

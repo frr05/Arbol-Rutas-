@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000578,
+ "usage": {
+  "completion_tokens": 793,
+  "prompt_tokens": 4196,
+  "total_tokens": 4989,
+  "completion_tokens_details": {
+   "reasoning_tokens": 143
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nen los documentos que forman parte de la Oferta Técnica del Licitante Adjudicatario.\nDicho sistema deberá estar integrado al Centro de Control.\n\nIluminación al interior de Túneles o Trincheras en Operación\n\nLos proyectos de iluminación de los túneles y trincheras deberán ser confeccionados de\nacuerdo a las normas CIE 88, CIE 115 y CIE 189 en su versión vigente al momento de\ndesarrollar la ingeniería del proyecto y a lo señalado en el capítulo 6.700 del Manual de\nCarreteras, Volumen 6.\n\nAdicionalmente, el sistema de iluminación al interior de los túneles y trincheras deberá\ndepender directamente de las condiciones de iluminación exterior existentes a cada\nmomento, considerando, al menos, los siguientes casos:\n\n- Nivel Diurno (día soleado)\n- Nivel Nublado\n- Nivel Atardecer\n- Nivel Noche\n\nPara fijar los valores de los diferentes niveles de luminosidad, se deberán contemplar\nuna serie de variables para cada túnel, donde las más importantes son:\n\n- Densidad de tránsito\n- Localización\n- Sentido de circulación\n- Tipo de trazado\n- Características constructivas\n\nPara el diseño y control de la luminosidad interior, será requerimiento el conocimiento\nde la luminosidad exterior, de manera de proveer una transición de luminosidad lo más\nsuave posible al conductor, para lo cual se deberá contemplar sensores en la zonas\nexteriores inmediatas a los portales, accesos y salidas hacia la vialidad local.\n\nIluminación al interior de Túneles o trincheras ante Emergencias\n\nLa Sociedad Concesionaria debe diseñar un sistema de iluminación de emergencia, que\nante cortes de suministro eléctrico asegure un nivel mínimo de luminosidad sobre la\ncalzada y pasillos peatonales, según definición de la Norma NCh 4 ELEC 2003 artículo\n4.1.6). Con el objetivo de guiar a las personas que se encuentren al interior de un túnel\nen caso de presencia de humos provenientes de un incendio, se deberán incorporar\nbalizas o señalizadores luminosos ubicados entre 0,8 a 1,2 metros de altura, espaciadas\ncada 10 metros de distancia a lo largo de las paredes de túneles y trincheras.\n\nLos accesos de emergencia y sistemas de evacuación de usuarios deberán considerar el\nalumbrado de emergencia, según definición de la Norma NCh 4 ELEC 2003 artículo\n4.1.6), se deberán instalar a lo largo de todo el trazado subterráneo, desde la entrada a\nla salida, con un nivel de luminancia como mínimo de 10% de la luminancia de la zona\ninterior según clasificación del tipo de solución subterránea o de 0,2 cd/m2, cual\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 237"
+}

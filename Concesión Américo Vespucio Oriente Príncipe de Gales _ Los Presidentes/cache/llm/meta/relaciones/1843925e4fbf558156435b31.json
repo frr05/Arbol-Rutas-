@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:38",
+ "costo": 0.000516,
+ "usage": {
+  "completion_tokens": 822,
+  "prompt_tokens": 3514,
+  "total_tokens": 4336,
+  "completion_tokens_details": {
+   "reasoning_tokens": 623
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.9\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"la Sociedad Concesionaria pagar\\u00e1 al Estado la cantidad de UF 1.540.000 (un mill\\u00f3n quinientas cuarenta mil Unidades de Fomento) por concepto de desembolsos\", \"debe_decir\": \"la Sociedad Concesionaria pagar\\u00e1 al Estado la cantidad de UF 1.655.000 (un mill\\u00f3n seiscientas cincuenta y cinco mil Unidades de Fomento) por concepto de desembolsos....\"}, {\"articulo\": \"1.8.9\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [356, 363]}]}"
+}

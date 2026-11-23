@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000677,
+ "usage": {
+  "completion_tokens": 1286,
+  "prompt_tokens": 4196,
+  "total_tokens": 5482,
+  "completion_tokens_details": {
+   "reasoning_tokens": 677
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEl Concesionario será el responsable de obtener cualquier licencia necesaria para utilizar\nel “Software de Terceros”, sujeto a los términos y condiciones normales del propietario de\neste tipo de software. El Concesionario no podrá asignarse y/o poseer derechos sobre\nSoftware de Terceros.\n\nEl Concesionario deberá dejar en custodia, con un agente fiduciario mutuamente\nacordado, tanto la licencia, en caso de existir, para utilizar el “Software de Terceros”,\ncomo también el código fuente del “Software del Concesionario”, junto con toda su\ndocumentación, para ser entregado al MOP, en el caso que el Concesionario deje de\ncumplir con cualquier estipulación del Contrato de Concesión relacionada con el software,\no que el Concesionario liquide el negocio, o de alguna otra manera deje de comercializar\ny dar soporte a su software. Este tipo de software deberá ser depositado en custodia,\ncertificado como finalizado y en cumplimiento con los requerimientos ya indicados,\ndebiendo mantenerse actualizados a su última versión vigente.\n\nEl Concesionario deberá mantener a su entero cargo, costo y responsabilidad ambos tipos\nde Software de Aplicación mientras dure la Concesión. Al término de la Concesión, el\nConcesionario se obliga a aceptar, entregar y ceder todas las licencias y derechos del\nSoftware de Aplicación al MOP.\n\nEl incumplimiento de cualquiera de las obligaciones establecidas en el presente artículo,\nhará incurrir a la Sociedad Concesionaria en la multa que se establezca según el artículo\n1.8.11 de las presentes Bases de Licitación.\n\n2.2.3.4.2 SISTEMAS OPERATIVOS\n\nEl Concesionario podrá utilizar Unix, en cualquiera de sus variantes y/o Microsoft\nWindows para multi - tareas. Sin perjuicio de lo anterior el Concesionario podrá utilizar\notros sistemas operativos que no sean de su propiedad y que correspondan a productos\ncomerciales de amplio uso.\n\nEn todo caso, cualquiera que fuese el sistema operativo utilizado, el Concesionario deberá\nentregar todas las licencias necesarias para todos los equipos del sistema electrónico de\ncobro.\n\n2.2.3.4.3 BASES DE DATOS\n\nLas Bases de Datos deberán cumplir, al menos, con cada una de las siguientes\ncaracterísticas:\n\na) Confidencialidad de la información.\n\nb) Integridad de la información.\n\nc) Disponibilidad de la información, y\n\nd) Autentificación y perfiles de acceso.\n\nEl Concesionario deberá proveer herramientas para administración de datos de manera tal\nque permitan:\n\n• Convertir datos desde un formato de una base de datos a otro.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n258"
+}

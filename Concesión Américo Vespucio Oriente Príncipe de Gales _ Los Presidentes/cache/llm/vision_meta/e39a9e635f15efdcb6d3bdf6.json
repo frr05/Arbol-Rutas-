@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:54",
+ "costo": 0.000536,
+ "usage": {
+  "completion_tokens": 580,
+  "prompt_tokens": 4196,
+  "total_tokens": 4776,
+  "completion_tokens_details": {
+   "reasoning_tokens": 53
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.5,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nSe debe permitir y facilitar al MOP, toda la documentación y los procesos necesarios, para\nla comprobación de la información entregada como oficial a las autoridades.\n\ne) Contabilidad y auditoría\n\nEl Concesionario deberá considerar los ajustes manuales a una cuenta debido a un error\ncometido por un empleado o como consecuencia de la resolución de una controversia con\nel cliente, dejando siempre la huella de la modificación efectuada. Estos ajustes sólo\npodrán ser hechos con autorización del Inspector Fiscal, de acuerdo a los procedimientos\nque se definan con el MOP. Los ajustes deberán ser registrados en las tablas históricas de\ntransacciones financieras tal que permitan ser auditados.\n\nAdicionalmente, se deberán generar informes automáticos que detallen estos ajustes,\nidentificando el empleado responsable de crear las transacciones y la persona que autorizó\nla realización del ajuste.\n\nEl sistema deberá mantener una contabilidad y conciliación completa de todas las\ntransacciones financieras dentro del sistema, con las correspondientes marcas para fines\nde auditoría. Cada vez que se cree una transacción financiera, el sistema deberá registrarla\nen tablas históricas de transacciones internas, junto con la identificación de fecha y hora,\nadicionalmente deberá identificar a la persona responsable por esa transacción.\n\n2.2.3.8.6 SERVICIOS DE ATENCIÓN COMERCIAL\n\nLa Sociedad Concesionaria deberá poner a disposición de los usuarios, servicios de\natención comercial, los cuales deberán ser presenciales, telefónicos y virtuales. Dentro de\nlos servicios que deberán estar a disposición del usuario, a lo menos, y sin ser taxativos,\nse identifican los siguientes:\n\n• Reclamos y Consultas de los usuarios.\n\n• Obtención de copias de documentos de cobro.\n\n• Detalle de transacciones facturadas.\n\n• Canales de Recaudación.\n\n• Información de Infractores.\n\n• Repactación de deudas.\n\n• Cierre de convenios.\n\n• Venta de Pases Diarios.\n\n• Atención generalizada de las solicitudes de clientes.\n\n2.2.3.8.7 CONSULTAS AL SISTEMA DE ATENCIÓN A CLIENTES\n\nSe deberá disponer de un enlace que permita conectar en forma remota al MOP con la\nSociedad Concesionaria, a su Sistema de Atención a Clientes, con el objeto de obtener la\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 288"
+}

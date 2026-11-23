@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000559,
+ "usage": {
+  "completion_tokens": 695,
+  "prompt_tokens": 4196,
+  "total_tokens": 4891,
+  "completion_tokens_details": {
+   "reasoning_tokens": 50
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nresulte mayor. En este caso se usa Lemerg=0,5 cd/m2 para las horas del día y\nLemerg≥0,33 cd/m2 para las horas de noche, entendiéndose por Lemerg, la luminancia\nde emergencia.\n\nIluminación en superficie\n\nLos proyectos de iluminación para las vías en superficie y edificaciones de la\nConcesión deberán ser confeccionados de acuerdo a la normativa SEC y a lo señalado\nen el capítulo 6.700 del Manual de Carreteras, Volumen 6. Dichos proyectos deberán\ncontar con la aprobación de la empresa de servicio eléctrico respectiva, en lo\nrelacionado con el empalme a la red eléctrica existente.\n\nSin perjuicio de lo anterior, el Concesionario podrá someter a la aprobación del Inspector\nFiscal proyectos que consideren propuestas alternativas de los diferentes Sistemas de\nIluminación incorporados en las obras por iniciativa propia, con fines de optimizar el uso\nde los recursos energéticos y obtener un adecuado nivel de mantenimiento, siempre y\ncuando esto no signifique disminuir los Niveles de Servicio, Estándares Técnicos,\nnormativos y de seguridad a los usuarios de la autopista.\n\nLa optimización se podrá realizar en todos los parámetros de diseño, a modo de ejemplo\nen:\n• Interdistancias de postes.\n• Altura de montaje.\n• Potencia de lámparas.\n\nLas propuestas alternativas deberán adecuarse estrictamente a las reglamentaciones\ninternacionales y/o nacionales en cuanto a parámetros de la luminotecnia.\n\nParticularmente se deberán tener en cuenta los siguientes:\n\n• Los niveles promedios de luminancia por cada una de las zonas a iluminar.\n• Las uniformidades generales y longitudinales.\n• Deslumbramiento (TI).\n• Zonas especiales.\n\nTodas las propuestas deberán estar justificadas con cálculos basados en las condiciones de\npavimentación (hormigón o asfalto), considerando los parámetros indicados en el capítulo\n6.700 del Manual de Carreteras, especialmente lo indicado en las tablas 6.702.2.A,\n6.702.2.B y 6.702.3.A. Para los diferentes entornos de la vía, no se deberá considerar\nninguna discrepancia entre ellos, ciñéndose a los valores más elevados de las\nreglamentaciones utilizadas.\n\nPara la elaboración de estos Proyectos Alternativos, el Concesionario podrá utilizar los\nparámetros y recomendaciones establecidas en la CIE 115 Norma Europea definida en el\ncapítulo 6.700 del Manual de Carreteras, Volumen 6.\n\nEl desarrollo del proyecto requerirá entre otros aspectos propios de la actividad, la\ncoordinación con la Empresa de Servicios respectiva y las distintas especialidades\ninvolucradas, para determinar los requerimientos técnicos y ornamentales de los equipos\nde iluminación en base a las áreas de operación.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n238"
+}

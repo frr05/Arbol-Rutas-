@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:36",
+ "costo": 0.000193,
+ "usage": {
+  "completion_tokens": 230,
+  "prompt_tokens": 1469,
+  "total_tokens": 1699,
+  "completion_tokens_details": {
+   "reasoning_tokens": 135
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.0,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.3.1.10\", \"parrafos\": [\"P1\"], \"donde_dice\": \"para garantizar tanto el confort y seguridad de de los usuarios de la v\\u00eda,\", \"debe_decir\": \"para garantizar tanto el confort y seguridad de los usuarios de la v\\u00eda,\"}]}"
+}

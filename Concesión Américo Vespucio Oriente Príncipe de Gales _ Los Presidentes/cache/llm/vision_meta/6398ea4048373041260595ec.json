@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:00",
+ "costo": 0.000589,
+ "usage": {
+  "completion_tokens": 847,
+  "prompt_tokens": 4196,
+  "total_tokens": 5043,
+  "completion_tokens_details": {
+   "reasoning_tokens": 36
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.8,
+ "truncado": false,
+ "texto": "143. Artículo 1.5.5\nPor favor, indicar específicamente cuáles son los Niveles de Servicio exigidos para las obras a los que se hace referencia en el párrafo 4º del Epígrafe B, Documento nº 6, ya que las BALI sólo definen Niveles de Servicio para la etapa de la explotación.\n\nRespuesta:\n\nEn relación con la regulación de los Niveles de Servicio aplicables al Contrato de Concesión, remítase al artículo 2.4.6 de las Bases de Licitación.\n\n144. Artículo 1.7.1\nPor favor, confirmar cuál es el periodo de validez de la oferta. En este sentido, entendemos que, de acuerdo con lo recogido en el artículo 1.5.5.A, en la que se describe el Documento Nº 4 “Boleta(s) Bancaria(s) de Garantía de Seriedad de la Oferta”, dicho periodo corresponde al plazo de vigencia de dicha(s) boleta(s), esto es, 200 días. Por favor, confirmar si dicha interpretación es correcta.\n\nRespuesta:\n\nRemítase al artículo 1.7.1 de las Bases de Licitación. En particular, respecto de la vigencia de la Garantía de Seriedad de la Oferta, téngase presente que éste deberá renovarse y mantenerse vigente hasta que sea entregada la Garantía de Construcción.\n\n145. Artículo 1.7.6.1\n1. Confirmación de que los “ingresos mensuales por recaudación de peajes o tarifas” son los ingresos efectivamente cobrados por la Concesionaria por peajes o tarifas en el período correspondiente. Esta interpretación se deriva de que la definición del término “recaudación” incluye el cobro de una cantidad y no únicamente el devengo de la misma.\n\nRespuesta:\n\nRemítase a lo establecido en la letra e) del artículo 1.8.6.2 de las Bases de Licitación, en cuanto cada ingreso debidamente desglosado debe convertirse en UF al día en que efectivamente se percibió.\n\n146. Artículo 1.7.6.1\n2. Confirmación de que a efectos de cálculo del VPI los ingresos a computar por vehículos exentos de pago de peaje o tarifa (gendarmería, ambulancias, etc.) que pasen por los puntos de cobro son cero.\n\nRespuesta:\n\nEn el entendido que los vehículos de emergencia, que se encuentran eximidos del pago, se encuentran expresamente individualizados en el artículo 11 de la Ley de Concesiones de Obras Públicas, se confirma. Remítase a lo establecido en la letra e) del artículo 1.8.6.2 de las Bases de Licitación, en cuanto cada ingreso debidamente desglosado debe convertirse en UF al día en que efectivamente se percibió.\n\n147. Artículo 1.7.6.1\n3. Confirmación de que a efectos de cálculo del VPI los ingresos a computar por vehículos infractores de pago de peaje o tarifa que pasen por los puntos de cobro son cero.\n\nRespuesta:\n\nSe confirma. Remítase a la letra e) del artículo 1.8.6.2 de las referidas Bases, conforme a la cual cada ingreso debidamente desglosado debe convertirse en UF al día en que efectivamente se percibió.\n\n148. Artículo 1.7.6.1\n4. Incluir en la fórmula que determina el cálculo del VPI (artículo 1.7.6.1) los pagos del Concesionario por Cambios de Servicios Existentes por un importe superior a UF 500.000, de la misma manera en que dicha fórmula recoge los pagos medioambientales del Concesionario por los importes entre UF 200.000 y UF 700.000, conforme al artículo 1.12.7.2.\n\n37"
+}

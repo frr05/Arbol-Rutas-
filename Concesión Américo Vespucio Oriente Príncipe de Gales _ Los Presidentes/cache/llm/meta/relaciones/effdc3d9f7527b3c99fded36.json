@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:37",
+ "costo": 0.001437,
+ "usage": {
+  "completion_tokens": 690,
+  "prompt_tokens": 12990,
+  "total_tokens": 13680,
+  "completion_tokens_details": {
+   "reasoning_tokens": 565
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.11\", \"operacion\": \"elimina_texto\", \"parrafos\": [\"P22\"], \"donde_dice\": \"166 | 1.8.16 letra c) | 350-490 | Incumplimiento de la obligaci\\u00f3n de pago por parte de la Sociedad Concesionaria de la diferencia entre el valor de reconstrucci\\u00f3n de la obra y el valor pagado por el seguro respectivo. | Cada vez |  | Grave\"}]}"
+}

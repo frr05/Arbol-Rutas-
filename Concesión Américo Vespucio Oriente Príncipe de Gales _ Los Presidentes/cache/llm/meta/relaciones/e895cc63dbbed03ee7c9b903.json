@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:37",
+ "costo": 0.00076,
+ "usage": {
+  "completion_tokens": 1756,
+  "prompt_tokens": 4085,
+  "total_tokens": 5841,
+  "completion_tokens_details": {
+   "reasoning_tokens": 929
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P16\"], \"donde_dice\": \"ATi = LLA / n2 *100\", \"debe_decir\": \"$AT_i = \\\\frac{LLA}{n_2}*100$  (1)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P25\"], \"donde_dice\": \"CE2 = \\u2211 i=1 d CEi / d\", \"debe_decir\": \"$CE_2 = \\\\sum_{i=1}^{d} \\\\frac{CE_i}{d}$ (2)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P34\"], \"donde_dice\": \"ATOi = LLAO / n3 *100\", \"debe_decir\": \"$ATO_i = \\\\frac{LLAO}{n_3}*100$ (3)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P43\"], \"donde_dice\": \"$$CE_3 = \\\\sum_{i=1}^{d} \\\\frac{CE_i}{d}$$\", \"debe_decir\": \"$CE_3 = \\\\sum_{i=1}^{d} \\\\frac{CE_i}{d}$ (4)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"$APO = \\\\frac{UAO}{n_4}*100$\", \"debe_decir\": \"$APO = \\\\frac{UAO}{n_4}*100$ (5)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"$REO = \\\\frac{NREO}{n_5}x100$\", \"debe_decir\": \"$REO = \\\\frac{NREO}{n_5}x100$ (6)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"$CIE = \\\\frac{NRC}{n_6}x100$\", \"debe_decir\": \"$CIE = \\\\frac{NRC}{n_6}x100$ (7)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"$DPW = \\\\frac{MDPW}{n_7}*100$\", \"debe_decir\": \"$DPW = \\\\frac{MDPW}{n_7}*100$ (8)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"$DOA = 1/m \\\\sum_{p=1}^{m} \\\\frac{DHA_p}{n_p}*100$\", \"debe_decir\": \"$DOA = 1/m \\\\sum_{p=1}^{m} \\\\frac{DHA_p}{n_p}*100$ (9)\"}, {\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"$DCT = \\\\frac{NDCT}{n_9}*1$\", \"debe_decir\": \"$DCT = \\\\frac{NDCT}{n_9}*100$ (10)\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:08",
+ "costo": 0.000502,
+ "usage": {
+  "completion_tokens": 306,
+  "prompt_tokens": 4410,
+  "total_tokens": 4716,
+  "completion_tokens_details": {
+   "reasoning_tokens": 140
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 1: Sectores del Proyecto\", \"encabezados\": [\"Sector\", \"Descripción\", \"Dm inicial\", \"Dm Final\", \"Longitud (metros)\"], \"filas\": [[\"1\", \"Inicio del Proyecto – Las Crisálidas\", \"8.278,5\", \"8.588\", \"309,5\"], [\"2\", \"Las Crisálidas – Juan Nepomuceno Vargas\", \"8.588\", \"13.240\", \"4.652\"], [\"3\", \"Juan Nepomuceno Vargas – Los Presidentes\", \"13.240\", \"13.480\", \"240\"]], \"notas\": \"Nota: Las distancias métricas son aproximadas.\"}]}"
+}

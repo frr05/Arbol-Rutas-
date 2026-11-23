@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:55",
+ "costo": 0.00063,
+ "usage": {
+  "completion_tokens": 1051,
+  "prompt_tokens": 4196,
+  "total_tokens": 5247,
+  "completion_tokens_details": {
+   "reasoning_tokens": 270
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nSi el valor calculado es igual o superior al 99,9%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor del indicador calculado es igual o superior al 99,5% y a su vez inferior al 99,9%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y por consiguiente alcanza un nivel de cumplimiento de 50%. En todo caso si el valor del indicador es inferior a 99,5% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N° 35 se detalla los valores que puede alcanzar el estándar de servicio.\n\nTabla N° 35: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V CON] (%) | Nivel de cumplimiento del estándar de servicio [CE7]\nCON ≥ 99,9 | 100%\n99,5 ≤ CON < 99,9 | 50%\nCON < 99,5 | 0%\n\nMétodo de constatación [MC7]: a continuación se establece el método que utilizará el Inspector Fiscal para constatar el cumplimiento de las exigencias establecidas para este estándar de servicio. Los registros obtenidos de las constataciones realizadas por el Inspector Fiscal serán ingresados por él o su asesoría en la Bitácora que está definida como parte del SIC-NS, según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. La integridad de los sistemas de contención y la funcionalidad de las barreras de contención se constatarán mediante inspección visual.\n\nd) Estándar de servicio [ES8]: que al menos el 99,97% de las exigencias de integridad y funcionalidad del sistema de citofonía de emergencia se cumplan, para cada teléfono S.O.S. especificado en el Sistema BIM, durante el mes “m”. Dichas exigencias son las definidas en la Tabla N° 36 y deberán cumplirse copulativamente.\n\nAsimismo, cuando alguna de las exigencias “i” se encuentre en incumplimiento, el Concesionario dispondrá de veinticuatro horas consecutivas para su reparación, antes de que se registre el incumplimiento de la exigencia en la Bitácora. Si el incumplimiento se resuelve dentro del período de las veinticuatro horas, para los efectos de la determinación del indicador, el estándar de servicio ha sido cumplido.\n\nTabla N° 36: Exigencias para la Integridad y Funcionalidad del Sistema de Citofonía de Emergencia\n\nE_i | Exigencias | Consideraciones\nE1 | Sistema de citofonía de emergencia | Íntegro | Todos los elementos que forman parte del sistema de citofonía de emergencia deberán estar presentes, de acuerdo a lo registrado en el Sistema BIM. Los elementos deben estar íntegros con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, óxido, rayados ni incisiones, deformaciones ni pérdidas de material. Todos los elementos deben estar limpios.\nE2 | Sistema de citofonía de emergencia | Funcional | El sistema de citofonía de emergencia debe operar de acuerdo a los protocolos y alarmas definidos en el Proyecto de Ingeniería de Detalle. El sistema debe instruir al usuario los pasos a seguir en forma automática hasta que responde un operador. También debe dar alarmas para las situaciones que fue diseñado, sin ser un listado taxativo, las alarmas corresponden a: pulsador de llamada, indicador de alimentación, indicador de comunicación, entre otras.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 352"
+}

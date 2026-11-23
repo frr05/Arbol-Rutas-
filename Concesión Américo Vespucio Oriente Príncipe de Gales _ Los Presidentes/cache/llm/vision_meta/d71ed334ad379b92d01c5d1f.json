@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:02",
+ "costo": 0.000745,
+ "usage": {
+  "completion_tokens": 1625,
+  "prompt_tokens": 4196,
+  "total_tokens": 5821,
+  "completion_tokens_details": {
+   "reasoning_tokens": 811
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "Respuesta:\n\nRemítase a lo establecido en el artículo 2.2.2.13 de las Bases de Licitación, modificado por\nCircular Aclaratoria N°5, en particular su segundo párrafo; por su parte la Tabla N°19 del\ncitado artículo establece los valores máximo permitidos de contaminante para una\nVentilación Sanitaria en condiciones de Operación Normal, mientras que la opacidad\nmáxima de 5x10-3m-1 (900 f.19/m3 PM1O), corresponde a la Ventilación Sanitaria ante\nincidentes que impliquen la detención de Vehículos al interior de Túneles o trincheras.\n\n480. Artículo 2.2.2.13\nPara el título \"Ventilación para extracción de humo en caso de Incendio al interior del túnel\ny trincheras\" se pide entre otros considerar como parámetro adicional lo siguiente: \"El\nnúmero de ventiladores y/o extractores instalados debe ser mayor al número calculado en el\ndiseño para mantener los niveles de extracción en caso de falla de alguno de estos equipos\ny además para permitir las labores de mantenimiento de los mismos.\"\n\nSe solicita especificar y esclarecer qué se entiende por criterio de falla de los ventiladores.\n\nRespuesta:\n\nEl criterio de falla se refiere a que el ventilador no expulsa o inyecta aire en los volúmenes\ndeterminados por el cálculo, para mantener los niveles de contaminación dentro de la\nnorma.\n\nCon todo, remítase a lo establecido en la segunda viñeta del segundo párrafo del artículo\n2.4.3.3 de las Bases de Licitación.\n\n481. Artículo 2.2.2.17\nEl cuarto párrafo de este título señala: \"A lo largo del túnel y trincheras, deben existir\nseñales variables tipo \"Aspa-Flecha\" en cada pista, a no más de 400 metros de distancia\nentre ellas, que informen al usuario detener su viaje, y señalización variable que permita\ninformar las razones que originan dicha detención e Instrucciones adicionales. En conjunto\na este tipo de señalización, se deben considerar Señales de límite variable de velocidad,\nfijadas al techo del túnel y de las trincheras sobre cada uno de los carriles de circulación.\nEstas señales se situarán en los ramales de entrada y cada 200m en las vías expresas\"\n\nSe solicita aclarar si el requerimiento es en realidad Aspa-Flecha a no más de 200 m y\nseñales de límite de velocidad a no más de 400 m.\n\nRespuesta:\n\nRemítase a lo establecido en el artículo 2.2.2.17 de las Bases de Licitación, en cuanto\nclaramente se establecen las distancias máximas entre cada señal Aspa-Flecha, y cada señal\nde límite variable de velocidad, y al punto 3.8 de la Memoria Técnica del Antecedente\nReferencial N°2 puesto a disposición de los Licitantes y Grupos Licitantes en los términos\nseñalados en el ORD. N°569 de 27 de abril de 2017.\n\n482. Artículo 2.2.2.23\nSolicitamos indicar el lugar preliminar proyectado por el MOP para la ubicación del Área\nde Atención de Emergencias.\n\nRespuesta:\n\nRemítase a lo establecido en el artículo 2.2.2.23 de las Bases de Licitación, en cuanto se\nseñala que la ubicación del Área de Atención de Emergencias deberá ser propuesta por la\nSociedad Concesionaria y deberá ser sometida a la aprobación del Inspector Fiscal.\n\n483. En el artículo 2.2.3.8.1 INTRODUCCIÓN dice: \"Las funcionalidades de la página Web\ndeberán ser modificables completamente por instrucción del MOP mientras dure el contrato\nde concesión.\".\n\n116"
+}

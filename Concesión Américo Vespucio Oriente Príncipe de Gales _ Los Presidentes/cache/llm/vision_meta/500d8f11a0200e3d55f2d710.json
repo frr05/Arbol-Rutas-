@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000708,
+ "usage": {
+  "completion_tokens": 1441,
+  "prompt_tokens": 4196,
+  "total_tokens": 5637,
+  "completion_tokens_details": {
+   "reasoning_tokens": 764
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nimplementar dicha acción en un plazo máximo de veinticuatro (24) horas contadas desde\nque recibió la solicitud.\n\nEl Concesionario deberá mantener disponibles en línea los datos unitarios registrados en\nlas Bitácoras y los gestionados por el Sistema SIC-NS, por un periodo mínimo de cinco\naños. Transcurrido este lapso, los datos de mayor antigüedad podrán ser traspasados a un\narchivo de respaldo que deberá ser mantenido durante toda la Concesión, en condiciones\nde accesibilidad que permitan recuperar dichos datos cada vez que el Inspector Fiscal lo\nrequiera. Las imágenes captadas por las cámaras de control deberán almacenarse por un\nperiodo mínimo de seis (6) meses. No obstante lo anterior, en aquellos casos indicados en\nel artículo 2.2.2.21 letra d) de las presentes Bases de Licitación, las imágenes no podrán\nser eliminadas, mientras no lo autorice el Inspector Fiscal.\n\nLas capacidades funcionales y técnicas del SIC-NS deberán garantizar la invariabilidad de\nla información que en él sea registrada.\n\n1.3.6 Registro de actividades unitarias en el Sistema SIC-NS\n\nEn lo sustancial, la contabilización del servicio considera, a lo menos, que el SIC-NS esté\nintegrado con los Sistemas de Información que controlan y apoyan la ejecución de los\nsiguientes procesos de negocios:\n\ni. Procesos generales de operación y explotación, con los sistemas señalados en los\nartículos 2.2.2.12, 2.2.2.13, 2.2.2.14, 2.2.2.15, 2.2.2.17, 2.2.2.20 y 2.2.2.21 de las\npresentes Bases de Licitación\n\nii. Procesos de gestión de tráfico\n\niii. Procesos de asistencia en ruta\n\niv. Procesos de atención a usuarios y clientes, en todos los canales tanto presenciales\ncomo no presenciales\n\nv. Procesos de facturación y cobro\n\nvi. Procesos asociados a la conservación por Nivel de Servicio gestionados en el\nSistema BIM\n\nvii. Procesos asociados al Sistema de Información de Contratos en Explotación\nSICE, o el sistema que los reemplace para tales efectos\n\nEl propósito principal de dicha integración es lograr que el SIC-NS registre en tiempo real\nla descripción de las actividades unitarias necesarias para la determinación del Nivel de\nPrestación del Servicio y que dicho registro sea automático, sin intervención humana.\n\nEl modelo de registro de actividades unitarias implementado por el Concesionario no\npuede interferir en la operación de los procesos de negocios, para impedir que la acción de\nregistrar reste efectividad o rapidez a las actuaciones necesarias para el cumplimiento de\nlas obligaciones del Concesionario. A manera de ejemplo, muchas de las actividades\nunitarias que serán objeto de medición, pueden registrarse en tiempo real desde el Centro\nde Control.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n464"
+}

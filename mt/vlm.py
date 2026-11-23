@@ -197,13 +197,15 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
             siguiente = [preparar(f) for f in pendientes[ini + lote: ini + 2 * lote]]
             yield from zip(trabajos, futuros)
 
+    avance = lambda i: config.avance(i, len(pendientes), inicio_total)
+
     with ThreadPoolExecutor(hilos) as pool:
         for i, (trabajo, fut) in enumerate(lotes(), 1):
             f, doc, n, ocr, _ = trabajo
             try:
                 texto, tokens, usado, segundos, truncado = fut.result()
             except Exception as e:                      # sin modelos disponibles, tope de gasto, etc.
-                print(f"  [{i}/{len(pendientes)}] {doc.id} p{n:04d} · sin transcripción: {str(e)[:120]}")
+                print(f"  {avance(i)} {doc.id} p{n:04d} · sin transcripción: {str(e)[:120]}", flush=True)
                 continue
             cal_vlm = metricas([(t, 1.0) for t in texto.split()], 1.0)
             resultado = {
@@ -222,7 +224,7 @@ def rescatar(p: Proyecto, doc_ids: set[str] | None = None, modelo: str | None = 
             ruta = ruta_vlm(p, doc.id, n)
             ruta.parent.mkdir(parents=True, exist_ok=True)
             config.escribir(ruta, json.dumps(resultado, ensure_ascii=False, indent=1), encoding="utf-8")
-            print(f"  [{i}/{len(pendientes)}] {doc.id} p{n:04d} · {tokens} tokens · {segundos}s · {usado} · "
+            print(f"  {avance(i)} {doc.id} p{n:04d} · {tokens} tokens · {segundos}s · {usado} · "
                   + (f"similitud con OCR {resultado['similitud']:.2f}" if resultado["similitud"] is not None else "sin OCR")
                   + (" · ⚠ truncado" if resultado["truncado"] else ""),
                   flush=True)

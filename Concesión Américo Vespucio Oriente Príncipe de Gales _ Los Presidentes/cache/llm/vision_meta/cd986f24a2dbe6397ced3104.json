@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000481,
+ "usage": {
+  "completion_tokens": 308,
+  "prompt_tokens": 4196,
+  "total_tokens": 4504,
+  "completion_tokens_details": {
+   "reasoning_tokens": 81
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEn el caso que ningún Licitante o Grupo Licitante haya presentado su Oferta Económica\nen el Tramo de Licitación A, la Concesión se adjudicará a aquel Licitante o Grupo\nLicitante que postule en el Tramo de Licitación B indicado en el artículo 3.2.2 de las\npresentes Bases de Licitación y cuyo puntaje P(i) correspondiente al Tramo de Licitación\nB calculado conforme al procedimiento establecido en el artículo 3.3 de las presentes\nBases de Licitación, haya resultado mayor.\n\nSi una vez aplicadas las reglas precedentes, se produce un empate de dos o más puntajes\nen un mismo Tramo de Licitación, la presente Concesión será adjudicada al Licitante o\nGrupo Licitante que haya obtenido la mejor puntuación en la Oferta Técnica.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes 449"
+}

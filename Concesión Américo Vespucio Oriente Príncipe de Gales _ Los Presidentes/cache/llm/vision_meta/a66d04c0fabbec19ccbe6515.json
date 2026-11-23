@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:56",
+ "costo": 0.000583,
+ "usage": {
+  "completion_tokens": 819,
+  "prompt_tokens": 4196,
+  "total_tokens": 5015,
+  "completion_tokens_details": {
+   "reasoning_tokens": 217
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nperjuicio que se deben cumplir las exigencias establecidas en el Contrato de\nConcesión.\n\nb) Controlar que se cumplan los ensayes y calidad de materiales, repuestos y elementos de\nrecambio, de acuerdo a lo indicado en el artículo 2.4.10 de las presentes Bases de\nLicitación.\n\nc) Deberá considerar el seguimiento del Plan de Conservación de las Obras y Programa\nAnual de Conservación establecidos en el artículo 1.10.5 de las Bases de Licitación.\n\nd) Disponer de una base de datos confiable y precisa, con acceso expedito cuando lo\nrequiera el Inspector Fiscal, tanto en las oficinas de éste como a través de página web,\nde acuerdo a lo establecido en el artículo 1.8.6 de las presentes Bases de Licitación.\n\ne) Implementar un Sistema de Autocontrol y Seguimiento de Gestión de la Calidad para\ncumplir con los estándares asociados al contrato, que asegure la operación en la ruta y\nla prestación de los servicios asociados en condiciones que permitan un\nfuncionamiento con seguridad para el usuario, de acuerdo a lo establecido en el artículo\n2.4.1.1 de las presentes Bases de Licitación.\n\nf) La tecnología necesaria que sustente el Plan que incorpore, como mínimo, lo siguiente,\nde acuerdo a lo establecido en el artículo 2.4.1.1 de las presentes Bases de Licitación:\n\n■ Protocolos de comunicación adecuados para el desarrollo de cada actividad.\n\n■ Arquitectura Tecnológica.\n\n■ Plataforma Tecnológica.\n\n■ Niveles de seguridad y vulnerabilidad de los sistemas.\n\n■ Características funcionales y no funcionales que permitan el seguimiento y\nauditabilidad.\n\n■ Sistemas que faciliten su adecuación en el tiempo a los requerimientos de la\nConcesión o por actualizaciones producto de la obsolescencia de los equipos.\n\n2.4.9 INFORMACIÓN ESTADÍSTICA DURANTE LA EXPLOTACIÓN\n\nPara la administración de la información relativa al proyecto de concesión, el\nConcesionario pondrá a disposición del Inspector Fiscal tanto la información que se\ndetalla en los puntos siguientes como cualquier otra que el MOP estime conveniente, en\npapel y formato digital, a través de medios y software compatibles con los utilizados por\nel Inspector Fiscal, que deberá ser compatible con el Sistema de Información Geográfico\nque éste posea. El Inspector Fiscal podrá definir formatos para la entrega de la\ninformación por parte de la Sociedad Concesionaria y posteriormente podrá modificarlo\ndurante la vigencia del contrato, sin que esa situación genere compensaciones a la\nSociedad Concesionaria.\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n411"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000533,
+ "usage": {
+  "completion_tokens": 459,
+  "prompt_tokens": 4410,
+  "total_tokens": 4869,
+  "completion_tokens_details": {
+   "reasoning_tokens": 329
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 48: Nivel de Cumplimiento del Estándar de Servicio\", \"encabezados\": [\"Valor del indicador [V AT] (%)\", \"Nivel de cumplimiento del estándar de servicio [CEi]\"], \"filas\": [[\"AT ≥ 90,0\", \"100%\"], [\"87,0 ≤ AT < 90,0\", \"AT\"], [\"85,0 ≤ AT < 87,0\", \"50%\"], [\"AT < 85,0\", \"0%\"]], \"notas\": null}]}"
+}

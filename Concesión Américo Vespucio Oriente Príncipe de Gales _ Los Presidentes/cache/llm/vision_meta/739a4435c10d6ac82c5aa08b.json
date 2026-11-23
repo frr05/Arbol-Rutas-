@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000496,
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 4410,
+  "total_tokens": 4685,
+  "completion_tokens_details": {
+   "reasoning_tokens": 158
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 55: Nivel de Cumplimiento del Estándar de Servicio\", \"encabezados\": [\"Valor del indicador [V DCT] (%)\", \"Nivel de cumplimiento del estándar de servicio [CE9]\"], \"filas\": [[\"DCT ≥ 99,5\", \"100%\"], [\"98,0 ≤ DCT < 99,5\", \"DCT\"], [\"DCT < 98,0\", \"0%\"]], \"notas\": null}]}"
+}

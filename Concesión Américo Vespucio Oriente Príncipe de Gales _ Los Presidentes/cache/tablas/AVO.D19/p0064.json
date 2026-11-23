@@ -1,0 +1,45 @@
+{
+ "documento": "AVO.D19",
+ "pagina": 64,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "TO (min)",
+    "FIA",
+    "FIM",
+    "FIB"
+   ],
+   "filas": [
+    [
+     "27",
+     "0%",
+     "0%",
+     "2%"
+    ],
+    [
+     "33",
+     "0%",
+     "3%",
+     "3%"
+    ],
+    [
+     "37",
+     "3%",
+     "5%",
+     "3%"
+    ],
+    [
+     "45",
+     "5%",
+     "5%",
+     "3%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

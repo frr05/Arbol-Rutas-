@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:37",
+ "costo": 0.000369,
+ "usage": {
+  "completion_tokens": 359,
+  "prompt_tokens": 2969,
+  "total_tokens": 3328,
+  "completion_tokens_details": {
+   "reasoning_tokens": 269
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.5\", \"operacion\": \"agrega_texto\", \"parrafos\": [\"P16\"], \"texto_nuevo\": null, \"donde_dice\": null, \"debe_decir\": \"\\u2022 Modelaci\\u00f3n de interacci\\u00f3n suelo \\u2013 estructuras.\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 167,
+ "archivo": "1_licitacion/Bases-de-Licitacion-AVOII.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 614,
+ "segundos": 5.1,
+ "fecha": "2026-11-23 11:51",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 348,
+ "frac_rara_vlm": 0.104,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n$r_K$: Corresponde al retorno al capital mensual de la Sociedad Concesionaria,\nel cual para los efectos del presente contrato será de un 0,8% mensual.\n\nPara el respaldo de la tasa de financiamiento efectivamente aplicada y el nivel de\napalancamiento, la Sociedad Concesionaria deberá anexar los contratos de\nfinanciamiento correspondientes.\n\n■ Para calcular el porcentaje de los beneficios netos esperados del negocio\nconcesionado, correspondiente a la fracción de la inversión del proyecto realizada\npor el Concesionario a la fecha de declaración del término anticipado ($VP_{Bn}$) se\naplicará la siguiente fórmula:\n\n$$VP_{Bn} = \\frac{AV \\times ITC \\times (0,13 - 0,01 \\times (I - S))}{(1 + T_d)^m}$$\n\nDonde:\n\n$AV$: Corresponde a la fracción de la inversión del proyecto a la fecha de la\ndeclaración del término anticipado y se calcula de la siguiente forma:\n\n$$AV = Min \\left\\{ \\frac{\\sum_{i=1}^{n} INV_i}{PO}; 1 \\right\\}$$\n\nEn que:\n\n$PO$: Corresponde al Presupuesto Oficial Estimado de la Obra, señalado\nen el artículo 1.4.2 de las presentes Bases de Licitación.\n\n$INV_i$: Definido anteriormente en este mismo artículo.\n\n$n$: Mes durante la Etapa de Construcción en que se declara la extinción\npor interés público, contado desde la publicación del Decreto\nSupremo de Adjudicación en el Diario Oficial.\n\n$ITC$: Corresponde al monto solicitado por el Licitante o Grupo Licitante\nAdjudicatario en su Oferta Económica, por concepto de Ingresos Totales de\nla Concesión, según lo señalado en los artículos 3.1.1, 3.2.1 y 3.2.2 de las\npresentes Bases de Licitación.\n\n$m$: Diferencia en número de meses entre el plazo máximo para la Puesta en\nServicio Provisoria de las obras indicado en el artículo 1.9.2.7 de las\npresentes Bases de Licitación, y la fecha de declaración de extinción de la\nconcesión por interés público.\n\n$S$: Factor de Subsidio solicitado por el Licitante o Grupo Licitante\nAdjudicatario en su Oferta Económica, según lo señalado en los artículos\n3.1.2, 3.2.1 y 3.2.2 de las presentes Bases de Licitación.\n\n$T_d$: Tasa de descuento ajustada por riesgo.\n\nPara lo anterior se considerará:\n\n$$T_d = TCC_n$$\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n158"
+}

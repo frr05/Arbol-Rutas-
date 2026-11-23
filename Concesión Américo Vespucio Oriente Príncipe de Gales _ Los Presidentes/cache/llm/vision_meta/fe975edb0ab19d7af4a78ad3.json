@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:53",
+ "costo": 0.000613,
+ "usage": {
+  "completion_tokens": 965,
+  "prompt_tokens": 4196,
+  "total_tokens": 5161,
+  "completion_tokens_details": {
+   "reasoning_tokens": 211
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\n2.2.2.15 SISTEMA DE CITOFONÍA Y MEGAFONÍA DE\nEMERGENCIA\n\nLa Sociedad Concesionaria deberá considerar en el Diseño del Sistema de Citofonía y\nMegafonía de Emergencia los siguientes requerimientos:\n\nRequisitos del Sistema de Citofonía de Emergencia al interior de túneles y trincheras\n\nEl sistema de Citofonía de Emergencia (Teléfonos S.O.S.) debe permitir al Centro de\nControl indicado en el artículo 2.2.2.21 de las presentes Bases de Licitación, contactar con\nel(los) usuario(s) incluso en el evento de simultaneidad de llamadas, permitiendo localizar\nla ubicación en la cual es efectuada cada una de ellas y efectuar la correspondiente\nasistencia. Los teléfonos deberán colocarse en cada una de las áreas para detención de\nemergencia para teléfonos S.O.S. así como, puntos de refugio, zonas seguras o lugares\nestratégicos en su interior; debiendo garantizar la accesibilidad universal. El\nConcesionario podrá proponer citófonos de emergencia adicionales en lugares donde\nconsidere necesario previa aprobación del Inspector Fiscal.\n\nLa Sociedad Concesionaria podrá proponer al Inspector Fiscal una ubicación alternativa\nde los teléfonos S.O.S.\n\nLos teléfonos S.O.S. deben estar instalados en casetas o estructuras que permitan su\noperación en condiciones de ruido elevado. Deberán estar impresas las instrucciones de\noperación en idiomas español e inglés en un tamaño que permita su fácil lectura en las\ncondiciones de iluminación normal de túneles y trincheras, así como en presencia de\nhumo mediante iluminación individual de emergencia. El diseño de la caseta o estructura\ndeberá ser orientado a las condiciones existentes en la operación de la concesión al\ninterior del túnel.\n\nRequisitos del Sistema de Megafonía de Emergencia al interior de túneles y trincheras\n\nEl sistema de Megafonía de Emergencia (Altoparlantes y Sirenas de Alarma) debe\npermitir al Centro de Control indicado en el artículo 2.2.2.21 de las presentes Bases de\nLicitación, advertir a los usuarios de la existencia de peligro así como brindar\ninstrucciones a los usuarios al interior de los túneles y trincheras.\n\nLos sistemas de altoparlantes deben permitir brindar instrucciones específicas a los\nusuarios en cualquier sector de los túneles, tanto simultáneamente como en sectores\nespecíficos, colocados en pares a una distancia máxima de 30 mts.\n\nLas sirenas de alarma deben estar orientadas hacia el tráfico en un ángulo tal que permita\ndisminuir los fenómenos de reverberación. La señal emitida debe ser audible y entendible\nen cualquier punto de los túneles y trincheras. Se debe considerar sirenas de potencia\najustable desde 90 dB hasta 130 dB a 1 metro de distancia, ubicadas en los arcos de las\nsalidas de emergencia.\n\nAdicionalmente, se deben considerar la instalación de 2 altoparlantes (potencia ajustable\ndesde 85 a 105 dB a 1 metro de distancia) en frente de las salidas de emergencia, situadas\nen el eje de los túneles y trincheras, una de ellas orientada en dirección del tráfico y la otra\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n242"
+}

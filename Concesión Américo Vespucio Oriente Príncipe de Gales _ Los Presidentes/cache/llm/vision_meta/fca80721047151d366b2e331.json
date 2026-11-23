@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:03",
+ "costo": 0.000545,
+ "usage": {
+  "completion_tokens": 625,
+  "prompt_tokens": 4199,
+  "total_tokens": 4824,
+  "completion_tokens_details": {
+   "reasoning_tokens": 486
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "Dirección\nGeneral de\nConcesiones\nMinisterio de\nObras Públicas\nGobierno de Chile\nN° | EMPRESAS\nAVO 2\n1 | Cintra Infraestructure SE\n2 | Vinci Hyways\n3 | Concesiones Viarias Chile S.A.\n4 | Salini - Impregilo SPA Agencia en Chile\n5 | OHL Concesiones S.A.\n6 | China Harbour Engineering Company LTD.\n7 | Sacyr Concesiones Chile SPA\n8 | Acciona Concesiones Cile Limitada\n9 | Grupo Costanera S.P.A\n10 | Astaldi SPA"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000537,
+ "usage": {
+  "completion_tokens": 594,
+  "prompt_tokens": 4185,
+  "total_tokens": 4779,
+  "completion_tokens_details": {
+   "reasoning_tokens": 286
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "truncado": false,
+ "texto": "• En letra a), donde dice:\n\n“ $FE=\\frac{NFE}{n_{i0}}*100$ ”\n\nDebe decir:\n\n“ $FE=\\frac{NFE}{n_{i0}}*100$ (1) ”\n\n• En letra b), donde dice:\n\n“ $FDOF=\\frac{NFDOF}{n_{i1}}*100$ ”\n\nDebe decir:\n\n“ $FDOF=\\frac{NFDOF}{n_{i1}}*100$ (2) ”\n\n• En letra c), donde dice:\n\n“ $FDOE=\\frac{NFDOE}{n_{i2}}*100$ ”\n\nDebe decir:\n\n“ $FDOE=\\frac{NFDOE}{n_{i2}}*100$ (3) ”\n\n31. En 2.4.6.5 “ÍNDICE DEL SERVICIO PRESTADO Y DESEMPEÑO OPERACIONAL”, se rectifica el artículo de la siguiente manera:\n\nDonde dice:\n\n“\n\n$ISP_t=\\frac{1}{3}\\sum_{j=1}^{3}NSC_j$ (6)\n\n”\n\nDebe decir:\n\n“\n\n$ISP_t=\\frac{1}{3}\\sum_{j=1}^{3}NSC_j$ (6)\n\n”\n\n32. En 2.7.1.7 “FAUNA”, se rectifica el artículo eliminando el último párrafo, cuyo texto es el siguiente:"
+}

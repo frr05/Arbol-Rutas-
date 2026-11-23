@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:52",
+ "costo": 0.000571,
+ "usage": {
+  "completion_tokens": 758,
+  "prompt_tokens": 4196,
+  "total_tokens": 4954,
+  "completion_tokens_details": {
+   "reasoning_tokens": 56
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "MINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nEn caso de perjuicio de la Sociedad Concesionaria, el MOP la compensará ya sea mediante un aumento de tarifas, un aumento en los Ingresos Totales de la Concesión (ITC), un aumento del plazo de la concesión y/o con un pago del Estado que podrá ser realizado de una sola vez o por anualidades.\n\nEl valor de los costos de operación y mantención asociados, las estimaciones de flujos vehiculares y la tasa de descuento a utilizar, serán determinados de común acuerdo entre el Concesionario y el MOP. A falta de acuerdo, total o parcial, las discrepancias podrán ser sometidas por las partes a consideración del Panel Técnico. Si la recomendación del Panel Técnico no fuese acogida por las partes, la controversia podrá ser sometida a la Comisión Arbitral o Corte de Apelaciones de Santiago según lo establecido en el artículo 36 bis de la Ley de Concesiones.\n\nPara la determinación de común acuerdo de los parámetros señalados en el párrafo anterior, las partes podrán considerar lo siguiente:\n\n• Para la determinación de los flujos y demandas vehiculares, ésta se realizará con información base común y metodologías de asignación y proyección de tráfico conocidas y de común aplicación.\n\n• La nueva inversión será considerada, para efectos de determinar el monto de compensación, como independiente de la inversión original, evaluando todos los efectos sobre los costos de inversión, de operación y mantenimiento marginales al proyecto original.\n\n• Para el caso de la tasa a aplicar para efectos de los pagos del Fisco, esta corresponderá a la tasa interna de retorno promedio, ofrecida por el Banco Central de Chile o Tesorería General de la República para sus instrumentos reajustables en moneda nacional de plazo igual al relevante, de los 3 (tres) meses anteriores a la fecha de recepción de ofertas de la licitación descrita en el artículo 1.12.3.3.2 de las presentes Bases de Licitación o la fecha de la publicación en el Diario Oficial del Decreto Supremo respectivo, lo que suceda último, más un 3,5% (tres coma cinco por ciento). La tasa se expresará en términos anuales considerando una anualidad de 365 (trescientos sesenta y cinco) días. En caso de existir instrumentos reajustables en moneda nacional de plazo igual al relevante para ambos emisores, primarán los emitidos por el Banco Central de Chile y en caso de no encontrar un plazo igual al relevante, se realizará una interpolación lineal considerando el plazo y la tasa de interés, del instrumento más cercano superiormente y del más cercano inferiormente.\n\n1.12.4 ASPECTOS TRIBUTARIOS\n\nPara efectos de lo dispuesto en el D.L. Nº 825 de 1974 y sus modificaciones posteriores, y en especial el artículo Nº 16, letras c) y h), en el presente Contrato de Concesión, se imputará un porcentaje “Pconstrucción” de los ingresos totales de explotación para pagar el precio del servicio de construcción y un porcentaje “Pexplotación” de los ingresos totales de explotación para pagar el precio del servicio de conservación, reparación y explotación.\n\nPconstrucción = 37% – 35% × S\n\nConcesión Américo Vespucio Oriente, Tramo Av.Príncipe de Gales - Los Presidentes\n172"
+}

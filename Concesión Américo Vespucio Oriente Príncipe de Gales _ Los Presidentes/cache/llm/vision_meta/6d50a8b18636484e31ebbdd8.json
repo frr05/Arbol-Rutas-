@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 12:09",
+ "costo": 0.000483,
+ "usage": {
+  "completion_tokens": 210,
+  "prompt_tokens": 4410,
+  "total_tokens": 4620,
+  "completion_tokens_details": {
+   "reasoning_tokens": 95
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.0,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 33: Nivel de Cumplimiento del Estándar de Servicio\", \"encabezados\": [\"Valor del indicador [V DEM] (%)\", \"Nivel de cumplimiento del estándar de servicio [CE6]\"], \"filas\": [[\"DEM ≥ 99,8\", \"100%\"], [\"99,5 ≤ DEM < 99,8\", \"50%\"], [\"DEM < 99,5\", \"0%\"]], \"notas\": null}]}"
+}

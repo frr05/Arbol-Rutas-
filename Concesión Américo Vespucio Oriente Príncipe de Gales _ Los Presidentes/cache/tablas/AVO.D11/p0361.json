@@ -1,0 +1,55 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 361,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 35: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V CON] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE7]"
+   ],
+   "filas": [
+    [
+     "CON ≥ 99,9",
+     "100%"
+    ],
+    [
+     "99,5 ≤ CON < 99,9",
+     "50%"
+    ],
+    [
+     "CON < 99,5",
+     "0%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 36: Exigencias para la Integridad y Funcionalidad del Sistema de Citofonía de Emergencia",
+   "encabezados": [
+    "Ei",
+    "Exigencias",
+    "Exigencias",
+    "Consideraciones"
+   ],
+   "filas": [
+    [
+     "E1",
+     "Sistema de citofonía de emergencia",
+     "Íntegro",
+     "Todos los elementos que forman parte del sistema de citofonía de emergencia deberán estar presentes, de acuerdo a lo registrado en el Sistema BIM. Los elementos deben estar íntegros con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, óxido, rayados ni incisiones, deformaciones ni pérdidas de material. Todos los elementos deben estar limpios."
+    ],
+    [
+     "E2",
+     "Sistema de citofonía de emergencia",
+     "Funcional",
+     "El sistema de citofonía de emergencia debe operar de acuerdo a los protocolos y alarmas definidos en el Proyecto de Ingeniería de Detalle. El sistema debe instruir al usuario los pasos a seguir en forma automática hasta que responde un operador. También debe dar alarmas para las situaciones que fue diseñado, sin ser un listado taxativo, las alarmas corresponden a: pulsador de llamada, indicador de alimentación, indicador de comunicación, entre otras."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

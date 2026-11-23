@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 11:57",
+ "costo": 0.000531,
+ "usage": {
+  "completion_tokens": 561,
+  "prompt_tokens": 4185,
+  "total_tokens": 4746,
+  "completion_tokens_details": {
+   "reasoning_tokens": 211
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.1,
+ "truncado": false,
+ "texto": "II. RECTIFÍQUESE la Circular Aclaratoria N°1 de las Bases de Licitación, aprobada mediante\nResolución DGOP N°147 de 15 de septiembre de 2016, de la siguiente manera:\n\n• En Rectificación N°7, se reemplaza la multa 112 por la siguiente:\n\n“\n112 | 2.2.3.13 | 30-50 | Incumplimiento de cualquiera de los requerimientos funcionales y de rendimiento para cada componente, señalados en el artículo. | Cada vez |  | Leve\n”\n\n• En Rectificación N°29, tercera viñeta, donde dice:\n\n“• En letra b), donde dice:\n\n“ $ATO_i = \\frac{LLAO}{n_3} * 1$ ” ”\n\nDebe decir:\n\n“• En letra b), donde dice:\n\n“ $ATO_i = \\frac{LLAO}{n_3} * 100$ ” ”\n\n• En Rectificación 29, décima viñeta, donde dice:\n\n“• En letra h), donde dice:\n\n“ $DCT = \\frac{NDCT}{n_9} * 1$ ” ”\n\nDebe decir:\n\n“• En letra h), donde dice:\n\n“ $DCT = \\frac{NDCT}{n_9} * 100$ ” ”\n\nIII. COMUNÍQUESE a los Licitantes y/o Grupos Licitantes, a la Oficina de Partes de la Dirección\nGeneral de Obras Públicas y a los demás Servicios que corresponda.\n\nANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE\n3"
+}

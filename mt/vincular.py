@@ -17,7 +17,7 @@ import re
 from pydantic import BaseModel
 
 from . import config, llm
-from .actos import es_acto_bases
+from .actos import TIPO_PRECAL, es_acto_bases
 from .indice import Proyecto
 from .numerales import citas, clave_numero
 from .relaciones import RE_BASES, Procesador, cita_explicita, nombre_acto
@@ -33,6 +33,8 @@ TEMAS = {
     "expropiaciones": "expropiaciones, terrenos, faja fiscal",
     "otros": "otro contenido sustantivo que no cabe en los temas anteriores",
 }
+# Temas que solo asignan las reglas (no van al prompt del LLM, así su caché no cambia)
+TEMAS_REGLA = {TIPO_PRECAL: "proceso de precalificación (sus bases y circulares, que no modifican las Bases de Licitación)"}
 RE_FORMALIDAD = re.compile(r"^\s*(VISTOS?|CONSIDERANDO|TENIENDO PRESENTE)\b", re.I)
 MODELOS = [m.strip() for m in config.env(
     "LLM_MODELOS_CLASIFICAR", "qwen/qwen3.7-flash,deepseek/deepseek-chat-v3.1").split(",") if m.strip()]
@@ -88,7 +90,7 @@ def _normalizar(destino: str, claves: set[str]) -> str | None:
         return "FORMALIDAD"
     if d.upper().startswith("TEMA:"):
         tema = d.split(":", 1)[1].strip().lower()
-        return f"TEMA:{tema}" if tema in TEMAS else None
+        return f"TEMA:{tema}" if tema in TEMAS or tema in TEMAS_REGLA else None
     numero = clave_numero(d.split(":", 1)[1] if d.upper().startswith("BL:") else d.split(" ")[0])
     while numero and numero not in claves and "." in numero:    # numeral inexistente (2.2.3.4) → su padre (2.2.3)
         numero = numero.rsplit(".", 1)[0]
@@ -111,6 +113,8 @@ def vincular(p: Proyecto, usar_llm: bool = True) -> list[dict]:
             destino, origen = "FORMALIDAD", "regla:ajeno"
         elif RE_FORMALIDAD.match(texto):
             destino, origen = "FORMALIDAD", "regla:vistos"
+        elif acto["tipo"] == TIPO_PRECAL:      # cita numerales de SUS bases, no de las de licitación
+            destino, origen = f"TEMA:{TIPO_PRECAL}", "regla:precalificacion"
         else:
             refs = [r for r in (f["refs"] or citas(texto)) if r in claves]
             explicitas = refs if circular else [r for r in refs if cita_explicita(texto, r, RE_BASES)]

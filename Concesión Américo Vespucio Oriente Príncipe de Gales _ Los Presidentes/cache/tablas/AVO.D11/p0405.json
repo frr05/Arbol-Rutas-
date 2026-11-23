@@ -1,0 +1,31 @@
+{
+ "documento": "AVO.D11",
+ "pagina": 405,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 12:09",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 57: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V FDOF] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE11]"
+   ],
+   "filas": [
+    [
+     "FDOF ≥ 99,9",
+     "100%"
+    ],
+    [
+     "99,6 ≤ FDOF < 99,9",
+     "50%"
+    ],
+    [
+     "FDOF < 99,6",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

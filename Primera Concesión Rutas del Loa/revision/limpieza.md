@@ -7,9 +7,9 @@ Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunk
 
 | Regla | Cambios |
 |---|---:|
-| barras | 7350 |
-| numero | 824 |
-| espacios | 436 |
+| barras | 12716 |
+| numero | 851 |
+| espacios | 479 |
 | puntos_indice | 17 |
 | grado | 6 |
 
@@ -27,10 +27,10 @@ Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunk
 
 - «MINISTERIO DE HACIENDA OFICINA DE PARTES RECIBIDO SANTIAGO, 13 JUN 2012 CONTRALO» → «MINISTERIO DE HACIENDA OFICINA DE PARTES RECIBIDO SANTIAGO, 13 JUN 2012 CONTRALO»
 - «– Que la Circular Aclaratoria N°1 de las Bases de Licitación de la obra pública » → «– Que la Circular Aclaratoria N°1 de las Bases de Licitación de la obra pública »
+- «1.      Adjudicatario o Licitante Adjudicatario: El Licitante a quien se adjudiq» → «1. Adjudicatario o Licitante Adjudicatario: El Licitante a quien se adjudique el»
+- «2.      Antecedente(s) Referencial(es): Corresponden a los antecedentes entregad» → «2. Antecedente(s) Referencial(es): Corresponden a los antecedentes entregados po»
 - «31. Explotación u Operación: Comprende: (a) la Operación, Conservación, Mantenci» → «31. Explotación u Operación: Comprende: (a) la Operación, Conservación, Mantenci»
 - «Para los efectos administrativos del Contrato de Concesión, las obras a ejecutar» → «Para los efectos administrativos del Contrato de Concesión, las obras a ejecutar»
-- «Cuadro: Valor Total Garantía Explotación Sector*   Valor Total Garantía (UF) A  » → «Cuadro: Valor Total Garantía Explotación Sector* Valor Total Garantía (UF) A 120»
-- «Los Antecedentes Referenciales que serán puestos a disposición de los Licitantes» → «Los Antecedentes Referenciales que serán puestos a disposición de los Licitantes»
 
 ## grado
 

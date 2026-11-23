@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000378,
+ "usage": {
+  "completion_tokens": 678,
+  "prompt_tokens": 2425,
+  "total_tokens": 3103,
+  "completion_tokens_details": {
+   "reasoning_tokens": 473
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.7.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"PLAN DE GESTI\\u00d3N SUSTENTABLE Y EFICIENCIA ENERG\\u00c9TICA PARA LAS EDIFICACIONES DEL PROYECTO\", \"debe_decir\": \"PROGRAMAS DE GESTI\\u00d3N DE SUSTENTABILIDAD Y EFICIENCIA ENERG\\u00c9TICA PARA LAS EDIFICACIONES DEL PROYECTO (PSEE)\"}, {\"articulo\": \"2.7.3\", \"operacion\": \"elimina\", \"parrafos\": [\"P1\"]}, {\"articulo\": \"2.7.3\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [1553, 1556]}]}"
+}

@@ -1,0 +1,45 @@
+{
+ "tarea": "relaciones",
+ "modelo": "deepseek/deepseek-v4-flash",
+ "fecha": "2026-11-23 13:49",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "1.8.6.1",
+    "operacion": "agrega_parrafo",
+    "parrafos": [
+     "P5"
+    ],
+    "texto_nuevo": [
+     220,
+     222
+    ],
+    "donde_dice": null,
+    "debe_decir": null,
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.8.6.1",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P25"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "El Inspector Fiscal informará a través del Libro de Obras, el formato mediante el cual la Sociedad Concesionaria deberá entregar la información requerida en el presente artículo.",
+    "debe_decir": "El Inspector Fiscal informará a través del Libro de Obras, el formato mediante el cual la Sociedad Concesionaria deberá entregar la información requerida en el presente artículo. El Inspector Fiscal podrá modificar el formato, lo que será comunicado a través del Libro de Obras, sin que esto implique el pago de compensaciones a la Sociedad Concesionaria.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "1.8.6.1",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "P26"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "El incumplimiento de las obligaciones establecidas en el presente artículo, de los plazos señalados para la entrega de la información, así como la entrega de información con errores atribuibles a negligencia del Concesionario o con datos o antecedentes notoriamente no fidedignos, que alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión, y la reincidencia en la entrega de información incompleta hará incurrir a la Sociedad Concesionaria",
+    "debe_decir": "El incumplimiento de las obligaciones establecidas en el presente artículo, de los plazos señalados para la entrega de la información, así como la entrega de información con errores atribuibles a negligencia del Concesionario, la reincidencia en la entrega de información incompleta y la entrega de información con datos o antecedentes notoriamente no fidedignos en aquellos casos en que dichos datos o antecedentes alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión, hará incurrir a la Sociedad Concesionaria",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

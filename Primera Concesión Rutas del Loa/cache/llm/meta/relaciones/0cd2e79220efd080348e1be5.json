@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:53",
+ "costo": 0.000425,
+ "usage": {
+  "completion_tokens": 601,
+  "prompt_tokens": 3048,
+  "total_tokens": 3649,
+  "completion_tokens_details": {
+   "reasoning_tokens": 466
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.18\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P14\"], \"donde_dice\": \"no podr\\u00e1n significar un retraso en la Puesta en Servicio Provisoria de las obras. No obstante, el Concesionario podr\\u00e1\", \"debe_decir\": \"no podr\\u00e1n significar un retraso en la Puesta en Servicio Provisoria Parcial de las obras del respectivo Sector. No obstante, el Concesionario podr\\u00e1\"}]}"
+}

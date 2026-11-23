@@ -16,15 +16,15 @@
 
 | Tipo | Nodos |
 |---|---:|
-| inciso | 2528 |
-| articulo | 362 |
-| instruccion | 281 |
-| acto_posterior | 193 |
-| tabla | 157 |
-| aclaracion | 128 |
-| formalidad | 39 |
-| inciso_eliminado | 27 |
+| inciso | 2514 |
+| articulo | 361 |
+| instruccion | 280 |
+| acto_posterior | 184 |
+| tabla | 156 |
+| aclaracion | 117 |
+| inciso_eliminado | 44 |
 | capitulo | 25 |
+| formalidad | 9 |
 | parte | 6 |
 | raiz | 2 |
 | tema | 2 |
@@ -33,4 +33,4 @@
 
 ## Chunks
 
-- Total: 4478 · vigentes: 3513 · a embeber: 4140 · tablas: 157
+- Total: 4452 · vigentes: 3493 · a embeber: 4134 · tablas: 156

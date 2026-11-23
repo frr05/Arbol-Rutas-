@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:59",
+ "costo": 0.000612,
+ "usage": {
+  "completion_tokens": 1166,
+  "prompt_tokens": 3791,
+  "total_tokens": 4957,
+  "completion_tokens_details": {
+   "reasoning_tokens": 604
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"Disposici\\u00f3n final en vertederos municipales o autorizados\", \"debe_decir\": \"Disposici\\u00f3n final en vertederos municipales o rellenos sanitarios;\"}, {\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"Disposici\\u00f3n final en vertederos para residuos peligrosos.\", \"debe_decir\": \"Disposici\\u00f3n final en empresas dedicadas a la gesti\\u00f3n y tratamiento de residuos peligrosos.\"}, {\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"Disposici\\u00f3n final en botaderos para materiales inertes | Disposici\\u00f3n final en vertederos municipales o autorizados | Disposici\\u00f3n final en vertederos para residuos peligrosos\", \"debe_decir\": \"Disposici\\u00f3n final en botaderos para materiales inertes | Disposici\\u00f3n final en vertederos municipales o rellenos sanitarios | Disposici\\u00f3n final en empresas dedicadas a la gesti\\u00f3n y tratamiento de residuos peligrosos.\"}, {\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P8\"], \"texto_nuevo\": [988, 994]}, {\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P9\"], \"donde_dice\": \"empr\\u00e9stito abandonados; material de relleno para los vertederos, para lo cual\", \"debe_decir\": \"empr\\u00e9stito abandonados; material de relleno para los vertederos municipales o rellenos sanitarios, para lo cual\"}, {\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P10\", \"P11\"], \"texto_nuevo\": [1004, 1018]}]}"
+}

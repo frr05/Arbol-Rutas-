@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:50",
+ "costo": 0.000925,
+ "usage": {
+  "completion_tokens": 933,
+  "prompt_tokens": 7383,
+  "total_tokens": 8316,
+  "completion_tokens_details": {
+   "reasoning_tokens": 594
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.1.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P14\"], \"donde_dice\": \"\\u2022 Con el resultado del mapeo geol\\u00f3gico, la Sociedad Concesionaria propondr\\u00e1 al Inspector Fiscal la ubicaci\\u00f3n, tipo y profundidad de los sondajes geot\\u00e9cnicos que realizar\\u00e1 en los sectores de corte que superen los 10 m de altura. El Inspector Fiscal tendr\\u00e1 la facultad de ordenar nuevas prospecciones o modificar las prospecciones propuestas.\", \"debe_decir\": \"\\u2022 Con el resultado del mapeo geol\\u00f3gico, la Sociedad Concesionaria propondr\\u00e1 al Inspector Fiscal, a trav\\u00e9s de un informe realizado por un especialista en mec\\u00e1nica de suelos, la ubicaci\\u00f3n, tipo y profundidad de los sondajes geot\\u00e9cnicos que realizar\\u00e1 en los sectores de corte que superen los 10 m de altura. El Inspector Fiscal tendr\\u00e1 la facultad de ordenar nuevas prospecciones o modificar las prospecciones propuestas.\"}, {\"articulo\": \"2.2.2.1.2\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [], \"texto_nuevo\": [1038, 1071]}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000445,
+ "usage": {
+  "completion_tokens": 393,
+  "prompt_tokens": 3668,
+  "total_tokens": 4061,
+  "completion_tokens_details": {
+   "reasoning_tokens": 270
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.9,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"2.3.4\", \"parrafos\": [\"P15\"], \"donde_dice\": \"conforme a lo establecido punto 1.4 den el t\\u00f3pico 8.003.7 del Manual de Carreteras,\", \"debe_decir\": \"conforme a lo establecido en el punto 1.4 del t\\u00f3pico 8.003.7 del Manual de Carreteras,\"}]}"
+}

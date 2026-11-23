@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.001743,
+ "usage": {
+  "completion_tokens": 737,
+  "prompt_tokens": 15958,
+  "total_tokens": 16695,
+  "completion_tokens_details": {
+   "reasoning_tokens": 347
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.10.12\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"certificar un Plan de Autocontrol y Seguimiento de Gesti\\u00f3n de la Calidad de acuerdo a las normas\", \"debe_decir\": \"certificar un Plan de Autocontrol y Seguimiento de Gesti\\u00f3n de la Calidad para cada uno de los Sectores del proyecto definidos en el art\\u00edculo 1.3 de las presentes Bases de Licitaci\\u00f3n, de acuerdo a las normas\"}, {\"articulo\": \"1.10.12\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P4\"], \"texto_nuevo\": [1097, 1103]}, {\"articulo\": \"1.10.12\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"El DGOP no dar\\u00e1 la autorizaci\\u00f3n de Puesta en Servicio Provisoria de las obras mientras el Plan de Autocontrol y Seguimiento de Gesti\\u00f3n de Calidad no se encuentre aprobado\", \"debe_decir\": \"El DGOP no dar\\u00e1 la autorizaci\\u00f3n de la respectiva Puesta en Servicio Provisoria Parcial de las obras, mientras el respectivo Plan de Autocontrol y Seguimiento de Gesti\\u00f3n de Calidad no se encuentre aprobado.\"}, {\"articulo\": \"1.10.12\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P6\"], \"texto_nuevo\": [1112, 1118]}]}"
+}

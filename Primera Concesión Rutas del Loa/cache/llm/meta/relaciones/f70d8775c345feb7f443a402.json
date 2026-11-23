@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000729,
+ "usage": {
+  "completion_tokens": 1363,
+  "prompt_tokens": 4564,
+  "total_tokens": 5927,
+  "completion_tokens_details": {
+   "reasoning_tokens": 901
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.10.1\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [], \"texto_nuevo\": [947, 952]}, {\"articulo\": \"1.10.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"Para la autorizaci\\u00f3n de Puesta en Servicio Provisoria de las obras se proceder\\u00e1 conforme al siguiente procedimiento:\", \"debe_decir\": \"Para la autorizaci\\u00f3n de Puesta en Servicio Provisoria Parcial de las obras de un Sector, se proceder\\u00e1 conforme al siguiente procedimiento:\"}, {\"articulo\": \"1.10.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"un informe que acredite la ejecuci\\u00f3n de la totalidad de las obras y la operatividad de los servicios definidos en el art\\u00edculo 1.10.9 de\", \"debe_decir\": \"un informe que acredite la ejecuci\\u00f3n de la totalidad de las obras del Sector correspondiente y la operatividad de los servicios definidos en el art\\u00edculo 1.10.9 de\"}, {\"articulo\": \"1.10.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"al momento de la Puesta en Servicio Provisoria de las obras; adem\\u00e1s deber\\u00e1 comprobar que se hayan cumplido todas las exigencias administrativas\", \"debe_decir\": \"al momento de la Puesta en Servicio Provisoria Parcial de las obras; adem\\u00e1s deber\\u00e1 comprobar que se hayan cumplido todas las exigencias administrativas\"}, {\"articulo\": \"1.10.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P9\", \"P10\", \"P11\"], \"texto_nuevo\": [973, 994]}]}"
+}

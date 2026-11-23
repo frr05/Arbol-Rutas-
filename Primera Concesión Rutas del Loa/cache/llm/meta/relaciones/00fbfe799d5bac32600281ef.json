@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:56",
+ "costo": 0.001484,
+ "usage": {
+  "completion_tokens": 996,
+  "prompt_tokens": 12851,
+  "total_tokens": 13847,
+  "completion_tokens_details": {
+   "reasoning_tokens": 695
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P13\"], \"donde_dice\": \"12 | Tuber\\u00eda Galvanizada 20 mm | Tira/3m | 1,7280\", \"debe_decir\": \"12 | Tuber\\u00eda Galvanizada 20 mm | Tira/3m | 0,7780\"}, {\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P16\"], \"donde_dice\": \"CS14 | Suministro de Uniones GGS Cl\\u00e1sicas, D = 600 mm | N\\u00b0 | 152.810\", \"debe_decir\": \"CS14 | Suministro de Uniones GGS Cl\\u00e1sicas, D = 600 mm | N\\u00b0 | 152,810\"}, {\"articulo\": \"A3\", \"operacion\": \"agrega_texto\", \"parrafos\": [\"P16\"], \"donde_dice\": \"\", \"debe_decir\": \"CS23 | Caj\\u00f3n de Hormig\\u00f3n B = 5,0 m x H = 3,0 m | m | 92,4586\"}]}"
+}

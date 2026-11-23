@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:53",
+ "costo": 0.000877,
+ "usage": {
+  "completion_tokens": 1571,
+  "prompt_tokens": 5626,
+  "total_tokens": 7197,
+  "completion_tokens_details": {
+   "reasoning_tokens": 867
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.1.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"deber\\u00e1 entregar la Garant\\u00eda de Construcci\\u00f3n. Dicha garant\\u00eda, deber\\u00e1 estar constituida por\", \"debe_decir\": \"deber\\u00e1 entregar la Garant\\u00eda de Construcci\\u00f3n para cada uno de los Sectores del Proyecto definidos en el art\\u00edculo 1.3 de las presentes Bases de Licitaci\\u00f3n. Dicha garant\\u00eda, deber\\u00e1 estar constituida por\"}, {\"articulo\": \"1.8.1.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"El valor total de Garant\\u00eda de Construcci\\u00f3n corresponder\\u00e1 a UF 325.000 (trescientas veinticinco mil Unidades de Fomento).\", \"debe_decir\": \"El valor total de la Garant\\u00eda de Construcci\\u00f3n para cada Sector del Proyecto ser\\u00e1 el que se indica en la Tabla N\\u00ba2-a siguiente: Tabla N\\u00ba2-a: Valor Total Garant\\u00eda de Construcci\\u00f3n Sector (*) | Valor Total Garant\\u00eda (UF) A | 225.000 B | 100.000 NOTA:(*) Sectorizaci\\u00f3n definida en la Tabla N\\u00ba 1 de las presentes Bases de Licitaci\\u00f3n.\"}, {\"articulo\": \"1.8.1.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P5\"], \"texto_nuevo\": [340, 358]}, {\"articulo\": \"1.8.1.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"La Garant\\u00eda de Construcci\\u00f3n de la obra ser\\u00e1 devuelta a la Sociedad Concesionaria una vez otorgada la autorizaci\\u00f3n de Puesta en Servicio Provisoria de las obras se\\u00f1alada en el art\\u00edculo 1.9.2.7 de las presentes Bases de Licitaci\\u00f3n, siempre que se haya entregado la totalidad de la Garant\\u00eda de Explotaci\\u00f3n a conformidad del MOP,\", \"debe_decir\": \"La Garant\\u00eda de Construcci\\u00f3n de cada Sector del Proyecto ser\\u00e1 devuelta a la Sociedad Concesionaria una vez otorgada la autorizaci\\u00f3n de Puesta en Servicio Provisoria Parcial respectiva, se\\u00f1alada en el art\\u00edculo 1.9.2.7 de las presentes Bases de Licitaci\\u00f3n, siempre que se haya entregado la Garant\\u00eda de Explotaci\\u00f3n correspondiente a conformidad del MOP,\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:50",
+ "costo": 0.000495,
+ "usage": {
+  "completion_tokens": 1224,
+  "prompt_tokens": 2500,
+  "total_tokens": 3724,
+  "completion_tokens_details": {
+   "reasoning_tokens": 480
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"\\u2022 Dichas oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria.\", \"debe_decir\": \"\\u2022 Dichas oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria. En el aspecto sanitario deber\\u00e1 regirse por lo que establece el DS N\\u00ba 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo.\"}, {\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"\\u2022 Las oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria.\", \"debe_decir\": \"\\u2022 Las oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria. En el aspecto sanitario deber\\u00e1 regirse por lo que establece el DS N\\u00ba 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo.\"}, {\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P8\"], \"donde_dice\": \"\\u2022 Ambos tipos de oficinas y salas de trabajo se entregar\\u00e1n equipadas, con su mobiliario respectivo para su funcionamiento (escritorios, sillas, mesas, bibliotecas, otros) y se mantendr\\u00e1n provistas de los elementos necesarios para el funcionamiento del Inspector Fiscal. En el aspecto sanitario deber\\u00e1 regirse por lo que establece el DS N\\u00ba 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo.\", \"debe_decir\": \"\\u2022 Ambos tipos de oficinas y salas de trabajo se entregar\\u00e1n equipadas con su mobiliario respectivo para su funcionamiento (escritorios, sillas, mesas, bibliotecas, otros) y se mantendr\\u00e1n provistas de los elementos necesarios para el funcionamiento del Inspector Fiscal.\"}]}"
+}

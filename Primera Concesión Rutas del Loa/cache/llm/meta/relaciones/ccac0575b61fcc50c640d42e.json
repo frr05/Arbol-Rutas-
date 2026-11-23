@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:59",
+ "costo": 0.000396,
+ "usage": {
+  "completion_tokens": 436,
+  "prompt_tokens": 3091,
+  "total_tokens": 3527,
+  "completion_tokens_details": {
+   "reasoning_tokens": 316
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.3.1.10\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"Manual de Vallas Camineras MOP, versi\\u00f3n 2011, indicado en el art\\u00edculo 2.2.1 de\", \"debe_decir\": \"Manual de Vallas Camineras MOP, indicado en el art\\u00edculo 2.2.1 de\"}]}"
+}

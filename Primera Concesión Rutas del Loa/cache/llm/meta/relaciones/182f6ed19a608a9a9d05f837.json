@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000363,
+ "usage": {
+  "completion_tokens": 539,
+  "prompt_tokens": 2552,
+  "total_tokens": 3091,
+  "completion_tokens_details": {
+   "reasoning_tokens": 361
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.9.2.8\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P9\"], \"texto_nuevo\": [850, 855]}, {\"articulo\": \"1.9.2.8\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P11\"], \"donde_dice\": \"autorizaci\\u00f3n de la Puesta en Servicio Provisoria de las obras, el Concesionario deber\\u00e1 restituir la vialidad utilizada\", \"debe_decir\": \"autorizaci\\u00f3n de la respectiva Puesta en Servicio Provisoria Parcial de las obras, el Concesionario deber\\u00e1 restituir la vialidad utilizada\"}]}"
+}

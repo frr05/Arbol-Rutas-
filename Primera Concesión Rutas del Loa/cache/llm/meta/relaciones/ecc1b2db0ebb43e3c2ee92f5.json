@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:48",
+ "costo": 0.000639,
+ "usage": {
+  "completion_tokens": 912,
+  "prompt_tokens": 4568,
+  "total_tokens": 5480,
+  "completion_tokens_details": {
+   "reasoning_tokens": 807
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"Estudios Referenciales,\", \"debe_decir\": \"Antecedentes Referenciales,\"}, {\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [], \"texto_nuevo\": [77, 80]}]}"
+}

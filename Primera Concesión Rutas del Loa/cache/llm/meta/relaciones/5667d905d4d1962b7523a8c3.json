@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:58",
+ "costo": 0.001061,
+ "usage": {
+  "completion_tokens": 1455,
+  "prompt_tokens": 7701,
+  "total_tokens": 9156,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1068
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.8\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"calles de servicio, plaza de peaje, \\u00e1reas de servicio, etc., y de los caminos secundarios\", \"debe_decir\": \"calles de servicio, plaza de peaje, \\u00c1reas de Servicios Generales y Atenci\\u00f3n de Emergencias, Miradores, etc., y de los caminos secundarios\"}, {\"articulo\": \"2.2.2.8\", \"operacion\": \"elimina\", \"parrafos\": [\"P7\"]}, {\"articulo\": \"2.2.2.8\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P24\", \"P25\", \"P26\"], \"texto_nuevo\": [588, 591]}, {\"articulo\": \"2.2.2.8\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P28\", \"P29\", \"P30\", \"P31\", \"P32\", \"P33\"], \"texto_nuevo\": [593, 599]}, {\"articulo\": \"2.2.2.8\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P41\"], \"donde_dice\": \"antenas correspondientes para llevar a cabo la correcta comunicaci\\u00f3n. La aplicaci\\u00f3n que controla\", \"debe_decir\": \"antenas correspondientes, o bien con un sistema alternativo que cumpla con el objetivo de permitir una correcta comunicaci\\u00f3n. La aplicaci\\u00f3n que controla\"}]}"
+}

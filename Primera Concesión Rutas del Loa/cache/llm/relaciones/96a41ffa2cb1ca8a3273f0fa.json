@@ -1,0 +1,53 @@
+{
+ "tarea": "relaciones",
+ "modelo": "qwen/qwen3.7-flash",
+ "fecha": "2026-11-23 13:59",
+ "respuesta": {
+  "operaciones": [
+   {
+    "articulo": "2.2.2.17",
+    "operacion": "elimina_texto",
+    "parrafos": [
+     "[P1]"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "• Descripción de los tipos de vehículos que usan el acceso.",
+    "debe_decir": null,
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.2.2.17",
+    "operacion": "agrega_texto",
+    "parrafos": [
+     "[P1]"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "",
+    "debe_decir": "• Descripción de la tipología y frecuencia de vehículos que usan el acceso.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.2.2.17",
+    "operacion": "agrega_texto",
+    "parrafos": [
+     "[P1]"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "• Descripción de la tipología y frecuencia de vehículos que usan el acceso.",
+    "debe_decir": "• Autorizaciones de acceso a las rutas, entregadas por la Dirección de Vialidad del MOP, en caso de existir.",
+    "numero_nuevo": null
+   },
+   {
+    "articulo": "2.2.2.17",
+    "operacion": "reemplaza_texto",
+    "parrafos": [
+     "[P8]"
+    ],
+    "texto_nuevo": [],
+    "donde_dice": "..., la Sociedad Concesionaria deberá presentar para cada acceso catastrado, un proyecto de solución vial conforme a las normas e instructivos de la Dirección de Vialidad, antecedentes que deberán someterse a la aprobación...",
+    "debe_decir": "..., la Sociedad Concesionaria deberá presentar para cada acceso catastrado, un proyecto de solución vial consistente con las características geométricas y físicas de la vía proyectada, como también con las condiciones y restricciones particulares de cada uno. Estos proyectos deberán someterse a la aprobación...",
+    "numero_nuevo": null
+   }
+  ]
+ }
+}

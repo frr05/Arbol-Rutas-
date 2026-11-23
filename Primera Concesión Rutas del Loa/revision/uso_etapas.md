@@ -65,11 +65,25 @@ Solo llamadas a la red (lo que salió de caché no cuenta). Detalle por modelo e
 | 2026-11-18 23:38 | ensamblar | 0.1 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-18 23:38 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-18 23:38 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
-| | **Total** | **96.3 min** | | **1311** | **5,826,178** | **1,135,006** | **515,117** | **0.8206** |
+| 2026-11-23 13:47 | fragmentos | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 13:59 | relaciones | 11.6 min | deepseek/deepseek-v4-flash, meta:muse-spark-1.3-contributor, qwen/qwen3.7-flash | 480 | 1,904,078 | 263,904 | 190,512 | 0.2413 |
+| 2026-11-23 14:00 | vincular | 0.6 min | meta:muse-spark-1.3-contributor | 5 | 73,798 | 7,469 | 4,146 | 0.0089 |
+| 2026-11-23 14:00 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:00 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:00 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:00 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:01 | relaciones | 0.1 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:01 | vincular | 0.6 min | meta:muse-spark-1.3-contributor | 5 | 73,663 | 7,537 | 4,217 | 0.0089 |
+| 2026-11-23 14:01 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:01 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:01 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-23 14:01 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| | **Total** | **109.4 min** | | **1801** | **7,877,717** | **1,413,916** | **713,992** | **1.0797** |
 
 ## Por modelo
 
 | Modelo | Llamadas | Tokens entrada | Tokens salida | Razonamiento | US$ |
 |---|---:|---:|---:|---:|---:|
-| meta:muse-spark-1.3-contributor | 1308 | 5,813,269 | 1,124,960 | 505,594 | 0.8190 |
-| qwen/qwen3.7-flash | 3 | 12,909 | 10,046 | 9,523 | 0.0017 |
+| deepseek/deepseek-v4-flash | 1 | 4,690 | 3,661 | 3,107 | 0.0017 |
+| meta:muse-spark-1.3-contributor | 1792 | 7,845,079 | 1,381,265 | 683,061 | 1.0734 |
+| qwen/qwen3.7-flash | 8 | 27,948 | 28,990 | 27,824 | 0.0046 |

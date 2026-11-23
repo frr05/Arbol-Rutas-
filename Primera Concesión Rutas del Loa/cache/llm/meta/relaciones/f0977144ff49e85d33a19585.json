@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000244,
+ "usage": {
+  "completion_tokens": 352,
+  "prompt_tokens": 1740,
+  "total_tokens": 2092,
+  "completion_tokens_details": {
+   "reasoning_tokens": 239
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.10.11\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"fecha estimada para la solicitud de la Puesta en Servicio Provisoria de las obras. Los plazos y procedimientos\", \"debe_decir\": \"fecha estimada para la presentaci\\u00f3n de la primera solicitud de Puesta en Servicio Provisoria Parcial de las obras. Los plazos y procedimientos\"}]}"
+}

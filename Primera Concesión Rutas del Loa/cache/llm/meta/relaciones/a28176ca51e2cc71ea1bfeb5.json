@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000326,
+ "usage": {
+  "completion_tokens": 685,
+  "prompt_tokens": 1889,
+  "total_tokens": 2574,
+  "completion_tokens_details": {
+   "reasoning_tokens": 401
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.3.9\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"Para el proceso de instalaci\\u00f3n deber\\u00e1 entregar al MOP, todos los planos de Ingenier\\u00eda de Detalle con ubicaci\\u00f3n y dimensiones de los equipos, plano de planta, UPS y distribuci\\u00f3n de energ\\u00eda y datos,\", \"debe_decir\": \"Para el proceso de instalaci\\u00f3n deber\\u00e1 entregar al MOP, de acuerdo a lo se\\u00f1alado en el art\\u00edculo 2.2.2.22 de las presentes Bases de Licitaci\\u00f3n y conjuntamente con un cronograma para la instalaci\\u00f3n del Sistema de Cobro, todos los planos de Ingenier\\u00eda de Detalle con ubicaci\\u00f3n y dimensiones de los equipos, planos de planta, UPS y distribuci\\u00f3n de energ\\u00eda y datos,\"}, {\"articulo\": \"2.2.3.9\", \"operacion\": \"elimina\", \"parrafos\": [\"P5\"]}]}"
+}

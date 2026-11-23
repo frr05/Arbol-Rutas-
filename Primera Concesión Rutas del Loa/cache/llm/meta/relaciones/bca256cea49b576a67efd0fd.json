@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000316,
+ "usage": {
+  "completion_tokens": 419,
+  "prompt_tokens": 2319,
+  "total_tokens": 2738,
+  "completion_tokens_details": {
+   "reasoning_tokens": 312
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"detectar incidentes y tomar las medidas de seguridad necesarias en forma oportuna\", \"debe_decir\": \", detectar incidentes, tomar las medidas de seguridad que se requieran en forma oportuna y asegurar la coordinaci\\u00f3n necesaria con Carabineros de Chile\"}]}"
+}

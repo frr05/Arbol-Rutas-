@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000448,
+ "usage": {
+  "completion_tokens": 696,
+  "prompt_tokens": 3092,
+  "total_tokens": 3788,
+  "completion_tokens_details": {
+   "reasoning_tokens": 456
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"deber\\u00e1 cumplir con lo dispuesto en el D.S. N\\u00ba594 de 1999 del MINSAL y sus modificaciones. La Sociedad\", \"debe_decir\": \"deber\\u00e1 cumplir con lo dispuesto en el D.S. N\\u00ba594 de 1999 del MINSAL sobre Condiciones Sanitarias y Ambientales B\\u00e1sicas en los Lugares de Trabajo y el D.S. N\\u00ba148 de 2003 del MINSAL sobre Manejo de Residuos Peligrosos, seg\\u00fan corresponda, y sus modificaciones. La Sociedad\"}, {\"articulo\": \"2.7.1.11.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P4\", \"P5\"], \"texto_nuevo\": [1522, 1531]}]}"
+}

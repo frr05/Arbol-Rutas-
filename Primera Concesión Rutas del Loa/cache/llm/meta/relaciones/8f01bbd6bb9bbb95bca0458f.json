@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:49",
+ "costo": 0.000692,
+ "usage": {
+  "completion_tokens": 1549,
+  "prompt_tokens": 3827,
+  "total_tokens": 5376,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1099
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.9.1.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P12\"], \"donde_dice\": \"El Inspector Fiscal tendr\\u00e1 un plazo m\\u00e1ximo de 42 (cuarenta y dos) d\\u00edas desde la presentaci\\u00f3n de los respectivos proyectos de ingenier\\u00eda, antecedentes de expropiaci\\u00f3n, planes, programas u otros documentos se\\u00f1alados en las presentes Bases de Licitaci\\u00f3n,\", \"debe_decir\": \"El Inspector Fiscal tendr\\u00e1 un plazo m\\u00e1ximo de 42 (cuarenta y dos) d\\u00edas desde la presentaci\\u00f3n de los respectivos proyectos de ingenier\\u00eda, antecedentes de expropiaci\\u00f3n, planes, programas, DIA(s) y/o EIA(s), si proceden, con sus respectivas Adendas, y otros documentos se\\u00f1alados en las presentes Bases de Licitaci\\u00f3n,\"}, {\"articulo\": \"1.9.1.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P12\"], \"donde_dice\": \"Si en definitiva los proyectos de ingenier\\u00eda, antecedentes de expropiaci\\u00f3n, Planes, Programas y otros documentos se\\u00f1alados en las presentes Bases de Licitaci\\u00f3n, no fueren aprobados por el Inspector Fiscal,\", \"debe_decir\": \"Si en definitiva los proyectos de ingenier\\u00eda, antecedentes de expropiaci\\u00f3n, planes, programas, DIA(s) y/o EIA(s), si proceden, con sus respectivas Adendas, y otros documentos se\\u00f1alados en las presentes Bases de Licitaci\\u00f3n, no fueren aprobados por el Inspector Fiscal,\"}]}"
+}

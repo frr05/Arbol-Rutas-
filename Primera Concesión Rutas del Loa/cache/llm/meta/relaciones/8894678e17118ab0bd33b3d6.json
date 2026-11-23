@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000229,
+ "usage": {
+  "completion_tokens": 399,
+  "prompt_tokens": 1492,
+  "total_tokens": 1891,
+  "completion_tokens_details": {
+   "reasoning_tokens": 216
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.9.2.10\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"Antes de la autorizaci\\u00f3n de Puesta en Servicio Provisoria de las obras, el Concesionario debe despejar y retirar del sitio de la obra,...\", \"debe_decir\": \"Antes de la autorizaci\\u00f3n de la Puesta en Servicio Provisoria Parcial de las obras de cada Sector, el Concesionario debe despejar y retirar del sitio de la obra,...\"}, {\"articulo\": \"1.9.2.10\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [871, 872]}]}"
+}

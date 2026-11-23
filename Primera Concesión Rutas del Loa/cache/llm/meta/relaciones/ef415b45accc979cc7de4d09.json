@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000278,
+ "usage": {
+  "completion_tokens": 629,
+  "prompt_tokens": 1527,
+  "total_tokens": 2156,
+  "completion_tokens_details": {
+   "reasoning_tokens": 435
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.10.9.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"El Concesionario estar\\u00e1 obligado desde la Puesta en Servicio Provisoria de las obras hasta la extinci\\u00f3n de la concesi\\u00f3n a proporcionar, en forma gratuita a los usuarios de la v\\u00eda, los siguientes Servicios Especiales Obligatorios:\", \"debe_decir\": \"El Concesionario estar\\u00e1 obligado desde la respectiva Puesta en Servicio Provisoria Parcial de las obras de cada Sector y hasta la extinci\\u00f3n de la concesi\\u00f3n, a proporcionar, en forma gratuita a los usuarios de la v\\u00eda, los siguientes Servicios Especiales Obligatorios:\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:59",
+ "costo": 0.000334,
+ "usage": {
+  "completion_tokens": 639,
+  "prompt_tokens": 2059,
+  "total_tokens": 2698,
+  "completion_tokens_details": {
+   "reasoning_tokens": 475
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"A2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"documentos marcados con una X en la casilla denominada \\\"Acepta\\\" y/o aquellas partes de los Antecedentes Referenciales que no fueron presentados como Anteproyectos Alternativos (casilla \\\"Acepta Parcialmente\\\")\", \"debe_decir\": \"documentos marcados con una X en la casilla denominada \\u201cAcepta Totalmente\\u201d y/o aquellas partes de los Antecedentes Referenciales que no fueron presentadas como Anteproyectos Alternativos (casilla denominada \\u201cAcepta Parcialmente\\u201d)\"}]}"
+}

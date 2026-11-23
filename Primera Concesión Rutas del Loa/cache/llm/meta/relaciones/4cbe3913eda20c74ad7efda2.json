@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000247,
+ "usage": {
+  "completion_tokens": 389,
+  "prompt_tokens": 1691,
+  "total_tokens": 2080,
+  "completion_tokens_details": {
+   "reasoning_tokens": 279
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.7.1.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"y refinaci\\u00f3n, transporte, alamcenamiento, distribuci\\u00f3n y abastecimiento\", \"debe_decir\": \"y refinaci\\u00f3n, transporte, almacenamiento, distribuci\\u00f3n y abastecimiento\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:57",
+ "costo": 0.000297,
+ "usage": {
+  "completion_tokens": 669,
+  "prompt_tokens": 1633,
+  "total_tokens": 2302,
+  "completion_tokens_details": {
+   "reasoning_tokens": 534
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.10.3.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"tales como el \\u00c1rea de Servicios Generales y Atenci\\u00f3n de Emergencias y la Plaza de Peaje. Cada PSEE\", \"debe_decir\": \"tales como el \\u00c1rea de Servicios Generales y Atenci\\u00f3n de Emergencias, Miradores y la Plaza de Peaje. Cada PSEE\"}]}"
+}

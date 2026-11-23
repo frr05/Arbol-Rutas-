@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000479,
+ "usage": {
+  "completion_tokens": 455,
+  "prompt_tokens": 3876,
+  "total_tokens": 4331,
+  "completion_tokens_details": {
+   "reasoning_tokens": 304
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.1.2\", \"operacion\": \"elimina_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"\\u2022 Dadas las caracter\\u00edsticas del suelo de fundaci\\u00f3n, a objeto de analizar los efectos que en ellos puede causar la presencia de agua lluvias provenientes principalmente del invierno altipl\\u00e1nico, se deber\\u00e1n realizar ensayos de CBR (California Bearing Ratio) sumergidos, al menos, en la cantidad de 1 (un) ensayo de CBR sumergido por kil\\u00f3metro.\"}]}"
+}

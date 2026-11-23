@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:56",
+ "costo": 0.000298,
+ "usage": {
+  "completion_tokens": 648,
+  "prompt_tokens": 1685,
+  "total_tokens": 2333,
+  "completion_tokens_details": {
+   "reasoning_tokens": 508
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"La apertura de las Ofertas Econ\\u00f3micas se realizar\\u00e1 el d\\u00eda 13 de diciembre de 2012 a las 12:00 horas,\", \"debe_decir\": \"La apertura de las Ofertas Econ\\u00f3micas se realizar\\u00e1 el d\\u00eda 21 de diciembre de 2012 a las 12:00 horas,\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:53",
+ "costo": 0.000739,
+ "usage": {
+  "completion_tokens": 1208,
+  "prompt_tokens": 4969,
+  "total_tokens": 6177,
+  "completion_tokens_details": {
+   "reasoning_tokens": 841
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.2.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P11\"], \"donde_dice\": \"P\\u00fablicos Existentes que conduzcan fluidos; como las de alcantarillado de agua potable y de aguas lluvias, los gasoductos,\", \"debe_decir\": \"P\\u00fablicos Existentes que conduzcan fluidos como los de alcantarillado, agua potable, aguas lluvias, los gasoductos,\"}, {\"articulo\": \"1.2.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P31\"], \"donde_dice\": \"desde la Autorizaci\\u00f3n de Puesta en Servicio Provisoria de la totalidad de las Obras hasta el final de la Concesi\\u00f3n y que se encuentra regulada\", \"debe_decir\": \"desde la Autorizaci\\u00f3n de la primera Puesta en Servicio Provisoria Parcial de las obras hasta el final de la Concesi\\u00f3n y que se encuentra regulada\"}, {\"articulo\": \"1.2.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [], \"texto_nuevo\": [125, 126]}, {\"articulo\": \"1.2.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [], \"texto_nuevo\": [128, 131]}, {\"articulo\": \"1.2.2\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [], \"texto_nuevo\": [133, 146]}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000298,
+ "usage": {
+  "completion_tokens": 397,
+  "prompt_tokens": 2187,
+  "total_tokens": 2584,
+  "completion_tokens_details": {
+   "reasoning_tokens": 276
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"la Direcci\\u00f3n de Vialidad, la Asesor\\u00eda, empresas externas u otro medio, podr\\u00e1 inspeccionar\", \"debe_decir\": \"la Direcci\\u00f3n de Vialidad y/o la Asesor\\u00eda, podr\\u00e1 inspeccionar\"}]}"
+}

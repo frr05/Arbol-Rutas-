@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:57",
+ "costo": 0.001958,
+ "usage": {
+  "completion_tokens": 2698,
+  "prompt_tokens": 14180,
+  "total_tokens": 16878,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1489
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 13.1,
+ "texto": "{\"operaciones\": [{\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P4\"], \"donde_dice\": \"A7 | 1.9.2.6 | 350-490 | Incumplimiento en los plazos m\\u00e1ximos de los porcentajes m\\u00ednimos de avance se\\u00f1alados en el art\\u00edculo. | Cada vez\", \"debe_decir\": \"A7 | 1.9.2.6 | 350-490 | Incumplimiento de los porcentajes m\\u00ednimos de avance en los plazos m\\u00e1ximos se\\u00f1alados en el art\\u00edculo. | Cada vez |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P5\"], \"donde_dice\": \"A13 | 2.7.1 | 350-490 | Incumplimiento de las obligaciones se\\u00f1aladas en el art\\u00edculo, as\\u00ed como no implementar el Plan de Manejo Ambiental y Territorial. | Cada vez |\", \"debe_decir\": \"A13 | 2.7.1 | 350-490 | La no implementaci\\u00f3n de las medidas del Plan de Manejo Ambiental y Territorial M\\u00ednimo. | Cada vez |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P7\"], \"donde_dice\": \"A36 | 2.7.2 | 350-490 | Incumplimiento de las obligaciones se\\u00f1aladas en el art\\u00edculo, as\\u00ed como no implementar el Plan de Manejo Ambiental y Territorial. | Cada vez |\", \"debe_decir\": \"A36 | 2.7.2 | 350-490 | La no implementaci\\u00f3n de las medidas del Plan de Manejo Ambiental y Territorial M\\u00ednimo. | Cada vez |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P11\"], \"donde_dice\": \"B34 | 2.3.5 | 80-100 | Incumplimiento de los plazos establecidos en el art\\u00edculo. | Cada d\\u00eda\", \"debe_decir\": \"B34 | 2.3.5 | 80-100 | Incumplimiento de los plazos establecidos en el art\\u00edculo. | Cada d\\u00eda |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P17\"], \"donde_dice\": \"B72 | 2.4.3.1 | 80-100 | Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo. | Cada vez |\", \"debe_decir\": \"B72 | 2.4.3.1 | 80-100 | Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo, que no tenga asociada una multa espec\\u00edfica. | Cada vez |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P20\"], \"donde_dice\": \"B105 | 1.8.17 | 150-200 | El incumplimiento de la obligaci\\u00f3n se\\u00f1alada en el art\\u00edculo y/o del pago que corresponda. | Cada vez\", \"debe_decir\": \"B105 | 1.8.17 | 250-300 | El incumplimiento de la obligaci\\u00f3n se\\u00f1alada en el art\\u00edculo y/o del pago que corresponda. | Cada vez |\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P26\"], \"donde_dice\": \"C51 | 2.4.3.2 | 6-10 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el estado del Equipamiento Estad\\u00edstico de Peso, una vez vencido el plazo de restauraci\\u00f3n. | Cada d\\u00eda |\", \"debe_decir\": \"C51 | 2.4.3.2 | 6-10 | Incumplimiento por parte de la Sociedad Concesionaria del umbral exigido para el estado del Equipo Estad\\u00edstico de Peso, una vez vencido el plazo de restauraci\\u00f3n. | Cada d\\u00eda |\"}, {\"operacion\": \"elimina_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P17\"], \"donde_dice\": \"B68 | 2.2.3.2 | 80-100 | El incumplimiento de lo indicado en el art\\u00edculo. | Cada Vez |\"}, {\"operacion\": \"elimina_texto\", \"articulo\": \"1.8.11\", \"parrafos\": [\"P18\"], \"donde_dice\": \"B81 | 2.7.2 | 80-100 | El incumplimiento de los plazos establecidos en el art\\u00edculo. | Cada d\\u00eda |\"}]}"
+}

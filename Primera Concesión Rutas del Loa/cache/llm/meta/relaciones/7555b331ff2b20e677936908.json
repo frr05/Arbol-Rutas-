@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:59",
+ "costo": 0.000519,
+ "usage": {
+  "completion_tokens": 638,
+  "prompt_tokens": 3915,
+  "total_tokens": 4553,
+  "completion_tokens_details": {
+   "reasoning_tokens": 351
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.7.1.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P1\"], \"texto_nuevo\": [949, 954]}, {\"articulo\": \"2.7.1.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [956, 960]}, {\"articulo\": \"2.7.1.11\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"donde_dice\": \"as\\u00ed como de la obligaci\\u00f3n de ingresar al SEIA el(los) proyecto(s) relativos a la explotaci\\u00f3n de empr\\u00e9stitos y plantas de producci\\u00f3n de materiales cuando proceda,\", \"debe_decir\": \"as\\u00ed como de la obligaci\\u00f3n de ingresar al SEIA el(los) proyecto(s) relativos a la instalaci\\u00f3n de faenas, la explotaci\\u00f3n de empr\\u00e9stitos, las escombreras o botaderos y plantas de producci\\u00f3n de materiales cuando proceda,\"}]}"
+}

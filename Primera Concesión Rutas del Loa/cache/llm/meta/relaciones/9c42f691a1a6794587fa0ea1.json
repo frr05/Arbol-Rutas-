@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:51",
+ "costo": 0.000635,
+ "usage": {
+  "completion_tokens": 1233,
+  "prompt_tokens": 3885,
+  "total_tokens": 5118,
+  "completion_tokens_details": {
+   "reasoning_tokens": 890
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.3.6.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P22\"], \"donde_dice\": \"Interfaz con el subsistema de detecci\\u00f3n/clasificaci\\u00f3n.\", \"debe_decir\": \"Interfaz con el subsistema de detecci\\u00f3n/clasificaci\\u00f3n de veh\\u00edculos.\"}, {\"articulo\": \"2.2.3.6.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P30\"], \"donde_dice\": \"Subsistema autom\\u00e1tico de clasificaci\\u00f3n de veh\\u00edculos\", \"debe_decir\": \"Subsistema de detecci\\u00f3n / clasificaci\\u00f3n de veh\\u00edculos\"}, {\"articulo\": \"2.2.3.6.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P38\"], \"donde_dice\": \"Subsistema autom\\u00e1tico de detecci\\u00f3n de discrepancias o de fiscalizaci\\u00f3n\", \"debe_decir\": \"Subsistema de discrepancias\"}, {\"articulo\": \"2.2.3.6.3\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P38\"], \"texto_nuevo\": [1195, 1198]}]}"
+}

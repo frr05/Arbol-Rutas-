@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:54",
+ "costo": 0.000622,
+ "usage": {
+  "completion_tokens": 1761,
+  "prompt_tokens": 2695,
+  "total_tokens": 4456,
+  "completion_tokens_details": {
+   "reasoning_tokens": 614
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"[P3]\"], \"donde_dice\": \"Superficie m\\u00ednima de 50 m\\u00b2 con un ba\\u00f1o.\", \"debe_decir\": \"Superficie m\\u00ednima de 100 m\\u00b2.\"}, {\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"[P3]\"], \"donde_dice\": \"Dichas oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria. En el aspecto sanitario deber\\u00e1 regirse por lo que establece el DS N\\u00ba 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo\", \"debe_decir\": \"Dichas oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, servicios higi\\u00e9nicos, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria. En los aspectos sanitarios y ambientales deber\\u00e1 aplicarse lo dispuesto en el DS N\\u00b0 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo.\"}, {\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"[P5]\"], \"donde_dice\": \"La oficina que se ubique en la instalaci\\u00f3n de faena principal, tendr\\u00e1 una superficie m\\u00ednima de 200 m\\u00b2 con dos ba\\u00f1os, ubicada en un lugar a convenir con el Inspector Fiscal. Esta oficina deber\\u00e1 considerar como m\\u00ednimo una sala de reuniones para 20 personas.\", \"debe_decir\": \"La oficina que se ubique en la instalaci\\u00f3n de faena principal, tendr\\u00e1 una superficie m\\u00ednima de 200 m\\u00b2, ubicada en un lugar a convenir con el Inspector Fiscal. Esta oficina deber\\u00e1 considerar, como m\\u00ednimo, una sala de reuniones para 20 personas.\"}, {\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"[P7]\"], \"donde_dice\": \"Las oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria. En el aspecto sanitario deber\\u00e1 regirse por lo que establece el DS N\\u00ba 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo\", \"debe_decir\": \"Las oficinas deber\\u00e1n estar dotadas de agua potable, alcantarillado, calefacci\\u00f3n, aire acondicionado, servicios higi\\u00e9nicos, l\\u00edneas telef\\u00f3nicas y energ\\u00eda, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria. En los aspectos sanitarios y ambientales deber\\u00e1 aplicarse lo dispuesto en el DS N\\u00ba 594 de 1999 del MINSAL, que aprueba el Reglamento sobre condiciones sanitarias y ambientales b\\u00e1sicas en los lugares de trabajo.\"}, {\"articulo\": \"1.9.2.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"[P9]\"], \"donde_dice\": \"Las oficinas deber\\u00e1n contar con un equipo de generaci\\u00f3n el\\u00e9ctrica y tel\\u00e9fono satelital o similar, debidamente instalados y operativos, que permitan mantener el funcionamiento normal de las instalaciones del Inspector Fiscal en caso de suceder desastres naturales o similares.\", \"debe_decir\": \"Las oficinas deber\\u00e1n contar con un equipo de generaci\\u00f3n el\\u00e9ctrica y tel\\u00e9fono satelital, debidamente instalados y operativos, que permitan mantener el funcionamiento normal de las instalaciones del Inspector Fiscal en caso de suceder desastres naturales o similares, cuyos costos ser\\u00e1n de cargo de la Sociedad Concesionaria.\"}]}"
+}

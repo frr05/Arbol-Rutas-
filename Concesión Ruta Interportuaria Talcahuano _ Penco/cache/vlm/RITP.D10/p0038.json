@@ -1,0 +1,27 @@
+{
+ "documento": "RITP.D10",
+ "pagina": 38,
+ "archivo": "4_modificacion_obras_convenios/Convenio-1-Interportuaria.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 27,
+ "segundos": 6.1,
+ "fecha": "2026-11-11 11:56",
+ "motivos": "todas",
+ "calidad_ocr": {
+  "n_palabras": 8,
+  "conf_media": 0.907,
+  "frac_baja": 0.125,
+  "frac_rara": 0.0,
+  "tinta": 0.0051
+ },
+ "n_palabras_vlm": 8,
+ "frac_rara_vlm": 0.0,
+ "similitud": 0.875,
+ "truncado": false,
+ "texto_ocr": "ANEXO NP? 2\nDESCRIPCION DE LAS NUEVAS INVERSIONES",
+ "texto_vlm": "ANEXO Nº 2\n\nDESCRIPCION DE LAS NUEVAS INVERSIONES"
+}

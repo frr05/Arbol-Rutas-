@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.000544,
+ "usage": {
+  "completion_tokens": 622,
+  "prompt_tokens": 4196,
+  "total_tokens": 4818,
+  "completion_tokens_details": {
+   "reasoning_tokens": 10
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "truncado": false,
+ "texto": "• Cada Punto de Cobro deberá tener la capacidad de procesar un mínimo de 2.500 vehículos/hora por pista en cobro dinámico no canalizado.\n\n• Se deberá considerar la prueba de eficiencia para una lista de TAG o Transponder válidos y una lista de TAG o Transponder inhabilitados, robados o no devueltos de 2.000.000 de TAG.\n\n- Subsistema de Identificación Automática de Vehículos (AVI)\n\n• La precisión medida del subsistema deberá ser superior al 99.9%, independientemente de las condiciones de tráfico. Deberá estar diseñado para funcionar con alta densidad de tráfico, con tráfico lento de vehículos casi tocándose los parachoques, en casos de vehículos que realicen maniobras de cambios de pista bajo el pórtico y en escenarios en que los vehículos se encuentren circulando a una alta velocidad y muy próximos unos de otros.\n\n• Los Transponders deberán tener un MTBF de 340.000 horas y una vida útil mínima de 5 años.\n\n- Subsistema de Detección y Clasificación Vehicular\n\n• Deberá tener una exactitud igual o superior al 90% para situaciones independientes de las condiciones de tráfico y velocidades superiores a los 160 km/hora. Para aplicaciones de una sola pista o de varias pistas, tanto para condiciones Abiertas como Cerradas.\n\n• Deberán indicarse las condiciones de rendimiento especificadas bajo todas las condiciones ambientales que puedan existir en la ruta, tales como nieve, lluvia, neblina, humo y pleno sol. Todo el subsistema deberá estar diseñado para operación bajo las condiciones climáticas típicas de la zona geográfica en que se encuentra el Área de Concesión.\n\n• Detección de Vehículos: deberá tener una precisión de detección superior al 99,9%.\n\n• Resolución de Espaciado: deberá distinguir entre dos vehículos que viajan hasta a 100 km/hr con el segundo vehículo 0,6 m. detrás del primero, con un mínimo de 25 cm a 40 km/hr\n\n• Detección de Barra de Remolque: deberá ser capaz de detectar una barra de remolque de 5 cm. de ancho entre un vehículo y un remolque separados por un mínimo de 61 cm. para velocidades de hasta 160 km por hora.\n\n• Espaciado Paralelo de los Vehículos: deberá distinguir entre vehículos que viajan paralelos con una separación mínima de 50 cm a 60 km/hr y de 1,0 m para 100 km/hr.\n\n• Detección bajo cruce: deberá ser capaz de detectar correctamente vehículos que se muevan con un ángulo de +/- 40° de su eje central a 60 km/hr y de +/- 10° para 160 km/hr.\n\n• Detección de Inicio del Vehículo: deberá proporcionar un disparador de detección del parachoques delantero para obtener automáticamente una imagen de la placa de patente del vehículo."
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:15",
+ "costo": 0.000504,
+ "usage": {
+  "completion_tokens": 429,
+  "prompt_tokens": 4185,
+  "total_tokens": 4614,
+  "completion_tokens_details": {
+   "reasoning_tokens": 219
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.6,
+ "truncado": false,
+ "texto": "3. COMUNÍQUESE la presente Resolución al Licitante Adjudicatario OHL Concesiones Chile S.A. a la Coordinación\nde Concesiones de Obras Públicas, a la División de Construcción y División de Explotación de la Coordinación de\nConcesiones de Obras Públicas, a la División Jurídica de la Coordinación de Concesiones de Obras Públicas, a la\nDivisión de Administración y Finanzas de la Coordinación de Concesiones de Obras Públicas a la Fiscalía MOP, al\nInspector Fiscal de la obra y demás servicios que corresponda.\n\nANÓTESE Y COMUNÍQUESE\n\nJUAN MANUEL SÁNCHEZ MEDIOLI\nDirector General de Obras Públicas\nMINISTERIO DE OBRAS PÚBLICAS\n\nANDRÉS PARDO ÁLVAREZ\nJefe División General\nde Obras Públicas\nDirección General de Obras Públicas\n\nN° Proceso 10173455 /\n\nPágina 4 de 4"
+}

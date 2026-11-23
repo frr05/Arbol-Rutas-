@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:43",
+ "costo": 0.001896,
+ "usage": {
+  "completion_tokens": 1409,
+  "prompt_tokens": 16147,
+  "total_tokens": 17556,
+  "completion_tokens_details": {
+   "reasoning_tokens": 692
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[PCNP-2.D37.F0021]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0022]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0023]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0024]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0025]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D37.F0026]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D37.F0027]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D37.F0028]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D37.F0029]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D37.F0030]\", \"destino\": \"BL:1.8.1.1\"}, {\"fragmento\": \"[PCNP-2.D37.F0031]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D37.F0032]\", \"destino\": \"TEMA:multas\"}, {\"fragmento\": \"[PCNP-2.D37.F0034]\", \"destino\": \"BL:1.9.2.7\"}, {\"fragmento\": \"[PCNP-2.D37.F0035]\", \"destino\": \"BL:1.9.2.11\"}, {\"fragmento\": \"[PCNP-2.D37.F0036]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0037]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0038]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0039]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0040]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0041]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0042]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0043]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0044]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D37.F0045]\", \"destino\": \"TEMA:multas\"}, {\"fragmento\": \"[PCNP-2.D37.F0047]\", \"destino\": \"TEMA:regimen_economico\"}]}"
+}

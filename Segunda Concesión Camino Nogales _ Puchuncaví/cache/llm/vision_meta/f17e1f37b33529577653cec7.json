@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.000646,
+ "usage": {
+  "completion_tokens": 1130,
+  "prompt_tokens": 4196,
+  "total_tokens": 5326,
+  "completion_tokens_details": {
+   "reasoning_tokens": 615
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "incluye la representación gráfica métrica georreferenciada del objeto concesionado y de los\nelementos viales que lo componen.\n\nEl incumplimiento de la obligación de mantener actualizado el EFD en la forma y plazo\nprevistos en este artículo dará lugar a la aplicación de la multa que se establezca de\nconformidad con lo dispuesto en el artículo 1.8.11 de las presentes Bases de licitación.\n\n2.2.7 PRESENTACIÓN DE LOS PROYECTOS DE INGENIERÍA\nDE DETALLE\n\nLa presentación de los Proyectos de Ingeniería de Detalle que deberá desarrollar el\nConcesionario según lo indicado en el artículo 1.9.1.1 de las presentes Bases de Licitación,\ndeberá regirse por las recomendaciones contenidas en el Manual de Carreteras, Volumen 2, y\nrespetar los requerimientos técnicos de los organismos competentes para el caso de los\nProyectos Complementarios como Iluminación, Puentes, Estructuras, Agua Potable,\nAlcantarillado de Aguas Servidas, Alcantarillado de Aguas Lluvia, Electricidad,\nTelecomunicaciones, Gas, y cualquier otro servicio que deba ser proyectado en el contexto del\nContrato de Concesión.\n\nLos planos y documentos deberán incluir todos los proyectos de detalle que fueran necesarios\npara llevar a cabo en forma correcta la construcción de las obras.\n\nEn términos generales, los documentos que formarán parte del Proyecto de Ingeniería de\nDetalle son:\n\na) Volumen 1: Memoria\nEntre otros aspectos, deberá incluir:\n\n• Descripción del área de emplazamiento del trazado.\n• Descripción de las obras a ejecutar, del diseño geométrico, del diseño de pavimentos,\netc.\n• Memorias de cálculo.\n• Cuadro de Rectas, Curvas y Parámetros de Diseño en Planta.\n• Elementos Principales de la Rasante en Alzado.\n• Sistema de Cobro de Peaje.\n\nb) Volumen 2: Ingeniería Básica\nEntre otros aspectos, deberá incluir:\n\n• Toda la información de terreno y gabinete de topografía, mecánica de suelos,\ngeotécnia, hidrología e hidráulica, etc.\n• En cuanto al informe de Aspectos Topográficos, éste deberá estar compuesto por:\n\n*Memoria\n\nLa memoria debe contemplar al menos lo siguiente:\n\n➢ Resumen\nSe deberá incluir una breve descripción del área del proyecto y del trabajo realizado.\n\n➢ Desarrollo del Informe\n\n292"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000566,
+ "usage": {
+  "completion_tokens": 624,
+  "prompt_tokens": 4410,
+  "total_tokens": 5034,
+  "completion_tokens_details": {
+   "reasoning_tokens": 443
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N°63: Costos por desempeño operacional insuficiente\", \"encabezados\": [\"Rango ISPt,n\", \"Rango ISPt,n\", \"Rango ISPt,n\", \"Rango de CDOt,n [UF]\"], \"filas\": [[\"0.98\", \"< ISPt,n \\u2264\", \"1\", \"0\"], [\"0,940\", \"< ISPt,n \\u2264\", \"0,980\", \"-1.200; -700\"], [\"0,90\", \"< ISPt,n \\u2264\", \"0,940\", \"-1.800; -1.200\"], [\"--\", \"< ISPt,n \\u2264\", \"0,90\", \"-2.400; -1.800\"]], \"notas\": null}]}"
+}

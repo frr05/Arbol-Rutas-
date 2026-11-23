@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:00",
+ "costo": 0.000458,
+ "usage": {
+  "completion_tokens": 194,
+  "prompt_tokens": 4196,
+  "total_tokens": 4390,
+  "completion_tokens_details": {
+   "reasoning_tokens": 135
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "Ministerio de\nObras Públicas\n\nGobierno de Chile\n\nBASES DE LICITACIÓN\nRELICITACIÓN CONCESIÓN CAMINO\nNOGALES-PUCHUNCAVÍ\n\nNoviembre 2015\nSantiago - Chile"
+}

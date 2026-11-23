@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:36",
+ "costo": 0.000427,
+ "usage": {
+  "completion_tokens": 505,
+  "prompt_tokens": 3255,
+  "total_tokens": 3760,
+  "completion_tokens_details": {
+   "reasoning_tokens": 357
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.3.3.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P36\"], \"donde_dice\": \"Los veh\\u00edculos se\\u00f1alados anteriormente deber\\u00e1n estar pintados con colores vistosos que los identifiquen con la Sociedad Concesionaria y\", \"debe_decir\": \"Los veh\\u00edculos se\\u00f1alados en el presente art\\u00edculo, deber\\u00e1n estar pintados con colores vistosos que los identifiquen con la Sociedad Concesionaria y\"}]}"
+}

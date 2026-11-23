@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.000676,
+ "usage": {
+  "completion_tokens": 1284,
+  "prompt_tokens": 4196,
+  "total_tokens": 5480,
+  "completion_tokens_details": {
+   "reasoning_tokens": 698
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "En el desarrollo del informe se deberá incluir lo siguiente:\n\n– Descripción del sector (o área) levantado, indicando sus características más\nrelevantes.\n– Descripción detallada del trabajo en terreno y gabinete.\n– Trabajo realizado y metodología empleada, con indicación de las precisiones\nalcanzadas.\n– Sistema de referencia y datos principales del levantamiento, ligazón.\n– Cálculo y cierre de Sistema de Transporte de Coordenadas.\n– Resultado de la verificación de la altimetría y planimetría (Autocontrol).\n– Listado completo de coordenadas finales incluyendo el cálculo y compensación.\n– Monografía de cada uno de los puntos de la red de apoyo, de las estaciones de la\npoligonal y de los puntos de apoyo terrestre. También se agregarán los valores de\nlas tres coordenadas.\n– Resultados de la Verificación por Muestreo de Trabajos Topográficos\n– Certificado en original del vértice geodésico GPS del IGM con las coordenadas\noficiales.\n\nEl listado de coordenadas finales de las líneas bases, se debe entregar acompañado\nde los siguientes datos: Coordenadas Geodésicas y UTM en WGS-84, coordenadas\nPlanas PLT, Azimut Plano PLT y Distancias Planas.\n\n*Planos y Documentos\n\nLos antecedentes preparados y recabados en los puntos anteriores, deberán\nentregarse de la siguiente forma:\n\n– Plano de ubicación a escala 1:5.000 que registre hitos importantes del sector en\nestudio.\n– Planos de Levantamiento Topográfico según escala requerida, que incluyan la\nrestitución y su complementación topográfica, impreso en formato ISO A1 en\npapel bond y en 2 copias reducidas al 50% en tamaño ISO A3 a color. Además se\ndeberán entregar sus archivos en formato DWG.\n\n*Anexos\n\nComo anexos al informe, se entregarán los antecedentes correspondientes al cierre\ndel replanteo contra el sistema de transporte utilizado, listado de coordenada\nfinales, cotas, listados de archivos, observaciones, puntos coordenados, vectores,\ntiempos de medición, etc.\n\nDicho informe se deberá entregar impreso y en respaldo magnético o digital.\n\n• Desarrollo de los Estudios Geotécnicos, según el alcance especificado en 2.506.103 del\nManual de Carreteras, Volumen N° 2.\n• Información de tránsito recopilada de otros estudios.\n• Empréstito y botaderos.\n\nc) Volumen 3: Especificaciones Técnicas\n\nDeberán incluirse las especificaciones técnicas separadas por especialidad (viales,\nestructuras, iluminación, edificación, servicios, etc.); los perfiles y obras tipo.\n\nd) Volumen 4: Planos de proyecto\n\n293"
+}

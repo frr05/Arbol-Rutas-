@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:07",
+ "costo": 0.000603,
+ "usage": {
+  "completion_tokens": 919,
+  "prompt_tokens": 4196,
+  "total_tokens": 5115,
+  "completion_tokens_details": {
+   "reasoning_tokens": 286
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "2.2.3.6.2 FUNCIONALIDADES DE LOS PUNTOS DE COBRO\nEl sistema deberá disponer de funcionalidades que permitan monitorear en todo momento el\nestado y actividad de los Puntos de Cobro y todos los subsistemas asociados a éste que se\ndetallan más adelante.\n\nAsimismo, el Servidor de los Puntos de Cobro deberá contemplar el manejo de alarmas y todo\nlo necesario para el correcto funcionamiento y operación del sistema.\n\nLa aplicación deberá contener las facilidades de configurar Puntos de Cobro para la captura\nde imágenes de todos los vehículos durante un tiempo limitado, o en forma periódica.\nTambién, deberá facilitar la captura de imágenes para un TAG o Transponder específico o\npara un grupo de ellos. Las transacciones que se procesen durante estas tareas deberán ser\nmarcadas para su posterior identificación por los procesos exclusivos para esta funcionalidad.\nEn todo caso, las transacciones marcadas deberán ser tratadas como transacciones normales\npor el sistema.\n\nLa Sociedad Concesionaria deberá entregar facilidades para que el MOP pueda procesar la\ninformación por clase de vehículo, TAG o Transponder, Puntos de Cobro, etc. de manera de\nobtener la información buscada, para estos efectos las aplicaciones deberán contemplar\nflexibilidad en los parámetros de ingreso, tanto para la selección de parámetros de búsqueda\ncomo en la emisión de los informes.\n\n2.2.3.6.3 CAPACIDAD DE LOS PUNTOS DE COBRO\nLos Puntos de Cobro deberán tener la capacidad de permitir el flujo libre en el ancho total de\nla ruta. Adicionalmente deberá asegurar la captura de datos suficientes de los posibles\ninfractores frente a la presencia de cualquier situación.\n\nLa Tecnología de Cobro de Peaje Electrónico deberá ser capaz de detectar vehículos, al\nmenos, en las siguientes situaciones:\n\n• Vehículos equipados con TAG o Transponders con clase correcta, entendiéndose por tal,\nel TAG o Transponder homologado cuya clase corresponde a la del vehículo detectado.\n\n• Vehículos equipados con TAG o Transponders con clase incorrecta, entendiéndose por\ntal, el TAG o Transponder homologado cuya clase no corresponde a la del vehículo\ndetectado.\n\n• Vehículos equipados con TAG o Transponders con problemas técnicos, entendiéndose\npor tal, el TAG o Transponder homologado que se encuentre técnicamente deficiente o\ncon desperfecto.\n\n• Vehículos equipados con TAG o Transponders inhabilitados, entendiéndose por tal, el\nTAG o Transponder homologado que ha sido inhabilitado por la Sociedad\nConcesionaria producto de incumplimientos en el pago.\n\n• Vehículos con TAG o Transponders no homologados, entendiéndose por tal, el TAG o\nTransponder que no cumple con el estándar técnico ST1- Sistemas de Cobro\nElectrónico y Otras Aplicaciones: “Especificación para la Interoperabilidad en la\nTransacción Antena- Transponder”."
+}

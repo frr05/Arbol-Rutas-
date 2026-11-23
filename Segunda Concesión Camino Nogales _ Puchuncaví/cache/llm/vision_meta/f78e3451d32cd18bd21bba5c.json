@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:10",
+ "costo": 0.000589,
+ "usage": {
+  "completion_tokens": 849,
+  "prompt_tokens": 4196,
+  "total_tokens": 5045,
+  "completion_tokens_details": {
+   "reasoning_tokens": 278
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "Método de Constatación [MC6]: corresponde a los resultados mensuales obtenidos del\nestudio de coherencia de respuesta descrito en los párrafos precedentes.\n\nf) Estándar de servicio [ES7]: que la página web se encuentre disponible, a lo menos en un\n99,5% de los minutos del mes.\n\nIndicador 7 [I7]: porcentaje mensual de disponibilidad de la página web [DPW].\n\nEl indicador será calculado por la siguiente ecuación:\n\nDPW = MDPW / n7 *100\n\ndonde:\n\nMDPW : Es la suma de los minutos en que la página web se encuentra\ndisponible, durante el mes “j”.\n\nn7 : Es el total de minutos del mes “j”.\n\nPara determinar el valor de este indicador el Concesionario contratará a su entero cargo,\ncosto y responsabilidad, un servicio de monitoreo. Este servicio deberá ser contratado\nmediante licitación abierta usando términos de referencia que deben ser aprobados por el\nInspector Fiscal. El servicio de monitoreo deberá ser contratado por un periodo inicial de\n2 años con renovaciones automáticas por periodos anuales sujeto a que el Concesionario y\nel Inspector Fiscal no manifiesten opinión en contrario con una anticipación mayor a 6\nmeses de la fecha de término o renovación aplicables.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará\n“valor del indicador DPW” [V DPW] y será expresado con un decimal. A partir del valor\nde este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del\nestándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 99,5%, entonces, el estándar de\nservicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es\nigual o superior a 98,0% y a su vez inferior al 99,5%, entonces, el estándar de servicio se\nencuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al\nvalor calculado. En todo caso si el valor del indicador es inferior al 98,0% el estándar de\nservicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la\nsiguiente Tabla N° 50 se detalla los valores que puede alcanzar el estándar de servicio.\n\nTabla N° 50: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V DPW] (%) | Nivel de cumplimiento del estándar de servicio [CE7]\nDPW ≥ 99,5 | 100%\n98,0 ≤ DPW < 99,5 | DPW\nDPW < 98,0 | 0%"
+}

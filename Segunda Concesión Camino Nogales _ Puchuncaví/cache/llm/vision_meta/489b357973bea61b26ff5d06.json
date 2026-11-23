@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:02",
+ "costo": 0.000733,
+ "usage": {
+  "completion_tokens": 1565,
+  "prompt_tokens": 4196,
+  "total_tokens": 5761,
+  "completion_tokens_details": {
+   "reasoning_tokens": 825
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "truncado": false,
+ "texto": "1.8.6.1 INFORMACIÓN A ENTREGAR DURANTE LA ETAPA DE\nCONSTRUCCIÓN\n\nEl Concesionario queda obligado a proporcionar al Inspector Fiscal, durante la Etapa de\nConstrucción, la siguiente información:\n\na) Informe mensual de avance de la construcción de las obras, considerando lo establecido\nen 1.8.8.3 y 1.9.2.4 y de conformidad con el procedimiento establecido en 1.9.2.6, todos\nartículos de las presentes Bases de Licitación, describiendo los problemas que se hayan\nproducido. Este informe deberá ser entregado dentro de los primeros 15 (quince) días del\nmes siguiente al informado. Estos informes no acreditan la calidad técnica de las obras\nejecutadas.\n\nb) Informes de Seguimiento de Desarrollo Sustentable durante la Etapa de Construcción, que\ndeberá entregar dentro de los primeros 15 (quince) días del inicio del trimestre siguiente al\nque se informa, e Informe Final de la Gestión Ambiental en la Etapa de Construcción, que\ndeberá ser entregado en el plazo máximo de 60 (sesenta) días contados desde la\nautorización de la Puesta en Servicio Provisoria de la Fase 2. Ambos informes deberán ser\nentregados en la forma señalada en el artículo 2.7.1.12 de las presentes Bases de\nLicitación.\n\nc) Estados financieros trimestrales, semestrales y anuales de la Sociedad Concesionaria al 31\nde marzo, 30 de junio, 30 de septiembre y 31 de diciembre de cada año, respectivamente,\ndentro del plazo de 90 (noventa) días contado desde las fechas antes señaladas. El estado\nfinanciero semestral deberá entregarse parcialmente auditado al 30 de junio y el estado\nfinanciero anual, totalmente auditado al 31 de diciembre. Además deberán ser presentados\nen el formato exigido por la Superintendencia de Valores y Seguros respecto de las\nSociedades Anónimas Abiertas y en formato digital en archivos PDF, Excel o\ncompatibles, mediante CD/DVD.\n\nEn las notas a dichos estados deberá explicitarse:\n\n• Tipo de deudas (monedas, plazos, interés, tabla de amortización y toda otra\ncondición financiera establecida en el Crédito);\n\n• Inversión desglosada en las obras de concesión.\n\nSin perjuicio de lo anterior, la información financiera que se proporcione al Inspector\nFiscal, deberá ser coincidente con aquella entregada a la Superintendencia de Valores y\nSeguros.\n\nd) Informar la organización y personal superior de la Sociedad Concesionaria cuando ésta se\nconstituya y cada vez que se produzca un cambio, que afecte a uno o más miembros del\nDirectorio o de cualquier cargo gerencial. Este informe deberá ser entregado dentro de los\n15 (quince) días de constituida la Sociedad Concesionaria o de producido el cambio,\nsegún corresponda.\n\ne) Informar acerca de toda garantía que haya otorgado la Sociedad Concesionaria con\nrelación al Contrato de Concesión y en particular la prenda sin desplazamiento a que se\nrefiere el artículo 1.7.8 de las presentes Bases de Licitación, indicando el nombre y\ndomicilio de los acreedores y garantes. Este informe deberá ser entregado dentro de los 15\n(quince) días de otorgada(s) la(s) garantía(s)."
+}

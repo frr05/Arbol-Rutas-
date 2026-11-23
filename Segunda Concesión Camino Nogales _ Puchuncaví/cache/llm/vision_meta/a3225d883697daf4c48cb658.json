@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000664,
+ "usage": {
+  "completion_tokens": 1115,
+  "prompt_tokens": 4410,
+  "total_tokens": 5525,
+  "completion_tokens_details": {
+   "reasoning_tokens": 187
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"212\", \"1.8.15 letra c)\", \"350-490\", \"Incumplimiento del plazo establecido en el art\\u00edculo para el pago de las diferencias entre el monto pagado con cargo a la p\\u00f3liza y los da\\u00f1os que efectivamente deban ser indemnizados o reparados.\", \"Cada d\\u00eda\", \"\", \"Grave\"], [\"213\", \"1.8.16 letra c)\", \"200-300\", \"La no entrega de las p\\u00f3lizas de Seguros por Cat\\u00e1strofe, dentro de los plazos establecidos.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"214\", \"1.8.16 letra c)\", \"200-300\", \"No entrega de la Estimaci\\u00f3n de P\\u00e9rdida M\\u00e1xima elaborada por un tercero independiente.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"215\", \"1.8.16 letra c)\", \"80-100\", \"No entrega de la Estimaci\\u00f3n de P\\u00e9rdida M\\u00e1xima en el plazo se\\u00f1alado.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"216\", \"1.8.16 letra c)\", \"200-300\", \"La no denuncia y tramitaci\\u00f3n oportuna ante la Compa\\u00f1\\u00eda de Seguros de los eventuales siniestros.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"217\", \"1.8.16 letra c)\", \"200-300\", \"No mantener vigente la p\\u00f3liza de Seguro por Cat\\u00e1strofe.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"218\", \"1.8.16 letra c)\", \"350-490\", \"Incumplimiento de la obligaci\\u00f3n de pago por parte de la Sociedad Concesionaria de la diferencia entre el valor de reconstrucci\\u00f3n de la obra y el valor pagado por el seguro respectivo.\", \"Cada vez\", \"\", \"Grave\"], [\"219\", \"1.8.17\", \"250-300\", \"El incumplimiento de la obligaci\\u00f3n se\\u00f1alada en el art\\u00edculo y/o del pago de la indemnizaci\\u00f3n que corresponda.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"220\", \"1.8.18, letras i) y j) y 2.4.11.2\", \"80-100\", \"Incumplimiento del plazo se\\u00f1alado.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"221\", \"1.8.22\", \"200-300\", \"Incumplimiento de cualquiera de las exigencias establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"222\", \"1.8.22 y 1.9.1.2.3\", \"100-150\", \"Incumplimiento de los plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"223\", \"1.9.1.2.3\", \"250-300\", \"Incumplimiento de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"224\", \"1.9.2.1\", \"80-100\", \"Incumplimiento de los plazos se\\u00f1alados en el art\\u00edculo para la entrega de los Programas.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"225\", \"1.9.2.12\", \"80-100\", \"Incumplimiento de los plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"226\", \"1.9.2.12\", \"80-100\", \"Incumplimiento en las exigencias establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:30",
+ "costo": 0.000683,
+ "usage": {
+  "completion_tokens": 1210,
+  "prompt_tokens": 4410,
+  "total_tokens": 5620,
+  "completion_tokens_details": {
+   "reasoning_tokens": 440
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.1,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"Anteproyecto geom\\u00e9trico \\u201cPID extensi\\u00f3n Sector 2\\u201d\", \"Entrega completa y suficiente del anteproyecto geom\\u00e9trico, seg\\u00fan el contenido previsto en los respectivos TDR\", \"25,0%\"], [\"Anteproyecto geom\\u00e9trico \\u201cPID extensi\\u00f3n Sector 2\\u201d\", \"Aprobaci\\u00f3n final por parte del Inspector Fiscal\", \"25,0%\"], [\"Total\", \"Total\", \"100,0%\"]], \"notas\": null}, {\"titulo\": \"Cuadro N\\u00b0 2 Porcentaje de contabilizaci\\u00f3n del desarrollo del Proyecto Vial, Otros Proyectos y Antecedentes de Expropiaciones que forman parte del \\u201cPID Obras Cambio de trazado Sector 2\\u201d y del \\u201cPID extensi\\u00f3n Sector 2\\u201d\", \"encabezados\": [\"Materia\", \"Especialidades\", \"Ponderaci\\u00f3n / %\"], \"filas\": [[\"Proyecto Vial\", \"Ingenier\\u00eda b\\u00e1sica\", \"14,45%\"], [\"Proyecto Vial\", \"Campa\\u00f1a geot\\u00e9cnica\", \"22,11%\"], [\"Proyecto Vial\", \"Especificaciones t\\u00e9cnicas\", \"2,02%\"], [\"Proyecto Vial\", \"Dise\\u00f1o geom\\u00e9trico\", \"3,90%\"], [\"Proyecto Vial\", \"Saneamiento y drenaje\", \"4,48%\"], [\"Otros Proyectos\", \"Pavimentos+deflectometr\\u00eda\", \"4,34%\"], [\"Otros Proyectos\", \"Estructuras\", \"21,68%\"], [\"Otros Proyectos\", \"Seguridad Vial\", \"3,90%\"], [\"Otros Proyectos\", \"Cambio de servicios\", \"2,60%\"], [\"Otros Proyectos\", \"Iluminaci\\u00f3n\", \"4,34%\"], [\"Otros Proyectos\", \"Paisajismo\", \"3,76%\"], [\"Otros Proyectos\", \"Desv\\u00edos de tr\\u00e1nsito\", \"4,34%\"], [\"Otros Proyectos\", \"Sistemas ITS y cobro electr\\u00f3nico\", \"2,89%\"], [\"Antecedentes expropiaciones\", \"Antecedentes expropiaciones\", \"5,19%\"], [\"Total\", \"Total\", \"100,00%\"]], \"notas\": null}, {\"titulo\": \"Cuadro N\\u00b0 3 Porcentaje de contabilizaci\\u00f3n del \\u201cEstudio Componente Ruido Zona Maitencillo\\u201d\", \"encabezados\": [\"Materia\", \"Hito aprobaci\\u00f3n\", \"Ponderaci\\u00f3n / %\"], \"filas\": [[\"Estudio componente ruido zona Maitencillo\", \"Entrega completa y suficiente del estudio, seg\\u00fan el contenido previsto en los respectivos TDR\", \"50,0%\"], [\"Estudio componente ruido zona Maitencillo\", \"Aprobaci\\u00f3n final por parte del Inspector Fiscal\", \"50,0%\"], [\"Total\", \"Total\", \"100%\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000749,
+ "usage": {
+  "completion_tokens": 1645,
+  "prompt_tokens": 4196,
+  "total_tokens": 5841,
+  "completion_tokens_details": {
+   "reasoning_tokens": 813
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "truncado": false,
+ "texto": "Los Ejes Equivalentes mínimos por pista de diseño que deberá considerar la Sociedad\nConcesionaria en el diseño de pavimentos en los sectores de mejoramiento o rehabilitación del\npavimento existente en la vialidad superficial, son los que se detallan en la Tabla Nº 17 del\npresente artículo.\n\nPara el análisis de los pavimentos existentes, la Sociedad Concesionaria podrá emplear\nmétodos no destructivos como el Falling Weigth Deflectometer (deflectometría de impacto)\n(FWD) y la medición del Índice de Rugosidad Internacional (IRI). Dichos ensayos deberán\ntener una antigüedad no mayor a 4 (cuatro) meses a la fecha de presentación al Inspector\nFiscal de los proyectos de Ingeniería de Detalle.\n\nLas mediciones con deflectómetros de impacto (FWD) se realizarán en conformidad a lo\nindicado en el numeral 3.603.205(3) del Manual de Carreteras, Volumen 3 a razón de 10\nmediciones por kilómetro y por calzada, alternando y desfasando las mediciones entre una y\notra pista. En lo que respecta a las mediciones del Índice de Rugosidad Internacional (IRI),\néste se ajustará a lo señalado en el artículo 2.4.3.2.1 de las presente Bases de Licitación.\n\nLa Sociedad Concesionaria propondrá al Inspector Fiscal las obras de mejoramiento y\nreposición del pavimento para cumplir con los Estándares Técnicos y Niveles de Servicio\ncontenidos en las presentes Bases de Licitación. La Sociedad Concesionaria deberá entregar\nuna memoria detallada con la determinación de todos los parámetros que intervienen en el\ndiseño del pavimento.\n\nPor cada solución de mejoramiento o rehabilitación de pavimento, se dará a conocer un perfil\ntipo en que se indique claramente los espesores de cada capa y las acciones o actividades para\ncada solución, señalando además los sectores en que se construirá cada tipo de solución\nplanteada. Éstos deben ser proyectados para una vida útil de 20 (veinte) años, como mínimo y\npara los Ejes Equivalentes mínimos por pista de diseño que se detallan en la Tabla Nº 17 del\npresente artículo.\n\nc) CONTROLES Y RECEPCIÓN DE PAVIMENTOS\n\nPara efectos del control durante la construcción de los pavimentos y, para los efectos de la\nrecepción de los mismos, para la respectiva Puesta en Servicio Provisoria de la Fase 2 definida\nen el artículo 1.9.2.7 letra b) de las presentes Bases de Licitación, ya sean estos asfálticos o de\nhormigón, el Inspector Fiscal solicitará al Laboratorio de Vialidad u otro laboratorio\ncompetente propuesto por la Sociedad Concesionaria y aprobado por el Inspector Fiscal, la\nextracción de testigos, para verificar que los espesores de las capas de pavimento, las\ndensidades y/o resistencias mecánicas, cumplan con los diseños de pavimento aprobados por\nel Inspector Fiscal y deflectometrías de impacto, que permitan verificar la capacidad\nestructural de los pavimentos construidos de acuerdo al Proyecto de Ingeniería de Detalle\naprobado por el Inspector Fiscal. El Inspector Fiscal solicitará estas labores cuando se haya\ncumplido aproximadamente el 50%, 80% y el 100% de avance en la construcción de los\npavimentos.\n\nPara el caso de los pavimentos asfálticos, la toma y extracción de testigos se realizará en\nconformidad a los procedimientos establecidos en el numeral 5.408.304 del Manual de\nCarreteras, Volumen 5 y para el caso de los pavimentos de hormigón, éstos se ejecutarán en\nconformidad a los procedimientos establecidos en el numeral 5.410.315 del Manual de\nCarreteras, Volumen 5. Por su parte, la deflectometría de impacto deberá ser realizada"
+}

@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 278,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 491,
+ "segundos": 7.6,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 344,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Estaciones de consulta remotas.\n• Estaciones de trabajo.\n• Estaciones para validación de imágenes de los infractores.\n• Impresoras para imágenes.\n• Una interfaz inteligente para un posible enlace con el Registro Nacional de Vehículos Motorizados.\n• Equipamiento y hardware de seguridad para lectura y configuración de un TAG.\n\n2.2.3.8.3 CAPACIDAD\nEl Sistema de Atención a Clientes tendrá que responder con un tiempo inferior a los 5 (cinco) segundos, desde el momento que ingresa la información ya sea por operador o automática, frente a consultas de información de cualquier cuenta, incluyendo la capacidad de visualizar la información de cada transacción y los registros completos de transacciones para cada cuenta.\n\nEl sistema deberá ofrecer una amplia gama de mecanismos de archivo, respaldo y recuperación. También, deberá incorporar procesos automáticos de recuperación rápida. El sistema de administración de bases de datos deberá asegurar que la base de datos sea recuperable hasta el estado inmediatamente anterior al cambio que estaba siendo iniciado.\n\nEl sistema deberá tener procedimientos automáticos y manuales para realizar respaldos eficientes y confiables de datos críticos del sistema y aplicaciones.\n\nDicho Sistema de Atención a Clientes deberá ser capaz de realizar lo siguiente:\n• Tener todas las transacciones procesadas dentro de 24 horas continuas.\n• Procesar todas las solicitudes en régimen normal dentro de 48 horas continuas.\n• Informar al Registro Nacional de Usuarios de Telepeaje, según lo establecido en el artículo 2.2.3.9 de las presentes Bases de Licitación.\n• Ingresar en Lista Negra (robados o perdidos) un transponder dentro de los 10 (diez) minutos de recibida y confirmada la solicitud. Esto es, que en dicho periodo de tiempo el pórtico de la concesión deberá ser informado de la inclusión en dicha lista.\n• Tener actualizadas y conciliadas las cuentas con los pagos dentro de las 24 horas hábiles.\n\n2.2.3.8.4 FUNCIONALIDADES DEL SISTEMA DE ATENCIÓN A CLIENTES\nEl Sistema de Atención a Clientes tendrá, como mínimo, las siguientes funcionalidades:\n• Inventarios de los Transponders, entregados, devueltos, en reparación, en bodega, etc.\n• Generar cuentas de clientes.\n• Administrar las cuentas de clientes.\n273"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:10",
+ "costo": 0.000635,
+ "usage": {
+  "completion_tokens": 1078,
+  "prompt_tokens": 4196,
+  "total_tokens": 5274,
+  "completion_tokens_details": {
+   "reasoning_tokens": 466
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "CONTINGENCIAS | ACCIONES\nDerrame de sustancias peligrosas-Almacenamiento | Si el derrame es menor (menos de un tambor) se procederá a: • Aislar y asegurar el lugar del accidente. • Determinar dentro de lo posible, la sustancia derramada. • Utilizar los elementos de contención de derrames pequeños –tapones - a fin de detener el vertimiento del producto. • Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar. • Se avisará al supervisor correspondiente de la obra, quien determinará las acciones a seguir para limpiar el área afectada. • Si existe un derrame hacia algún curso o masa de agua se deberá diseñar un plan de monitoreo de contingencia, a fin de revisar la calidad de las aguas a futuro. • Se mantendrá un registro –ficha-, indicando la información mínima que permita dimensionar el derrame producido. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa. • El supervisor comunicará semanalmente a la gerencia del proyecto y al Inspector Fiscal, la estadística de estos derrames. Si el derrame es mayor (igual o más de un tambor) se procederá a: • Adoptar las medidas antes señaladas para derrames menores en cuanto procedan, verificando previamente que no se encuentren personas afectadas por el derrame ni trabajadores que hayan estado laborando en el área del accidente. • Si hay personas afectadas o trabajadores en la zona, se procederá a utilizar los elementos apropiados para resguardar primero la vida y salud de dichas personas. • El supervisor de la obra determinará la necesidad de requerir servicios externos para contener el derrame (Carabineros, Bomberos, Servicio Médico de Urgencia, etc.). • Registrar el accidente en un formulario previamente definido.\nIncendio en áreas de faenas | • Aislar el lugar del accidente. • Dar aviso inmediato al Inspector Fiscal de lo ocurrido, sus consecuencias y las medidas a implementar. • Se organizará el equipo previamente entrenado para estos efectos. • Asegurarse que los accidentados hayan sido rescatados y trasladados a centros de atención médica. • Disponer de equipos y maquinaria para despejar las zonas afectadas–una vez autorizado por Carabineros. • Asegurarse que las compañías de seguros involucradas sean avisadas. • Restablecer las condiciones de tránsito normales cuando corresponda. • De ser necesario, implementar los desvíos de tránsito para permitir la circulación de los vehículos. • El supervisor de la obra deberá evaluar si es necesario requerir el auxilio de servicios externos (Carabineros, Bomberos, Servicio Médico de Urgencia u otros). • Registrar el accidente en un formulario previamente definido. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa.\n408"
+}

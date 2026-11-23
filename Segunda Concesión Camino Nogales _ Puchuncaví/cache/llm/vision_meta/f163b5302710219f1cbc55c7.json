@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000743,
+ "usage": {
+  "completion_tokens": 1617,
+  "prompt_tokens": 4196,
+  "total_tokens": 5813,
+  "completion_tokens_details": {
+   "reasoning_tokens": 914
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.0,
+ "truncado": false,
+ "texto": "2.5     Propiedad del SIC-NS\n\nEl SIC-NS, su código fuente y su documentación de desarrollo y explotación, así como la\ninformación que allí sea almacenada, serán de propiedad del MOP, debido a que es un\nbien afecto a la concesión de acuerdo a lo dispuesto en el artículo 15 de la Ley de\nConcesiones. El Concesionario deberá registrar la aplicación denominada Sistema\nInformático de Constatación del Nivel de Servicio (SIC-NS), sus programas fuente, su\naplicativo, descripción, su documentación de desarrollo y de explotación y sus manuales,\ntodos en sus últimas versiones operativas vigentes, en el Registro de Propiedad Intelectual\na nombre del Ministerio de Obras Públicas y acreditar dicho registro, mediante el\nrespectivo certificado, como condición para la obtención de la Puesta en Servicio\nProvisoria de la Fase 2. El antedicho proceso de registro deberá realizarse a entero cargo y\ncosto del Concesionario.\n\n3          EXPLOTACIÓN DEL SIC-NS\n\nEl Concesionario deberá explotar el sistema SIC-NS en todo momento, desde el inicio de\nla marcha blanca de este sistema hasta el término de la concesión. Lo anteriormente\nreferido se entenderá por lo siguiente:\n\ni.       Mantenerlo disponible para las partes, a través de Internet y/o Intranet, de\nacuerdo a lo previsto en el artículo 2.2.1 del presente anexo.\n\nii.      Monitorear mediante una empresa externa dicha disponibilidad, acreditarla y\nregistrar automáticamente en el SIC-NS los períodos de indisponibilidad, todo\nello, de acuerdo a lo establecido en el artículo 2.2.1 del presente anexo.\n\niii.     Asegurar tiempos de respuesta que no superen la tolerancia establecida en el\nartículo 2.2.2 del presente anexo.\n\niv.     Realizar el respaldo diario de la base de datos y reconstruir fielmente la base de\ndatos, de acuerdo a lo previsto en el artículo 2.2.3 del presente anexo.\n\nv.      Mantener en línea la información de contabilización del servicio de conectividad\ndurante, al menos, los últimos cinco años.\n\nvi.     Entregar al MOP informes de disponibilidad del Sistema SIC-NS, respaldo de la\nbase de datos y copias de los documentos de ingreso de información provistos de\nfirma electrónica avanzada en la forma y en los plazos establecidos en el artículo\n2.2.4 del presente anexo.\n\nvii.    Entregar los datos de registro en los formatos y frecuencia requeridos por el\nMOP a través del Sistema SICE, o el sistema que lo reemplace para tales efectos.\n\nviii.   Entregar, cuando procediere, el Informe de Correcciones a los Tiempos de\nRespuesta, dentro del plazo establecido en el artículo 2.2.2 del presente anexo.\n\nEl Concesionario deberá mantener el sistema, esto es, realizar todas las acciones\nnecesarias para que éste opere de acuerdo a sus especificaciones. Si se detectare\nanomalías respecto a las especificaciones o errores de especificación que afecten la debida\ncontabilización del Nivel de Servicio de la Concesión o dificulten o impidan la\nfiscalización, el Concesionario deberá corregir dichas anomalías o errores y rectificar el"
+}

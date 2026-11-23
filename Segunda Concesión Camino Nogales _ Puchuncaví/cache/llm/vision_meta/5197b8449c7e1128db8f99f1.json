@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000556,
+ "usage": {
+  "completion_tokens": 681,
+  "prompt_tokens": 4196,
+  "total_tokens": 4877,
+  "completion_tokens_details": {
+   "reasoning_tokens": 47
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "En este proyecto se entregará, como mínimo, lo siguiente:\n\n• Informe con antecedentes recopilados.\n• Diagramas de planta, fuerza, control e iluminación.\n• Diagramas unilineales.\n• Diagramas elementales de control.\n• Diagramas de detalles.\n• Memoria de cálculo.\n• Especificaciones Técnicas.\n\n2.2.2.14 ANTECEDENTES DE EXPROPIACIONES\n\nPara la realización de las expropiaciones o adquisiciones de los terrenos requeridos por las obras contenidas en los Proyectos de Ingeniería de Detalle aprobados por el Inspector Fiscal y para cualquier otra obra que forme parte del Contrato de Concesión, la Sociedad Concesionaria deberá obtener y preparar los Antecedentes de Expropiaciones.\n\nLos Antecedentes de Expropiaciones comprenden todos los antecedentes legales y planimétricos necesarios para perfeccionar el proceso de adquisición de terrenos privados por parte del Fisco, sea a través de la expropiación según el procedimiento establecido en el D.L. Nº 2186 de 1978, que aprueba Ley Orgánica de Procedimiento de Expropiaciones, o de alguno de los otros medios que contempla la normativa vigente.\n\nSerán de exclusivo cargo, costo y responsabilidad de la Sociedad Concesionaria los gastos en los que deba incurrir para la obtención de los Antecedentes de Expropiaciones exigidos en el presente artículo, los que no están considerados ni podrán imputarse al pago señalado en el artículo 1.8.9 de las presentes Bases de Licitación.\n\nLos Antecedentes de Expropiaciones deberán ser sometidos a la aprobación del Inspector Fiscal, conforme a lo establecido en el undécimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación.\n\nEn el área a expropiar debe estar contenida la totalidad de las obras proyectadas, incluyendo derrames, fosos, contrafosos, huelgas de seguridad y cualquier otra área que sea necesaria, de modo tal que la Sociedad Concesionaria será la única responsable de posibles carencias de terrenos para tal efecto, no pudiendo reclamar indemnización alguna por los atrasos que conlleve dicha situación.\n\nLos antecedentes planimétricos de los Antecedentes de Expropiaciones estarán contenidos en los Planos y Cuadros de Expropiaciones, los que deberán tener las siguientes características generales:\n\n1. Los Planos de Expropiaciones corresponden a los planos de planta donde se deberán identificar las superficies de terreno de cada una de las propiedades que será necesario expropiar para dar completa cabida al proyecto de que se trate.\n\n2. Los Planos de Expropiaciones se presentarán en conjuntos de láminas que contengan un máximo de 25 lotes. Por cada conjunto, se incluirá una lámina con un “Cuadro de Expropiaciones”, un “Cuadro de Deslindes Particulares” y un “Plano de Ubicación General”, donde se pueda identificar el emplazamiento del Proyecto completo en"
+}

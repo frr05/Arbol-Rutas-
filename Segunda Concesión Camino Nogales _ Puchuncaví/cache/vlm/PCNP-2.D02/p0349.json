@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 349,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 800,
+ "segundos": 7.5,
+ "fecha": "2026-11-23 13:09",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 547,
+ "frac_rara_vlm": 0.011,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "E_i | Exigencias |  | Consideraciones\nE9 | Fricción por pista | Según Tabla 5.408.303 B MC-V5 | La fricción (Resistencia al Deslizamiento Característica o SFC50) es una característica de la superficie de la calzada independiente del tipo de pavimento. La medición se efectuará en forma continua en toda la longitud de la vía, en cada una de las pistas y calzadas, incluyendo singularidades como puentes u otros similares, cubriendo de preferencia sectores de curva y con señalización de advertencia de diversa índole.\nE10 | Macrotextura | Según Tabla 5.408.303 A MC-V5 | La medición se efectuará en forma continua en toda la longitud de la vía, en cada una de las pistas y calzadas, incluyendo singularidades como puentes u otros similares, cubriendo de preferencia sectores de curva y con señalización de advertencia de diversa índole.\nE11 | Baches cerrados en pista de hormigón | No hay | No se aceptarán reparaciones o bacheos en asfalto y para el caso de reparaciones en hormigón, sólo se aceptarán reparaciones por losas completas.\nE12 | Separación de berma | 10 mm máximo | Se entenderá como separación de berma el fenómeno descrito en el apartado 4.4 de la sección Deterioros en Pavimentos Rígidos del Catálogo de Deterioros de Pavimentos anexo al MC-V7. Si la separación está sellada, con el sello íntegro y totalmente adherido, se considerará sin separación.\nE13 | Descenso de berma | 10 mm máximo | El descenso de berma es la diferencia de altura entre el borde de la calzada y la berma.\nE14 | Desnivel de berma | 30 mm máximo | El desnivel de berma es la diferencia de altura entre el borde externo de la berma y el sobre ancho de plataforma.\nE15 | Escalonamiento en veredas o pasillos | 20 mm máximo | Los desniveles tipo escalón no deberán superar los 20 mm en cualquier dirección de la vereda o pasillo.\nE16 | Áreas con pérdida de material en veredas o pasillos | 25 cm² máximo | Áreas con pérdida de material o saltaduras no deben ser mayores a 25 cm² por paño o losa.\nE17 | N° de trozos en veredas o pasillos | 2 máximo | No deberá haber más de dos trozos por paño o losa, los trozos se forman a partir de las grietas.\nE18 | Depresión o levantamiento en veredas o pasillos | 80 mm/cada 3 m máximo | Las depresiones o levantamientos no deberán ser mayores a 80 mm en 3 m de largo.\nE19 | Ancho de grietas en veredas o pasillos | 6 mm máximo | El ancho máximo de grietas no debe superar los 6 mm.\nE20 | Ancho de juntas en veredas o pasillos | 20 mm máximo | El ancho máximo de juntas no debe superar los 20 mm.\nE21 | Baches abiertos | Ninguno | No se permiten baches abiertos en calzadas y/o bermas.\n\nTodas las exigencias establecidas en la Tabla N° 27 anterior deben ser cumplidas por el Concesionario, en toda el Área de Concesión y durante la Fase 2 de la Etapa de Explotación. Si la exigencia “i” ha sido cumplida adoptará el valor 1, en caso contrario adoptará el valor 0.\n\nIndicador 1 [I1]: porcentaje mensual de cumplimiento de las exigencias de integridad de los pavimentos [PAV]."
+}

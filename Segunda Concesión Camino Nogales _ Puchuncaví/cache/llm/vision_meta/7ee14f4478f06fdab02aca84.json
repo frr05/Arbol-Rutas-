@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000581,
+ "usage": {
+  "completion_tokens": 809,
+  "prompt_tokens": 4196,
+  "total_tokens": 5005,
+  "completion_tokens_details": {
+   "reasoning_tokens": 254
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "truncado": false,
+ "texto": "2. ESTADO DE AVANCE DE LAS OBRAS O TRABAJOS (POR OBRA COMPLEMENTARIA)\n2.1 | Construcción Vial | Breve descripción de áreas con frente de trabajo actual, indicando avances y actividades por realizar (ej. caminos de acceso construidos, cierre de frentes de trabajo, etc.)\n2.1 | Construcción Vial | Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\n2.2 | Plantas de Producción de Materiales | Breve descripción de plantas instaladas, su tecnología y localización\n2.2 | Plantas de Producción de Materiales | Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\n2.3 | Empréstitos | Breve descripción de los empréstitos habilitados o cerrados, sus características y localización\n2.3 | Empréstitos | Estado y Avance del Plan de Manejo, con especial énfasis en: Medidas de Mitigación Implementadas (propuesta de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control.\n2.4 | Botaderos y Escombreras | Breve descripción de botaderos habilitados o cerrados, sus características y localización\n2.4 | Botaderos y Escombreras | Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación Implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control\n2.5 | Faenas | Breve descripción de faenas habilitadas o cerradas para las distintas obras, sus características y localización\n2.5 | Faenas | Estado y Avance del Plan de Manejo con especial énfasis en: Medidas de Mitigación implementadas (propuestas de solución, calendario de aplicación de las medidas, permisos involucrados) Plan de Seguimiento y Control.\n2.6 | Residuos | Manifiesto de residuos indicado en el artículo 2.7.1.11.1\n3. PERMISOS AMBIENTALES INVOLUCRADOS (LISTADO, SOLICITUD Y APROBACIÓN)\n4. OTRA INFORMACIÓN\nFotos, planos, mapas, Matrices de seguimiento ambiental, Certificados, permisos, etc.\nDIRECTOR\n426"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000544,
+ "usage": {
+  "completion_tokens": 624,
+  "prompt_tokens": 4196,
+  "total_tokens": 4820,
+  "completion_tokens_details": {
+   "reasoning_tokens": 100
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.3,
+ "truncado": false,
+ "texto": "Fiscal de la Concesión como del Concesionario. Asimismo, deberán estar claramente\nespecificadas las actividades que intervienen en los procesos, los roles, estándares de\ndiseño informático y la documentación ligada a los flujos de información.\n\nA partir de un modelo entidad-relación y del modelo de procesos antedicho, el\nConcesionario debe entregar un Modelo de Datos que asegure a ambas partes la\ncompletitud e integridad de la información, y el acceso eficiente a los datos, en función de\nlos usos previstos. El Modelo de Datos debe ser construido utilizando el esquema\ndenominado “Modelación Orientada a Objetos”, descrito en el “Unified Modeling\nLanguage” (UML) nivel 2.0 o superior.\n\nEl Concesionario debe especificar todos los casos de uso, los formatos de ingreso de\ninformación, formato de pantallas y contenido de los reportes.\n\nEl Concesionario deberá entregar a la Inspección Fiscal, para su aprobación antes del\ninicio de la operación en régimen del SIC-NS, a lo menos, la siguiente documentación:\ni. Especificación formal de requerimientos del sistema\nii. Diagrama entidad - relación\niii. Diagrama de clases\niv. Diagrama de objetos\nv. Diagrama de casos de uso\nvi. Diagrama de estados\nvii. Diagrama de secuencia\nviii. Diagrama de actividades\nix. Diagrama de colaboración\nx. Diagrama de componentes\nxi. Diccionario de datos\nxii. Manual de uso\nxiii. Manual de administración\nxiv. Cualquier otro antecedente sobre el diseño de Sistema SIC-NS que el Inspector\nFiscal estime necesario para la aprobación\n\nEl Concesionario deberá entregar al Inspector Fiscal los programas fuentes, debidamente\ndocumentados, en un repositorio digital de control de versiones de software, junto con un\nprocedimiento automatizado para su compilación, a más tardar ciento cincuenta (150) días\nprevios a la fecha prevista para la solicitud de la Puesta en Servicio Provisoria de la Fase\n2. Es obligación del Concesionario asegurar que el Sistema SIC-NS que esté en\noperación, desde su primer despliegue en las instalaciones definitivas de explotación,\nsiempre se pueda reconstruir (compilar) en base a los contenidos del repositorio de control\nde versiones entregado al MOP. Los procedimientos de compilación e instalación, a su\nvez, deben estar también en el mismo repositorio y tener sus respectivos manuales."
+}

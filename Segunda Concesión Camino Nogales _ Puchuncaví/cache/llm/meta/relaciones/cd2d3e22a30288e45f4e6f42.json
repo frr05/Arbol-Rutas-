@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:34",
+ "costo": 0.000514,
+ "usage": {
+  "completion_tokens": 576,
+  "prompt_tokens": 3985,
+  "total_tokens": 4561,
+  "completion_tokens_details": {
+   "reasoning_tokens": 375
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"de $34.600.000.000 (treinta y cuatro mil seiscientos millones de pesos) en el \\u00faltimo ejercicio contable anterior a la fecha de presentaci\\u00f3n de las Ofertas. Para el c\\u00e1lculo\", \"debe_decir\": \"de $34.600.000.000 (treinta y cuatro mil seiscientos millones de pesos) en el ejercicio contable del a\\u00f1o 2014. Para el c\\u00e1lculo\"}, {\"articulo\": \"1.5.5\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [], \"texto_nuevo\": [121, 128]}]}"
+}

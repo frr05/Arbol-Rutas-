@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 460,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 324,
+ "segundos": 6.4,
+ "fecha": "2026-11-23 13:12",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 203,
+ "frac_rara_vlm": 0.092,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "2. OPERACIÓN DEL SIC-NS\n\n2.1 Obligaciones Generales\n\nTodas las operaciones sobre el SIC-NS deberán realizarse exclusivamente desde un\nnavegador WEB mediante Internet y/o Intranet.\n\nTodas las operaciones realizadas sobre el SIC-NS deben ser trazables y auditables por la\nInspección Fiscal.\n\n2.2 Condiciones de operación del SIC-NS\n\n2.2.1 Disponibilidad\n\nA partir de la Puesta en Servicio Provisoria de la Fase 2 y hasta la extinción de la\nconcesión, el sistema SIC-NS estará sujeto a una disponibilidad efectiva de un 99,85% de\nlos minutos de cada mes. La disponibilidad efectiva correspondiente al mes \"m\" se\ndeterminada a partir de la ecuación (1) que corresponde al menor valor de los factores de\ndisponibilidades descritos en las ecuaciones (2) y (3).\n\nDE = Min [FD₁ ; FD₂] (1)\n\nFD₁ = MRI / TMM x100 (2); FD₂ = MDU / TMM x100 (3)\n\ndonde:\n\nDE : Disponibilidad efectiva\n\nFD₁ : Factor de disponibilidad 1\n\nMRI : Minutos mensuales en que el SIC-NS registró en tiempo real la información de los\nsistemas que debe estar integrado\n\nTMM : Total de minutos del mes\n\nFD₂ : Factor de disponibilidad 2\n\nMDU : Minutos mensuales en que el SIC-NS desplegó su funcionalidad a sus usuarios en\nsus respectivos puestos de trabajo."
+}

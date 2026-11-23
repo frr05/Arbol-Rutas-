@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 254,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 840,
+ "segundos": 9.9,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 577,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "compatibilidad entre los Sistemas de Cobro de Peaje con Tecnología de Cobro de Peaje\nElectrónico de las diferentes concesiones que utilicen este sistema.\n\n2.2.3.3.2 SISTEMA DE COBRO PARA USUARIOS POCO FRECUENTES\n\nUn porcentaje de los usuarios de la ruta corresponde al tipo de Usuario Poco Frecuente. Para\neste tipo de usuarios el Concesionario deberá disponer de Pases Diarios, a objeto que los\nhabiliten para transitar por los Puntos de Cobro del Sistema Free Flow de la concesión durante\nun día calendario, los cuales podrán ser adquiridos tanto en forma previa al tránsito por la ruta,\ncomo en forma posterior. El Concesionario deberá establecer las condiciones de uso de estos\ninstrumentos de pago de peaje, las cuales podrán ser aprobadas o rechazadas por el Inspector\nFiscal, siendo responsabilidad del Concesionario plantear nuevas condiciones.\n\nEn todo caso, el Pase Diario deberá contar con una holgura de 1 hora antes y 1 hora después\nde la fecha de circulación para la cual se adquirió, es decir, a contar de las 23:00 horas del día\nanterior y hasta las 01:00 del día siguiente, en concreto, tendrá una vigencia de 26 horas.\n\n23:00 horas día anterior → Fecha de uso → 01:00 día siguiente.\n\nEl periodo de vigencia para el uso del pase diario es solo operacional, vale decir, se usará para\nrealizar las validaciones de los tránsitos.\n\nLa Sociedad Concesionaria deberá construir, implementar, operar y mantener a su entero\ncargo, costo y responsabilidad, una o más áreas, con toda su infraestructura, equipamiento y\nrecursos asociados, donde opere una Caseta de Venta de Pases Diarios que permita a los\nUsuarios Poco Frecuentes o que no cuenten con un dispositivo TAG, pagar el importe\ncorrespondiente al tránsito por la Concesión, sin ser catalogado como infractor. Este servicio\ndeberá estar operativo con anterioridad a la Puesta en Servicio Provisoria de la Fase 2, de\nacuerdo a lo indicado en el artículo 1.9.2.7 letra b) de las presentes Bases de Licitación. La\nubicación de estas casetas deberá someterse a la aprobación del Inspector Fiscal,\nemplazándose dentro del Área de Concesión e idealmente cercano al o los pórtico(s) de peaje.\n\nSerá de cargo, costo y responsabilidad de la Sociedad Concesionaria instalar la\ncorrespondiente señalización que informe al usuario que en caso de no contar con TAG y de\ntransitar bajo un pórtico del Sistema Free Flow, deberá adquirir el Pase Diario para no incurrir\nen una infracción de tránsito.\n\nLa Sociedad Concesionaria deberá presentar, para la aprobación del Inspector Fiscal, un\nProyecto de Ingeniería de Detalle de la Caseta de Ventas de Pases Diarios, el cual deberá ser\nentregado como parte de los Proyectos de Ingeniería de Detalle a ejecutar por el\nConcesionario, de acuerdo a la forma y plazos indicados en el artículo 1.9.1.2 de las presentes\nBases de Licitación. En el mismo documento, la Sociedad Concesionaria deberá presentar,\npara la revisión del Inspector Fiscal, hasta la obtención de su respectiva aprobación, el Plan de\nAtención de las Casetas de Ventas de Pases Diarios, el que deberá contar con la información\nde demanda que lo justifique, el cual podrá ser modificado por el Inspector Fiscal o a solicitud\nde la Sociedad Concesionaria, para los efectos de mejorar el nivel de atención a los usuarios.\n\nAdicionalmente, el Concesionario deberá disponer de otros canales de venta de Pases Diarios,\ndentro de los cuales deberán considerarse, al menos, venta a través del Sitio Web de la\nSociedad Concesionaria y otros lugares de venta establecidos de masiva concurrencia y"
+}

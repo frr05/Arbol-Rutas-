@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:41",
+ "costo": 0.001938,
+ "usage": {
+  "completion_tokens": 1596,
+  "prompt_tokens": 16190,
+  "total_tokens": 17786,
+  "completion_tokens_details": {
+   "reasoning_tokens": 891
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.8,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[PCNP-2.D22.F0025]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D22.F0026]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D22.F0027]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D22.F0028]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D22.F0029]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D22.F0032]\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"[PCNP-2.D22.F0033]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D22.F0034]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D22.F0035]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D22.F0036]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[PCNP-2.D22.F0037]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D22.F0038]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D23.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D23.F0006]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D23.F0008]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D23.F0010]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D23.F0011]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D23.F0012]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D24.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D24.F0004]\", \"destino\": \"BL:1.2.1\"}, {\"fragmento\": \"[PCNP-2.D24.F0005]\", \"destino\": \"BL:1.2.1\"}, {\"fragmento\": \"[PCNP-2.D24.F0006]\", \"destino\": \"BL:1.2.1\"}, {\"fragmento\": \"[PCNP-2.D24.F0007]\", \"destino\": \"BL:1.3\"}, {\"fragmento\": \"[PCNP-2.D24.F0008]\", \"destino\": \"BL:1.8.10\"}, {\"fragmento\": \"[PCNP-2.D24.F0009]\", \"destino\": \"BL:1.8.10\"}]}"
+}

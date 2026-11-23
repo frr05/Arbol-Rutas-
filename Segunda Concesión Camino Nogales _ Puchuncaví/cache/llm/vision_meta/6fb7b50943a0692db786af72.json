@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000567,
+ "usage": {
+  "completion_tokens": 736,
+  "prompt_tokens": 4196,
+  "total_tokens": 4932,
+  "completion_tokens_details": {
+   "reasoning_tokens": 28
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "estudio, destacando en forma especial el sector correspondiente al conjunto de láminas\nrespectivo, señalando la escala en la cual se presenta.\n\n3. En los planos deben aparecer individualizadas cada una de las propiedades afectadas,\ncon todas las subdivisiones que existan, aun cuando éstas no se encuentren\nmaterializadas en terreno.\n\n4. Cada propiedad afectada se identificará a través de un número de lote, señalando el\nnombre del propietario, nombre o dirección de la propiedad, comuna y el Nº de ROL,\nconforme al certificado de avalúo vigente en el Servicio de Impuestos Internos (SII).\n\n5. Deberá señalarse para cada Lote, la superficie de terreno y la superficie construida que\nsea afectada por la Expropiación.\n\n6. En el Cuadro de Expropiaciones se incluirá una columna denominada \"Propietario\nAparente\", en donde se deberá señalar el nombre del propietario, de acuerdo a los\nantecedentes de título que se tengan.\n\nSe deberán acompañar todos los antecedentes legales que respalden la información que\naparece en los Planos de Expropiaciones. Esto incluirá un Estudio de Títulos con todos los\nantecedentes legales que resulten necesarios para verificar la situación jurídica en que se\nencuentran todos los terrenos necesarios para ejecutar las obras, sean estos privados o Bienes\nNacionales (Bienes Fiscales y Bienes Nacionales de Uso Público), con los certificados de\nvigencia respectivos al momento de presentar los planos de expropiación.\n\nSe deberá realizar el análisis de la situación de la Faja Fiscal existente, así como de cualquier\notro terreno que corresponda a un Bien Fiscal o a un Bien Nacional de Uso Público.\nAsimismo, deberá verificarse e informarse si para la ejecución del proyecto se requiere\nregularizar los cercos de la Faja Fiscal.\n\nAsí también, para los Bienes Nacionales que resulten necesarios para la ejecución de las obras\ny que estén destinados a alguna otra institución, o que por la condición jurídica así lo amerite,\nse deberán preparar todos los antecedentes necesarios para realizar los procesos de\ndestinación, exclusión y redestinación, conforme a la normativa que sea aplicable a cada caso.\n\nLa presentación de tales Antecedentes de Expropiaciones se regirá conforme a los\nrequerimientos que el Inspector Fiscal le entregará a la Sociedad Concesionaria, dentro de los\n60 (sesenta) días siguientes al inicio de la concesión señalado en el artículo 1.7.5 de las\npresentas Bases de Licitación.\n\nSin perjuicio de lo anterior, el Inspector Fiscal podrá solicitar al Concesionario cualquier otro\nantecedente necesario para el proceso expropiatorio.\n\nCuando la tramitación de la expropiación requiera la verificación, corrección,\ncomplementación y/o actualización de los Antecedentes de Expropiaciones, la Sociedad\nConcesionaria a su entero cargo, costo y responsabilidad, deberá hacer entrega de dichos\nAntecedentes de Expropiaciones al Inspector Fiscal cada vez que éste se los solicite en la\nforma y plazo que el mismo señale.\n\nLas demoras que se produzcan en la entrega material del área expropiada a través del proceso\nexpropiatorio que se deban al atraso en la entrega de los Antecedentes de Expropiaciones"
+}

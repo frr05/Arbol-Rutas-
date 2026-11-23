@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000487,
+ "usage": {
+  "completion_tokens": 232,
+  "prompt_tokens": 4410,
+  "total_tokens": 4642,
+  "completion_tokens_details": {
+   "reasoning_tokens": 117
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 30.: Nivel de Cumplimiento del Estándar de Servicio\", \"encabezados\": [\"Valor del indicador [V ILUE] (%)\", \"Nivel de cumplimiento del estándar de servicio [CE₂]\"], \"filas\": [[\"ILUE ≥ 99,9\", \"100%\"], [\"ILUE = 99,8\", \"50%\"], [\"ILUE < 99,8\", \"0%\"]], \"notas\": null}]}"
+}

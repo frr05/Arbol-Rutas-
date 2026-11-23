@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:40",
+ "costo": 0.001936,
+ "usage": {
+  "completion_tokens": 1688,
+  "prompt_tokens": 15988,
+  "total_tokens": 17676,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1025
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.1,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[PCNP-2.D13.F0003]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D13.F0005]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D13.F0006]\", \"destino\": \"BL:1.10.1\"}, {\"fragmento\": \"[PCNP-2.D13.F0008]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D14.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D14.F0004]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D14.F0006]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D14.F0007]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0003]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0005]\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"[PCNP-2.D15.F0006]\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"[PCNP-2.D15.F0007]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0009]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D15.F0010]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D15.F0015]\", \"destino\": \"BL:1.12.3.2\"}, {\"fragmento\": \"[PCNP-2.D15.F0016]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0017]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0018]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0019]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0025]\", \"destino\": \"BL:1.12.3.2\"}, {\"fragmento\": \"[PCNP-2.D15.F0026]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0027]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D15.F0028]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D15.F0029]\", \"destino\": \"BL:1.7.4\"}]}"
+}

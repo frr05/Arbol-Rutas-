@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:34",
+ "costo": 0.000295,
+ "usage": {
+  "completion_tokens": 716,
+  "prompt_tokens": 1522,
+  "total_tokens": 2238,
+  "completion_tokens_details": {
+   "reasoning_tokens": 561
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"El Sistema de Cobro de Peaje, con la finalidad de prever y compatibilizar la posible implementaci\\u00f3n conjunta de tecnolog\\u00edas de cobro de peaje, electr\\u00f3nico y manual,\", \"debe_decir\": \"El Sistema de Cobro de Peaje, con la finalidad de prever y compatibilizar la implementaci\\u00f3n conjunta de tecnolog\\u00edas de cobro de peaje, electr\\u00f3nico y manual,\"}]}"
+}

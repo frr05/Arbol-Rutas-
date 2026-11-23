@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:14",
+ "costo": 0.000766,
+ "usage": {
+  "completion_tokens": 1731,
+  "prompt_tokens": 4196,
+  "total_tokens": 5927,
+  "completion_tokens_details": {
+   "reasoning_tokens": 894
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "• Documento N° 6 Manual de Planes de Manejo Ambiental para Obras Concesionadas,\nelaborado por el Ministerio de Obras Públicas, versión vigente.\n• Documento N° 7 Manual de Manejo de Áreas Verdes para Proyectos Concesionados,\nelaborado por el Ministerio de Obras Públicas, versión vigente.\n• Documento N° 8 Plano Área de Concesión durante la Fase 1 de la Etapa de Explotación.\n• Documento N° 9 Estudio Territorial y Ambiental Relicitación Concesión Camino Nogales-\nPuchuncaví, elaborado por R&Q Ingeniería S.A.\n\n• Antecedentes Referenciales aceptados totalmente por el Licitante Adjudicatario en su Oferta\nTécnica, denominados:\n\na. “Estudio de Ingeniería Básica Relicitación Concesión Camino Nogales-Puchuncaví.” de\nGHD S.A.\nb. “Estudio de Diseño y Expropiaciones Relicitación Concesión Camino Nogales-\nPuchuncaví (Incluye By-pass Puchuncaví)” de INTRAT Consultores S.A.\nc. “Variante Ventanas” de CDI Consultores de Ingeniería Ltda.\n\n6. El inicio del plazo de la concesión se contará a partir de la fecha de publicación en el Diario Oficial\ndel presente Decreto Supremo de Adjudicación del Contrato de Concesión, de acuerdo a lo\nestablecido en el artículo 1.7.5 de las Bases de Licitación.\n\n7. La concesión, de acuerdo a lo establecido en los artículos 1.7.6, 1.7.6.1 y 1.11.2.1 de las Bases de\nLicitación, se extinguirá el mes “m” en que se cumpla la siguiente relación:\n\nVPI_m ≥ ITC (1)\n\nDonde el término VPI_m corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes “m” de concesión, contado desde la fecha de autorización de\nla Puesta en Servicio Provisoria de la Fase 1, señalada en la letra A del artículo 1.10.1 de las Bases de\nLicitación (el mes en que se autoriza la Puesta en Servicio Provisoria de la Fase 1 es m=1), y\nactualizado al mes anterior al de dicha autorización de la Puesta en Servicio Provisoria de la Fase 1, e\nITC se refiere al valor de los Ingresos Totales de la Concesión ofertados por el Licitante\nAdjudicatario en su Oferta Económica, por un valor de UF 6.923.256 (seis millones novecientos\nveintitrés mil doscientos cincuenta y seis Unidades de Fomento), según se señala en el artículo 3.2 de\nlas Bases de Licitación.\n\nEl valor de VPI_m se calculará mensualmente de acuerdo a la siguiente expresión:\n\nVPI_m = ∑_{i=1}^m (IM_i + IMG_i) / ∏_{j=1}^i (1+r_j)^{(1/12)} + ∑_{i=1}^m |saldo_FDO_i| / ∏_{j=1}^i (1+r_j)^{(1/12)} - ∑_{l=1}^d CS_l / ∏_{j=1}^i (1+r_j)^{(1/12)} - ∑_{l=1}^d CA_l / ∏_{j=1}^i (1+r_j)^{(1/12)} (2)\n\ndonde,\n\nr_j = r_F + θ_1 (3)\n\nIM_i : Ingresos mensuales por recaudación de peajes o tarifas (expresados en\nUF) en el mes “i” de la Etapa de Explotación, sobre la base de la\ninformación señalada en el artículo 1.8.6.2, letra e), de las Bases de\nLicitación.\n\n4"
+}

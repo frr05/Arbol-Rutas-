@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:22",
+ "costo": 0.000599,
+ "usage": {
+  "completion_tokens": 895,
+  "prompt_tokens": 4196,
+  "total_tokens": 5091,
+  "completion_tokens_details": {
+   "reasoning_tokens": 760
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "6. COMUNÍQUESE la presente Resolución a la “Sociedad Concesionaria Nuevo Camino\nNogales-Puchuncaví S.A.”, a la División de Construcción, a la División Jurídica, al\nInspector Fiscal de la obra y demás servicios que corresponda.\n\nANÓTESE Y COMUNÍQUESE\n\nJSM/VNR\nVisación electrónica\nN° proceso 16926766\n\nVNR JSM CCG\n\nEste documento ha sido firmado electrónicamente de acuerdo con la Ley N° 19.799\n6\nEscanéame!\nClickeame!"
+}

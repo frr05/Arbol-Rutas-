@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:03",
+ "costo": 0.000732,
+ "usage": {
+  "completion_tokens": 1561,
+  "prompt_tokens": 4196,
+  "total_tokens": 5757,
+  "completion_tokens_details": {
+   "reasoning_tokens": 821
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "truncado": false,
+ "texto": "entre el monto total pagado y las UF 55.000 (cincuenta y cinco mil Unidades de\nFomento) antes señaladas, será reinvertida íntegramente en la Obra de acuerdo a\nlas instrucciones que formule el Inspector Fiscal, mediante el Libro de Obras.\n\n- En el evento que los costos asociados a los Cambios de Servicios Existentes\nsuperen el monto máximo de UF 55.000 (cincuenta y cinco mil doscientas\nUnidades de Fomento) y hasta por un monto de UF 25.000 (veinticinco mil\nUnidades de Fomento) adicionales, la Sociedad Concesionaria deberá concurrir al\npago de dicho excedente. El MOP en forma posterior reembolsará este excedente\nen un 50%, siendo el otro 50% de entero cargo y costo de la Sociedad\nConcesionaria. El MOP reembolsará dicho 50% dentro de los 180 (ciento ochenta)\ndías contados desde la fecha en que el Inspector Fiscal apruebe la correcta\nejecución del Cambio de Servicios correspondiente, conforme al procedimiento\nestablecido en el artículo 1.12.6 de las presentes Bases de Licitación.\n\n- En caso que el total de los costos asociados a los Cambios de Servicios Existentes,\nsuperen el monto total de UF 80.000 (ochenta mil Unidades de Fomento), la\nSociedad Concesionaria deberá concurrir al pago del excedente, que será\nincorporado en el valor del VPIₘ de acuerdo a lo indicado en el artículo 1.7.6.1 de\nlas presentes Bases de Licitación, siempre y cuando el Inspector Fiscal hubiere\nautorizado el pago.\n\nc) Contabilidad Separada\n\nLa Sociedad Concesionaria deberá llevar contabilidad separada de todos los gastos y\ncostos directos de los Cambios de Servicios Existentes, debiendo desagregar, respecto de\ncada Empresa de Servicios, todas las partidas involucradas, tales como ingeniería,\nconstrucción de obras, insumos y pago de permisos. Además, deberá indicar\npormenorizadamente a qué cargo se imputó el pago en consideración a la distribución de\nriesgos regulada en la letra b) del presente artículo.\n\nd) Documentación de Respaldo\n\nUna vez efectuados los Cambios de Servicios Existentes de que trata el presente artículo,\nla Sociedad Concesionaria deberá entregar al Inspector Fiscal, en el plazo que éste\ndetermine, tanto la información contable a que alude la letra c) anterior, como su\ndocumentación de respaldo y cualquier otra información, acompañando los antecedentes\ncorrespondientes, que se haya generado producto de la gestión, tramitación y ejecución\nasociada a los Cambios de Servicios Existentes, respecto de cada uno de los Servicios\nExistentes de acuerdo al listado que le entregará al Inspector Fiscal durante la Fase de\nIngeniería.\n\nLa documentación a que se hace referencia en el párrafo anterior, deberá ser clasificada y\narchivada por la Sociedad Concesionaria de modo tal que sea apta y suficiente para\nacreditar los pagos efectuados por ésta a fin de permitir al MOP ejercer las acciones de\nreembolso en contra de las Empresas de Servicios. Esta información deberá encontrarse\nsiempre a disposición del Inspector Fiscal. Tanto la contabilidad separada como su\ndocumentación de respaldo, deberán ser susceptibles de ser auditadas conforme a los\nprincipios y normas contables de general aplicación en Chile."
+}

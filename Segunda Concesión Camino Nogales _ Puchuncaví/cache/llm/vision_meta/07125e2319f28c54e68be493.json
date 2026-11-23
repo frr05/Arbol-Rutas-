@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.000551,
+ "usage": {
+  "completion_tokens": 657,
+  "prompt_tokens": 4196,
+  "total_tokens": 4853,
+  "completion_tokens_details": {
+   "reasoning_tokens": 192
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "En este volumen deberán considerarse los proyectos viales, excluyendo los de\nespecialidades, que quedarán contenidos en el volumen de la respectiva especialidad.\n\nSin ser un listado taxativo, el estudio definitivo deberá contener, como mínimo, los\nsiguientes planos:\n\n• Plano General: 1:10.000 (cuando corresponda).\n• Plano Horizontal o de Planta: 1:1.000.\n• Plano Longitudinal de Terreno y Rasante: H = 1:1.000 y V = 1:100.\n• Planos de Perfiles Transversales: 1:100 ó 1:200.\n• Planos de Perfiles Tipo.\n\ne) Volumen 5: Proyectos de Estructuras\nSe consideran dentro de este volumen, los proyectos de puentes, estructuras, atraviesos,\nviaductos, muros de contención y pasarelas.\n\nDeberá venir separado en tomos, por cada estructura, que entre otros aspectos deberá\nincluir cada uno:\n\n• Memoria.\n• Toda la información de terreno y gabinete (topografía, mecánica de suelos, geotecnia,\nhidrología e hidráulica) relativa a la estructura, aun cuando ésta ya se haya incluido en\nel volumen 2.\n• Cálculo Estructural.\n• Planos de la estructura: Plano General, de Formas, de Detalles y de Enfierradura.\n• Plano de Detalle de Obras Complementarias.\n\nf) Volumen 6: Proyecto de Seguridad Vial\nEntre otros aspectos, deberá considerar:\n\n• Memoria.\n• Justificación de las soluciones.\n• Descripción de las obras.\n• Planos de señalización, demarcación, sistemas de contención, ciclovías, etc.\n\ng) Volumen 7: Proyecto de Saneamiento y Drenaje\nEntre otros aspectos, deberá considerar:\n\n• Memoria.\n• Desarrollo de los Estudios Hidrológicos y Drenaje.\n• Justificación de las soluciones.\n• Descripción de las obras.\n• Planos de saneamiento y drenaje, planos de obras de arte.\n\nh) Volumen 8: Cambios de Servicios y/o Instalaciones\n\nSe deberá incluir todos los proyectos relacionados con servicios tanto a modificar como\nnuevos."
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000713,
+ "usage": {
+  "completion_tokens": 1471,
+  "prompt_tokens": 4185,
+  "total_tokens": 5656,
+  "completion_tokens_details": {
+   "reasoning_tokens": 688
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "truncado": false,
+ "texto": "2. En 1.4.4 \"ANTEPROYECTOS ALTERNATIVOS\", se rectifica el artículo de la siguiente\nmanera:\n\n• En el primer párrafo, se elimina la letra a).\n\n• En el primer párrafo, las letras b), c) y d), pasan a ser las letras a), b) y c) respectivamente.\n\n3. En 1.5.5 \"DOCUMENTOS QUE SE DEBEN INCLUIR EN EL SOBRE DE OFERTA\nDENOMINADO OFERTA TÉCNICA\", se rectifica el artículo de la siguiente manera:\n\n• En letra A) \"ANTECEDENTES GENERALES\", Documento N°6 \"Antecedentes\nFinancieros del Licitante o Grupo Licitante\", letra a) \"Patrimonio Mínimo\", en el primer\npárrafo, donde dice:\n\n\"...de $34.600.000.000 (treinta y cuatro mil seiscientos millones de pesos) en el último\nejercicio contable anterior a la fecha de presentación de las Ofertas. Para el cálculo ...\"\n\ndebe decir:\n\n\"...de $34.600.000.000 (treinta y cuatro mil seiscientos millones de pesos) en el ejercicio\ncontable del año 2014. Para el cálculo...\"\n\n• En letra A) \"ANTECEDENTES GENERALES\", Documento N° 6 \"Antecedentes\nFinancieros del Licitante o Grupo Licitante\", letra b) \"Estados Financieros\", se reemplaza el\nsegundo párrafo por el siguiente:\n\n\"Dichos estados financieros, si existieren, deberán venir acompañados por las notas a los\nestados financieros y por el dictamen de los auditores, inscritos en la Superintendencia de\nValores y Seguros, debiendo acompañar el certificado de inscripción respectivo con una\nvigencia no superior a 6 meses. En caso de empresas chilenas auditadas por empresas\nextranjeras no inscritas en la Superintendencia de Valores y Seguros, éstas deberán estar\ninscritas en los registros del país de origen o contar con la debida acreditación otorgada por la\nautoridad competente de dicho país, acompañando el respectivo certificado de inscripción o\nacreditación emitido por la referida autoridad con una vigencia no superior a 6 meses.\"\n\n4. En 1.7.6.1 \"CÁLCULO DE VPIm\" se rectifica el artículo de la siguiente manera:\n\n• Se reemplaza la expresión N° (2) por la siguiente:\n\"\n\n$VPI_m = \\sum_{i=1}^{m} \\frac{(IM_i + IMG_i)}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}} + \\sum_{i=1}^{m} \\frac{|saldo\\_FDO_i|}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}} - \\sum_{t=1}^{d} \\frac{CS_t}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}} - \\sum_{t=1}^{d} \\frac{CA_t}{\\prod_{j=1}^{i} (1+r_j)^{(\\frac{1}{12})}}$ (2)\n\"\n\n• A continuación de la definición Saldo_FDOi se adicionan las siguientes definiciones:\n\n\" d : Mes en el cual se autoriza la Puesta en Servicio Provisoria de la\nFase 2 de la Etapa de Explotación según lo señalado en 1.10.1 letra\nB, contado desde el inicio de la Etapa de Construcción señalado en\n1.9, ambos artículos de las presentes Bases de Licitación.\n\n3"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:30",
+ "costo": 0.000582,
+ "usage": {
+  "completion_tokens": 705,
+  "prompt_tokens": 4410,
+  "total_tokens": 5115,
+  "completion_tokens_details": {
+   "reasoning_tokens": 190
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.8,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cuadro Nº 3: Plazos de desarrollo y revisión del proyecto de ingeniería definitiva denominado “PID Pasarela Peatonal Dm 18+680”\", \"encabezados\": [\"Nº\", \"Fase\", \"Plazo de Entrega (días)\", \"Plazo de Revisión 1 (días)\", \"Plazo de Corrección 1 (días)\", \"Plazo de Revisión 2 (días)\", \"Plazo de Corrección 2 (días)\", \"Plazo de Revisión 3 (días)\"], \"filas\": [[\"1\", \"Proyecto Ingeniería Detalle\", \"45\", \"15\", \"15\", \"10\", \"15\", \"10\"]], \"notas\": null}, {\"titulo\": \"Cuadro Nº 4: Plazos de desarrollo y revisión del proyecto de ingeniería definitiva denominado “PID circuito peatonal en sector Huellacanal”\", \"encabezados\": [\"Nº\", \"Fase\", \"Plazo de Entrega (días)\", \"Plazo de Revisión 1 (días)\", \"Plazo de Corrección 1 (días)\", \"Plazo de Revisión 2 (días)\", \"Plazo de Corrección 2 (días)\", \"Plazo de Revisión 3 (días)\"], \"filas\": [[\"1\", \"Proyecto Ingeniería Detalle\", \"30\", \"15\", \"15\", \"10\", \"15\", \"10\"]], \"notas\": null}, {\"titulo\": \"Cuadro Nº 5: Plazos de desarrollo y revisión del proyecto de ingeniería definitiva denominado “PID Pantallas Acústicas Sector Pucalán”\", \"encabezados\": [\"Nº\", \"Fase\", \"Plazo de Entrega (días)\", \"Plazo de Revisión 1 (días)\", \"Plazo de Corrección 1 (días)\", \"Plazo de Revisión 2 (días)\", \"Plazo de Corrección 2 (días)\", \"Plazo de Revisión 3 (días)\"], \"filas\": [[\"1\", \"Estudio de Ruido\", \"60\", \"15\", \"15\", \"10\", \"15\", \"10\"], [\"2\", \"Proyecto Ingeniería Detalle\", \"30\", \"15\", \"15\", \"10\", \"15\", \"10\"]], \"notas\": null}]}"
+}

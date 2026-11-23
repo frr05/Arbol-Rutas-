@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:03",
+ "costo": 0.000586,
+ "usage": {
+  "completion_tokens": 831,
+  "prompt_tokens": 4196,
+  "total_tokens": 5027,
+  "completion_tokens_details": {
+   "reasoning_tokens": 337
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "227 | 1.9.2.15 | 350-490 | Incumplimiento de cualquiera de las obligaciones señaladas en el artículo. | Cada vez |  | Grave\n228 | 1.10.4 | 30-50 | Incumplimiento en los plazos señalados en el artículo. | Cada día |  | Leves\n229 | 1.10.10 | 20-30 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |  | Leves\n230 | 1.10.10 | 20-30 | Incumplimiento de las obligaciones establecidas en el artículo. | Cada vez |  | Leves\n231 | 1.12.2.1.1 y 1.12.2.1.2 | 350-490 | Incumplimiento de los pagos en los plazos señalados en el artículo. | Cada día |  | Grave\n232 | 1.12.3.1 y 1.12.3.2 | 80-100 | No entrega de Garantía para la realización de nuevas inversiones en los plazos establecidos por el MOP. | Cada día |  | Menos Grave\n233 | 1.12.3.1 y 1.12.3.2 | 80-100 | No entrega de Garantía para la realización de nuevas inversiones en las condiciones establecidas por el MOP. | Cada vez |  | Menos Grave\n234 | 1.12.6 | 12-20 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |  | Leves\n235 | 1.12.6 | 80-100 | El incumplimiento de las obligaciones establecidas en el artículo. | Cada vez |  | Menos Grave\n236 | 2.2.2.14 | 30-50 | Incumplimiento de los plazos de entrega de antecedentes señalados por el Inspector Fiscal. | Cada día |  | Leves\n237 | 2.2.2.14 | 4.000-5.000 | La entrega de información con datos o antecedentes notoriamente no fidedignos, en aquellos casos en que dichos datos o antecedentes alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada vez. |  | Grave\n98"
+}

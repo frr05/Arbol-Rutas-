@@ -1,0 +1,51 @@
+{
+ "documento": "PCNP-2.D38",
+ "pagina": 2,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:30",
+ "tablas": [
+  {
+   "titulo": "Cuadro Nº 1: Sectores de la obra pública fiscal denominada “Relicitación Concesión Camino Nogales-Puchuncaví”.",
+   "encabezados": [
+    "Sector",
+    "Subsector",
+    "Ubicación (aproximada) / DM inicio",
+    "Ubicación (aproximada) / DM final"
+   ],
+   "filas": [
+    [
+     "Sector 1 (Ruta F-20)",
+     "Ruta 5 Norte-Plaza Peaje",
+     "0",
+     "6.500"
+    ],
+    [
+     "Sector 1 (Ruta F-20)",
+     "Plaza Peaje-Fin Cuesta",
+     "6.500",
+     "19.000"
+    ],
+    [
+     "Sector 1 (Ruta F-20)",
+     "Fin Cuesta-Fin Concesión Actual",
+     "19.000",
+     "25.840"
+    ],
+    [
+     "Sector 2 (By Pass a Ruta F 30E)",
+     "By Pass Puchuncaví",
+     "25.840",
+     "32.975"
+    ],
+    [
+     "Sector 3 (Variante Ventanas)",
+     "Variante Ventanas",
+     "52.500",
+     "61.000"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

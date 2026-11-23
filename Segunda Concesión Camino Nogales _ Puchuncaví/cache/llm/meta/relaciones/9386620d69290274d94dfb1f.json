@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:36",
+ "costo": 0.00053,
+ "usage": {
+  "completion_tokens": 906,
+  "prompt_tokens": 3489,
+  "total_tokens": 4395,
+  "completion_tokens_details": {
+   "reasoning_tokens": 760
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.3.3.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"ser reemplazado o actualizado, como m\\u00ednimo, por el siguiente equipamiento:\", \"debe_decir\": \"ser complementado, reemplazado o actualizado, como m\\u00ednimo, por el siguiente equipamiento:\"}, {\"articulo\": \"2.3.3.1\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P4\"], \"texto_nuevo\": [277, 282]}]}"
+}

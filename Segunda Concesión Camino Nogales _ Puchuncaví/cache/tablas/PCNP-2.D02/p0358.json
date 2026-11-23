@@ -1,0 +1,55 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 358,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 32.: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V SEV] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE3]"
+   ],
+   "filas": [
+    [
+     "SEV ≥ 99,7",
+     "100%"
+    ],
+    [
+     "99,5 ≤ SEV < 99,7",
+     "50%"
+    ],
+    [
+     "SEV < 99,5",
+     "0%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 33.: Exigencias para la Integridad y Funcionalidad de las Demarcaciones Planas y Elevadas",
+   "encabezados": [
+    "N°",
+    "Exigencias",
+    "Exigencias",
+    "Consideraciones"
+   ],
+   "filas": [
+    [
+     "E1",
+     "Integridad demarcaciones",
+     "Íntegra",
+     "Las demarcaciones planas y elevadas deben estar presentes, de acuerdo a lo registrado en el SIG. Deberán ser visibles en todo momento y para el caso de las tachas su ubicación debe ser enfrentando al tráfico. Las demarcaciones deberán ser inconfundibles de acuerdo a su color definido en el Proyecto de Ingeniería de Detalle de Seguridad Vial e incluyendo las preexistentes que se reutilizarán."
+    ],
+    [
+     "E2",
+     "Retrorreflexión nocturna de la demarcación plana",
+     "Mínimos según tablas 6.303.301.A -B y C, Vol 6 MC",
+     "La retrorreflectancia de las demarcaciones planas debe cumplir con los valores mínimos establecidos en las Tablas 6.303.301.A, 6.303.301.B y 6.303.301.C del Manual de Carreteras, Volumen 6."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

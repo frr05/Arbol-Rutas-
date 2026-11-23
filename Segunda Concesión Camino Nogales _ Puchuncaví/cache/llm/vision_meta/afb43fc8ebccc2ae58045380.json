@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000516,
+ "usage": {
+  "completion_tokens": 373,
+  "prompt_tokens": 4410,
+  "total_tokens": 4783,
+  "completion_tokens_details": {
+   "reasoning_tokens": 112
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 2: Plazos Máximos para las Puestas en Servicio Provisorias Parciales (PSPP)\", \"encabezados\": [\"Puesta en Servicio Provisoria Parcial (PSPP)\", \"Sector\", \"Plazo (meses) (1)\"], \"filas\": [[\"PSPP-Sector 1\", \"Sector 1(Ruta F-20)\", \"69\"], [\"PSPP-Sector 2\", \"Sector 2 (By Pass a Ruta F 30E)\", \"26\"], [\"PSPP-Sector 3\", \"Sector 3 (Variante Ventanas)\", \"29\"]], \"notas\": \"Nota (1): El plazo antes indicado para el sector 1 será contabilizado a partir de la publicación en el Diario Oficial del Decreto Supremo de Adjudicación del Contrato de Concesión, esto es, a partir del 23 de agosto de 2016. Los plazos antes indicados para los sectores 2 y 3 serán contabilizados a partir de que el Inspector Fiscal haya consignado la entrega a la Sociedad Concesionaria de un 80% de los terrenos necesarios para ejecutar las obras en el referido sector.\"}]}"
+}

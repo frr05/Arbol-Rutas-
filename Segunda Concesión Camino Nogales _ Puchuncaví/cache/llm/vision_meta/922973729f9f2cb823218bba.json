@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:30",
+ "costo": 0.000563,
+ "usage": {
+  "completion_tokens": 608,
+  "prompt_tokens": 4410,
+  "total_tokens": 5018,
+  "completion_tokens_details": {
+   "reasoning_tokens": 118
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cuadro N\\u00ba 2: Plazos M\\u00e1ximos para las Puestas en Servicio Provisorias Parciales (PSPP)\", \"encabezados\": [\"Puesta en Servicio Provisoria Parcial (PSPP)\", \"Sector\", \"Plazo (meses) (1)\"], \"filas\": [[\"PSPP-Sector 1\", \"Sector 1 (Ruta F-20)\", \"17\"], [\"PSPP-Sector 2\", \"Sector 2 (By Pass a Ruta F 30E)\", \"26\"], [\"PSPP-Sector 3\", \"Sector 3 (Variante Ventanas)\", \"29\"]], \"notas\": \"Nota (1): El plazo antes indicado para el Sector 1 ser\\u00e1 contabilizado a partir de la fecha en que el Inspector Fiscal comunique a la Sociedad Concesionaria el pronunciamiento favorable por parte del Ministerio de Desarrollo Social y Familia al hito de control para la ejecuci\\u00f3n de las obras que se disponen en el citado decreto supremo MOP N\\u00ba 90 de 2021 para dicho sector, de conformidad a lo indicado en el numeral 3.1 del citado decreto supremo. El plazo antes indicado para el Sector 2 ser\\u00e1 contabilizado a partir de lo que ocurra \\u00faltimo entre: i) la fecha en que el Inspector Fiscal haya consignado la entrega a la Sociedad Concesionaria de un 80% de los terrenos necesarios para ejecutar las obras en el referido sector, y ii) la fecha en que el Inspector Fiscal comunique a la Sociedad Concesionaria el pronunciamiento favorable por parte del Ministerio de Desarrollo Social y Familia al hito de control para la ejecuci\\u00f3n de las obras que se disponen en el citado decreto supremo MOP N\\u00ba 90 de 2021 para dicho sector, de conformidad a lo indicado en el numeral 3.1 del citado decreto supremo. El plazo antes indicado para el Sector 3 ser\\u00e1 contabilizado a partir de la fecha en que el Inspector Fiscal haya consignado la entrega a la Sociedad Concesionaria de un 80% de los terrenos necesarios para ejecutar las obras en dicho sector.\"}]}"
+}

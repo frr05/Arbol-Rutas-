@@ -1,0 +1,56 @@
+{
+ "documento": "PCNP-2.D22",
+ "pagina": 7,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": "Tabla Nº 2: Plazos máximos de entrega de los “PID Obras cambio de trazado Sector 2”",
+   "encabezados": [
+    "Proyecto",
+    "Plazo máximo de entrega (meses)",
+    "Contabilización del plazo máximo de entrega"
+   ],
+   "filas": [
+    [
+     "Anteproyecto Geométrico",
+     "2",
+     "A partir de la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obras u oficio, la total tramitación de la presente Resolución."
+    ],
+    [
+     "Proyecto Vial",
+     "5",
+     "A partir de la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Anteproyecto Geométrico."
+    ],
+    [
+     "Otros proyectos",
+     "3",
+     "Desde la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Proyecto Vial."
+    ],
+    [
+     "Antecedentes de Expropiaciones",
+     "1",
+     "Desde la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Proyecto Vial."
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla Nº 3: Plazos máximos de entrega del “Estudio Componente Ruido Zona Maitencillo”",
+   "encabezados": [
+    "Proyecto",
+    "Plazo máximo de entrega (meses)",
+    "Contabilización del plazo máximo de entrega"
+   ],
+   "filas": [
+    [
+     "“Estudio Componente Ruido Zona Maitencillo”",
+     "3",
+     "A partir de la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Anteproyecto Geométrico del “PID Obras cambio de trazado Sector 2”."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

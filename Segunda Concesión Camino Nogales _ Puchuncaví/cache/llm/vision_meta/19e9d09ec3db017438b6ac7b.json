@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000557,
+ "usage": {
+  "completion_tokens": 687,
+  "prompt_tokens": 4196,
+  "total_tokens": 4883,
+  "completion_tokens_details": {
+   "reasoning_tokens": 32
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.2,
+ "truncado": false,
+ "texto": "La garantía de la Etapa de Explotación será devuelta a la Sociedad Concesionaria en un plazo\nno mayor a 60 (sesenta) días contados desde la publicación en el Diario Oficial del Decreto\nSupremo que extingue anticipadamente la Concesión.\n\n1.11.2.6 EXTINCIÓN ANTICIPADA DURANTE LA CONSTRUCCIÓN POR\nINTERÉS PÚBLICO\n\nSi el interés público así lo exigiere, el Presidente de la República, previo informe del Consejo\nde Concesiones y mediante Decreto fundado del Ministerio de Obras Públicas, que deberá\nllevar, además, la firma del Ministro de Hacienda, podrá poner término anticipado a la\nConcesión cuando un cambio de circunstancias hiciere innecesaria la obra o servicio para la\nsatisfacción de las necesidades públicas, o demandare su rediseño o complementación de tal\nmodo que las inversiones adicionales necesarias para adecuar la obra a las nuevas condiciones\nsuperen el 25% del Presupuesto Oficial Estimado de la Obra señalado en el artículo 1.4.2 de\nlas presentes Bases de Licitación. Esta potestad podrá ejercerse exclusivamente durante la\nEtapa de Construcción.\n\nEl Decreto Supremo que declare el término anticipado, señalará el plazo y condiciones en que\nel Concesionario deberá hacer entrega de la obra al Ministerio de Obras Públicas.\n\nDentro de los 20 (veinte) días siguientes a la publicación del referido Decreto en el Diario\nOficial, y de acuerdo a lo establecido en el artículo 106 del Reglamento de Concesiones, el\nConcesionario presentará por escrito al Ministerio de Obras Públicas una oferta de\nnegociación, dirigida al Director General de Obras Públicas, donde deberá contemplar lo\nsiguiente:\n\n■ Para la definición del Valor Futuro de las inversiones, deberá considerar:\n\nINV_i = CC_i + PSC_i - PMOP_i\n\nDonde:\n\nINV_i: Corresponderá a las inversiones que efectivamente se hayan realizado en el\nmes “i” para la prestación del servicio de construcción conforme al Contrato\nde Concesión, valorizadas en UF, excluidos los gastos financieros.\n\nCC_i: Corresponderá al total de la inversión facturada al MOP en el mes “i” por el\nservicio de construcción que haya realizado la Sociedad Concesionaria,\nvalorizados en UF.\n\nPSC_i: Pagos de la Sociedad Concesionaria al MOP realizados el mes “i”, según lo\nestablecido en las presentes Bases de Licitación, valorizados en UF, y que no\nsean parte del concepto de facturación del servicio de construcción.\n\nPMOP_i: Pagos del MOP a la Sociedad Concesionaria realizados el mes “i” por\nconcepto de IVA del servicio de construcción, de cuotas de subsidio a la\nconstrucción o de cualquier otro concepto contemplado en las presentes Bases\nde Licitación, valorizados en UF.\n\n■ El Valor Futuro de inversiones (VF_inv) a la fecha en que se declare la extinción por\ninterés público se calculará de acuerdo a lo siguiente:\n163"
+}

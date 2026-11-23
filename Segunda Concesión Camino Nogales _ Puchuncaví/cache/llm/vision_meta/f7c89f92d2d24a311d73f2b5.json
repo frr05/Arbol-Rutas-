@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000718,
+ "usage": {
+  "completion_tokens": 1491,
+  "prompt_tokens": 4196,
+  "total_tokens": 5687,
+  "completion_tokens_details": {
+   "reasoning_tokens": 787
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "en la documentación técnica vigente, ya sean normas oficiales o documentos de diseño, según\nse indique en cada caso.\n\nEn términos generales, para el desarrollo del estudio, el Concesionario deberá considerar las\nsiguientes normas, recomendaciones, manuales y especificaciones de diseño:\n\n• Normas Chilenas del Instituto Nacional de Normalización (INN).\n• Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones.\n• Para el diseño de Puentes y Estructuras Afines, regirán los Estándares y Normas indicadas\nen el capítulo 3.1000 del Manual de Carreteras, Volumen 3 y las disposiciones de\nAASHTO LRFD Bridges Design Specifications.\n• Nuevos Criterios Sísmicos Para el Diseño de Puentes en Chile, elaborado por el\nDepartamento de Proyectos de Estructuras, División de Ingeniería, Dirección de Vialidad\ndel MOP, aprobado mediante Resolución (Exenta) DV N° 743 de 2011.\n• Normas de la Superintendencia de Electricidad y Combustibles (SEC).\n• Ley y Ordenanza General de Urbanismo y Construcciones y los Instrumentos de\nPlanificación Territorial (Planes Reguladores Comunales e Intercomunales)\ncorrespondientes al territorio de emplazamiento del proyecto.\n• Ley N° 20.422 que establece normas sobre igualdad de oportunidades e inclusión social\nde personas con discapacidad. Título IV, Párrafo 1°. Medidas de Accesibilidad.\n• Las presentes Bases de Licitación y, si las hubiere, sus Circulares Aclaratorias.\n• Manual de Carreteras de la Dirección de Vialidad del MOP. Volúmenes 2 al 9, en su\núltima versión y sus respectivos complementos si los hubiere, con las excepciones de su\nuso que se indican en las presentes Bases de Licitación.\n• Los métodos contenidos en las guías AASHTO, para pavimentos flexibles y para\npavimentos rígidos, con las precisiones y complementos del Manual de Carreteras.\n• Manual de Vialidad Urbana: Recomendaciones para el Diseño de Elementos de\nInfraestructura Vial Urbana (REDEVU), del MINVU.\n• Normas vigentes de la Superintendencia de Servicios Sanitarios (SISS).\n• Especificaciones técnicas generales y particulares de las empresas sanitarias.\n• Manual de Manejo de Áreas Verdes para Proyectos Concesionados, elaborado por el\nMOP, versión 2.01.\n• Manual de “Requerimientos Mínimos para la Preparación de los Antecedentes de\nExpropiaciones según Bases de Licitación”, elaborado por el MOP.\n• Manual de Planes de Manejo Ambiental para Obras Concesionadas, elaborado por el\nMOP, versión 7.01.\n• Instructivo de Pesaje Móvil en Rutas Concesionadas.\n• Instructivo de “Nuevas Disposiciones para Diseño de Vigas Prefabricadas” de la\nDirección de Vialidad del MOP.\n• Reglamento de Instalaciones Domiciliarias de Agua Potable y Alcantarillado, aprobado\npor D.S. N° 50 de 2002 del MOP.\n• Instructivo de Diseño Áreas para Detención de Emergencia para Teléfonos S.O.S., del\nMOP."
+}

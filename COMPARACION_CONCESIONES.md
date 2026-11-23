@@ -1,6 +1,12 @@
 # Comparación entre concesiones
 
-Generado el 2026-11-23 12:50 con `python main.py metricas`. Una fila por concesión con `revision/metricas.json`; el tipo sale de `concesiones.csv` (editable). Tiempo y US$ acumulados de todas las corridas registradas. Detalle de cada concesión en su `revision/metricas.md`.
+Generado el 2026-11-23 13:44 con `python main.py metricas`. Una fila por concesión con `revision/metricas.json`; el tipo sale de `concesiones.csv` (editable). Tiempo y US$ acumulados de todas las corridas registradas. Detalle de cada concesión en su `revision/metricas.md`.
+
+## interurbana · reforma: post reforma
+
+| Concesión | Estado | Docs | Págs. | Págs. visión | Nodos | Versiones | Modificados | Relaciones aplicadas / pendientes | % Spark / respaldo | Verificación | Tiempo (min) | min/100 págs. | US$ | US$/100 págs. |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|
+| Segunda Concesión Camino Nogales-Puchuncaví (PCNP-2) | — | 38 | 982 | 982 | 4032 | 3678 | 57 | 75 / 3 | 99.6 / 0.0 | OK | 40.5 | 4.1 | 0.9043 | 0.0921 |
 
 ## sin clasificar · reforma: —
 
@@ -29,3 +35,4 @@ Generado el 2026-11-23 12:50 con `python main.py metricas`. Una fila por concesi
 | RITP | 18.6 | 57.5 | 0.1 | 76.2 |
 | CN | 77.3 | 36.2 | 0.3 | 113.8 |
 | LOA | 31.7 | 62.7 | 0.7 | 95.2 |
+| PCNP-2 | 29.8 | 10.6 | 0.1 | 40.5 |

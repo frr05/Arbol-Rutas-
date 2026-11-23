@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000639,
+ "usage": {
+  "completion_tokens": 1103,
+  "prompt_tokens": 4185,
+  "total_tokens": 5288,
+  "completion_tokens_details": {
+   "reasoning_tokens": 572
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "• En el undécimo párrafo, donde dice:\n\n“...el Inspector Fiscal realice a dichos documentos, deberán responder a dichas observaciones, quedando...”\n\ndebe decir:\n\n“...el Inspector Fiscal realice a dichos documentos, la Sociedad Concesionaria deberá responder a dichas observaciones, quedando...”\n\n• Se reemplaza el décimo segundo párrafo, por el siguiente:\n\n“El Concesionario, sólo podrá iniciar la construcción de aquella parte de la obra que cuente con la aprobación de los Proyectos Viales de Ingeniería correspondientes y con los terrenos necesarios para la ejecución de las obras, y siempre que cumpla con los demás requisitos establecidos en las presentes Bases de Licitación.”\n\n10. En 1.9.1.2.3 “SISTEMA DE INFORMACIÓN GEOGRÁFICO”, se rectifica el primer párrafo del artículo de la siguiente manera, donde dice:\n\n“...dentro de los 60 (sesenta) días posteriores...”\n\ndebe decir:\n\n“...dentro de los 120 (ciento veinte) días posteriores...”\n\n11. En 1.9.2.5 “INSTALACIÓN DE FAENAS Y EQUIPAMIENTO DEL INSPECTOR FISCAL”, se rectifica la última viñeta del tercer párrafo del artículo de la siguiente manera, donde dice:\n\n“...similar, debidamente instalados y operativos, que permitan mantener el funcionamiento normal de las instalaciones del Inspector Fiscal en caso de suceder desastres naturales o...”\n\ndebe decir:\n\n“...similar, debidamente instalados y operativos, que permitan mantener el funcionamiento normal de las instalaciones y de las comunicaciones del Inspector Fiscal en caso de suceder desastres naturales o...”\n\n12. En 1.9.2.6 “INICIO DE CONSTRUCCIÓN DE LAS OBRAS Y DECLARACIONES DE AVANCE”, en el primer párrafo se reemplaza la Tabla N° 5 “Plazos Máximos y Porcentajes Mínimos de las Declaraciones de Avance de Obras” por la siguiente:\n\n“Tabla N° 5: Plazos Máximos y Porcentajes Mínimos de las Declaraciones de Avance de Obras\n\nAvance | 7% | 30% | 50% | 80%\nPlazo (Meses)(1) | 40 | 46 | 52 | 59\n\nNota (1): Los plazos antes indicados serán contabilizados a partir de la publicación en el Diario Oficial del Decreto Supremo de Adjudicación del Contrato de Concesión.”\n\n6"
+}

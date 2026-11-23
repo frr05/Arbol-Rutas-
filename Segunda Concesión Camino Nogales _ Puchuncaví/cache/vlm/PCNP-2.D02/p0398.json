@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 398,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 553,
+ "segundos": 6.7,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 334,
+ "frac_rara_vlm": 0.074,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Se definen las siguientes variables:\n\n• NPSF = Nivel de Prestación del Servicio de Gestión de Cobro y Facturación\n\n• CE_i = Nivel de Cumplimiento del Estándar de Servicio i, i: 10 al 12\n\n• PE_i = = Factor de Ponderación del Nivel de Cumplimiento del Estándar de Servicio i: 10 al 12\ni,\n\na) Nivel de Prestación del Servicio de Gestión de Cobro y Facturación\n\nNPSF= CE_10 x PE_10 + CE_11 x PE_11 + CE_12 x PE_12\n\nb) Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicios\n\nLa Tabla N° 62 muestra los factores de ponderación asociado al servicio:\n\nTabla N°62.: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de\nServicio\n\nNivel de Prestación del Servicio | N°\nEstándar de\nServicio\n(ES_i) | Factor de\nPonderación\n(PE_i)\n[NPSF]: Nivel de Prestación del Servicio de Gestión de Cobro y Facturación | ES_10 | PE_10 = 20%\n[NPSF]: Nivel de Prestación del Servicio de Gestión de Cobro y Facturación | ES_11 | PE_11 = 40%\n[NPSF]: Nivel de Prestación del Servicio de Gestión de Cobro y Facturación | ES_12 | PE_12 = 40%\n\n2.4.6.5 ÍNDICE DEL SERVICIO PRESTADO Y DESEMPEÑO OPERACIONAL\n\nDurante la Fase 2 de la Etapa de Explotación, a partir de los valores mensuales obtenidos para\nel Nivel de Servicio de la Concesión se determinará el Índice del Servicio Prestado (ISP) el\ncual será calculado trimestralmente de acuerdo a la siguiente ecuación:\n\nISP_t = 1/3 ∑_{j=1}^3 NSC_j (6)\n\ndonde:\n\nISP_t : Es el índice de servicio prestado en el trimestre “t” que corresponde a un\nnúmero real comprendido entre cero (0) y uno (1), ambas cotas incluidas y\nredondeado al tercer decimal\n\nNSC_j : Es el Nivel de Servicio de la Concesión del mes “j”\n\nj : Es el sub índice que representa el mes del trimestre “t”\n\nSe considera que el Nivel de Servicio de la Concesión es suficiente en todos aquellos casos en\nque el ISP de cada trimestre es superior al valor de 0,980 (98,0%)."
+}

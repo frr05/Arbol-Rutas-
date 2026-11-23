@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:04",
+ "costo": 0.000583,
+ "usage": {
+  "completion_tokens": 818,
+  "prompt_tokens": 4196,
+  "total_tokens": 5014,
+  "completion_tokens_details": {
+   "reasoning_tokens": 150
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "Quien encabece esta unidad, en el rol de Encargado de Aseguramiento de la Calidad (EAC),\nserá jerárquicamente independiente del o de los profesionales que se encuentren a cargo de la\nexplotación, y deberá tener capacidad suficiente, con autoridad otorgada por la Sociedad\nConcesionaria para intervenir en todas y cada una de las tareas asociadas al cumplimiento de\nlas obligaciones contractuales, particularmente en aquellas que digan relación con el\nlevantamiento y el reporte del estado de los Estándares Técnicos aplicados en esta concesión,\nlas acciones correctivas realizadas sobre ellos y las acciones preventivas. El incumplimiento\nde la obligación de tener la Unidad de Aseguramiento de la Calidad o de la obligación de que\nquien encabece dicha unidad sea independiente de los profesionales que tienen a cargo la\nexplotación, dará lugar a la aplicación al Concesionario de la multa que se establezca según el\nartículo 1.8.11 de las presentes Bases de Licitación.\n\nEl Concesionario deberá proponer al Inspector Fiscal, junto con la entrega del Plan de\nAutocontrol y Seguimiento de Gestión de la Calidad, el profesional candidato a EAC, junto\ncon sus antecedentes. Dicho profesional deberá ser un ingeniero civil, constructor civil o\ningeniero constructor, con experiencia acreditable de 5 (cinco) años, dentro de los cuales, a lo\nmenos, 1 (un) año haya sido dentro de una UAC. Además, este profesional deberá haber\naprobado un curso de capacitación básico en aseguramiento de la calidad de, a lo menos, 40\n(cuarenta) horas que haya contemplado, como mínimo, los siguientes módulos:\n\na. Normas ISO 9001:2008.\n\nb. Fundamentos de la gestión y Aseguramiento de la Calidad.\n\nc. Estrategia de implementación del Plan de Autocontrol y Seguimiento de Gestión de\nla Calidad.\n\nd. Talleres de Documentación para el Aseguramiento de la Calidad.\n\ne. Auditorías de Calidad.\n\nf. Herramientas para el Mejoramiento de la Calidad.\n\nLas principales responsabilidades del EAC, antes señalado, serán:\n\na. Liderar y coordinar la UAC.\n\nb. Implementar el Plan de Autocontrol y Seguimiento de Gestión de la Calidad.\n\nc. Coordinar y gestionar las auditorías internas de calidad.\n\nd. Hacer difusión y capacitación interna relativa a la gestión de calidad.\n\ne. Elaborar mensualmente un informe relativo al funcionamiento del Plan de\nAutocontrol y Seguimiento de Gestión de la Calidad.\n\nEl Inspector Fiscal contará con un plazo de 10 (diez) días para aprobar la proposición del EAC\no rechazarla fundadamente. En este último caso, el Concesionario deberá presentar una nueva\nproposición dentro del plazo de los 10 (diez) días siguientes a la fecha de rechazo y el\nInspector Fiscal dispondrá de idéntico plazo para su aprobación o rechazo. Este proceso se\nrepetirá hasta que la proposición sea aprobada y será el mismo que se utilice en el caso de un\neventual reemplazo posterior del EAC."
+}

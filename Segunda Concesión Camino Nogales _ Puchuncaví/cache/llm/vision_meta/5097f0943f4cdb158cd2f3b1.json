@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:09",
+ "costo": 0.000757,
+ "usage": {
+  "completion_tokens": 1687,
+  "prompt_tokens": 4196,
+  "total_tokens": 5883,
+  "completion_tokens_details": {
+   "reasoning_tokens": 868
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "como parte del SIC-NS, según lo señalado en el Anexo N° 4 de las presentes Bases de\nLicitación. La versión del Manual de Carreteras a utilizar para los siguientes\nprocedimientos, será la vigente a la fecha en que se realice la constatación.\n\n1. Regularidad superficial o IRI en pista (puntual y promedio): se constatará con\nequipos de alto rendimiento de clasificación clase I, según el Banco Mundial. El\nprocedimiento de medición será el establecido en el tópico 8.502.8 de MC-V8. El\nvalor IRI promedio del KMF corresponde a la media aritmética de todos los valores\nde IRI puntual medidos en un kilómetro fijo. Por su parte el valor IRI puntual es el\nvalor representativo de 200 metros fijos.\n\n2. Agrietamiento en pista de pavimento flexible: se constatará mediante inspección\nvisual asistida por regla, cinta métrica u odómetro o bien mediante equipo de alto\nrendimiento y de acuerdo a lo establecido en Anexo Catálogo de Deterioro de\nPavimento del Manual de Carreteras, Volumen 7.\n\n3. Ahuellamiento por huella en pista de pavimento flexible: se constatará mediante\ninspección visual y mediciones con regla graduada respecto de una regla rígida que\nmaterializa la superficie teórica del pavimento, o bien con equipo de alto\nrendimiento, o sistema perfilométrico transversal, o perfilómetro láser. La medición\ncon regla graduada consiste en medir el ahuellamiento con regla indeformable de 1,5\nm, apoyando la regla desde los bordes de la pista hacia el centro, midiendo con\nescuadra (medición perpendicular a la regla), de acuerdo al tópico 8.502.11 del\nManual de Carreteras, Volumen 8. Se deberá efectuar, al menos, una medida cada\n200 m por pista y en ambas huellas. El mayor valor entre ambas huellas para una\ndeterminada medición, corresponderá al valor de ahuellamiento de dicha medición en\nel tramo de 200 m. Las medidas se deben expresar con precisión al milímetro.\n\n4. Baches cerrados en pista de pavimento flexible: se constatará mediante inspección\nvisual asistida con odómetro y cinta métrica o bien con equipo de alto rendimiento.\n\n5. Ondulaciones en pavimento flexible: se constatará colocando una regla horizontal\n(nivel de burbuja) de 100 cm sobre la calzada en sentido longitudinal y midiendo el\ndesnivel con pie de metro para determinar la inclinación longitudinal. Luego se\ncolocará dicha regla horizontal sobre el punto más alto de la ondulación y se medirá\nel desnivel con pie de metro respecto de un punto situado sobre la calzada a 30 cm\ndel pie de la ondulación. De ambos desniveles resultará la altura máxima de la\nondulación. La constatación también podrá realizarse mediante equipo de alto\nrendimiento o bien equipo topográfico.\n\n6. Número de losas agrietadas en pista de pavimento de hormigón: se constatará\nmediante inspección visual asistida por regla u odómetro o bien mediante equipo de\nalto rendimiento.\n\n7. Escalonamiento de juntas y grietas en pista de pavimento de hormigón: el desnivel\nentre losas o trozos de losa se constatará colocando una regla de 50 cm o más sobre la\nlosa o trozo más alto, de manera que dicha regla prolongue sobre la otra losa o trozo\nel plano de la anterior, y se medirá el desnivel con un pie de metro dispuesto\nverticalmente sobre la losa o trozo inferior en un punto inmediato a la junta o grieta\nen una zona cuya superficie esté ausente de deterioros o elementos que alteren la"
+}

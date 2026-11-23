@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 191,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 435,
+ "segundos": 6.4,
+ "fecha": "2026-11-23 13:05",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 251,
+ "frac_rara_vlm": 0.157,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "1.14.8      TARIFAS A COBRAR AL USUARIO\n\nLa tarifa a cobrar por tipo de vehículo, sentido y horario, será determinada, desde la Puesta en\nServicio Provisoria de la Fase 1 y  a partir de la Puesta en Servicio Provisoria de la Fase 2, de\nla siguiente manera:\n\nDurante la Fase 1 de la Etapa de Explotación (Peaje Manual), se considera el Punto de Cobro\nde la actual Concesión, la definición de la tarifa máxima a cobrar será determinada de la\nsiguiente forma;\n\nT_c ≤ FRAC ( T_t * F_v * λ_v )\n\nDurante la Fase 2 de la Etapa de Explotación (Free Flow y Peaje Manual), se consideran los\ncuatro Puntos de Cobro, descritos en el artículo 1.13 de las presentes Bases de Licitación, la\ndefinición de la tarifa máxima a cobrar para cada uno de ellos, será determinada de la\nsiguiente forma;\n\nTroncal 1; Punto de Cobro 1 (PC1); emplazado en Nogales Puchuncaví, Dm 6.500 aproximadamente. | T_C, PC1 ≤ FRAC ( T_t * F_v * λ_v )\nTroncal 2; Punto de Cobro 2 (PC2); emplazado en By Pass Puchuncaví, Dm 29.600 aproximadamente. | T_C, PC2 ≤ FRAC (0,26 * T_t * F_v * λ_v )\nTroncal 3; Punto de Cobro 3 (PC3); emplazado en Variante Ventanas, Dm 55.000 aproximadamente. | T_C, PC3 ≤ FRAC (0,16 * T_t * F_v * λ_v )\nTroncal 4; Punto de Cobro 4 (PC4); emplazado en Variante Ventanas, Dm 59.900 aproximadamente. | T_C, PC4 ≤ FRAC (0,16 * T_t * F_v * λ_v )\n\n186"
+}

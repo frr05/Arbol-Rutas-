@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 724,
+  "prompt_tokens": 4399,
+  "total_tokens": 5123,
+  "completion_tokens_details": {
+   "reasoning_tokens": 378
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 18. Puentes, Muros de Contención y Estructuras a Desnivel\", \"encabezados\": [\"\", \"Nombre de la Estructura\", \"Ubicación Aprox. Dm.\"], \"filas\": [[\"1\", \"Puentes Estero Nogales\", \"935\"], [\"2\", \"Paso FFCC\", \"1.555\"], [\"3\", \"Puentes Estero Pucalán\", \"2.410\"], [\"4\", \"Enlace Huedacanal\", \"2.805\"], [\"5\", \"Enlace cruce con Ruta F320 Oriente\", \"11.500\"], [\"6\", \"Muros de Contención\", \"Sector Cuesta\"], [\"7\", \"Enlace cruce con Ruta F-220 Poniente\", \"18.430\"], [\"8\", \"Enlace cruce con Ruta F-190\", \"24.338\"], [\"9\", \"Puentes Estero Puchuncaví\", \"25.643\"], [\"10\", \"Enlace Puchuncaví - Campiche\", \"26.842\"], [\"11\", \"Atravieso Quirilluca\", \"28.960\"], [\"12\", \"Enlace Las Lomas (?) By-pass Puchuncaví\", \"32.560\"], [\"13\", \"Enlace Central Variante Ventanas\", \"57.000 (*)\"], [\"14\", \"Atravieso Los Maitenes\", \"57.900 (*)\"], [\"15\", \"Enlace Cruce Quintero\", \"60.400 (*)\"]], \"notas\": \"Nota (*) Estacado aproximado del trazado en la Variante Ventanas.\"}]}"
+}

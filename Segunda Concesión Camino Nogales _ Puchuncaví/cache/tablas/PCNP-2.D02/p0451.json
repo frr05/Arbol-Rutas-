@@ -1,0 +1,297 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 451,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "ÍTEM",
+    "DESIGNACIÓN",
+    "UNID.",
+    "P.U. (UF)"
+   ],
+   "filas": [
+    [
+     "607-1",
+     "Solera Tipo A",
+     "M",
+     "0,48"
+    ],
+    [
+     "609-1",
+     "Cunetas De Hormigón",
+     "M",
+     "0,67"
+    ],
+    [
+     "611-1",
+     "Rejillas Para Sumideros",
+     "Nº",
+     "4,56"
+    ],
+    [
+     "612-1",
+     "Cámaras De Inspección Tipo A, D=1,8",
+     "Nº",
+     "18,60"
+    ],
+    [
+     "613-1",
+     "Construcción De Canales, Fosos Y Contrafosos Sin Revestir",
+     "M",
+     "0,16"
+    ],
+    [
+     "613-2",
+     "Construcción De Canales Foso Y Contrafosos A Revestir Con Hormigón",
+     "M",
+     "0,19"
+    ],
+    [
+     "613-3",
+     "Construcción De Fosos Y Contrafosos Con Cotas De Fondo Prestablecidas",
+     "M³",
+     "0,20"
+    ],
+    [
+     "614-1",
+     "Revestimiento De Canales, Fosos Y Contrafosos",
+     "M²",
+     "6,29"
+    ],
+    [
+     "616-1",
+     "Protección De Taludes Con Hidrosiembra Controlada",
+     "M²",
+     "0,09"
+    ],
+    [
+     "702-1.a",
+     "Señalización Vertical Lateral Tipo 1 (donde 1,0 m²< Área)",
+     "Nº",
+     "5,26"
+    ],
+    [
+     "702-1.b",
+     "Señalización Vertical Lateral Tipo 2 (donde 1,0 m² < Área < 2,0 m²",
+     "M²",
+     "1,84"
+    ],
+    [
+     "702-3.a",
+     "Señalización Sobre Calzada En Pórticos",
+     "M²",
+     "1,84"
+    ],
+    [
+     "702-3.b",
+     "Señalización Sobre Calzada En Banderolas",
+     "M²",
+     "1,84"
+    ],
+    [
+     "702-5.a",
+     "Señalización De Canalización Y Balizamiento, Delineadores Verticales",
+     "Nº",
+     "5,26"
+    ],
+    [
+     "702-5.b",
+     "Señalización De Canalización Y Balizamiento, Baliza Indicadora De Ruta Y Kilometradora",
+     "Nº",
+     "1,85"
+    ],
+    [
+     "702-5.c",
+     "Señalización De Canalización Y Balizamiento, Solo Baliza Kilometradora",
+     "Nº",
+     "1,38"
+    ],
+    [
+     "702-5.e",
+     "Hito De Arista",
+     "Nº",
+     "1,85"
+    ],
+    [
+     "703-1",
+     "Estructura Bandera Portaseñal",
+     "Nº",
+     "198,00"
+    ],
+    [
+     "703-2",
+     "Estructura Marco Portaseñal",
+     "Nº",
+     "280,00"
+    ],
+    [
+     "704-1",
+     "Demarcación Del Pavimento, Línea Central Continua",
+     "KM",
+     "11,93"
+    ],
+    [
+     "704-2",
+     "Demarcación Del Pavimento, Línea De Eje Segmentada Central",
+     "KM",
+     "10,66"
+    ],
+    [
+     "704-3",
+     "Demarcación Del Pavimento, Líneas Segmentadas Definitorias De Pista",
+     "KM",
+     "10,66"
+    ],
+    [
+     "704-4",
+     "Demarcación Del Pavimento Línea Lateral Segmentada",
+     "KM",
+     "10,66"
+    ],
+    [
+     "704-5",
+     "Demarcación Del Pavimento Línea Lateral Continua",
+     "KM",
+     "11,93"
+    ],
+    [
+     "704-6",
+     "Demarcación Del Pavimento, Líneas , Achurados, Símbolos Y Leyendas",
+     "M²",
+     "0,20"
+    ],
+    [
+     "705-1",
+     "Tachas Reflectantes",
+     "Nº",
+     "0,16"
+    ],
+    [
+     "707-1",
+     "Barreras Metálicas Simples De Doble Onda",
+     "M",
+     "2,04"
+    ],
+    [
+     "707-2",
+     "Barreras Metálicas De Contención Simétricas De Doble Onda",
+     "M",
+     "3,06"
+    ],
+    [
+     "708-1",
+     "Barreras Metálicas Simples De Triple Onda",
+     "M",
+     "4,43"
+    ],
+    [
+     "708-2",
+     "Barreras Metálicas De Contención Simétricas De Triple Onda",
+     "M",
+     "6,65"
+    ],
+    [
+     "709-1",
+     "Barreras Simétricas De Hormigón",
+     "M",
+     "2,49"
+    ],
+    [
+     "709-2",
+     "Barreras Laterales De Hormigón",
+     "M",
+     "2,49"
+    ],
+    [
+     "709-3",
+     "Barreras Altas Simétricas De Hormigón",
+     "M",
+     "2,60"
+    ],
+    [
+     "709-4",
+     "Barreras Altas Laterales De Hormigón",
+     "M",
+     "2,60"
+    ],
+    [
+     "709-5",
+     "Barreras Altas Dobles De Hormigón En Calzadas Desniveladas",
+     "M",
+     "3,00"
+    ],
+    [
+     "710-1",
+     "Baranda Metálica Peatonal Pintada",
+     "M",
+     "2,27"
+    ],
+    [
+     "710-2",
+     "Baranda Metálica Peatonal Galvanizada",
+     "M",
+     "2,56"
+    ],
+    [
+     "711-1",
+     "Valla Peatonal",
+     "M",
+     "2,63"
+    ],
+    [
+     "711-2",
+     "Valla Peatonal En Mediana",
+     "M",
+     "2,21"
+    ],
+    [
+     "711-3",
+     "Valla Segregatoria",
+     "M",
+     "2,21"
+    ],
+    [
+     "711-4",
+     "Valla Antivandalismo",
+     "M",
+     "3,52"
+    ],
+    [
+     "711-6",
+     "Pantalla Antirruido",
+     "M²",
+     "4,00"
+    ],
+    [
+     "712-1",
+     "Terminal Extrusor",
+     "Nº",
+     "2,50"
+    ],
+    [
+     "715-1",
+     "Amortiguador De Impacto",
+     "Nº",
+     "450,00"
+    ],
+    [
+     "720-1",
+     "Postación S.O.S.",
+     "Nº",
+     "277,5000"
+    ],
+    [
+     "801-1",
+     "Pernos Para Sostenimiento De Rocas (Pasivos)",
+     "Nº",
+     "6,36"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

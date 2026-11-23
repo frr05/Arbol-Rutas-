@@ -1,0 +1,219 @@
+{
+ "codigo": "PCNP-2",
+ "nombre": "Segunda Concesión Camino Nogales – Puchuncaví",
+ "fecha": "2026-11-23 13:44",
+ "documentos": 38,
+ "paginas": 982,
+ "vision": {
+  "paginas": 982,
+  "truncadas": 1,
+  "en_bucle": 0,
+  "modelos": {
+   "meta:muse-spark-1.3-contributor": 982
+  }
+ },
+ "actos": 38,
+ "articulos": 424,
+ "fragmentos": 1235,
+ "relaciones": {
+  "nota": 195,
+  "aplicada": 75,
+  "anexo": 44,
+  "pendiente: reemplaza_parrafo sin párrafos": 1,
+  "pendiente: párrafo inexistente en 1.14.2: ['P8', 'P9', 'P10']": 1
+ },
+ "articulos_modificados": 55,
+ "pendientes": 3,
+ "proveedor_nodos": {
+  "actos_meta": {
+   "spark": 2
+  },
+  "relaciones": {
+   "spark": 231,
+   "sin_respuesta": 1
+  },
+  "vincular": {
+   "spark": 31
+  }
+ },
+ "vinculos": {
+  "articulo": 456,
+  "formalidad": 374,
+  "tema": 224
+ },
+ "arbol": {
+  "nodos": 4032,
+  "por_tipo": {
+   "inciso": 2647,
+   "acto_posterior": 526,
+   "articulo": 392,
+   "tabla": 167,
+   "aclaracion": 120,
+   "formalidad": 73,
+   "instruccion": 61,
+   "capitulo": 26,
+   "tema": 8,
+   "parte": 7,
+   "raiz": 2,
+   "portada": 1,
+   "inciso_eliminado": 1,
+   "ficha": 1
+  },
+  "versiones": 3678,
+  "modificados": 57,
+  "tablas": 167
+ },
+ "verificacion": {
+  "estado": "OK",
+  "faltan": 0,
+  "repetidas": 0,
+  "no_literales": 0,
+  "lineas": 36099
+ },
+ "uso": {
+  "vlm": {
+   "corridas": 1,
+   "segundos": 1476.5,
+   "llamadas": 983,
+   "tokens_entrada": 4123832,
+   "tokens_salida": 1184201,
+   "tokens_razonamiento": 409610,
+   "costo_usd": 0.649218,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 983
+   }
+  },
+  "texto": {
+   "corridas": 1,
+   "segundos": 3.1,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "tablas": {
+   "corridas": 1,
+   "segundos": 310.3,
+   "llamadas": 161,
+   "tokens_entrada": 709927,
+   "tokens_salida": 120137,
+   "tokens_razonamiento": 45602,
+   "costo_usd": 0.095018,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 161
+   }
+  },
+  "actos": {
+   "corridas": 2,
+   "segundos": 9.1,
+   "llamadas": 2,
+   "tokens_entrada": 1094,
+   "tokens_salida": 469,
+   "tokens_razonamiento": 415,
+   "costo_usd": 0.000203,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 2
+   }
+  },
+  "bases": {
+   "corridas": 1,
+   "segundos": 1.9,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "fragmentos": {
+   "corridas": 1,
+   "segundos": 0.9,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "relaciones": {
+   "corridas": 1,
+   "segundos": 329.7,
+   "llamadas": 236,
+   "tokens_entrada": 797090,
+   "tokens_salida": 91217,
+   "tokens_razonamiento": 74284,
+   "costo_usd": 0.09908,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 232,
+    "qwen/qwen3.7-flash": 1,
+    "deepseek/deepseek-v4-flash": 1,
+    "deepseek/deepseek-v4.1-flash": 1,
+    "z-ai/glm-5.3-flash": 1
+   }
+  },
+  "vincular": {
+   "corridas": 1,
+   "segundos": 294.0,
+   "llamadas": 31,
+   "tokens_entrada": 501518,
+   "tokens_salida": 53340,
+   "tokens_razonamiento": 32259,
+   "costo_usd": 0.060819,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 31
+   }
+  },
+  "arbol": {
+   "corridas": 1,
+   "segundos": 2.9,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "ensamblar": {
+   "corridas": 1,
+   "segundos": 2.0,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "chunks": {
+   "corridas": 1,
+   "segundos": 0.5,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "verificar": {
+   "corridas": 1,
+   "segundos": 0.9,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  }
+ },
+ "segundos": {
+  "vision": 1789.9,
+  "nodos": 635.6,
+  "arbol": 6.3,
+  "total": 2431.8
+ },
+ "llamadas": 1413,
+ "tokens_entrada": 6133461,
+ "tokens_salida": 1449364,
+ "costo_usd": 0.9043
+}

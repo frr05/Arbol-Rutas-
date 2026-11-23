@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.00068,
+ "usage": {
+  "completion_tokens": 1302,
+  "prompt_tokens": 4196,
+  "total_tokens": 5498,
+  "completion_tokens_details": {
+   "reasoning_tokens": 693
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.8,
+ "truncado": false,
+ "texto": "viii. Tratamiento eficaz de las no conformidades.\n\nix. Verificación y cierre de las no conformidades.\n\nLas no conformidades detectadas durante la Etapa de Construcción pueden ser emitidas por el\nConcesionario, el Inspector Fiscal o su asesoría. Por otra parte, las autoridades, especialistas y\nauditores podrán detectar y observar no conformidades y documentarlas a través del Inspector\nFiscal. De cualquier forma, cada no conformidad en el trabajo del Concesionario es única, por\nlo que será registrada una sola vez y en el formulario respectivo.\n\nEl Plan de Autocontrol de Calidad de las Obras deberá considerar la forma en que se van a\ncontrolar y documentar las acciones correctivas que garanticen la no repetición de las no\nconformidades y las acciones preventivas que aseguren que no se va a producir la potencial no\nconformidad que previene. Se debe incluir la forma en que se va a comprobar su eficacia, sin\nperjuicio de las eventuales multas contempladas en el Contrato de Concesión.\n\nEn el tratamiento de las acciones correctivas, al menos, se debe considerar:\n\na. Investigación de la causa de la no conformidad que genera la acción correctiva.\n\nb. Determinación de la acción correctiva que elimine la causa de la no conformidad y su\naprobación.\n\nc. Control de ejecución de la acción correctiva y de su eficacia.\n\nEn el tratamiento de las acciones preventivas, al menos, se debe considerar:\n\ni. Diagnóstico, análisis e identificación de las causas de potenciales no conformidades.\n\nii. Determinación de los pasos para prevenir potenciales problemas que requieran de\nacciones preventivas.\n\niii. Aplicación de la acción preventiva y el control de su eficacia.\n\nEl Plan de Autocontrol de Calidad de las Obras deberá incorporar auditorías internas en\nmomentos definidos y con procedimientos establecidos por personas calificadas y capacitadas\npara ello, las que deben ser independientes de los responsables directos del contrato auditado.\n\nLas auditorías internas deben cumplir el objetivo de verificar que todas las medidas de\naseguramiento de calidad contempladas en el Plan de Autocontrol de Calidad de las Obras se\ncumplan con eficacia y eficiencia, así como también verificar la solución efectiva de no\nconformidades y la eficaz implementación de las acciones correctivas.\n\nLas auditorías internas deberán ser realizadas por profesionales de la misma Sociedad\nConcesionaria o por auditores externos que acrediten experiencia habiendo efectuado al menos\n10 (diez) auditorías de calidad. Así también el auditor deberá acreditar haber aprobado un\ncurso de auditoría de Plan de Autocontrol de Calidad de las Obras dictado por alguna\ninstitución certificada.\n\nEl Plan de Autocontrol de Calidad de las Obras deberá someterse a la aprobación del Inspector\nFiscal en forma conjunta con la primera entrega de proyectos indicada en el artículo 1.9.1.2 de\n\n315"
+}

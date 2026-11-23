@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:10",
+ "costo": 0.000649,
+ "usage": {
+  "completion_tokens": 1147,
+  "prompt_tokens": 4196,
+  "total_tokens": 5343,
+  "completion_tokens_details": {
+   "reasoning_tokens": 575
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "Tabla Nº 53.: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V FE] (%) | Nivel de cumplimiento del estándar de servicio [CE10]\nFE =100 | 100%\nFE < 100 | 0%\n\nMétodo de Constatación [MC10]: corresponde a los registros efectuados en la Bitácora\nque está definida como parte del SIC-NS según lo señalado en el Anexo N° 4 de las\npresentes Bases de Licitación. Para este caso se utilizará el registro de facturación.\n\nb) Estándar de servicio [ES11]: que el 99,9% de las facturas emitidas mensualmente sean\ndespachadas oportunamente por medios físicos.\n\nPara que la factura sea despachada oportunamente, ésta deberá ser recepcionada por el\nservicio de distribución de correspondencia, a lo menos, con 18 días de anticipación a su\nfecha de vencimiento, de forma de asegurar que cada usuario la reciba, a lo menos, con 15\ndías de anticipación a su fecha máxima de pago.\n\nIndicador 11 [I11]: Porcentaje mensual de facturas despachadas oportunamente por\nmedios físicos [FDOF].\n\nEl indicador será calculado por la siguiente ecuación:\n\nFDOF = NFDOF / n11 *100\n\ndonde:\n\nNFDOF : Es el número de facturas emitidas que fueron despachadas\noportunamente por medios físicos, durante el mes “j”.\n\nn11 : Es el número de facturas emitidas que deben ser\ndespachadas por medios físicos, durante el mes “j”. Si el\nnúmero de facturas emitidas durante el mes “j” es 0 (cero),\nautomáticamente el nivel de cumplimiento del estándar de\nservicio para ese mes será 100%.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará\n“valor del indicador FDOF” [V FDOF] y será expresado con un decimal. A partir del\nvalor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del\nestándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 99,9%, entonces, el estándar de\nservicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es\nigual o superior al 99,6% y a su vez inferior al 99,9%, entonces, el estándar de servicio se\nencuentra dentro de la holgura permitida y por consiguiente alcanza un nivel de\ncumplimiento de 50%. En todo caso si el valor del indicador es inferior al 99,6% el"
+}

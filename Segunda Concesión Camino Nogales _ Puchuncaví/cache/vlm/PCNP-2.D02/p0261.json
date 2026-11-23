@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 261,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 748,
+ "segundos": 6.8,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 527,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Si la validación es correcta, no se guarda o no se capta la patente del vehículo, según sea el\ndiseño del Concesionario.\n• Si la validación es incorrecta, se capta y se guarda la patente del posible vehículo infractor.\n• Si la lectura es incorrecta, se generará una Transacción Anómala, la cual no podrá ser\ncobrada debido a que no cuenta con la información suficiente del tránsito.\n• En el proyecto se deberá describir el método para la detección de los posibles infractores sin\nTAG o Transponder.\n\nPara los posibles vehículos infractores, la imagen de la placa patente del vehículo captada por\nel sistema de infracción deberá ser guardada para su procesamiento. Si no existe comunicación\nentre un TAG o Transponder del vehículo con el o los Puntos de Cobro, el número de la placa\npatente deberá ser verificado contra la base de datos de clientes, para determinar si el vehículo\ntiene una cuenta y proceder a revisar si corresponde a un Usuario Poco Frecuente o de un\nTAG con problemas. Si el vehículo tiene cuenta, se deducirá o cargará en ella el monto\ncorrespondiente al peaje y se cerrará la transacción. Las imágenes correspondientes a estos\ncasos deberán ser almacenadas durante seis meses.\n\nCada Punto de Cobro deberá contar, a lo menos, con un controlador en un ambiente operativo\nde multiprocesamiento de alta velocidad para la recolección de datos y control de dispositivos\nde pista en tiempo real. Los datos almacenados relativos a las transacciones deberán estar\nprotegidos y/o encriptados, de forma tal que no puedan ser alterados por terceros.\n\nEl software del Servidor de Punto de Cobro deberá estar diseñado para operar con listas de\nacción, según lo especificado en el Documento Técnico ST5 - Sistemas de Cobro Electrónico\ny Otras Aplicaciones: “Especificaciones Registro Nacional de Usuarios de Telepeaje”. Estas\nlistas deberán contener todos los atributos necesarios para la correcta operación y auditoría, en\ntodo caso todas las validaciones que se realicen en los servidores deberán ser confirmadas en\nel Centro de Operaciones del Nivel Central, para evitar problemas con los desfases producto\nde pérdidas de comunicación y actualización de dichas listas. Los atributos de dichas listas\ndeberán tener la capacidad de ser asignadas y variadas dinámicamente, permitiendo la\nevaluación en tiempo real de la transacción de cobro electrónico.\n\nTodos los Estándares Técnicos descritos anteriormente deberán corresponder a versiones\nvigentes al momento de presentar la Ingeniería de Detalle indicado en el artículo 1.9.1.2 de las\npresentes Bases de Licitación.\n\n2.2.3.5.3 ADMINISTRACIÓN SISTÉMICA DE LAS TARIFAS DE PEAJE\n\nLa Tecnología de Cobro de Peaje Electrónico deberá tener la capacidad de implementar todos\nlos métodos necesarios de tarificación autorizados por el MOP, de acuerdo a lo indicado en los\nartículos 1.14 y 1.15 de las presentes Bases de Licitación.\n\nLa Tecnología de Cobro de Peaje Electrónico deberá permitir, como mínimo, implementar\nestructuras tarifarias de peaje para cualquier período predefinido. Estas estructuras tarifarias\ndeberán poder ser configuradas por operadores autorizados por la Sociedad Concesionaria,\nteniendo la libertad de crear diversas tablas de estructura tarifaria. Una vez que se haya\naplicado la tabla de estructura tarifaria, a ésta se le dará una identificación única y no podrá ser"
+}

@@ -1,0 +1,79 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 370,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 40.: Factor de Indisponibilidad - Alta (FIA)",
+   "encabezados": [
+    "Nivel",
+    "TO [minutos]",
+    "FIA"
+   ],
+   "filas": [
+    [
+     "Alta (A)",
+     "TO ≤ 35",
+     "0%"
+    ],
+    [
+     "Alta (A)",
+     "35 < TO ≤ 40",
+     "3%"
+    ],
+    [
+     "Alta (A)",
+     "TO > 40",
+     "5%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 41.: Factor de Indisponibilidad - Media (FIM)",
+   "encabezados": [
+    "Nivel",
+    "TO [minutos]",
+    "FIM"
+   ],
+   "filas": [
+    [
+     "Media (M)",
+     "TO ≤ 30",
+     "0%"
+    ],
+    [
+     "Media (M)",
+     "30 < TO ≤ 35",
+     "3%"
+    ],
+    [
+     "Media (M)",
+     "TO > 35",
+     "5%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 42.: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V VIA] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE1]"
+   ],
+   "filas": [
+    [
+     "VIAk ≥ 95,0 y VIATOT ≥ 97,0",
+     "100%"
+    ],
+    [
+     "VIAk < 95,0 o VIATOT < 97,0",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

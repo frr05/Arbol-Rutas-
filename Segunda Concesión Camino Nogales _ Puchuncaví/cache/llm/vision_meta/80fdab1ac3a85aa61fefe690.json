@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.000601,
+ "usage": {
+  "completion_tokens": 909,
+  "prompt_tokens": 4196,
+  "total_tokens": 5105,
+  "completion_tokens_details": {
+   "reasoning_tokens": 182
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "ser aprobada por el Inspector Fiscal, cuya compleción será programada, y su estado de\nrégimen, esto es, con todas sus funciones operando y con todos los contenidos de la ruta, obras\nnuevas y preexistentes, deberá estar disponible al inicio de la Fase 2 de la Etapa de\nExplotación.\n\nLa información que describe a los activos viales objeto de la concesión deberá ser incluida en\nel SIG una vez calibrados los ejes. El concesionario, para solicitar la Puesta en Servicio\nProvisoria de la Fase 2 y como condición para su autorización, deberá tener aprobado el\nrespectivo SIG.\n\nEl SIG, al momento de solicitar el concesionario la Puesta en Servicio Provisoria de la Fase 2,\ndeberá contener información de los siguientes tipos.\n\ni. Catastro primario: los datos ingresados deben identificar y describir las partes y el total\nde todos y cada uno de los elementos viales del servicio básico de la concesión que\nserán regulados por niveles de servicio; en general, aquellos datos que definen su tipo,\nubicación, geometría, composición material, dimensiones, entre otras.\n\nii. Catastro secundario: los datos ingresados deben identificar y describir los elementos\nviales cuyo estado no será controlado por niveles de servicio. En este catastro deberá\nincluirse la información relativa a las obras de cambios de servicios existentes y\nmodificaciones de canales. La unión de los elementos del catastro primario con los del\nsecundario constituirán el inventario de la ruta concesionada y deberá abarcar la\ntotalidad de sus elementos, lo cual será condición para la aprobación de la solicitud de\nla Puesta en Servicio Provisoria de la Fase 2.\n\niii. Datos técnicos: aquellos relativos a los estudios de base -y sus elaboraciones- que\nprovengan del estudio referencial o de otros estudios que se realicen en el transcurso de\nla concesión. Como mínimo se deberá incluir las bases de datos relativas a mecánica\nde suelos, auscultación de pavimentos, hidrología y drenaje y demanda, entre otros.\n\niv. Programas de conservación: la información ingresada debe dar cuenta de las\noperaciones de conservación rutinaria, periódica y diferida a ejecutar de acuerdo a los\nplanes y programas de conservación, especificando tiempos en la ejecución de las\noperaciones, cantidades de obras y georreferenciación con el activo vial a intervenir.\n\nEl concesionario será responsable por la integridad, precisión y ordenamiento de la\ninformación catastral primaria y secundaria; por su afinidad y compatibilidad con el SIC-NS,\nen conformidad con lo establecido en el Anexo N° 4; por la conservación de la información a\nmedida que esta se vaya modificando o acumulando, y por su plena disponibilidad para el\nMOP.\n\nLos modelos de la situación actual que se incorporen como terminales gráficos del SIG\ndeberán referenciarse geodésicamente en el sistema de referencia SIRGAS (IGM), proyección\ncartográfica UTM, huso 19, y los levantamientos topográficos deben ser presentados en PTL\n(Planos Topográficos Locales) correspondientes a proyección LTM (Local Transversa de\nMercator) y en el sistema de referencia SIRGAS (WGS84).\n\nLas plataformas de trabajo para estos fines son AutoCAD y ArcGIS o sus equivalentes\nplenamente compatibles con las funcionalidades de los precitados sistemas."
+}

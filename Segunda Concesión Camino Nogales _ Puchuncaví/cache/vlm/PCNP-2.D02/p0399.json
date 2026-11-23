@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 399,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 621,
+ "segundos": 7.2,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 383,
+ "frac_rara_vlm": 0.064,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Asimismo, se considera que el Nivel de Servicio de la Concesión es insuficiente en todos aquellos casos en que el ISP de cada trimestre es inferior o igual al valor de 0,980 (98,0%). En estos casos, el Concesionario deberá pagar al MOP un costo por el desempeño operacional insuficiente del trimestre “t” en el año “n” (CDO_{t,n}).\n\nEn consecuencia, el Concesionario deberá pagar al MOP un costo por el desempeño operacional (CDO_{t,n}) que se determinará de acuerdo a los rangos que se establecen en la Tabla N° 63 siguiente:\n\nTabla N°63: Costos por desempeño operacional insuficiente\n\nRango ISP_{t,n} | | | Rango de CDO_{t,n} [UF]\n0.98 | < ISP_{t,n} ≤ | 1 | 0\n0,940 | < ISP_{t,n} ≤ | 0,980 | -1.200; -700\n0,90 | < ISP_{t,n} ≤ | 0,940 | -1.800; -1.200\n-- | < ISP_{t,n} ≤ | 0,90 | -2.400; -1.800\n\ndonde\nISP_{t,n}: Índice del Servicio Prestado en el trimestre t, año n, definido en este artículo.\n\nEl Inspector Fiscal definirá el costo del desempeño operacional correspondiente al rango en que se encuentre el ISPt,n, para ello, considerará aspectos tales como:\n\na) conducta diligente del Concesionario, previa al desempeño operacional insuficiente, en el cumplimiento de sus obligaciones.\n\nb) la circunstancia de haber adoptado las medidas necesarias o conducentes para mitigar o reparar los efectos del desempeño operacional insuficiente.\n\nc) desempeño operacional insuficiente reiterado.\n\nLa contabilización del Costo al Desempeño Operacional Insuficiente comenzará a operar una vez que se autorice la Puesta en Servicio Provisoria de la Fase 2.\n\nPara estos efectos, el MOP mantendrá en el SIC-NS, durante toda la Fase 2 de la etapa de explotación, un registro de los ISP_{t,n} y del cálculo de los montos del CDO, según corresponda, y creará un Fondo al Desempeño Operacional (FDO) anual en unidades de fomento. Este fondo tendrá el valor cero (0) al inicio de la Fase 2 de la etapa de explotación. En el FDO se registrarán trimestralmente los montos calculados para el CDO como un cargo para dicho fondo, durante el año “n”.\n\nAl 31 de diciembre de cada año se cerrará el FDO de ese año y se obtendrá su saldo correspondiente, utilizando la siguiente ecuación:\n\nSaldo_FDO_n = - ∑_{t=1}^{4} CDO_{t,n} (8)\n\nCalculado el saldo del FDO del año “n”, se procederá de acuerdo a lo siguiente:"
+}

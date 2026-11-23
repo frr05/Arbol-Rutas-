@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 463,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 651,
+ "segundos": 6.7,
+ "fecha": "2026-11-23 13:12",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 449,
+ "frac_rara_vlm": 0.035,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "En caso de incumplimiento de esta exigencia, la Sociedad Concesionaria debe presentar,\ndentro de los primeros 5 (cinco) días del mes siguiente al informado, un Informe de\nCorrecciones a los Tiempos de Respuesta que contenga un plan de mejoras que asegure su\ncumplimiento en el siguiente período de medición.\n\n2.2.3 Pérdidas de Información\n\nEn casos de hecho fortuito o fuerza mayor, las pérdidas de información deben limitarse a\naquella que debió haber sido ingresada durante el período de indisponibilidad del sistema\nSIC-NS. Esto es, el Concesionario está obligado a almacenar en lugar seguro y mantener\ndisponibles todos los datos que le permitan la reconstrucción de la Bitácora y base de\ndatos a partir de una descripción de su estado en una fecha dada. Este respaldo debe ser\nrealizado, al menos, diariamente.\n\n2.2.4 Entrega de Información al MOP\n\nLa Sociedad Concesionaria deberá entregar al Inspector Fiscal, dentro de los primeros 5\n(cinco) días del mes siguiente al informado, un informe mensual denominado Informe de\nDisponibilidad del SIC-NS, que deberá contener los aspectos relevantes de la explotación\ndel Sistema SIC-NS del mes anterior. Este informe deberá detallar los eventos que hayan\nafectado el registro oportuno de la información del período y se entregará acompañado del\ncertificado original emitido por la empresa externa de monitoreo en que se acredite la\ndisponibilidad medida del Sistema SIC-NS durante el mes informado.\n\nEl Concesionario deberá además, entregar trimestralmente, dentro de los primeros 5\n(cinco) días del trimestre siguiente al informado, un respaldo de la base de datos del\nSistema SIC-NS. Este respaldo debe contener toda la información requerida para servir de\nlínea de base a partir de la cual se pudiere, si fuese necesario, reconstruir esta base de\ndatos para continuar con la contabilización y el control de los Niveles de Servicio. Sin\nperjuicio de lo anterior y de manera adicional, el Concesionario deberá entregar el\nrespaldo de la base de datos del Sistema SIC-NS cada vez que el Inspector Fiscal lo\nsolicite.\n\n2.3 Acceso del MOP al SIC-NS\n\nSin perjuicio de las obligaciones explícitamente señaladas en los artículos precedentes, el\nSIC-NS deberá proveer al Inspector Fiscal de las funciones que le permitan realizar todas\nlas consultas y solicitar todos los reportes que sirvan a la tarea de fiscalizar la\ncontabilización del Nivel de Servicio, incluyendo los mecanismos de traza y auditoría del\nsistema. El SIC-NS deberá proveer funciones de navegación, lectura y copia de la\ninformación almacenada electrónicamente.\n\nEl SIC-NS deberá proveer al MOP de un punto de acceso o interfaz que permita a una\naplicación externa generar consultas, obtener reportes y, en general, obtener y utilizar los\ndatos residentes en el sistema, sin derecho a modificarla.\n\n2.4 Inicio de la Operación del SIC-NS"
+}

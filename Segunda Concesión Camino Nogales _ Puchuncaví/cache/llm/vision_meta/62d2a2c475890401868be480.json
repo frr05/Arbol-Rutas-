@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:15",
+ "costo": 0.000432,
+ "usage": {
+  "completion_tokens": 69,
+  "prompt_tokens": 4185,
+  "total_tokens": 4254,
+  "completion_tokens_details": {
+   "reasoning_tokens": 56
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 2.4,
+ "truncado": false,
+ "texto": "INUTILIZADO"
+}

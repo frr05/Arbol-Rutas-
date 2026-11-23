@@ -1,0 +1,45 @@
+{
+ "documento": "PCNP-2.D11",
+ "pagina": 17,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": "Tabla: Costos por desempeño operacional insuficiente",
+   "encabezados": [
+    "Rango ISP_t,n",
+    "Rango ISP_t,n",
+    "Rango ISP_t,n",
+    "Rango de CDO_t,n [UF]"
+   ],
+   "filas": [
+    [
+     "0.98",
+     "< ISP_t,n ≤",
+     "1",
+     "0"
+    ],
+    [
+     "0,940",
+     "< ISP_t,n ≤",
+     "0,980",
+     "-1.200; -700"
+    ],
+    [
+     "0,90",
+     "< ISP_t,n ≤",
+     "0,940",
+     "-1.800; -1.200"
+    ],
+    [
+     "--",
+     "< ISP_t,n ≤",
+     "0,90",
+     "-2.400; -1.800"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

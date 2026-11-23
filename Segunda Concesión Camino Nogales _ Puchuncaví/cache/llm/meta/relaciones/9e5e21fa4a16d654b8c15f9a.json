@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:34",
+ "costo": 0.000373,
+ "usage": {
+  "completion_tokens": 737,
+  "prompt_tokens": 2260,
+  "total_tokens": 2997,
+  "completion_tokens_details": {
+   "reasoning_tokens": 549
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.4.4\", \"operacion\": \"elimina\", \"parrafos\": [\"P2\"]}, {\"articulo\": \"1.4.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"b)\", \"debe_decir\": \"a)\"}, {\"articulo\": \"1.4.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"c)\", \"debe_decir\": \"b)\"}, {\"articulo\": \"1.4.4\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"d)\", \"debe_decir\": \"c)\"}]}"
+}

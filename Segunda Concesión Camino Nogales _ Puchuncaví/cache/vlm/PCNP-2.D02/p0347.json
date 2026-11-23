@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 347,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 827,
+ "segundos": 8.7,
+ "fecha": "2026-11-23 13:09",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 554,
+ "frac_rara_vlm": 0.017,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Tabla N° 26.: Detalle de las Mediciones por Componentes de la Conservación\n\nComponente | Indicador | Descripción | Unidad de medición | Periodicidad de la medición\n1. Pavimentos | PAV | Integridad de pavimentos | hectómetro fijo – día | Anual\n2. Sistema de iluminación | ILUE | Iluminación zona exterior | hectómetro fijo – día | Trimestral\n3. Elementos de Seguridad | SEV | Integridad y funcionalidad de la señalización vertical | Señal – día | Trimestral\n | DEM | Integridad y funcionalidad de las demarcaciones planas y elevadas | hectómetro fijo – día | Trimestral\n | CON | Integridad y funcionalidad de los sistemas de contención | hectómetro fijo – hora | Trimestral\n | SOS | Integridad y funcionalidad de los sistemas de citofonía de emergencia | Poste SOS – día | Trimestral\n\nAutorizada la Puesta en Servicio Provisoria de la Fase 2, el mecanismo para determinar\nmensualmente los indicadores del servicio, de los estándares definidos en los artículos\n2.4.3.2.1, 2.4.3.2.2 y 2.4.3.2.3 de las presentes Bases de Licitación, es el siguiente:\n\nA. Durante el tiempo que trascurre desde que se autoriza la Puesta en Servicio Provisoria\nde la Fase 2 hasta que se realizan las primeras mediciones y se ingresan en la Bitácora\ndel SIC-NS a que se refiere el Anexo N° 4 de las presentes Bases de Licitación, se\nentenderá que todas las exigencias de estos estándares se encuentran en cumplimiento,\nsalvo cuando el Inspector Fiscal o el Concesionario registren lo contrario en la\nBitácora. Asimismo, se entenderá que durante el lapso que transcurre entre mediciones,\nsi las exigencias establecidas para los estándares de servicio se cumplieron en la última\nmedición, este estado de cumplimiento se extiende hasta la medición siguiente, salvo\ncuando el Inspector Fiscal o el Concesionario registren lo contrario en la Bitácora.\n\nB. Si las exigencias establecidas para los estándares de servicio de las presentes Bases de\nLicitación, en cada unidad de medición, se cumplen, éstas adoptarán el valor 1, en caso\ncontrario adoptarán el valor 0; este cálculo se hará diariamente. Dado que las\nexigencias para cada estándar de servicio deben cumplirse copulativamente, basta que\nuna de ellas no cumpla, para que el conjunto de exigencias en esa unidad de medición\nsea 0.\n\nC. Si el Inspector Fiscal informa que alguna de las exigencias establecidas para los\nestándares de servicio no cumple con lo exigido, entonces la exigencia adoptará el\nvalor 0 a contar del día siguiente al informado y significará que la exigencia se\nencuentra en incumplimiento, permaneciendo con ese valor hasta que el Concesionario\nejecute las acciones pertinentes para que la(s) exigencia(s) del estándar vuelva(n) a\ncumplir y registre una nueva medición de dicha(s) exigencia(s) en la Bitácora del SIC-\nNS. El cambio de condición a cumplimiento tendrá efecto desde el ingreso de dicho\nregistro.\n\nD. Para determinar el valor del indicador de servicio, se computa el número de unidades\nde medición en que el estándar de servicio se encontró cumpliendo con todas las\nexigencias, con respecto al total de las unidades de medición del mes y se utilizan las\necuaciones que se encuentran definidas, para estos efectos, en cada indicador.\n\n2.4.3.2.1 COMPONENTE 1: PAVIMENTOS\n\nDurante la Fase 2 de la Etapa de Explotación, la Sociedad Concesionaria deberá conservar el\nestado de los pavimentos conforme a las exigencias establecidas en las presentes Bases de"
+}

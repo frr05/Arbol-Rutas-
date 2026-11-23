@@ -1,0 +1,35 @@
+{
+ "documento": "PCNP-2.D11",
+ "pagina": 22,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": "Tabla: Ingresos Mínimos Garantizados por el Estado (IMG)",
+   "encabezados": [
+    "Año Calendario Explotación(*)",
+    "Ingresos Mínimos Garantizados (UF)"
+   ],
+   "filas": [
+    [
+     "1",
+     "252.178"
+    ],
+    [
+     "2",
+     "259.743"
+    ],
+    [
+     "3",
+     "267.535"
+    ],
+    [
+     "4",
+     "275.561"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

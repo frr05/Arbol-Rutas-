@@ -1,0 +1,95 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 427,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla N°66.: Alternativas de Reutilización y Disposición Final de Residuos",
+   "encabezados": [
+    "Tipo de residuo",
+    "Reutilización total o parcial en las obras y/o actividades de la concesión",
+    "Recuperación para reciclaje, reutilización y/o disposición final previo tratamiento",
+    "Disposición final en botaderos para materiales inertes",
+    "Disposición final en vertederos municipales o rellenos sanitarios autorizados",
+    "Disposición final en empresas dedicadas a la gestión y tratamiento de residuos peligrosos"
+   ],
+   "filas": [
+    [
+     "Escombros de pavimento Asfáltico",
+     "Sí",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "Escombros de hormigón",
+     "Sí",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "Tierra y material de descarte",
+     "Sí",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "Fierros y chatarras",
+     "No",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "Orgánicos vegetales",
+     "Sí",
+     "Sí",
+     "No",
+     "Sí",
+     "No"
+    ],
+    [
+     "Lodos de piscinas de decantación",
+     "No",
+     "Sí",
+     "Sí",
+     "Sí",
+     "No"
+    ],
+    [
+     "Grasas, aceites y lubricantes",
+     "No",
+     "Sí",
+     "No",
+     "No",
+     "Sí"
+    ],
+    [
+     "Restos de pinturas y solventes",
+     "No",
+     "Sí",
+     "No",
+     "No",
+     "Sí"
+    ],
+    [
+     "Orgánicos domésticos",
+     "No",
+     "No",
+     "No",
+     "Sí",
+     "No"
+    ]
+   ],
+   "notas": "Nota: Se deberá dar cumplimiento a la normativa vigente, en especial a lo dispuesto en D.S. N° 148 de 2003 del MINSAL, Reglamento Sanitario sobre Manejo de Residuos Peligrosos."
+  }
+ ]
+}

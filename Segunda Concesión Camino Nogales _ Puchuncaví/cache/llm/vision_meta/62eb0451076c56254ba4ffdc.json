@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000578,
+ "usage": {
+  "completion_tokens": 792,
+  "prompt_tokens": 4196,
+  "total_tokens": 4988,
+  "completion_tokens_details": {
+   "reasoning_tokens": 34
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.7,
+ "truncado": false,
+ "texto": "1.14.10.1.1 MEDIDAS PREVENTIVAS\n\nLa Sociedad Concesionaria deberá implementar a la brevedad medidas preventivas y de\nseguridad que permitan a los usuarios transitar con seguridad. Con todo, dentro de un plazo de\n3 (tres) días, después de ocurrida la Catástrofe deberá iniciar los trabajos y obras provisorias\nconducentes a restablecer la conectividad y transitabilidad de la ruta. En caso de\nincumplimiento del plazo señalado, o de la obligación de implementar a la brevedad medidas\npreventivas y de seguridad que permitan a los usuarios transitar con seguridad, hará incurrir a\nla Sociedad Concesionaria en la multa que en cada caso se establezca según el artículo 1.8.11\nde las presentes Bases de Licitación.\n\n1.14.10.1.2 INFORME INICIAL\n\nEl Informe Inicial deberá contener respecto de la o las calzadas que se vieron afectadas,\ninformación relativa al grado de afectación de la conectividad y transitabilidad de la ruta. En\nbase a dicho Informe se aplicará lo siguiente:\n\na) Si existen Afectaciones Significativas, que alteren gravemente la conectividad\ny/o transitabilidad de la Ruta, el Inspector Fiscal propondrá un porcentaje entre\nun 0% y un 25% de la Tarifa vigente al momento de ocurrir la Catástrofe,\nconforme a la gradualidad de las mismas.\n\nb) Si existe una Interrupción Parcial, que afecte parcialmente la conectividad y/o\ntransitabilidad de la ruta, el Inspector Fiscal propondrá un porcentaje entre un\n25% y un 50% de la Tarifa vigente al momento de ocurrir la Catástrofe,\nconforme a la gradualidad de las mismas.\n\nc) Si existe una Interrupción Menor, que afecte puntualmente la conectividad y/o\ntransitabilidad de la Ruta, el Inspector Fiscal propondrá un porcentaje entre un\n50% y un 75% de la Tarifa vigente al momento de ocurrir la Catástrofe,\nconforme a la gradualidad de las mismas.\n\nd) Si existen Daños Puntuales que afecten levemente la conectividad y/o\ntransitabilidad de la Ruta, el Inspector Fiscal propondrá un porcentaje entre un\n75% y un 90% de la Tarifa vigente al momento de ocurrir la Catástrofe,\nconforme a la gradualidad de las mismas.\n\n1.14.10.1.3 INFORME DETALLADO\n\nEl Informe Detallado deberá contener una descripción pormenorizada del estado de puentes,\nestructuras, pavimentos y otras obras que forman parte de la concesión, que den cuenta de la\nmagnitud de los daños sufridos producto de la Catástrofe, de tal forma de cuantificar la\ndisminución de conectividad y transitabilidad que sufrió la ruta, además de aquellas\nsituaciones que puedan afectar la seguridad de los usuarios.\n\n1.14.10.1.4 INFORME DE CONSIDERACIÓN TARIFARIA\n\nEl Informe de Consideración Tarifaria deberá contener los resultados de las mediciones de\nvelocidad de circulación de los vehículos, rugosidad de las pistas de las calzadas y la mayor\ndistancia del recorrido en las obras o trabajos provisorios que se hayan realizado, para\nrecuperar la conectividad y transitabilidad de la ruta, las que serán comparadas con las\ncondiciones de la ruta concesionada previa a la ocurrencia de la Catástrofe."
+}

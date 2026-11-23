@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000714,
+ "usage": {
+  "completion_tokens": 1371,
+  "prompt_tokens": 4399,
+  "total_tokens": 5770,
+  "completion_tokens_details": {
+   "reasoning_tokens": 810
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"Variante Ventanas.\", \"0 \\u2013 9.000.\", \"Calzada bidireccional.\"]], \"notas\": null}, {\"titulo\": null, \"encabezados\": [\"\", \"\", \"\"], \"filas\": [[\"Variante Ventanas\", \"52.500 \\u2013 61.000 (*)\", \"Calzada bidireccional\"]], \"notas\": null}, {\"titulo\": \"Tabla N\\u00b0 18: Puentes, Muros de Contenci\\u00f3n y Estructuras a Desnivel\", \"encabezados\": [\"Nombre de la Estructura\", \"Nombre de la Estructura\", \"Ubicaci\\u00f3n Aprox. Dm\"], \"filas\": [[\"1\", \"Puentes Estero Nogales\", \"935\"], [\"2\", \"Paso FFCC\", \"1.555\"], [\"3\", \"Puentes Estero Pucal\\u00e1n\", \"2.410\"], [\"4\", \"Enlace Huellacanal\", \"2.805\"], [\"5\", \"Enlace cruce con Ruta F220 Oriente\", \"11.500\"], [\"6\", \"Muros de Contenci\\u00f3n\", \"Sector Cuesta\"], [\"7\", \"Enlace cruce con Ruta F220 Poniente\", \"18.430\"], [\"8\", \"Enlace cruce con Ruta F190\", \"24.318\"], [\"9\", \"Puentes Estero Puchuncav\\u00ed\", \"25.643\"], [\"10\", \"Enlace Puchuncav\\u00ed - Campiche\", \"26.842\"], [\"11\", \"Atravieso Quirilluca\", \"28.900\"], [\"12\", \"Enlace Las Lomas (Fin By-pass Puchuncav\\u00ed)\", \"32.500\"], [\"13\", \"Puente 1 y Obras Fluviales\", \"53.300 (*)\"], [\"14\", \"Puente 2 y Obras Fluviales\", \"56.500 (*)\"], [\"15\", \"Enlace Central Variante Ventanas\", \"57.000 (*)\"], [\"16\", \"Atravieso Los Maitenes\", \"57.900 (*)\"], [\"17\", \"Bater\\u00edas de Tubos y Obras Fluviales\", \"58.100 (*)\"], [\"18\", \"Enlace Cruce Quintero\", \"60.400 (*)\"]], \"notas\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}]}"
+}

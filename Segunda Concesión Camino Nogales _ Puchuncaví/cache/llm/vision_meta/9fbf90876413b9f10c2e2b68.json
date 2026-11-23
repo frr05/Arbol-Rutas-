@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:30",
+ "costo": 0.000627,
+ "usage": {
+  "completion_tokens": 932,
+  "prompt_tokens": 4410,
+  "total_tokens": 5342,
+  "completion_tokens_details": {
+   "reasoning_tokens": 246
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Cuadro N\\u00ba 3: Plazos de desarrollo y revisi\\u00f3n del proyecto de ingenier\\u00eda definitiva denominado \\\"PID Pasarela Peatonal Dm 18+680\\\"\", \"encabezados\": [\"N\\u00ba\", \"Fase\", \"Plazo de Entrega (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 1 (d\\u00edas)\", \"Plazo de Correcci\\u00f3n 1 (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 2 (d\\u00edas)\", \"Plazo de Correcci\\u00f3n 2 (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 3 (d\\u00edas)\"], \"filas\": [[\"1\", \"Proyecto Ingenier\\u00eda Detalle\", \"45\", \"15\", \"15\", \"10\", \"15\", \"10\"]], \"notas\": null}, {\"titulo\": \"Cuadro N\\u00ba 4: Plazos de desarrollo y revisi\\u00f3n del proyecto de ingenier\\u00eda definitiva denominado \\\"PID circuito peatonal en sector Huellacanal\\\"\", \"encabezados\": [\"N\\u00ba\", \"Fase\", \"Plazo de Entrega (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 1 (d\\u00edas)\", \"Plazo de Correcci\\u00f3n 1 (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 2 (d\\u00edas)\", \"Plazo de Correcci\\u00f3n 2 (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 3 (d\\u00edas)\"], \"filas\": [[\"1\", \"Proyecto Ingenier\\u00eda Detalle\", \"30\", \"15\", \"15\", \"10\", \"15\", \"10\"]], \"notas\": null}, {\"titulo\": \"Cuadro N\\u00ba 5: Plazos de desarrollo y revisi\\u00f3n del proyecto de ingenier\\u00eda definitiva denominado \\\"PID Pantallas Ac\\u00fasticas Sector Pucal\\u00e1n\\\"\", \"encabezados\": [\"N\\u00ba\", \"Fase\", \"Plazo de Entrega (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 1 (d\\u00edas)\", \"Plazo de Correcci\\u00f3n 1 (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 2 (d\\u00edas)\", \"Plazo de Correcci\\u00f3n 2 (d\\u00edas)\", \"Plazo de Revisi\\u00f3n 3 (d\\u00edas)\"], \"filas\": [[\"1\", \"Estudio de Ruido\", \"60\", \"15\", \"15\", \"10\", \"15\", \"10\"], [\"2\", \"Proyecto Ingenier\\u00eda Detalle\", \"30\", \"15\", \"15\", \"10\", \"15\", \"10\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.00067,
+ "usage": {
+  "completion_tokens": 1147,
+  "prompt_tokens": 4410,
+  "total_tokens": 5557,
+  "completion_tokens_details": {
+   "reasoning_tokens": 685
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00b0 32.: Nivel de Cumplimiento del Est\\u00e1ndar de Servicio\", \"encabezados\": [\"Valor del indicador [V SEV] (%)\", \"Nivel de cumplimiento del est\\u00e1ndar de servicio [CE3]\"], \"filas\": [[\"SEV \\u2265 99,7\", \"100%\"], [\"99,5 \\u2264 SEV < 99,7\", \"50%\"], [\"SEV < 99,5\", \"0%\"]], \"notas\": null}, {\"titulo\": \"Tabla N\\u00b0 33.: Exigencias para la Integridad y Funcionalidad de las Demarcaciones Planas y Elevadas\", \"encabezados\": [\"N\\u00b0\", \"Exigencias\", \"Exigencias\", \"Consideraciones\"], \"filas\": [[\"E1\", \"Integridad demarcaciones\", \"\\u00cdntegra\", \"Las demarcaciones planas y elevadas deben estar presentes, de acuerdo a lo registrado en el SIG. Deber\\u00e1n ser visibles en todo momento y para el caso de las tachas su ubicaci\\u00f3n debe ser enfrentando al tr\\u00e1fico. Las demarcaciones deber\\u00e1n ser inconfundibles de acuerdo a su color definido en el Proyecto de Ingenier\\u00eda de Detalle de Seguridad Vial e incluyendo las preexistentes que se reutilizar\\u00e1n.\"], [\"E2\", \"Retrorreflexi\\u00f3n nocturna de la demarcaci\\u00f3n plana\", \"M\\u00ednimos seg\\u00fan tablas 6.303.301.A -B y C, Vol 6 MC\", \"La retrorreflectancia de las demarcaciones planas debe cumplir con los valores m\\u00ednimos establecidos en las Tablas 6.303.301.A, 6.303.301.B y 6.303.301.C del Manual de Carreteras, Volumen 6.\"]], \"notas\": null}]}"
+}

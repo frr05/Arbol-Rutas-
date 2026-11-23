@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000741,
+ "usage": {
+  "completion_tokens": 1609,
+  "prompt_tokens": 4196,
+  "total_tokens": 5805,
+  "completion_tokens_details": {
+   "reasoning_tokens": 887
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.5,
+ "truncado": false,
+ "texto": "1.15.3      CAMBIOS EN EL SISTEMA DE COBRO\n\nSi durante el periodo de concesión, la Sociedad Concesionaria decide cambiar la Tecnología\nde Cobro de Peaje adoptada según lo señalado en el artículo 1.15.1 de las presentes Bases de\nLicitación, fundando su petición en el avance o evolución que haya experimentado la\nTecnología de Cobro respecto de la fecha de presentación de las Ofertas Técnicas señalada en\nel artículo 1.6.1 de las presentes Bases de Licitación, deberá someter a la aprobación del\nInspector Fiscal la nueva Tecnología de Cobro que propone.\n\nLos plazos de revisión, corrección de observaciones y aprobación de esta propuesta, se regirán\npor lo señalado en el undécimo párrafo del artículo1.9.1.2 de las presentes Bases de Licitación.\n\nPara la puesta en operación de la nueva tecnología propuesta por la Sociedad Concesionaria y\naprobada por el Inspector Fiscal, se exigirá igualmente el cumplimiento de las condiciones de\nservicio mínimas requeridas para el sistema original, siendo el costo de su implementación de\nexclusivo cargo y responsabilidad del Concesionario. En ningún caso se autorizará el uso de\nuna Tecnología de Cobro que permita constituir un monopolio en la provisión de los equipos o\nelementos necesarios para su implementación.\n\nSi a futuro, y sin perjuicio de lo señalado con anterioridad en este artículo, uno o varios\nConcesionarios de obras públicas, fundándose en el avance o evolución de la tecnología de\ncobro, propusieran al MOP un cambio tecnológico del sistema de cobro de tarifas que sea\nincompatible con el que se estuviese utilizando hasta ese momento, y su proposición fuese\naceptada por dicho Ministerio, el costo de su implementación será de exclusivo cargo del o los\nConcesionarios que lo propusieron. Este cambio tecnológico debe abarcar a todos aquellos\nusuarios o dueños de vehículos que ya posean un sistema de cobro no manual, debiendo\nconsiderar a todos los proyectos de concesiones viales que posean un sistema de cobro de\ntarifas compatible que hayan sido autorizadas por el MOP u otro organismo competente del\nEstado.\n\n1.15.4      REQUERIMIENTOS SISTEMA DE COBRO MANUAL\n\nEl Sistema de Cobro, tal como se señaló en el artículo 1.15 de las presentes Bases de\nLicitación, consta de un Sistema de Cobro Electrónico y de un Sistema de Cobro Manual,\nambos operando simultáneamente durante la Fase 2. Para este último caso, la Sociedad\nConcesionaria deberá implementar, habilitar y operar casetas de cobro manuales a ambos\ncostados de cada pórtico de peaje con sistema Free Flow, es decir, para los dos sentidos de\ntránsito. La cantidad de casetas que se deben considerar deberán ser justificadas y definidas\npor la Sociedad Concesionaria en el Proyecto de Ingeniería de Detalle del Sistema de Cobro,\nincluyendo una vía de Sobreancho. Esta propuesta podrá ser rechazada por el Inspector Fiscal,\nsiendo a entero cargo y costo de la Sociedad Concesionaria la generación de un nuevo\nProyecto de Ingeniería.\n\nLas especificaciones técnicas que debe cumplir el Sistema de Cobro Manual se encuentran\ndefinidas en el artículo 2.2.3.1 de las presentes Bases de Licitación.\n\n207"
+}

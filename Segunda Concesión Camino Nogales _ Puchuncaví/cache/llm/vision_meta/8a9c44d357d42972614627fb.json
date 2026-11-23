@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000581,
+ "usage": {
+  "completion_tokens": 807,
+  "prompt_tokens": 4196,
+  "total_tokens": 5003,
+  "completion_tokens_details": {
+   "reasoning_tokens": 23
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "truncado": false,
+ "texto": "o El Concesionario deberá llevar el control de todas las cuentas activas con los\ncargos vigentes y las que se encuentren vencidas, y el total adeudado. En caso\nde mora o simple retardo, la cobranza extrajudicial la realizará el Concesionario\ndirectamente o a través de una empresa de cobranza a la cual se le\nproporcionarán todos los antecedentes necesarios para proceder al cobro de las\ndeudas impagas y los gastos de cobranza, sin perjuicio de lo indicado en el\npárrafo siguiente.\n\nEl Concesionario quedará facultado, en el caso que algún usuario de TAG\nincumpla el pago oportuno de la cuenta informada en, al menos, dos\noportunidades consecutivas, para dar aviso por carta certificada al domicilio y\npor todos los medios disponibles (correo electrónico, llamado telefónico, etc.)\nde la inhabilitación del TAG al moroso e iniciar el cobro judicial por evasión de\npago de peaje, de acuerdo a lo dispuesto en artículo 42 de la Ley de\nConcesiones de Obras Públicas sobre el saldo insoluto. Sin perjuicio de lo\nanterior, cualquier acción o cargo que aplique o ejercite el Concesionario sobre\nel usuario, deberá estar dentro del marco de la legalidad vigente.\n\nc) El Concesionario deberá instalar, en los Puntos de Cobro, cámaras fotográficas, de\nvideo o cualquier otro sistema, que le permita detectar el paso de todos los vehículos\nque pasen por éstos. Las imágenes capturadas a través de estos mecanismos,\núnicamente podrán ser utilizadas como medios de prueba para el control del\nincumplimiento de los pagos tarifarios a que se alude en el artículo 42 de la Ley de\nConcesiones de Obras Públicas, como respaldo en caso de falla del sistema principal.\n\nLas imágenes que se registren se remitirán exclusivamente al área de la placa-patente\ndel vehículo e indicarán la ubicación física del Punto de Cobro desde donde fueron\ncapturadas. Además, deberán contener, entre otros, la información exacta acerca de la\nfecha y la hora. Sin perjuicio de lo anterior, en los casos que se estime conveniente, se\npodrá adicionar una o más imágenes que contengan mayor información del vehículo,\nsiempre y cuando ésta se ajuste al ordenamiento jurídico vigente.\n\nAsimismo, podrán ser utilizadas como medios de prueba para el control de\nincumplimiento de los pagos tarifarios a que se alude en el artículo 42 de la Ley de\nConcesiones, las transacciones electrónicas generadas y verificadas en el o los Puntos\nde Cobro, en los casos en que un usuario, teniendo convenios vigentes y TAG o\nTransponder habilitados al momento de circular por la vía concesionada, incumpla\nposteriormente el pago de la tarifa o peaje.\n\nTranscurridos 180 (ciento ochenta) días desde la fecha en que se haya capturado la\ninformación antes descrita, el Concesionario podrá borrarla de sus registros, salvo que\nel usuario se encuentre en mora respecto del pago de la tarifa según lo indicado en la\nletra b) precedente y/o existan acciones legales pendientes en su contra.\n\nd) El Concesionario garantizará el resguardo de la privacidad de los usuarios respecto a la\ninformación que se haya generado a partir de la Tecnología de Cobro de Peaje\nElectrónico ajustándose, en todo caso, al ordenamiento jurídico vigente.\n\ne) Si un vehículo es detectado en el o los Puntos de Cobro de la concesión con el TAG o\nTransponder desactivado, no homologado, inhabilitado, defectuoso o mal instalado, el"
+}

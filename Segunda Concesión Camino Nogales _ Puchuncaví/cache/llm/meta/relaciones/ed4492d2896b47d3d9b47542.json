@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:34",
+ "costo": 0.000493,
+ "usage": {
+  "completion_tokens": 465,
+  "prompt_tokens": 3996,
+  "total_tokens": 4461,
+  "completion_tokens_details": {
+   "reasoning_tokens": 296
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 16.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P27\"], \"donde_dice\": \"Dichos ensayos deber\\u00e1n tener una antig\\u00fcedad no mayor a 4 (cuatro) meses a la fecha de presentaci\\u00f3n al Inspector Fiscal de los proyectos de Ingenier\\u00eda de Detalle.\", \"debe_decir\": \"Dichos ensayos deber\\u00e1n tener una antig\\u00fcedad no mayor a 6 (seis) meses a la fecha de presentaci\\u00f3n al Inspector Fiscal de los proyectos de Ingenier\\u00eda de Detalle.\"}]}"
+}

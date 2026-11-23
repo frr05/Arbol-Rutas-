@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 252,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 794,
+ "segundos": 9.6,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 542,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "ii. Subsistema de Detección y Clasificación Vehicular: Es aquél que permite la\ndetección y clasificación de los vehículos, siendo el encargado de recibir la\ninformación con respecto a la clase del vehículo y corroborar si es la correcta.\n\niii. Subsistema de Infracciones: Es aquel que permite la fiscalización de los\nposibles infractores, discrepancias o violaciones al cobro, por medio de la\ncaptura de imágenes.\n\n• Nivel Central: El Nivel Central agrupa todas las transacciones realizadas en todos los\nPuntos de Cobro, procesándolas, de tal forma que al Nivel de Gestión llegue toda la\ninformación consolidada para proceder a su facturación. En este nivel se envía toda la\ninformación generada en el Nivel de los Puntos de Cobro. En este Nivel se realizarán\nlas tareas de validación de las transacciones, procesamiento de los infractores,\nhomogenización de la información, tablas de tarifas, labores de mantenimiento en\nlínea, y toda la información necesaria para la correcta operación del sistema. Este Nivel\nserá el encargado de enviar a los Servidores de los Puntos de Cobro, la información\nnecesaria para su operación y, adicionalmente, alimentará al Nivel de Gestión, de toda\nla información referente a las transacciones y cuentas.\n\n• Nivel de Gestión: El Nivel de Gestión deberá ser el encargado de la mantención de\ncuentas de clientes particulares y comerciales, de la facturación, recaudación y cobro a\nlos morosos e infractores, etc. El Nivel de Gestión estará equipado con servidores\nautónomos, conectados con los servidores del Centro de Operaciones del Nivel\nCentral. Al Nivel de Gestión, por su estrecha relación con los clientes, se denominará\n“Sistema de Atención a Clientes” y deberá contar con los más modernos sistemas para\nla atención expedita de clientes y gestión de reclamos, como: conexiones a Internet,\natención telefónica de clientes automática, etc. Adicionalmente este nivel debe ser\ncapaz de adquirir la información almacenada en el sistema RNUT, perteneciente al\nMOP, que es el sistema donde reside la información de los usuarios de Telepeaje,\nconectándose por medio de un enlace punto a punto desde las instalaciones de la\nSociedad Concesionaria al Datacenter del MOP, además de enviar la información\ncorrespondiente a los contratos que celebre con sus clientes por concepto de\ndistribución de TAGs o Transpoders.\n\nEl Concesionario podrá subcontratar actividades propias de los tres niveles jerárquicos que\ncomponen la Tecnología de Cobro de Peaje Electrónico, en cualquiera de sus componentes, en\nla medida que éstas no perjudiquen la identificación y trazabilidad de las transacciones. Con\nrespecto a los niveles Central y de Gestión, el Concesionario podrá subcontratarlos en su\ntotalidad, siempre y cuando, la empresa contratada ya cuente con dichos niveles aprobados por\nel MOP y se encuentre en etapa de explotación.\n\nEn cualquier caso, el Concesionario será el único responsable que el Sistema de Cobro de\nPeaje a utilizar cumpla con los requisitos establecidos en las presentes Bases de Licitación.\n\nEl Sistema de Comunicaciones será el encargado de transportar toda la información entre estos\ndistintos niveles. Las labores del Sistema de Comunicación deberán abarcar también las\nnecesidades del Servicio de Gestión de Tráfico, del Servicio de Funcionamiento y Operación\ndel Área de Atención de Emergencias y del Servicio de Asistencia en Ruta, señalados en los\nartículos 2.4.4, 2.4.5.1 y 2.4.5.2, todos de las presentes Bases de Licitación, respectivamente.\n\n247"
+}

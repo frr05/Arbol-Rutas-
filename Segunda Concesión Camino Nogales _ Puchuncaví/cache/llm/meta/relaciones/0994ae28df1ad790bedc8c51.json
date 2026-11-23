@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:34",
+ "costo": 0.000575,
+ "usage": {
+  "completion_tokens": 816,
+  "prompt_tokens": 4115,
+  "total_tokens": 4931,
+  "completion_tokens_details": {
+   "reasoning_tokens": 404
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"702-1.b | Se\\u00f1alizaci\\u00f3n Vertical Lateral Tipo 2 (donde 1,0 m\\u00b2 < \\u00c1rea < 2,0 m\\u00b2 | M\\u00b2 | 1,84\", \"debe_decir\": \"702-1.b | Se\\u00f1alizaci\\u00f3n Vertical Lateral Tipo 2 (donde 1,0 m\\u00b2 < \\u00c1rea < 2,0 m\\u00b2 | N\\u00ba | 1,84\"}, {\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"702-3.a | Se\\u00f1alizaci\\u00f3n Sobre Calzada En P\\u00f3rticos | M\\u00b2 | 1,84\", \"debe_decir\": \"702-3.a | Se\\u00f1alizaci\\u00f3n Sobre Calzada En P\\u00f3rticos | N\\u00ba | 1,84\"}, {\"articulo\": \"A3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P6\"], \"donde_dice\": \"702-3.b | Se\\u00f1alizaci\\u00f3n Sobre Calzada En Banderolas | M\\u00b2 | 1,84\", \"debe_decir\": \"702-3.b | Se\\u00f1alizaci\\u00f3n Sobre Calzada En Banderolas | N\\u00ba | 1,84\"}]}"
+}

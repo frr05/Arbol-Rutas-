@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000508,
+ "usage": {
+  "completion_tokens": 441,
+  "prompt_tokens": 4196,
+  "total_tokens": 4637,
+  "completion_tokens_details": {
+   "reasoning_tokens": 226
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "ANEXOS\n\nANEXO Nº 1:\n\nFORMULARIO DE \"OFERTA ECONÓMICA\".\n\nANEXO Nº 2:\n\nFORMULARIO Nº 1: IDENTIFICACIÓN DEL LICITANTE / GRUPO LICITANTE\n\nFORMULARIO Nº 2: DECLARACIÓN JURADA DE RESPONSABILIDAD\n\nFORMULARIO Nº 3: IDENTIFICACIÓN DE APORTES\n\nFORMULARIO Nº 4: ANTECEDENTES FINANCIEROS DEL LICITANTE/GRUPO\nLICITANTE\n\nFORMULARIO Nº 5: ACEPTACIÓN DE ANTECEDENTES REFERENCIALES\n\nFORMULARIO Nº 6: SOLICITUD DE PUESTA EN SERVICIO PROVISORIA DE LA\nFASE 1\n\nANEXO Nº 3:\n\nPRECIOS UNITARIOS OFICIALES.\n\nANEXO Nº 4:\n\nSISTEMA INFORMÁTICO PARA LA CONSTATACIÓN DEL NIVEL DE SERVICIO\n(SIC-NS)"
+}

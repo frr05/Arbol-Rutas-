@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000594,
+ "usage": {
+  "completion_tokens": 765,
+  "prompt_tokens": 4410,
+  "total_tokens": 5175,
+  "completion_tokens_details": {
+   "reasoning_tokens": 223
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla: Configuración del proyecto Base a Licitar\", \"encabezados\": [\"Sector\", \"Subsector\", \"Ubicación / Dm inicio- Dm final (Aprox.)\", \"Principales Obras\"], \"filas\": [[\"1\", \"Ruta 5 Norte- Plaza de Peaje actual\", \"0 - 6.500\", \"• Sector en doble calzada de dos pistas por sentido con un tramo en calzada bidireccional. • Rediseño de lazos y orejas enlace Nogales. Alargue pista de aceleración por ruta 5 sentido Poniente-Oriente hacia el sur. • Nuevos puentes en estero Nogales. • Cruce a desnivel calle las Romazas y paso FFCC, con sus respectivas calles locales y conexión con ruta F-20. • Nuevos Puentes Pucalán. • Cruce a desnivel calle Huellacanal con sus respectivas calles locales. • Ciclovías. • Modificación plaza de peaje y tecnología de cobro.\"], [\"1\", \"Plaza de Peaje-Fin de Cuesta\", \"6.500 – 19.000\", \"• Doble calzada de dos pistas por sentido. • Rectificaciones geométricas de trazado. • Dos miradores paisajísticos. • Enlace Ruta F220 Oriente (Cumbre de cuesta) y sus respectivas calles locales de conexión. • Enlace Ruta F220 Poniente y sus respectivas calles locales de conexión.\"], [\"1\", \"Fin de Cuesta-Fin Concesión Actual (enlace Puchuncaví, cruce con F30E)\", \"19.000 – 25.840\", \"• Sector en doble calzada de dos pistas por sentido con un tramo en calzada bidireccional. • Rectificaciones geométricas del trazado existente. • Enlace Ruta F190 y sus respectivas calles locales de conexión. • Plaza de pesaje. • Nuevos puentes Estero Puchuncaví.\"], [\"2\", \"By Pass Puchuncaví\", \"25.840 – 32.975\", \"• Rediseño de enlace Puchuncaví. • By Pass de Puchuncaví (doble calzada de dos pistas por sentido).\"], [\"3\", \"Variante Ventanas\", \"52.500 – 61.000 (*)\", \"• Variante Ventanas (en Calzada bidireccional)\"]], \"notas\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}]}"
+}

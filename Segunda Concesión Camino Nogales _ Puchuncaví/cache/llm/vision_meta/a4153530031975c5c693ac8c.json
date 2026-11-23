@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000608,
+ "usage": {
+  "completion_tokens": 834,
+  "prompt_tokens": 4410,
+  "total_tokens": 5244,
+  "completion_tokens_details": {
+   "reasoning_tokens": 207
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 12: Factor de Tarifas para cada Tipo de Veh\\u00edculo para Fase 1 y Fase 2 de la Etapa de Explotaci\\u00f3n (1)\", \"encabezados\": [\"Tipo de Veh\\u00edculo (V)\", \"Clase de Veh\\u00edculo\", \"Factor (Fv)\"], \"filas\": [[\"1\", \"Autos y camionetas\", \"1,0\"], [\"2\", \"Camionetas doble rueda trasera y/o camionetas con remolque\", \"1,5\"], [\"3\", \"Camiones de 2 ejes\", \"2,2\"], [\"4\", \"Camiones de m\\u00e1s de 2 ejes\", \"3,8\"], [\"5\", \"Buses de 2 ejes\", \"2,0\"], [\"6\", \"Buses de m\\u00e1s de 2 ejes\", \"3,0\"], [\"7\", \"Motos y motonetas\", \"0,4\"]], \"notas\": \"(1) En la v\\u00eda concesionada regir\\u00e1n las normas de dimensiones m\\u00e1ximas de los veh\\u00edculos establecidos para los caminos p\\u00fablicos contenidas en la Resoluci\\u00f3n N\\u00ba1 de 1995 del MTT y sus modificaciones, que Establece Dimensiones M\\u00e1ximas a los Veh\\u00edculos que indica.\"}, {\"titulo\": \"Tabla N\\u00ba 13: Factor de Tarifas por Periodo para la Fase 1 y Fase 2 de la Etapa de Explotaci\\u00f3n\", \"encabezados\": [\"TARIFAS\", \"Tipo de Veh\\u00edculo (V) seg\\u00fan tabla N\\u00ba8\", \"Factor por Per\\u00edodo (\\u03bbv)\"], \"filas\": [[\"Tarifa Base Normal (TBN)\", \"Para todo tipo de veh\\u00edculo\", \"1,0\"], [\"Tarifa Base Punta (TBP)\", \"1\", \"2,0\"], [\"Tarifa Base Punta (TBP)\", \"2\", \"2,0\"], [\"Tarifa Base Punta (TBP)\", \"3\", \"3,0\"], [\"Tarifa Base Punta (TBP)\", \"4\", \"2,5\"], [\"Tarifa Base Punta (TBP)\", \"5\", \"2,0\"], [\"Tarifa Base Punta (TBP)\", \"6\", \"2,0\"], [\"Tarifa Base Punta (TBP)\", \"7\", \"2,0\"]], \"notas\": \"Nota: \\u03bbv corresponde al Factor por per\\u00edodo de las ecuaciones empleadas en el art\\u00edculo 1.14.8 de las presentes Bases de Licitaci\\u00f3n.\"}]}"
+}

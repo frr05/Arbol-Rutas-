@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 277,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 496,
+ "segundos": 7.9,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 379,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Realizar la recaudación.\n\n• Mantener una contabilidad conciliada.\n\n• Realizar el cobro a morosos e infractores.\n\n• Dar respuesta a reclamos y consultas de los usuarios.\n\nEl Nivel de Gestión o Sistema de Atención a Clientes podrá ser auditado completamente por el MOP y la Sociedad Concesionaria deberá incorporar en sus sistemas, las herramientas para hacer factible dicha auditoría.\n\nLas funcionalidades de la página Web deberán ser modificables completamente por instrucción del MOP mientras dure el contrato de concesión.\n\nLas campañas o planes de promoción definidas por el MOP deberán ser informadas por todos los canales de atención disponibles de acuerdo a las condiciones acordadas con el MOP.\n\n2.2.3.8.2 CONFIGURACIÓN\n\nEl Sistema de Atención a Clientes deberá tener la capacidad de gestionar las cuentas de pago electrónico u otro tipo, como los Usuarios Poco Frecuentes. Deberá considerar medios de pago que utilicen las últimas tecnologías disponibles, automatizando al máximo sus funciones, sin eliminar la opción de medio de pago presencial del cliente. Adicionalmente, este centro manejará toda la emisión de documentos para pago de clientes, como así también, todo lo relacionado a inhabilitaciones, morosos e infractores.\n\nEl Sistema de Atención a Clientes deberá contener todo el equipamiento necesario para poder proporcionar la funcionalidad requerida. El centro de este sistema deberá considerar el manejo de su planta telefónica de atención a clientes, incluyendo los sistemas de respaldo de información y otros. El sistema computacional deberá contar en su ambiente, al menos, dos unidades que cumplan con los fines de redundancia. Debe recordarse que este sistema sustentará toda la información relativa a cuentas, antecedentes e información económica del Sistema de Cobro de Peaje.\n\nEl computador del Sistema de Atención a Clientes se deberá comunicar con el computador del Centro de Operaciones a través del sistema de comunicaciones.\n\nEl Sistema de Atención a Clientes deberá almacenar toda la información en medios que garanticen completamente su integridad, para estos efectos deberá considerar medios de almacenamiento en línea que cuenten con sistemas de redundancia, respaldo u otros.\n\nEl Sistema de Atención a Clientes deberá considerar en su configuración, sin ser exhaustivo, de lo siguiente:\n\n• Computadores del sistema.\n\n• Terminales de punto de venta.\n\n• Máquina de correo.\n\n• Sistema de respuestas de voz automático.\n\n• Un server para Internet protegido contra intrusos."
+}

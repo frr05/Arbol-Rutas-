@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:08",
+ "costo": 0.000754,
+ "usage": {
+  "completion_tokens": 1670,
+  "prompt_tokens": 4196,
+  "total_tokens": 5866,
+  "completion_tokens_details": {
+   "reasoning_tokens": 948
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.2,
+ "truncado": false,
+ "texto": "• Todos los equipos, instalaciones electrónicas, electromecánicas, sensores, dispositivos de\ncontrol y seguridad a instalarse, deberán contar con las certificaciones de calidad tanto\ninternacionales como nacionales, de existir, o similar. Asimismo, deberá acreditarse la\nexperiencia y aplicación satisfactoria de ellos en obras similares.\n\n• Informe con resultados de los ensayes aludidos en los puntos anteriores y de aquellos\nsolicitados por el Inspector Fiscal, a más tardar dentro de los 30 (treinta) días siguientes a\nla fecha del requerimiento del ensaye respectivo. Sin perjuicio de lo anterior, el Inspector\nFiscal podrá ampliar dicho plazo.\n\nEl Plan de Autocontrol de Calidad de las Obras deberá contener todas las partidas o ítems,\nmateriales y servicios que se sometan a control, sin perjuicio de los procesos de gestión\npropios de la sociedad concesionaria que también se sometan a este Plan de Autocontrol de\nCalidad de las Obras. Para tal efecto se clasificará, conforme a lo establecido en el tópico\n8.003.7, punto 1.4 del Manual de Carreteras, Volumen 8, de acuerdo al siguiente criterio:\n\ni. Nivel 1: Correspondiente al nivel de máximos requisitos. Se aplicará a las\npartidas o ítems, materiales y servicios que sean complejos o de difícil\nejecución. Las actividades clasificadas en este nivel requerirán del desarrollo de\nlos correspondientes procedimientos específicos y del diseño de formularios\npara registrar su aplicación.\n\nii. Nivel 2: Considera el mismo programa completo de acciones sistemáticas\ny documentadas en el Nivel 1, salvo la elaboración de procedimientos\nespecíficos. Quedan catalogadas en este nivel la mayor parte de las actividades\nde la Etapa de Construcción, en particular aquellas que representan mayor\nrelevancia económica, técnica o social, y cuyas deficiencias, por lo tanto,\nafecten en mayor medida a la Etapa de Construcción.\n\niii. Nivel 3: No implica un programa de acciones sistemáticas y\ndocumentadas, pero exige la aplicación de normas de buena práctica y el\ncumplimiento de especificaciones técnicas y de la normativa obligatoria.\nQuedan en este nivel todas las actividades no incluidas en alguno de los niveles\nanteriores.\n\nEl Concesionario podrá agrupar aquellos ítems o actividades que tengan igual nivel de\nexigencia, aplicando los criterios ya señalados. Sin perjuicio de esto, el Inspector Fiscal podrá\nexigir un aumento del alcance del Plan de Autocontrol de Calidad de las Obras o una variación\nde los niveles durante la obra, en caso de considerarlo necesario, sin que el Concesionario\npueda en caso alguno solicitar compensación económica por dicho concepto. Si la Sociedad\nConcesionaria considera que, para asegurar la calidad de la obra, resulta necesario incorporar\nalgún ítem o actividad al alcance del Plan de Autocontrol de Calidad de las Obras, podrá\nhacerlo. Asimismo podrá también aumentar dichos requisitos de nivel de aplicación a lo que\nse encuentra aprobado, pero en ningún caso podrá disminuir dichos niveles sin la aprobación\ndel Inspector Fiscal.\n\nLas partidas, ítems, materiales o actividades a los cuales, por su importancia para la calidad de\nlos trabajos, se les ha dado aplicación de Nivel 1, requerirán del desarrollo de procedimientos\nespecíficos para su ejecución. Estos procedimientos específicos deberán contener, a lo menos,\nla siguiente información:\n313"
+}

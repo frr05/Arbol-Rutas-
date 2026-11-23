@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000537,
+ "usage": {
+  "completion_tokens": 587,
+  "prompt_tokens": 4196,
+  "total_tokens": 4783,
+  "completion_tokens_details": {
+   "reasoning_tokens": 10
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "Si el Inspector Fiscal rechaza fundadamente la propuesta de adjudicación del\nConcesionario, este último tendrá un plazo de diez (10) días para corregir los errores u\nomisiones que fundan el rechazo o, en caso que los errores u omisiones no fueren\nsubsanables, a juicio del Inspector Fiscal, el Concesionario deberá proceder a una nueva\nlicitación, sobre la base de los términos de referencia y pautas de evaluación ya\naprobados. Dentro del plazo máximo de noventa (90) días contados desde el vencimiento\ndel plazo del Inspector Fiscal para rechazar la adjudicación, sin que éste se haya\npronunciado, el Concesionario deberá acreditar al MOP la suscripción del contrato con la\nempresa seleccionada.\n\n2.2.2 Tiempos de Respuesta\n\nLos componentes informáticos provistos por el Concesionario para soportar la operación\ndel SIC-NS deben garantizar a los usuarios del Sistema SIC-NS obtener un tiempo de\nrespuesta menor o igual a 3 segundos, para todas las operaciones de registro y consulta de\ndatos y bajo cualquier carga de trabajo. Estos tiempos deben cumplirse conectados al SIC-\nNS vía WEB, desde las instalaciones del Inspector Fiscal.\n\nEl Inspector Fiscal podrá autorizar, a solicitud fundada del Concesionario, tiempos de\nrespuesta mayores para aquellas operaciones que se compongan de procesos de carga y/o\ncálculos intensivos. Esos tiempos de respuesta deberán ser identificados por el\nConcesionario de manera específica para cada tipo de operación.\n\nEl Concesionario debe incluir, dentro del sistema SIC-NS la instrumentación necesaria\npara registrar en forma centralizada los tiempos de respuesta efectivamente logrados. La\naplicación debe proveer un módulo de reporte sobre los tiempos de interacción. En este\nreporte se debe presentar, por operación, dentro de un período de tiempo dado:\n\ni. El valor máximo de tiempo acordado para la operación.\n\nii. El tiempo real requerido por la operación.\n\niii. El tiempo promedio requerido para operaciones del mismo tipo\n\niv. El porcentaje de operaciones de cada tipo que superaron el tiempo máximo.\n\nSe considera que la aplicación cumple con lo requerido si, al menos, el 95,00% de las\ntransacciones mensuales cumplen con un tiempo de respuesta menor o igual a tres\nsegundos. Este indicador de rendimiento será expresado en porcentaje con dos decimales\ny calculado a través de la siguiente ecuación:\n\nTDR = TXO / TTX x100 (4)\n\nTDR : Porcentaje de las transacciones mensuales que cumplen con el tiempo de respuesta\nexigido\n\nTXO : Número de transacciones mensuales oportunas, es decir, con un tiempo de\nrespuesta menor o igual a 3 segundos\n\nTTX : Número total de transacciones mensuales"
+}

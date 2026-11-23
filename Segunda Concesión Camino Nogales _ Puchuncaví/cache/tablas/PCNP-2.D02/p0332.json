@@ -1,0 +1,51 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 332,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "E_i",
+    "Exigencias",
+    "Exigencias",
+    "Consideraciones"
+   ],
+   "filas": [
+    [
+     "E4",
+     "Retrorreflexión nocturna de tachas",
+     "Funcional",
+     "La retrorreflectancia de las tachas o tachones debe ser claramente apreciada por un conductor durante la noche viajando en un vehículo liviano con las luces bajas."
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N°22.: Exigencias para la Integridad y Funcionalidad de los Sistemas de Contención",
+   "encabezados": [
+    "E_i",
+    "Exigencias",
+    "Exigencias",
+    "Consideraciones"
+   ],
+   "filas": [
+    [
+     "E1",
+     "Sistema de Contención",
+     "Íntegro",
+     "Todos los elementos que forman parte del sistema de contención deberán estar presentes, de acuerdo a lo registrado en el SIG. Los elementos deben estar alineados, limpios, y con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, óxido, grietas, deformaciones ni pérdidas de material."
+    ],
+    [
+     "E2",
+     "Barreras de contención",
+     "Funcional",
+     "La cara de la plancha de la barrera que da hacia las pistas de circulación deberá tener su recubrimiento de protección en buen estado y limpio, sin rayas u otro elemento que impida una buena visión de la barrera. Sus partes reflectantes deberán estar completas, limpias y en buen estado."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

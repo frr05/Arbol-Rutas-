@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000635,
+ "usage": {
+  "completion_tokens": 972,
+  "prompt_tokens": 4410,
+  "total_tokens": 5382,
+  "completion_tokens_details": {
+   "reasoning_tokens": 209
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"118\", \"1.14.10.1 letra e)\", \"800-1.000\", \"Incumplimiento de la obligaci\\u00f3n que el Informe Detallado sea preparado por los especialistas se\\u00f1alados en el art\\u00edculo.\", \"Cada vez\", \"\", \"Grave\"], [\"119\", \"1.14.10.1 letra g)\", \"800-1.000\", \"Incumplimiento de los plazos se\\u00f1alados en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Grave\"], [\"120\", \"1.14.10.1.1\", \"800-1.000\", \"Incumplimiento de la obligaci\\u00f3n de implementar a la brevedad medidas preventivas y de seguridad que permitan a los usuarios transitar con seguridad.\", \"Cada vez\", \"\", \"Grave\"], [\"121\", \"1.14.10.1.1\", \"800-1.000\", \"Incumplimiento del plazo de tres d\\u00edas para iniciar los trabajos y obras provisorias conducentes a restablecer la conectividad y transitabilidad de la ruta despu\\u00e9s de sucedida la Cat\\u00e1strofe.\", \"Cada d\\u00eda\", \"\", \"Grave\"], [\"122\", \"1.14.11\", \"80-100\", \"Incumplimiento de las obligaciones de instruir a los cobradores de peaje o mantener el extracto correspondiente en un lugar visible de la caseta de peaje.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"123\", \"1.14.11\", \"150-200\", \"Incumplimiento de la obligaci\\u00f3n de permitir el paso expedito de veh\\u00edculos de Emergencia, en las condiciones se\\u00f1aladas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"124\", \"1.15.1.2 letra a)\", \"150-200\", \"Incumplimiento de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"125\", \"1.15.1.2 letra b)\", \"10-20\", \"Incumplimiento de las obligaciones se\\u00f1aladas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Leves\"], [\"126\", \"1.15.1.2 letra d)\", \"10-20\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Leves\"], [\"127\", \"1.15.1.3\", \"150-200\", \"Incumplimiento de lo dispuesto o cualquier acci\\u00f3n desarrollada por el Concesionario que sea contraria a lo establecido en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"128\", \"2.2.3.13\", \"30-50\", \"Incumplimiento de cualquiera de los requerimientos funcionales y de rendimiento para cada componente, se\\u00f1alados en el art\\u00edculo.\", \"Cada vez\", \"\", \"Leves\"], [\"129\", \"2.4.3.1\", \"80-100\", \"Incumplimiento del plazo establecido en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"]], \"notas\": null}]}"
+}

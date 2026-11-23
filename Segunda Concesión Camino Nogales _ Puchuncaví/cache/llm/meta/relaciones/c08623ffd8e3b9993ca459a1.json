@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:33",
+ "costo": 0.000262,
+ "usage": {
+  "completion_tokens": 481,
+  "prompt_tokens": 1655,
+  "total_tokens": 2136,
+  "completion_tokens_details": {
+   "reasoning_tokens": 349
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.6.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P1\"], \"donde_dice\": \"Ofertas Econ\\u00f3micas se realizar\\u00e1 el d\\u00eda 29 de febrero de 2016 a las 12:00 horas,\", \"debe_decir\": \"Ofertas Econ\\u00f3micas se realizar\\u00e1 el d\\u00eda 22 de abril de 2016 a las 12:00 horas,\"}]}"
+}

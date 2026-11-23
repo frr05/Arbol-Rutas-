@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 394,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 489,
+ "segundos": 7.9,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 279,
+ "frac_rara_vlm": 0.028,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Tabla Nº 56.: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de\nServicio por Componente\n\nComponente | N°\nEstándar de\nServicio (ESi) | Factor de\nPonderación(PEi)\nComponente 1: Pavimentos | ES1 | PE1 = 100%\nComponente 2: Sistema de Iluminación | ES2 | PE2 = 100%\nComponente 3: Elementos de\nSeguridad | ES3 | PE3 = 40%\n | ES4 | PE4 = 30%\n | ES5 | PE5 = 20%\n | ES6 | PE6 = 10%\n\nc) Nivel de Prestación del Servicio de Conservación: se calculará mediante la\nsiguiente ecuación.\n\nNPSC= (C1xPC1)+(C2xPC2)+(C3xPC3) (3)\n\nd) Factores de Ponderación de cada Componente\n\nLa siguiente Tabla N° 57 muestra los factores de ponderación de cada componente\nasociada al Servicio de Conservación. Estos factores permiten establecer la\nimportancia relativa de cada componente con respecto al cálculo del Nivel de\nPrestación del Servicio de Conservación.\n\nTabla N° 57: Factores de Ponderación de cada Componente\n\nNivel de Prestación del Servicio | Componente\n(Ci) | Factor de\nPonderación\n(PCi)\n[NPSC]: Nivel de Prestación del\nServicio de Conservación | C1: Pavimentos | PC1 = 40%\n | C2: Sistema de Iluminación | PC2 = 20%\n | C3: Elementos de Seguridad | PC3 = 40%\n\n2.4.6.3.2 NIVEL DE PRESTACIÓN DEL SERVICIO DE GESTIÓN DE\nTRÁFICO\n\nDurante la Fase 2 de la Etapa de Explotación, el Nivel de Prestación del Servicio de Gestión\nde Tráfico se determinará mensualmente a partir de la ponderación del nivel de prestación de\ncada componente, calculado como el valor obtenido del nivel de cumplimiento de cada uno de\nsus estándares, multiplicado por su respectivo factor de ponderación.\n\nSe definen las siguientes variables:\n\n• NPSG = Nivel de Prestación del Servicio de Gestión de Tráfico"
+}

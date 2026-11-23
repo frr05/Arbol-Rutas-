@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 654,
+  "prompt_tokens": 4410,
+  "total_tokens": 5064,
+  "completion_tokens_details": {
+   "reasoning_tokens": 357
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla: Ampliación de Calzadas\", \"encabezados\": [\"\", \"Dm inicio- Dm final (Aprox.)\", \"Calzada Tipo\"], \"filas\": [[\"Ruta F-20.\", \"0 - 4.086.\", \"Doble calzada.\"], [\"Ruta F-20.\", \"4.086 - 5.760.\", \"Calzada bidireccional.\"], [\"Ruta F-20.\", \"5.760 - 20.020.\", \"Doble calzada.\"], [\"Ruta F-20.\", \"20.020 - 23.070.\", \"Calzada bidireccional.\"], [\"Ruta F-20.\", \"23.070 - 25.840 (Fin solución F-20, Empalme solución By Pass Puchuncaví).\", \"Doble calzada.\"], [\"By Pass Puchuncaví.\", \"25.840 – 32.975 (Fin solución F-20, Empalme solución By Pass Puchuncaví hasta empalme de proyecto con camino existente).\", \"Doble calzada.\"], [\"Variante Ventanas\", \"52.500 – 61.000 (*)\", \"Calzada bidireccional\"]], \"notas\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}]}"
+}

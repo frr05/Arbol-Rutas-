@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000486,
+ "usage": {
+  "completion_tokens": 332,
+  "prompt_tokens": 4196,
+  "total_tokens": 4528,
+  "completion_tokens_details": {
+   "reasoning_tokens": 260
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "Si una vez aplicadas las reglas precedentes, se produce un empate de dos o más puntajes en un\nmismo Tramo de Licitación, la presente Concesión será adjudicada al Licitante o Grupo\nLicitante que haya obtenido la mejor puntuación en la Oferta Técnica.\n\nINUTILIZADO"
+}

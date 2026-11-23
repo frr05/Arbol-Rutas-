@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 370,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 571,
+ "segundos": 8.6,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 377,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "medio, producidos durante el mes “m”, en el kilómetro fijo “k”.\n\nn : Número total de kilómetros fijos del camino.\n\nEl factor de indisponibilidad de la vía se determinará en función del tiempo de obstrucción [TO] del flujo vehicular, expresado en minutos, de acuerdo a las siguientes Tablas:\n\nTabla N° 40.: Factor de Indisponibilidad - Alta (FIA)\n\nNivel | TO [minutos] | FIA\nAlta (A) | TO ≤ 35 | 0%\n | 35 < TO ≤ 40 | 3%\n | TO > 40 | 5%\n\nTabla N° 41.: Factor de Indisponibilidad - Media (FIM)\n\nNivel | TO [minutos] | FIM\nMedia (M) | TO ≤ 30 | 0%\n | 30 < TO ≤ 35 | 3%\n | TO > 35 | 5%\n\nEl resultado que se obtiene al aplicar las ecuaciones (1) y (2) descritas anteriormente se denominará “valor del indicador VIA” [V VIA] y será expresado con un decimal. A partir del valor observado para este indicador durante el mes “m”, se determinará el nivel de cumplimiento del estándar de acuerdo a la siguiente Tabla N° 42.\n\nTabla N° 42.: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V VIA] (%) | Nivel de cumplimiento del estándar de servicio [CE1]\nVIAk ≥ 95,0 y VIATOT ≥ 97,0 | 100%\nVIAk < 95,0 o VIATOT < 97,0 | 0%\n\nEl DGOP, previa solicitud fundada de la Sociedad Concesionaria y previo informe del Inspector Fiscal, tendrá la facultad de cambiar, dentro de los rangos predefinidos, el factor de indisponibilidad alta descrito en la Tabla N° 40 precedente, para algún evento de indisponibilidad de la vía, en atención a la naturaleza o magnitud de dicho evento y del actuar diligente por parte del Concesionario en la resolución de dicha incidencia. Dicha solicitud deberá presentarse al DGOP dentro de los quince (15) días siguientes a aquel en que ocurrió el evento de indisponibilidad de la vía. Transcurrido dicho plazo sin que el Concesionario haya presentado su solicitud, se entenderá que ha aceptado el factor de indisponibilidad.\n\nMétodo de Constatación [MC1]: la calificación del nivel de indisponibilidad se determinará a partir de la cantidad de pistas cerradas que se informan a través de los mensajes desplegados en los dispositivos de señalización variable respecto de la disponibilidad de la vía."
+}

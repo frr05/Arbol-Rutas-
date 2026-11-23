@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:01",
+ "costo": 0.000572,
+ "usage": {
+  "completion_tokens": 762,
+  "prompt_tokens": 4196,
+  "total_tokens": 4958,
+  "completion_tokens_details": {
+   "reasoning_tokens": 126
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.1,
+ "truncado": false,
+ "texto": "• Documento Nº 3 Bases Técnicas.\n• Documento Nº 4 Bases Económicas.\n• Documento Nº 5 Circulares Aclaratorias emitidas por el Director General de Obras Públicas, si las hubiere.\n• Documento Nº 6 Manual de Planes de Manejo Ambiental para Obras Concesionadas, elaborado por el Ministerio de Obras Públicas, versión vigente.\n• Documento Nº 7 Manual de Manejo de Áreas Verdes para Proyectos Concesionados, elaborado por el Ministerio de Obras Públicas, versión vigente.\n• Documento Nº 8 Plano Área de Concesión durante la Fase 1 de la Etapa de Explotación.\n• Documento Nº 9 Estudio Territorial y Ambiental Relicitación Concesión Camino Nogales-Puchuncaví, elaborado por R&Q Ingeniería S.A.\n\nEn caso de discrepancia en la interpretación del Contrato de Concesión, primará lo dispuesto en las presentes Bases de Licitación y sus Circulares Aclaratorias por sobre lo establecido en la Oferta presentada por el Adjudicatario de la concesión, salvo el caso en que ésta contenga aspectos superiores a lo exigido en las Bases de Licitación y sus Circulares Aclaratorias, lo que será calificado por el DGOP.\n\n1.4.2 PRESUPUESTO OFICIAL ESTIMADO DE LA OBRA\n\nEl Presupuesto Oficial Estimado de la Obra es de UF 5.250.000 (cinco millones doscientos cincuenta mil Unidades de Fomento). Este valor es referencial y considera el valor nominal de las obras del Contrato de Concesión, incluyendo los gastos generales y utilidades, pagos de la Sociedad Concesionaria durante la Etapa de Construcción y los costos para la elaboración de los Proyectos de Ingeniería de Detalle. No se incluye el Impuesto al Valor Agregado (IVA).\n\n1.4.3 ANTECEDENTES REFERENCIALES\n\nLos Antecedentes Referenciales que serán puestos a disposición de los Licitantes o Grupos Licitantes por el MOP en las oficinas ubicadas en calle Merced 753, 7º piso, Santiago de Chile, son los indicados en la Tabla Nº 1:\n\nTabla Nº 1.: Antecedentes Referenciales\n\nNº | Descripción | Consultor\n1 | Estudio de Ingeniería Básica Relicitación Concesión Camino Nogales-Puchuncaví. | GHD S.A\n2 | Estudio de Diseño y Expropiaciones Relicitación Concesión Camino Nogales-Puchuncaví (Incluye By-pass Puchuncaví). | INTRAT Consultores S.A.\n3 | Variante Ventanas | CDI Consultores de Ingeniería Ltda.\n\nLos antecedentes entregados por el MOP señalados en el presente artículo tienen el carácter de indicativos siendo de total responsabilidad, cargo y costo de la Sociedad Concesionaria la elaboración del Proyecto de Ingeniería de Detalle de acuerdo a los Estándares Técnicos exigidos en las presentes Bases de Licitación y la materialización de las obras necesarias para el adecuado funcionamiento y cumplimiento de los Niveles de Servicio."
+}

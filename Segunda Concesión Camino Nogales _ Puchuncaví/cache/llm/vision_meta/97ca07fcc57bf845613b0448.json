@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000668,
+ "usage": {
+  "completion_tokens": 1243,
+  "prompt_tokens": 4196,
+  "total_tokens": 5439,
+  "completion_tokens_details": {
+   "reasoning_tokens": 660
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "Display Tarifario\n\nLa Sociedad Concesionaria deberá instalar en la estructura de cada pórtico de peaje un display\ntarifario, para informar al usuario el monto a cobrar por el tránsito realizado, cumpliendo con\nlo siguiente:\n\n• Debe ser con tecnología en base a diodos emisores de luz (LED).\n\n• Debe ser visible por el usuario como mínimo a 200 metros de distancia.\n\n• Debe contar con dos secciones verticales, la sección izquierda debe ser full color, para\nrepresentar pictogramas y la derecha debe ser ámbar, para representar 6 caracteres\nalfanuméricos como mínimo.\n\n• La sección izquierda mostrará un pictograma con una imagen representativa de la\ncategoría vehicular informada.\n\n• La sección derecha, debe mostrar el monto en pesos, del valor efectivo a cobrar por\nconcepto de peaje, en relación a la categoría informada.\n\n• La información a mostrar en ambas secciones del display tarifario debe coincidir con el\ntipo de vehículo informado en él, es decir, si la categoría informada corresponde a\nautomóvil o camioneta, el display debe desplegar en su sección izquierda el\npictograma más representativo correspondiente a esa categoría y en su sección derecha,\nel monto a cobrar para esa categoría en particular.\n\n• El display tarifario debe ir rotando la información tarifaria para el tipo de vehículo 1 y\nel tipo de vehículo 4, a razón de 2 segundos cada uno.\n\n• Debe contar con un sistema que permita disminuir la luminosidad de la totalidad del\ndisplay, en condiciones de operación nocturna, para evitar encandilamiento de los\nconductores.\n\nEl Concesionario, para cumplir con estos requerimientos mínimos, deberá presentar las\ncaracterísticas físicas y técnicas del display tarifario en su Ingeniería de Detalle, para\naprobación por parte del Inspector Fiscal. El proyecto de Señalización, Demarcación y\nSeguridad Vial se presentará en planos 1:1.000, acompañado de las especificaciones técnicas\ncorrespondientes, con todos los detalles necesarios para materializar las obras relacionadas con\neste tema.\n\n2.2.2.8 DESVÍOS DE TRÁNSITO\n\nEl proyecto de desvíos de tránsito que desarrolle el Concesionario debe ser coherente con sus\netapas constructivas planteadas y tomar en cuenta las condiciones topográficas y geométricas\ndel camino (sobre todo en el sector de cuesta), de tal forma de salvaguardar la seguridad de los\nusuarios de la vía. Los desvíos de tránsito vehicular y peatonal deberán estar respaldados por\nlos antecedentes de tránsito necesarios que permitan asegurar la fluidez y seguridad en el flujo\ndesviado o afectado por las obras, así como la confortabilidad y seguridad del peatón."
+}

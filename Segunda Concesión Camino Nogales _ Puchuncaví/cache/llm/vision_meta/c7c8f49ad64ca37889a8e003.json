@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:01",
+ "costo": 0.000589,
+ "usage": {
+  "completion_tokens": 845,
+  "prompt_tokens": 4196,
+  "total_tokens": 5041,
+  "completion_tokens_details": {
+   "reasoning_tokens": 104
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "44. Ley de Concesiones: Es la Ley de Concesiones de Obras Públicas contenida en el Decreto\nSupremo MOP Nº900 de 1996, que fijó el Texto Refundido, Coordinado y Sistematizado\ndel Decreto con Fuerza de Ley MOP Nº164 de 1991 y sus modificaciones.\n\n45. Ley Orgánica del MOP o D.F.L. Nº 850: Es el Decreto con Fuerza de Ley MOP Nº850 de\n1997, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº15.840 de\n1964, Orgánica del Ministerio de Obras Públicas y del Decreto con Fuerza de Ley N° 206\nde 1960, Ley de Caminos, y sus modificaciones.\n\n46. Licitante u Oferente: Persona natural o jurídica o grupo de ellas que se presenta a una\nlicitación, según lo establecido en el Reglamento de la Ley de Concesiones y en las\npresentes Bases de Licitación.\n\n47. Log Shipping: Es un proceso informático automático, aplicado sobre una Bitácora con el\npropósito de crear uno o más respaldos confiables de los datos que la componen. Su\nprincipal característica es que transmite a intervalos regulares todos los registros creados\nen el intervalo entre dos transmisiones y que la transmisión se realiza mediante un\nprotocolo asegurado que garantiza que no hay pérdidas ni modificación de datos durante\nla transmisión.\n\n48. Medidas Ambientales o Medidas Medioambientales: Son aquellas acciones asociadas al\ncumplimiento de la normativa ambiental, las Medidas de Mitigación, las Medidas de\nReparación y/o las Medidas de Compensación dispuestas por la Autoridad Ambiental en\nla(s) Resolución(es) de Calificación Ambiental (RCA), si las hubiera, en el(los) Estudio(s)\nde Impacto Ambiental (EIA), en la(s) Declaración(es) de Impacto Ambiental, según\ncorresponda, y en el Estudio Territorial y Ambiental Concesión Camino Nogales\nPuchuncaví señalado en el documento Nº9 del artículo 1.4.1 de las presentes Bases de\nLicitación.\n\n49. Medidas Ambientales de Compensación o Medidas de Compensación: Son aquellas\nmedidas que, en caso de no ser posible restablecer las propiedades básicas con las\nMedidas de Reparación, tienen por objeto producir el reemplazo o sustitución de los\nrecursos naturales afectados por otros naturales de similares características, generando un\nefecto positivo alternativo y equivalente a uno adverso identificado.\n\n50. Medidas Ambientales de Mitigación o Medidas de Mitigación: Son aquellas medidas que\ntienen por finalidad evitar, disminuir o reducir los efectos adversos del Proyecto,\ncualquiera sea su fase de ejecución.\n\n51. Medidas Ambientales de Reparación o Medidas de Reparación: Son aquellas medidas que\ntienen por finalidad reponer uno o más de los componentes o elementos del medio\nambiente a una calidad similar a la que tenían con anterioridad al impacto sobre dicho\ncomponente o elemento o, en caso de no ser ello posible, restablecer sus propiedades\nbásicas.\n\n52. Mejoramiento: Se refiere a los trabajos que debe realizar el Concesionario para elevar el\nestándar de la Ruta o cualquier componente de la infraestructura, de las instalaciones o del\nequipamiento, como lo son aquellos destinados a ampliar su capacidad, aumentar los\nestándares de seguridad, provisión de nuevo equipamiento, u otras."
+}

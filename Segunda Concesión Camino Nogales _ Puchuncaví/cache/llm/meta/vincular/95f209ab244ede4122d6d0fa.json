@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:43",
+ "costo": 0.002065,
+ "usage": {
+  "completion_tokens": 2200,
+  "prompt_tokens": 16247,
+  "total_tokens": 18447,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1477
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.7,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"PCNP-2.D35.F0010\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"PCNP-2.D35.F0011\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"PCNP-2.D35.F0012\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"PCNP-2.D35.F0013\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"PCNP-2.D35.F0014\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"PCNP-2.D35.F0015\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"PCNP-2.D35.F0016\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0017\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0018\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0019\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0020\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0021\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0022\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"PCNP-2.D35.F0023\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0024\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"PCNP-2.D35.F0026\", \"destino\": \"TEMA:garantias_y_seguros\"}, {\"fragmento\": \"PCNP-2.D35.F0027\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"PCNP-2.D35.F0029\", \"destino\": \"BL:1.9.2.7\"}, {\"fragmento\": \"PCNP-2.D35.F0030\", \"destino\": \"BL:1.12.3.1\"}, {\"fragmento\": \"PCNP-2.D35.F0031\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"PCNP-2.D35.F0032\", \"destino\": \"BL:1.9.2.11\"}, {\"fragmento\": \"PCNP-2.D35.F0034\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"PCNP-2.D35.F0035\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"PCNP-2.D35.F0036\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"PCNP-2.D35.F0037\", \"destino\": \"TEMA:otros\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:04",
+ "costo": 0.000726,
+ "usage": {
+  "completion_tokens": 1532,
+  "prompt_tokens": 4196,
+  "total_tokens": 5728,
+  "completion_tokens_details": {
+   "reasoning_tokens": 800
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "truncado": false,
+ "texto": "1.9.1.2.3 SISTEMA DE INFORMACIÓN GEOGRÁFICO\n\nLa Sociedad Concesionaria deberá implementar, a su entero cargo, costo y responsabilidad, un\nsistema de información geográfico (SIG) y ponerlo a disposición del MOP dentro de los 60\n(sesenta) días posteriores a la fecha de constitución de la Sociedad Concesionaria.\n\nDicho SIG deberá cumplir con el objetivo de mantener unificada la información vial,\nplanimétrica, funcional y georreferenciada de todos los elementos componentes de la\nConcesión, permitiendo al Concesionario gestionar la operación y conservación de la obra\ndurante la Etapa de Explotación y al Inspector Fiscal, acceder a este sistema como una\nherramienta que facilite la fiscalización del cumplimiento de las obligaciones de la Sociedad\nConcesionaria y el acceso oportuno a información fidedigna del estado de los elementos que\ncomponen la concesión.\n\nPara cumplir con estos objetivos, el sistema SIG deberá proveer, al menos, las siguientes\nfuncionalidades:\n\n• Reflejar integradamente y en forma georreferenciada todos los proyectos de ingeniería\nde detalle a que se refieren los artículos 1.9.1.1, 1.9.1.2, 1.9.1.2.1 y 2.3.1 de las presentes\nBases de Licitación, así como la infraestructura preexistente a la que se hace referencia\nen el artículo 1.8.7 de las presentes Bases de Licitación.\n\n• Integrar las especificaciones técnicas y funcionales de todos los componentes de la obra\nconstruida.\n\n• Generar planos; inventarios con ubicación física georreferenciada de los elementos\nviales; reporte de seguimiento del Plan y Programa Anual de Conservación vigente;\nhistorial de los elementos de la obra y análisis comparativo de su estado pasado y\npresente.\n\n• Permitir la coordinación entre el MOP y la Sociedad Concesionaria, para el\ncumplimiento de las obligaciones relacionadas con la operación y conservación de las\nobras de la Concesión.\n\n• Facilitar la supervisión y control de la operación y conservación de las obras de la\nConcesión por parte del Inspector Fiscal y su asesoría.\n\n• Permitir el ingreso al SIG para el Inspector Fiscal y su asesoría. Los permisos de ingreso\ndeberán quedar disponibles desde la entrega del SIG y durante toda la Concesión.\n\n• Permitir la creación, modificación y eliminación de cuentas de acceso al SIG, a\nrequerimiento del Inspector Fiscal.\n\n• Permitir el ingreso de los usuarios del sistema por medio de un navegador con acceso a\nla Web, desde cualquier lugar con acceso a Internet, independientemente de otras\ninterfaces propias del software soportante del SIG.\n\n• Integrarse con el Sistema Informático para la Constatación del Nivel de Servicio (SIC-\nNS), para que aporte la información sobre eventos gestionados por el SIG y cuya\nocurrencia deba registrarse en la Bitácora del Sistema SIC-NS.\n\n• Permitir la extracción masiva de datos, para que el Inspector Fiscal pueda usarlos como\nantecedentes para otros sistemas especializados en la operación y conservación de obras.\n\nSerá responsabilidad de la Sociedad Concesionaria operar el SIG durante toda la Concesión,\nmanteniendo actualizado sus soportes físicos de tipo electrónico; tecnologías de\ntelecomunicaciones destinadas al acceso de todos sus usuarios; protecciones de seguridad para\n\n123"
+}

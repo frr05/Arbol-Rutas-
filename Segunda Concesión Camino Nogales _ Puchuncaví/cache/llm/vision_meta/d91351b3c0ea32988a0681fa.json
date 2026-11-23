@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:07",
+ "costo": 0.000539,
+ "usage": {
+  "completion_tokens": 597,
+  "prompt_tokens": 4196,
+  "total_tokens": 4793,
+  "completion_tokens_details": {
+   "reasoning_tokens": 28
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "herramientas de auditoría que permitan conciliar dichos archivos con los datos de pago, así\ncomo todas las herramientas de seguimiento de las cobranzas.\n\ni) Fiscalización de infracciones.\n\nSe deberá diseñar un subsistema de fiscalización de infracciones altamente automatizado.\n\nLuego de todo el proceso de transacciones infractoras y de imágenes, ya explicado en los\nNiveles de Puntos de Cobro y Nivel Central, en el Nivel de Gestión, este proceso deberá\nverificar si el posible infractor es usuario del sistema como cliente con transponder o\ncorresponde a un Usuario Poco Frecuente. Se verá si existe motivo de infracción,\nregistrándose el evento, al igual que el cargo en la cuenta correspondiente.\n\nj) Procesamiento de infracción a la Ley de Tránsito.\n\nLos procedimientos de notificación de infracciones deberán cumplir con la ley vigente,\nciñéndose y ajustándose a derecho. El Sistema de Atención a Clientes será el responsable de la\nvalidación final del procesamiento de infracciones, por lo que deberá sustentar totalmente la\nfuncionalidad necesaria para ejecutar las labores de recaudación y cobro de dichas\ntransacciones.\n\nPara el procesamiento de avisos de infracciones se deberá disponer de, a lo menos, lo\nsiguiente:\n\n• Datos del responsable civil del vehículo que portaba la placa de patente al momento de\nla infracción.\n\n• Imágenes impresas de suficiente calidad para distinguir la placa patente del vehículo\ninfractor.\n\n• Suficiente capacidad de procesamiento y almacenamiento en el sistema.\n\n• Tener suficiente capacidad de almacenamiento en el sistema para almacenar y tener\nacceso, en línea, a toda la información de infracción (imagen y datos) relacionada con\ntodos los eventos de infracción de peaje.\n\n• Tener la capacidad de almacenar, recuperar y tener acceso al 100% de toda la\ninformación, imágenes y datos relacionados con la infracción.\n\nPara estos efectos, el Concesionario deberá contar con un sistema que permita el traspaso al\nMOP de la información referida a infractores. El Inspector Fiscal determinará el formato y\ncontenido de la información a ser traspasada.\n\nk) Contabilidad, auditoría y reportes.\n\nSe deberá procurar que el sistema entregado produzca suficiente información resumida y\ndetallada sobre ingresos, egresos y transacciones. Todos los movimientos producto de las\ntransacciones, pagos, transferencias, etc., deberán estar sustentadas por recibos y\ndocumentación original. La Sociedad Concesionaria deberá preparar y entregar al MOP, para\ncada cierre de mes, un estado de conciliación de ingresos y egresos relacionado con las\nactividades de recaudación e infracciones.\n\n277"
+}

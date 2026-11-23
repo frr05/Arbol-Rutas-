@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 258,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 495,
+ "segundos": 7.3,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 355,
+ "frac_rara_vlm": 0.004,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "procesamiento batch (en lotes) para el caso en que se degrade el\nfuncionamiento de la comunicación.\n\nExpandibilidad: El sistema deberá tener características de crecimiento, por lo que deberá\nestar preparado para incorporar ampliaciones de hardware y software sin\nnecesidad de realizar grandes cambios de configuración.\n\nFlexibilidad: El sistema deberá tener la capacidad de aceptar nuevos requerimientos de\nhardware y software en el ámbito del sistema de cobro de peaje sin que esto\ngenere un cambio importante.\n\nVelocidad: El sistema deberá permitir que los vehículos circulen sin restricciones de\nvelocidad de un extremo a otro, sin detenerse, la operación se debe realizar\nen tiempo real.\n\nEstandarización: El sistema deberá contener un alto grado de utilización de elementos de\nhardware y software de estándar comerciales.\n\nCalidad: El sistema debe estar diseñado comprobadamente bajo las normas de calidad\nISO 9001:2008.\n\nAuditabilidad: El sistema deberá estar basado en el manejo de transacciones de modo de\npermitir un alto grado de auditabilidad y rendición de cuentas de los ingresos\npor peaje. Adicionalmente, los subsistemas que componen este sistema,\ndeberán ser auditables por el MOP.\n\nEl Sistema de Cobro de Peaje con Tecnología de Cobro de Peaje Electrónico en su conjunto,\ndeberá responder a los siguientes requerimientos de arquitectura, al mismo tiempo que cumpla\ncon las especificaciones mínimas:\n\nArquitectura abierta: El sistema deberá poseer la flexibilidad de interconectarse a unidades\nprovenientes de distintas marcas y/o proveedores, ya sea a través de\ndrivers o de interfaces, tanto los provistos por el Concesionario, como\nlos que podrán ser realizados y facilitados por un tercero en el futuro.\n\nModularidad: Todos los equipos deberán estar diseñados para ser conectados por\nmódulos y ser sustituidos en forma individual y rápidamente, con el fin\nde disminuir al máximo el tiempo de inoperatividad del sistema y\nminimizar los costos de modificaciones y actualizaciones por\ninnovaciones tecnológicas.\n\nDurabilidad: Funcionamiento durante todo el periodo de la concesión.\n\nVersatilidad: El sistema deberá ser capaz de adaptarse a las modificaciones\nfuncionales y de explotación que puedan surgir a lo largo del período de\nvida útil de los equipos.\n\nLos elementos técnicos principales del diseño funcional y arquitectura de la solución deberán\nincluir:"
+}

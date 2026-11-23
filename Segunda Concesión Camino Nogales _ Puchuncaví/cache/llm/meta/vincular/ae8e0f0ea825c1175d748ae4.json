@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:42",
+ "costo": 0.001964,
+ "usage": {
+  "completion_tokens": 1670,
+  "prompt_tokens": 16299,
+  "total_tokens": 17969,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1002
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[PCNP-2.D26.F0014]\", \"destino\": \"BL:1.14.5\"}, {\"fragmento\": \"[PCNP-2.D26.F0015]\", \"destino\": \"BL:1.14.5\"}, {\"fragmento\": \"[PCNP-2.D26.F0016]\", \"destino\": \"BL:1.14.5\"}, {\"fragmento\": \"[PCNP-2.D26.F0017]\", \"destino\": \"BL:1.14.5\"}, {\"fragmento\": \"[PCNP-2.D26.F0018]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D26.F0019]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D26.F0020]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D26.F0021]\", \"destino\": \"BL:1.14.5\"}, {\"fragmento\": \"[PCNP-2.D26.F0022]\", \"destino\": \"BL:1.14.4\"}, {\"fragmento\": \"[PCNP-2.D26.F0023]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D26.F0024]\", \"destino\": \"BL:1.14.5\"}, {\"fragmento\": \"[PCNP-2.D26.F0025]\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"[PCNP-2.D27.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D27.F0003]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D27.F0005]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D27.F0006]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D27.F0007]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D27.F0008]\", \"destino\": \"BL:1.3\"}, {\"fragmento\": \"[PCNP-2.D27.F0010]\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"[PCNP-2.D27.F0012]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D27.F0013]\", \"destino\": \"TEMA:operacion_y_servicios\"}, {\"fragmento\": \"[PCNP-2.D27.F0014]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D27.F0016]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D27.F0017]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D27.F0018]\", \"destino\": \"FORMALIDAD\"}]}"
+}

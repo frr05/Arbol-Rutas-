@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.00055,
+ "usage": {
+  "completion_tokens": 547,
+  "prompt_tokens": 4410,
+  "total_tokens": 4957,
+  "completion_tokens_details": {
+   "reasoning_tokens": 233
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 15: Afectaci\\u00f3n de la disponibilidad de la v\\u00eda por Sentido de Circulaci\\u00f3n\", \"encabezados\": [\"Porcentaje de cobro de la tarifa vigente por Sentido de Circulaci\\u00f3n\", \"Afectaci\\u00f3n por Sentido de Circulaci\\u00f3n\"], \"filas\": [[\"90 %\", \"Tr\\u00e1nsito circula en una pista, dentro de la calzada de la concesi\\u00f3n, en los sectores de doble calzada o circula alternadamente en una pista, en aquellos sectores de calzada bidireccional.\"], [\"80 %\", \"En uno o m\\u00e1s sectores de doble calzada, el tr\\u00e1nsito es desviado fuera de la calzada de la concesi\\u00f3n, por dos pistas. En sectores de calzada bidireccional, el tr\\u00e1nsito es desviado fuera de la calzada de la concesi\\u00f3n por una pista.\"], [\"70 %\", \"En uno o m\\u00e1s sectores de doble calzada, el tr\\u00e1nsito es desviado fuera de la calzada de la concesi\\u00f3n, por una pista.\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:13",
+ "costo": 0.000608,
+ "usage": {
+  "completion_tokens": 948,
+  "prompt_tokens": 4185,
+  "total_tokens": 5133,
+  "completion_tokens_details": {
+   "reasoning_tokens": 123
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "11. ¿Qué ocurriría en caso de Modificación de la Ingeniería por parte del MOP, ¿si se reduce el\nalcance se reinvierte íntegramente la diferencia del presupuesto en la Obra? ¿si se aumenta el\npresupuesto se compensará con el VPI? (46)\n\nRespuesta: Remítase a lo establecido en el artículo 1.9.1.1 de las Bases de Licitación\nmodificado por Circular Aclaratoria N°2.\n\n12. Se solicita postergar la presentación de las ofertas un mínimo de cuatro semanas (47)\n\nRespuesta: Remítase a las rectificaciones N°1 y N°2 de la Circular Aclaratoria N°1.\n\n13. Artículo 1.8.4 Recursos. Se solicita aclarar procedimiento a seguir en caso de que el Inspector\nFiscal no se pronuncie dentro de 5 días hábiles siguientes, según señala el artículo. (49)\n\nRespuesta: Remítase a lo establecido en el artículo 1.8.4 de las Bases de Licitación.\n\n14. Respecto al registro anual de los bienes y derechos afectos a concesión que se solicita tanto\npara la fase de operación como de construcción (Cláusulas 1.8.6.1 letra g y 1.8.6.2 letra f) se\nsolicita aclarar cuáles serían los elementos que habría que considerar al momento de registrar.\nSe solicita entregar alguna tabla donde se señale qué bienes deberían registrarse atendiendo,\npor ejemplo, a su valor pecuniario. (50)\n\nRespuesta: No se cuenta con el documento solicitado. Remítase a lo establecido en los\nartículos 1.8.6.1 letra g), 1.8.6.2 letra f) y 1.9.2.12 de las Bases de Licitación, y en el\nartículo 46 N°2 del Reglamento de la Ley de Concesiones.\n\n15. Respecto a la entrega de la infraestructura preexistente, cláusula 1.8.7, indicar si se levantará\nun acta donde se deje constancia del bien y el estado en el cual fue entregado. (52)\n\nRespuesta: Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación,\nconforme al cual, el Inspector Fiscal hará entrega al Concesionario o Adjudicatario,\nsegún sea el caso, mediante anotación en el Libro de Obras correspondiente, de un\nInventario de la Infraestructura Preexistente en el Área de Concesión.\n\n16. Sistema SIC-NS: Las BALI establecen que este debe estar integrado con los procesos de\nnegocios indicados en el artículo 1.3.6 del Anexo 4 SIC-NS.\n\na) ¿Cuál es el nivel de integración solicitado?\n\nRespuesta: Remítase a lo establecido en el artículo 1.3.6 del Anexo N° 4 de las Bases de\nLicitación, en cuanto a que el propósito principal de la integración con el resto de los\nsistemas, es que el SIC-NS registre en tiempo real la descripción de las actividades\nunitarias necesarias para la determinación del Nivel de Prestación del Servicio y que\ndicho registro sea automático, sin intervención humana.\n\nb) ¿El SIC-NS deberá ser compatible con los formatos y sistemas del MOP?\n\nRespuesta: Sí. Remítase a lo establecido en los artículos 1.2, 1.3.5 y 1.4, todos del Anexo\nN° 4 de las Bases de Licitación.\n\nc) ¿qué facilidades dará el MOP para integrar los procesos negocios?\n\nRespuesta: Remítase a lo establecido en el artículo 2.2.4 de las Bases de Licitación y en el\nAnexo N° 4 de las citadas Bases.\n\nd) ¿entregará el código fuente o arquitectura del sistema que actualmente explota?\n\n5"
+}

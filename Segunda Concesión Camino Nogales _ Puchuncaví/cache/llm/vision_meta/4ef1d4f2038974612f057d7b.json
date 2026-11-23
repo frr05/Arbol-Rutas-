@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:03",
+ "costo": 0.000591,
+ "usage": {
+  "completion_tokens": 855,
+  "prompt_tokens": 4196,
+  "total_tokens": 5051,
+  "completion_tokens_details": {
+   "reasoning_tokens": 19
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.7,
+ "truncado": false,
+ "texto": "b) Durante la Etapa de Explotación:\n\nA más tardar 30 (treinta) días antes de la fecha indicada en 1.9.2.7 letra a) para la Puesta en Servicio Provisoria de la Fase 1, el Adjudicatario de la Concesión, o bien, el Concesionario, según corresponda, deberá contratar un Seguro por Catástrofe, independiente de la letra a) anterior, entregando al Inspector Fiscal un original de la nueva póliza, que cubrirá los riesgos catastróficos durante la explotación de las obras, incluyendo los perjuicios por disturbios populares y por actos maliciosos. A su vez, en todas y cada una de estas pólizas deberá constar el pago al contado de las mismas, debiendo cumplir las condiciones de la póliza que se renueva. Dicho seguro será por un monto equivalente al valor total de la obra concesionada la cual incluye las obras nuevas e infraestructura preexistente comprendida en el Contrato de Concesión, con un deducible máximo del 2% (dos por ciento) por evento del total del monto asegurado. Dicho seguro tendrá como beneficiario único al Ministerio de Obras Públicas.\n\nConjuntamente con la solicitud al DGOP de Autorización de Puesta en Servicio Provisoria de la Fase 2, el Concesionario deberá hacer entrega al MOP de el o de los endosos que incorporen dentro de la cobertura de esta póliza, las nuevas obras, servicios y actividades exigidas para dicha puesta en servicio, a entera conformidad del MOP. Las sumas percibidas producto de los Seguros por Catástrofe serán destinadas a la reconstrucción de la obra, salvo que el MOP y la Sociedad Concesionaria acuerden destinarlas a otros fines u obras del Contrato de Concesión.\n\nLas pólizas de seguro catastrófico en la Etapa de Explotación se basarán en los valores de reposición de las obras, expresados en unidades reajustables. En ningún caso se aceptarán estimaciones de pérdidas máximas para el efecto de las contrataciones de los seguros que consideren valores residuales o depreciados de la obra.\n\nc) Requisitos Comunes a las Etapas de Construcción y Explotación\n\nLas pólizas de Seguro por Catástrofe, tanto de construcción como de explotación, deberán tener como beneficiario único al MOP y contener como mínimo las condiciones generales y especiales del seguro, sus coberturas de riesgo, el valor de las obras aseguradas, las estimaciones de pérdidas máximas de la obra, los sublimites propuestos, etc. Con todo, las pólizas deberán contener en forma explícita y obligatoriamente cláusulas de rehabilitación automática (cobertura 100% del tiempo mientras la póliza se encuentre vigente), de renuncia a los derechos de subrogación respecto de los asegurados y del beneficiario, de gastos de aceleración y una cláusula que indique la imposibilidad de modificar, suspender, cancelar o dar término al seguro por parte tanto de la Compañía de Seguros que emita la póliza como por el Concesionario sin la aprobación o autorización por escrito del Ministerio de Obras Públicas, debiendo indicar además que no se aplica infraseguro.\n\nEl Inspector Fiscal, en el plazo de 30 (treinta) días contados desde la fecha de recepción de la póliza, deberá aprobar, rechazar o formular observaciones a dichas pólizas las cuales deberán ser anotadas en el Libro correspondiente. A partir de la fecha de recepción de las observaciones por parte de la Sociedad Concesionaria, ésta tendrá un plazo de 15 (quince) días para subsanarlas, de lo cual se dejará constancia en el Libro respectivo. En todo caso, la Sociedad Concesionaria no podrá iniciar la construcción de las obras ni solicitar la autorización de la Puesta en Servicio Provisoria de la Fase 2, mientras no esté aprobada por la Fiscalía del MOP la póliza de Seguro por Catástrofe correspondiente.\n\n105"
+}

@@ -1,0 +1,45 @@
+{
+ "documento": "PCNP-2.D10",
+ "pagina": 1,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "IDENTIFICACIÓN LICITANTE/GRUPO LICITANTE",
+    "TRAMO DE LICITACIÓN AL QUE POSTULA (A o B)",
+    "TRAMO A INGRESOS TOTALES DE LA CONCESIÓN (ITC) / Valor de ITC (en U.F.)",
+    "TRAMO B FACTOR DE SUBSIDIO “S” / Valor del factor de subsidio"
+   ],
+   "filas": [
+    [
+     "Consorcio BBI",
+     "A",
+     "8.677.981",
+     "–"
+    ],
+    [
+     "Sacyr Concesiones Chile SpA.",
+     "B",
+     "–",
+     "0,777"
+    ],
+    [
+     "Nueva Concesión Nogales-Puchuncaví",
+     "B",
+     "–",
+     "0,500"
+    ],
+    [
+     "OHL Concesiones Chile S.A.",
+     "A",
+     "6.923.256",
+     "–"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

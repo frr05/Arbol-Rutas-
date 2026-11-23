@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:03",
+ "costo": 0.000604,
+ "usage": {
+  "completion_tokens": 924,
+  "prompt_tokens": 4196,
+  "total_tokens": 5120,
+  "completion_tokens_details": {
+   "reasoning_tokens": 221
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.2,
+ "truncado": false,
+ "texto": "212 | 1.8.15 letra c) | 350-490 | Incumplimiento del plazo establecido en el artículo para el pago de las diferencias entre el monto pagado con cargo a la póliza y los daños que efectivamente deban ser indemnizados o reparados. | Cada día |  | Grave\n213 | 1.8.16 letra c) | 200-300 | La no entrega de las pólizas de Seguros por Catástrofe, dentro de los plazos establecidos. | Cada día |  | Menos Grave\n214 | 1.8.16 letra c) | 200-300 | No entrega de la Estimación de Pérdida Máxima elaborada por un tercero independiente. | Cada vez |  | Menos Grave\n215 | 1.8.16 letra c) | 80-100 | No entrega de la Estimación de Pérdida Máxima en el plazo señalado. | Cada día |  | Menos Grave\n216 | 1.8.16 letra c) | 200-300 | La no denuncia y tramitación oportuna ante la Compañía de Seguros de los eventuales siniestros. | Cada vez |  | Menos Grave\n217 | 1.8.16 letra c) | 200-300 | No mantener vigente la póliza de Seguro por Catástrofe. | Cada día |  | Menos Grave\n218 | 1.8.16 letra c) | 350-490 | Incumplimiento de la obligación de pago por parte de la Sociedad Concesionaria de la diferencia entre el valor de reconstrucción de la obra y el valor pagado por el seguro respectivo. | Cada vez |  | Grave\n219 | 1.8.17 | 250-300 | El incumplimiento de la obligación señalada en el artículo y/o del pago de la indemnización que corresponda. | Cada vez |  | Menos Grave\n220 | 1.8.18, letras i) y j) y 2.4.11.2 | 80-100 | Incumplimiento del plazo señalado. | Cada día |  | Menos Grave\n221 | 1.8.22 | 200-300 | Incumplimiento de cualquiera de las exigencias establecidas en el artículo. | Cada vez |  | Menos Grave\n222 | 1.8.22 y 1.9.1.2.3 | 100-150 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |  | Menos Grave\n223 | 1.9.1.2.3 | 250-300 | Incumplimiento de las obligaciones establecidas en el artículo. | Cada vez |  | Menos Grave\n224 | 1.9.2.1 | 80-100 | Incumplimiento de los plazos señalados en el artículo para la entrega de los Programas. | Cada día |  | Menos Grave\n225 | 1.9.2.12 | 80-100 | Incumplimiento de los plazos establecidos en el artículo. | Cada día |  | Menos Grave\n226 | 1.9.2.12 | 80-100 | Incumplimiento en las exigencias establecidas en el artículo. | Cada vez |  | Menos Grave"
+}

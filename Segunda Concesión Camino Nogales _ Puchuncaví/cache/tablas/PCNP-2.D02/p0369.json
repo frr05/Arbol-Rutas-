@@ -1,0 +1,33 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 369,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 39.: Nivel de Indisponibilidad de la Vía",
+   "encabezados": [
+    "Tipo de Calzada",
+    "N° de Pista por sentido",
+    "N° de pistas obstruidas/calzada / 1",
+    "N° de pistas obstruidas/calzada / 2"
+   ],
+   "filas": [
+    [
+     "Simple",
+     "1",
+     "Alta",
+     "-"
+    ],
+    [
+     "Doble",
+     "2",
+     "Media",
+     "Alta"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

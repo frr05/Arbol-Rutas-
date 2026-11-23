@@ -1,0 +1,39 @@
+{
+ "documento": "PCNP-2.D11",
+ "pagina": 7,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Sector",
+    "Subsector",
+    "Ubicación / Dm inicio- Dm final (Aprox.)",
+    "Principales Obras"
+   ],
+   "filas": [
+    [
+     "1",
+     "Fin de Cuesta-Fin Concesión Actual (enlace Puchuncaví, cruce con F30E)",
+     "19.000 – 25.840",
+     "• Sector en doble calzada de dos pistas por sentido con un tramo en calzada bidireccional. • Rectificaciones geométricas del trazado existente. • Enlace Ruta F190 y sus respectivas calles locales de conexión. • Plaza de pesaje. • Nuevos puentes Estero Puchuncaví."
+    ],
+    [
+     "2",
+     "By Pass Puchuncaví",
+     "25.840 – 32.975",
+     "• Rediseño de enlace Puchuncaví. • By Pass de Puchuncaví (doble calzada de dos pistas por sentido)."
+    ],
+    [
+     "3",
+     "Variante Ventanas",
+     "52.500 – 61.000 (*)",
+     "• Variante Ventanas (en Calzada bidireccional)"
+    ]
+   ],
+   "notas": "Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4)."
+  }
+ ]
+}

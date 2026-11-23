@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 285,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 457,
+ "segundos": 7.0,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 294,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Adicionalmente, se deberán generar informes automáticos que detallen estos ajustes,\nidentificando el empleado responsable de crear las transacciones y la persona que autorizó la\nrealización del ajuste.\n\nEl sistema deberá mantener una contabilidad y conciliación completa de todas las\ntransacciones financieras dentro del sistema, con las correspondientes marcas para fines de\nauditoría. Cada vez que se cree una transacción financiera, el sistema deberá registrarla en\ntablas históricas de transacciones internas, junto con la identificación de fecha y hora,\nadicionalmente deberá identificar a la persona responsable por esa transacción.\n\n2.2.3.8.6 SERVICIOS DE ATENCIÓN COMERCIAL\n\nLa Sociedad Concesionaria deberá poner a disposición de los usuarios, servicios de atención\ncomercial, los cuales deberán ser presenciales, telefónicos y virtuales. Dentro de los servicios\nque deberán estar a disposición del usuario, a lo menos, y sin ser exhaustivos, se identifican\nlos siguientes:\n\n• Reclamos y Consultas de los usuarios.\n\n• Obtención de copias de documentos de cobro.\n\n• Canales de Recaudación.\n\n• Información de Infractores.\n\n• Repactación de deudas.\n\n• Cierre de convenios.\n\n• Venta de Pases Diarios.\n\n• Atención generalizada de las solicitudes de clientes.\n\n2.2.3.8.7 CONSULTAS AL SISTEMA DE ATENCIÓN A CLIENTES\n\nSe deberá disponer de un enlace que permita conectar en forma remota al MOP con la\nSociedad Concesionaria, a su Sistema de Atención a Clientes, con el objeto de obtener la\ninformación que dicho nivel maneja. Las consultas que deberán estar incluidas dentro de esta\nopción son, sin ser exhaustivos, las siguientes:\n\n• Reclamos activos realizados a la Sociedad Concesionaria\n\n• Reclamos cerrados por la Sociedad Concesionaria\n\n• Tiempos de cierre de reclamos\n\n• Consultas realizadas a la Sociedad Concesionaria\n\n• Documentos de Cobro asociados a un usuario\n\n• Información que surja de todos los canales de comunicación entre el usuario y la\nSociedad Concesionaria."
+}

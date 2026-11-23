@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000544,
+ "usage": {
+  "completion_tokens": 630,
+  "prompt_tokens": 4182,
+  "total_tokens": 4812,
+  "completion_tokens_details": {
+   "reasoning_tokens": 251
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.0,
+ "truncado": false,
+ "texto": "CONTRALORIA GENERAL\nTOMA DE RAZON\nNUEVA RECEPCION\n\nCon Oficio Nº\n| DEPART. JURIDICO |  |  |\n| DEP. T. R. Y REGISTRO |  |  |\n| DEPART. CONTABIL. |  |  |\n| SUB. DEP. C. CENTRAL |  |  |\n| SUB. DEP. E. CUENTAS |  |  |\n| SUB. DEP. C. P. Y BIENES NAC. |  |  |\n| DEPART. AUDITORIA |  |  |\n| DEPART. V. O. P., U y T. |  |  |\n| SUB. DEP. MUNICIP. |  |  |\n|  |  |  |\nREFRENDACION\nREF. POR $ ________________\nIMPUTAC. ________________\nANOT. POR $ ________________\nIMPUTAC. ________________\n________________\nDEDUC DTO. ________________\n|  |  |  |\nProceso N° 009453729\n\nEDUARDO ABEDRAPO BUSTOS\nCoordinador de Concesiones\nde Obras Públicas\n\nALEXANDER KLIWADENKO RICHARD\nJefe División Jurídica\nCoordinación de Concesiones\nde Obras Públicas\n\nRODRIGO URZUA ALVAREZ\nJefe División de Desarrollo y\nLicitación de Proyectos\nCoordinación de Concesiones\nde Obras Públicas\n\nDIRECCION DE PRESUPUESTOS\nSECTOR PASIVOS\nCONTINGENTES\nY CONCESIONES\nMINISTERIO DE HACIENDA\n\nMINISTERIO DE OBRAS PUBLICAS\n23 DIC 2019\nOFICINA DE\nPARTES\nDIRECCION GENERAL DE OO.PP.\n\n4"
+}

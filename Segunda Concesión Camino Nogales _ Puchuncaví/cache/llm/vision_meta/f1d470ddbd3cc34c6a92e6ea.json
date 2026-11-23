@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000623,
+ "usage": {
+  "completion_tokens": 1017,
+  "prompt_tokens": 4196,
+  "total_tokens": 5213,
+  "completion_tokens_details": {
+   "reasoning_tokens": 174
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "La Sociedad Concesionaria deberá permitir el paso por los Puntos de Cobro de la concesión a\ntodo vehículo poseedor de un TAG o Transponder. En caso de detectarse el paso de un\nvehículo sin TAG; con un dispositivo no homologado, esto es, que no cumple con la\nnormativa técnica indicada en el artículo 2.2.1 de las presentes Bases de Licitación; con TAG\ninhabilitado; con TAG que no corresponda a la categoría del vehículo portador; o con TAG\nasociado a una placa patente que no corresponda al vehículo portador, éste deberá ser\nclasificado como posible infractor.\n\nConjuntamente con lo indicado en el presente artículo, la Sociedad Concesionaria deberá, a su\nentero cargo, costo y responsabilidad, cumplir con todas las especificaciones técnicas\nindicadas en el artículo 2.2.3.2 de las presentes Bases de Licitación.\n\n1.15.1.2 REQUERIMIENTOS RESPECTO A LOS TAGS O TRANSPONDERS\n\nLos TAG o Transponders deberán cumplir con lo indicado en los artículos 2.2.3.2 y 2.2.3.3.1\nde las presentes Bases de Licitación. Adicionalmente se deberá cumplir con los siguientes\nrequerimientos:\n\na) El Concesionario deberá contemplar como parte de la inversión a realizar, la\nadquisición de dispositivos TAG o Transponders, los cuales formarán parte de los\nbienes afectos a la concesión, que cumplan con el requisito de estar homologados para\nser distribuidos en el mercado chileno, a través del estándar técnico del MOP ST2\nSistemas de Cobro Electrónico y Otras Aplicaciones: “Pruebas de Conformidad con la\nEspecificación para la Interoperabilidad en la Transacción Antena-Transponder”, en\nsu versión vigente al momento de enviar a fabricar los dispositivos, con el fin de\nasegurar a los usuarios la posibilidad de usar el mismo TAG o Transponder en otras\ninstalaciones de cobro electrónico de tarifas de las otras concesiones que utilicen la\nmisma tecnología. Estos dispositivos, así como los equipos instalados en los Puntos de\nCobro, deberán ceñirse a las especificaciones de tecnología exigida, a la información\nde detalle de las transacciones entre los Puntos de Cobro y los TAG o Transponders\nque se solicita en el artículo 2.2.3.5 de las presentes Bases de Licitación, y a los\nelementos no estandarizados de las transacciones que hayan sido definidos en conjunto\ncon el MOP. El incumplimiento de las obligaciones, será sancionado con la multa que\nse establezca según el artículo 1.8.11 de las presentes Bases de Licitación. Sin perjuicio\nde dicha multa, el Concesionario deberá corregir sus instalaciones y/o TAG o\nTransponders distribuidos para cumplir con las exigencias establecidas en las presentes\nBases de Licitación, a su entero cargo, costo y responsabilidad y dentro de los plazos\nque defina el Inspector Fiscal. Las correcciones referidas podrán ser exigidas incluso\ndespués de la recepción definitiva de la obra.\n\nb) El Concesionario deberá entregar en arriendo el TAG o Transponder a todos aquellos\ninteresados, dueños de vehículos, que deseen obtenerlo, en forma igualitaria y en\nningún caso arbitrariamente discriminatorio, procediendo a la suscripción del contrato\nseñalado en el artículo 1.15.1.3 de las presentes Bases de Licitación.\n\nPara ello, el Concesionario deberá iniciar su proceso de distribución, con 6 (seis) meses\nde anticipación a la fecha estimada de la autorización de Puesta en Servicio Provisoria\nde la Fase 2 de acuerdo a lo indicado en el artículo 1.10.1 letra B de las presentes\nBases de Licitación, para lo cual deberá tener disponible para distribuir, en dicho plazo,"
+}

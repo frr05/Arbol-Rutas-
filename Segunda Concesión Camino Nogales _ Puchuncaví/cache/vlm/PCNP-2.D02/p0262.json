@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 262,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 631,
+ "segundos": 8.9,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 439,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "modificada ni borrada. Cuando se requiera hacer alguna modificación a la estructura tarifaria\nutilizada, se deberá generar una nueva tabla de estructura tarifaria en reemplazo de la anterior.\n\nLa Tecnología de Cobro de Peaje Electrónico deberá registrar automáticamente cualquier\ncambio de tarifa con los datos, a lo menos, de hora, fecha, tarifa y que tarea y/u operador lo\npuso en servicio.\n\nAdicionalmente, se deberá cumplir lo siguiente:\n\n• Las tarifas y programas de peaje se mantendrán en el Centro de Operaciones.\n• Se debe considerar un medio alternativo para el transporte de la información en los casos\nque el sistema de comunicación se encuentre fuera de servicio.\n\nEn todo caso el Concesionario podrá proponer formas diferentes que cumplan con el objetivo\nplanteado, así como las facilidades adicionales que está ofreciendo.\n\nLa Tecnología de Cobro de Peaje Electrónico, deberá considerar la anulación manual de las\ntablas de tarifas automáticas basadas en horarios, tráfico, categoría de vehículo o tipo de tarifa.\nDicha opción manual deberá contemplar que el operador puede activar otras tablas de tarifas.\n\n2.2.3.6 NIVEL DE PUNTOS DE COBRO DEL SISTEMA ELECTRÓNICO DE\nCOBRO\n\n2.2.3.6.1 INTRODUCCIÓN\n\nLa Tecnología de Cobro de Peaje Electrónico debe asegurar que el usuario podrá transitar por\nlos Puntos de Cobro manteniendo su forma de conducción habitual, es decir, que el Sistema de\nCobro de Peaje no interfiera de ninguna forma con el tráfico de la ruta.\n\nLos Puntos de Cobro estarán constituidos por un servidor y controladores de cada uno de los\nsubsistemas de pista necesarios para el cobro de peaje, detección y clasificación de vehículos y\ngeneración de información relativa al tráfico, almacenamiento de la información y\ncomunicación con la Central de Operaciones para la entrega de la información generada.\n\nLos Puntos de Cobro deberán ser diseñados para cumplir cabalmente sus prestaciones para\nvelocidades de operación de hasta 160 km/hr. Adicionalmente, se deberá considerar que los\nPuntos de Cobro proporcionarán, para cada uno de sus subsistemas, una cobertura homogénea\nen el ancho total de la ruta, no permitiendo dejar lagunas o situaciones de maniobras que\nengañen al sistema. El Concesionario decidirá con qué sensores de presencia cubrirá el total de\nla ruta.\n\nLa arquitectura del sistema deberá contar con un computador que realizará las tareas de\ngestión de los Puntos de Cobro, al cual estarán vinculados los demás Subsistemas de\nDetección y Clasificación Vehicular, Infracciones e Identificación Automática de Vehículos.\n\nLos Puntos de Cobro deberán disponer de señalética variable, tipo display. El detalle de dichas\nseñales y las características técnicas deberán ser incluidos en el Proyecto de Ingeniería de\nDetalle del Sistema de Señalización Variable y sometidos a la aprobación del Inspector Fiscal."
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000651,
+ "usage": {
+  "completion_tokens": 1051,
+  "prompt_tokens": 4410,
+  "total_tokens": 5461,
+  "completion_tokens_details": {
+   "reasoning_tokens": 660
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.7,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N\\u00ba 29.: Exigencias para la Integridad y Funcionalidad de la Iluminaci\\u00f3n\", \"encabezados\": [\"E_i\", \"Exigencias\", \"Exigencias\", \"Consideraciones\"], \"filas\": [[\"E1\", \"Iluminaci\\u00f3n\", \"\\u00cdntegra\", \"Todos los elementos que forman parte del sistema de iluminaci\\u00f3n de la v\\u00eda deber\\u00e1n estar presentes en su ubicaci\\u00f3n original, seg\\u00fan el Proyecto de Ingenier\\u00eda de Detalle de Iluminaci\\u00f3n. Los elementos deben estar alineados, limpios, funcionales y con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, \\u00f3xido, grietas, deformaciones ni p\\u00e9rdidas de material. Los postes no deber\\u00e1n sostener publicidad.\"], [\"E2\", \"Uniformidad general (Uo)\", \"Funcional, es decir, \\u2265 al valor obtenido del Proyecto de Ingenier\\u00eda de Detalle\", \"La uniformidad general (Uo) corresponde al cociente entre la luminancia m\\u00ednima y la luminancia media.\"], [\"E3\", \"Uniformidad longitudinal (Ul)\", \"Funcional, es decir, \\u2265 al valor obtenido del Proyecto de Ingenier\\u00eda de Detalle\", \"La uniformidad longitudinal (Ul) corresponde al cociente entre la luminancia m\\u00e1xima y la luminancia m\\u00ednima, medida sobre la l\\u00ednea central de cada pista.\"]], \"notas\": null}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:15",
+ "costo": 0.000593,
+ "usage": {
+  "completion_tokens": 875,
+  "prompt_tokens": 4185,
+  "total_tokens": 5060,
+  "completion_tokens_details": {
+   "reasoning_tokens": 523
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.0,
+ "truncado": false,
+ "texto": "MINISTERIO DE HACIENDA\nOFICINA DE PARTES\n\nRECIBIDO\n\nCONTRALORIA GENERAL\nTOMA DE RAZON\n\nRECEPCION\nDEPART. JURIDICO |  | \nDEPT. T. R. Y REGISTRO |  | \nDEPART. CONTABIL. |  | \nSUB. DEP. C. CENTRAL |  | \nSUB. DEP. E. CUENTAS |  | \nSUB. DEPTO. C. P. Y BIENES NAC. |  | \nDEPART. AUDITORIA |  | \nDEPART. V. O. P., U. y T. |  | \nSUB. DEPTO. MUNICIP. |  | \n |  | \nREFRENDACION\nREF. POR $ __________________________\nIMPUTAC. __________________________\nANOT. POR $ __________________________\nIMPUTAC. __________________________\n__________________________\nDEDUC.DTO. __________________________\n |  | \nN° Proceso 10173455 /\n\nEDUARDO ABEDRAPO BUSTOS\nCoordinador de Concesiones\nde Obras Públicas\n\nALEXANDER KLIWADENKO RICHAUD\nJefe División Jurídica\nCoordinación de Concesiones\n\nCESAR VARAS MORALES\nJefe División de Construcción\nde Obras Concesionadas\nCOORDINACIÓN DE CONCESIONES DE OBRAS PUBLICAS\n\nMINISTERIO DE OBRAS PUBLICAS\n31 AGO 2016\nOFICINA DE PARTES\nDIRECCION GENERAL DE OO.PP.\n\nPágina 5 de 4"
+}

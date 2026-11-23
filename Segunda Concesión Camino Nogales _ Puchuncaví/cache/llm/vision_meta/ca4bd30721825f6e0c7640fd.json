@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000653,
+ "usage": {
+  "completion_tokens": 1059,
+  "prompt_tokens": 4410,
+  "total_tokens": 5469,
+  "completion_tokens_details": {
+   "reasoning_tokens": 341
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"\", \"\", \"\", \"\", \"\", \"\", \"\"], \"filas\": [[\"238\", \"2.2.2.14\", \"200-300\", \"La entrega de informaci\\u00f3n con errores atribuibles a negligencia de la Sociedad Concesionaria.\", \"Cada vez\", \"Si se comprobare, posteriormente a la aplicaci\\u00f3n de esta multa, que los errores se deb\\u00edan a la entrega de antecedentes notoriamente no fidedignos que alteren o modifiquen cualquiera de las condiciones econ\\u00f3micas del Contrato de Concesi\\u00f3n, se aplicar\\u00e1 una multa adicional conforme a lo establecido en la multa N\\u00b0 237.\", \"Menos Grave\"], [\"239\", \"2.2.2.14\", \"80-100\", \"La reincidencia en la entrega de informaci\\u00f3n incompleta.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"240\", \"2.2.2.16\", \"200-300\", \"Incumplimiento de la obligaci\\u00f3n se\\u00f1alada en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"241\", \"2.2.3.3.2 y 2.2.3.4.1\", \"80-100\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"242\", \"2.3.3.1 y 2.4.11.2\", \"80-100\", \"El incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"243\", \"2.5\", \"350-490\", \"No implementaci\\u00f3n de los Planes de Prevenci\\u00f3n de Riesgos.\", \"Cada vez\", \"\", \"Grave\"], [\"244\", \"2.5 y 2.6\", \"150-200\", \"Incumplimiento de cualquiera de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Menos Grave\"], [\"245\", \"2.5 y 2.6\", \"80-100\", \"Incumplimiento de los plazos establecidos en el art\\u00edculo.\", \"Cada d\\u00eda\", \"\", \"Menos Grave\"], [\"246\", \"2.6\", \"350-490\", \"No implementaci\\u00f3n del Plan de Medidas de Control de Accidentes o Contingencias durante la Etapa de Construcci\\u00f3n o en la Fase 1 y Fase 2 de la Etapa de Explotaci\\u00f3n.\", \"Cada vez\", \"\", \"Grave\"], [\"247\", \"2.7\", \"350-490\", \"Incumplimiento de las obligaciones establecidas en el art\\u00edculo.\", \"Cada vez\", \"\", \"Grave\"]], \"notas\": \"Toda referencia a \\u201cd\\u00eda\\u201d como criterio de aplicaci\\u00f3n de las multas indicadas en la Tabla anterior, se entender\\u00e1 como d\\u00eda completo o fracci\\u00f3n de d\\u00eda.\"}]}"
+}

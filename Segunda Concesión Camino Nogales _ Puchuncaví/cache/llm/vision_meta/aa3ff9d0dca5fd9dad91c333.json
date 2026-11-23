@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.00055,
+ "usage": {
+  "completion_tokens": 650,
+  "prompt_tokens": 4196,
+  "total_tokens": 4846,
+  "completion_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "truncado": false,
+ "texto": "VF_{inv} = ([sum_{i=1}^{n-1}(INV_i x prod_{j=i}^{n-1}(1+TCC_j))]+INV_n)\n\nDonde:\n\nn: Mes durante la Etapa de Construcción en que se declara la extinción por\ninterés público contado desde la publicación del Decreto Supremo de\nAdjudicación en el Diario Oficial.\n\nTCC_j: Tasa de Costo de Capital Ponderado mensual relevante en UF en el mes \"j\",\nque para estos efectos se calculará de la siguiente manera:\n\nTCC_j = D_j / D_j+K_j x i_D + (1-D_j / D_j+K_j) x r_K\n\nDonde:\n\nD_j: Corresponde al monto de deuda utilizado por la Sociedad Concesionaria para\nel financiamiento de las inversiones realizadas el mes \"j\", de acuerdo a sus\nregistros contables.\n\nK_j: Corresponde al monto de capital de la Sociedad Concesionaria en el mes \"j\",\nde acuerdo a sus registros contables.\n\ni_D: Corresponde a la tasa de interés mensual de la deuda contraída por la\nSociedad Concesionaria en UF, que equivale a los intereses pagados y/o\ndevengados sobre la deuda en porcentaje. En caso que el Concesionario\ncuente con más de un tipo de financiamiento, corresponderá al total de los\nintereses pagados y/o devengados sobre el total de la deuda, en porcentaje.\n\nr_K: Corresponde al retorno al capital mensual de la Sociedad Concesionaria, el\ncual para los efectos del presente contrato será de un 0,6% mensual.\n\nPara el respaldo de la tasa de financiamiento efectivamente aplicada y el nivel de\napalancamiento, la Sociedad Concesionaria deberá anexar los contratos de\nfinanciamiento correspondientes.\n\n■ Para calcular el porcentaje de los beneficios netos esperados del negocio concesionado,\ncorrespondiente a la fracción de la inversión del proyecto realizada por el\nConcesionario a la fecha de declaración del término anticipado (VP_Bn) se aplicará la\nsiguiente fórmula:\n\nVP_Bn = AV x ITC x (0,20-0,06x(1-S)) / (1+T_d)^m\n\nDonde:\n\nAV: Corresponde a la fracción de la inversión del proyecto a la fecha de la\ndeclaración del término anticipado y se calcula de la siguiente forma:\n\n164"
+}

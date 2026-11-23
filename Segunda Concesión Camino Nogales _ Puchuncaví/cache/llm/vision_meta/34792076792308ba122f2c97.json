@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:13",
+ "costo": 0.000604,
+ "usage": {
+  "completion_tokens": 928,
+  "prompt_tokens": 4185,
+  "total_tokens": 5113,
+  "completion_tokens_details": {
+   "reasoning_tokens": 417
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "Tabla Nº 17-1: Ampliación de Calzadas\n\n | Dm inicio- Dm final (Aprox.) | Calzada Tipo\nRuta F-20. | 0 - 4.086. | Doble calzada.\n | 4.086 - 5.760. | Calzada bidireccional.\n | 5.760 - 20.020. | Doble calzada.\n | 20.020 - 23.070. | Calzada bidireccional.\n | 23.070 - 25.840 (Fin solución F-20, Empalme solución By Pass Puchuncaví). | Doble calzada.\nBy Pass Puchuncaví. | 25.840 – 32.975 (Fin solución F-20, Empalme solución By Pass Puchuncaví hasta empalme de proyecto con camino existente). | Doble calzada.\nVariante Ventanas. | 0 – 9.000. | Calzada bidireccional.\n\"\n\n30. En 2.3.1.7.2. \"CIERROS DE PROTECCIÓN\", se rectifica el artículo de la siguiente manera:\n\n• Se reemplaza el primer párrafo por el siguiente:\n\n\"La Sociedad Concesionaria deberá suministrar e instalar a su entero cargo, costo y responsabilidad, cierros de protección del tipo Cercos de Malla Metálica, en los sectores donde se proyecten calles locales y en los sectores que instruya el Inspector Fiscal de acuerdo al presente artículo.\"\n\n• En la letra c), último párrafo, donde dice:\n\n\"...cierros de protección del tipo cercos de malla metálica para una longitud de 1000 m, a su entero cargo,...\"\n\ndebe decir:\n\n\"...cierros de protección del tipo cercos de malla metálica para una longitud de 2.500 m, a su entero cargo,...\"\n\n31. Se elimina el artículo 2.3.1.10 \"OBRAS DEL SISTEMA DE SEÑALIZACIÓN VARIABLE\".\n\n32. En 2.3.2 \"DEPÓSITO DE BIENES FISCALES\", se rectifica el tercer párrafo del artículo de la siguiente manera, donde dice:\n\n\"...Sociedad Concesionaria, a su entero cargo y costo y responsabilidad para su acopio...\"\n\ndebe decir:\n\n\"...Sociedad Concesionaria, a su entero cargo, costo y responsabilidad para su acopio...\"\n\n13"
+}

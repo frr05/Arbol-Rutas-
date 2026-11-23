@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:10",
+ "costo": 0.000659,
+ "usage": {
+  "completion_tokens": 1195,
+  "prompt_tokens": 4196,
+  "total_tokens": 5391,
+  "completion_tokens_details": {
+   "reasoning_tokens": 602
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.1,
+ "truncado": false,
+ "texto": "e) Estándar de servicio [ES6]: que al menos el 98,0% de las respuestas a las consultas\nrealizadas sean coherentes entre todos los canales disponibles.\n\nIndicador 6 [I6]: porcentaje mensual de coherencia de la información entregada [CIE].\n\nPara medir el valor de este indicador, el concesionario conducirá a su entero cargo, costo\ny responsabilidad, anualmente un \"estudio de coherencia de respuesta\" destinado a medir\nla coherencia mensual de la información entregada a los usuarios a través de los diferentes\ncanales de comunicación que dispone el concesionario. Este estudio considerará\nanualmente un total de 432 consultas efectivas distribuidas de manera uniforme por canal\nde comunicación y mes. Las variables a medir serán previamente aprobadas por el\nInspector Fiscal.\n\nPara estos efectos, el concesionario someterá anualmente a la aprobación del Inspector\nFiscal los términos de referencia del \"estudio de coherencia de respuesta\" a ejecutar y las\nempresas especialistas que serán convocadas mediante una licitación abierta para la\nprestación de este servicio.\n\nEl indicador será calculado por la siguiente ecuación:\n\nCIE = NRC / n6 x100\n\ndonde:\n\nNRC : Es el número de respuestas coherentes entre los distintos canales de\ncomunicación disponible por el concesionario, durante el mes \"j\".\n\nn6 : Es el número total de consultas consideras en el estudio, durante el\nmes \"j\".\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará\n\"valor del indicador CIE\" [V CIE] y será expresado con un decimal. A partir del valor de\neste indicador, durante el mes \"m\", se determinará el nivel de cumplimiento del estándar\nde servicio.\n\nSi el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar de\nservicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es\nigual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el estándar de servicio se\nencuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al\nvalor calculado. En todo caso si el valor del indicador es inferior al 95,0% el estándar de\nservicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la\nsiguiente Tabla N° 49 se detalla los valores que puede alcanzar el estándar de servicio.\n\nTabla N° 49.: Nivel de Cumplimiento del Estándar de Servicio\nValor del indicador [V CIE] (%) | Nivel de cumplimiento del estándar de servicio [CE6]\nCIE ≥ 98,0 | 100%\n95,0 ≤ CIE < 98,0 | CIE\nCIE < 95,0 | 0%"
+}

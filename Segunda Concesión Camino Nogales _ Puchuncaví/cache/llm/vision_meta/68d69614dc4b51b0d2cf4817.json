@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:03",
+ "costo": 0.000589,
+ "usage": {
+  "completion_tokens": 846,
+  "prompt_tokens": 4196,
+  "total_tokens": 5042,
+  "completion_tokens_details": {
+   "reasoning_tokens": 92
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "Los Proyectos de Ingeniería de Detalle a ejecutar por el Concesionario, para efectos de\npresentación, deberán separarse en los tramos que se indican en la Tabla N° 4, y deberán ser\npresentados en forma desglosada en los diversos proyectos que lo conforman.\n\nPara efectos de la elaboración y entrega al Inspector Fiscal de los proyectos de Ingeniería de\nDetalle, el Concesionario deberá considerar los Sectores y Subsectores, así como los plazos\nmáximos que se indican en la Tabla N° 4 siguiente:\n\nTabla N° 4: Plazos máximos de entrega de Proyectos de Ingeniería de Detalle(1)\n\nSector | Subsector | Plazo Máximo de entrega Proyecto Vial (meses) | Plazo Máximo de entrega otros Proyectos (meses)\nSector 1 (Ruta F-20) | Ruta 5 Norte-Plaza Peaje | 10 | 14\nSector 1 (Ruta F-20) | Plaza Peaje-Fin Cuesta | 9 | 12\nSector 1 (Ruta F-20) | Fin Cuesta-Fin Concesión Actual | 8 | 10\nSector 2 (By Pass a Ruta F 30E) | By Pass Puchuncaví | 8 | 10\nSector 3 (Variante Ventanas) | Variante Ventanas | 8 | 10\nNota:\n(1) Estos Proyectos de Ingeniería de Detalle corresponden a todas las obras incluidas en las presentes\nBases de Licitación, en los Antecedentes Referenciales y/o en los Anteproyectos Alternativos que\nforman parte de la Oferta Técnica.\n\nSe entiende que el Proyecto Vial comprende el desarrollo de Ingeniería Básica (catastro de\nelementos existentes dentro de la faja de proyecto, incluidos los subterráneos, mecánica de\nsuelos, topografía, hidrología e hidráulica) la planta geométrica del trazado de las calzadas\nexpresas (nuevas y preexistentes, con los derrames de terraplenes y taludes de corte), la planta\nde las edificaciones de la Sociedad Concesionaria, del Inspector Fiscal y asesoría, área de\natención de emergencia y de las calles de servicio, considerando los derrames de los\nterraplenes y taludes en corte, perfiles longitudinales de todos los ejes de replanteo, perfiles\ntransversales asociados a dichos ejes, estabilidad de taludes, saneamiento y obras de arte,\nincluyendo memorias, verificaciones hidráulicas, etc., así como toda obra particular que defina\nla faja necesaria requerida por el proyecto.\n\nLos plazos indicados en la Tabla N° 4 serán contabilizados a partir de la fecha de publicación\nen el Diario Oficial del Decreto Supremo de Adjudicación del Contrato de Concesión.\n\nPara la realización de todos los Proyectos de Ingeniería de Detalle a ejecutar por el\nConcesionario, relacionados con los Servicios Complementarios, a que se refiere el artículo\n1.10.9.3 de las presentes Bases de Licitación, aceptados por el Inspector Fiscal, la Sociedad\nConcesionaria dispondrá de un plazo máximo de 6 (seis) meses, contados desde la fecha en\nque el Inspector Fiscal haya registrado, mediante anotación en el Libro de Obras o Libro de\nExplotación de la Obra, dicha aceptación.\n\nPara el caso de los proyectos que lo requieran, la Sociedad Concesionaria deberá gestionar su\naprobación con las instituciones u organismos competentes, antes de la aprobación del\nInspector Fiscal."
+}

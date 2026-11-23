@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 913,
+  "prompt_tokens": 4196,
+  "total_tokens": 5109,
+  "completion_tokens_details": {
+   "reasoning_tokens": 151
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "$r_f$: Tasa Fija, que para efectos del presente cálculo corresponde a 0,03 (3,0%\nreal anual).\n\n$\\theta$: Premio por riesgo, que para efectos del presente cálculo corresponde a 0,01\n(1% real anual).\n\nz: Número de meses entre la declaración de extinción por interés público y la\nfecha acordada de pago.\n\nDe conformidad a lo dispuesto en el artículo 28 ter de la Ley de Concesiones de Obras\nPúblicas, a falta de acuerdo, total o parcial, sobre el monto de la indemnización o de\ncualquiera de sus factores de cálculo, la controversia será llevada a la recomendación del\nPanel Técnico establecido en el artículo 36, dentro de los 10 días siguientes al vencimiento del\nplazo establecido para fijar el monto por mutuo acuerdo. Si la recomendación no fuese\nacogida por las partes, la controversia será resuelta por la Comisión Arbitral, conforme al\nprocedimiento del artículo 36 bis, siempre que el Concesionario requiera por escrito su\nintervención dentro de un plazo de 10 días contados desde la notificación de la recomendación\ndel Panel Técnico. Si se produjere acuerdo en un monto parcial, la forma de pago de ese\nmonto podrá ser acordada inmediatamente por escrito, reservándose el conocimiento de lo\ndisputado para la Comisión Arbitral. No habiéndose alcanzado acuerdo, si el Concesionario no\nrecurriere al Panel Técnico, o a la Comisión Arbitral dentro de los plazos establecidos en este\npárrafo, se entenderá aceptado por el Concesionario el monto más alto que el Ministerio de\nObras Públicas le hubiere ofrecido en la forma contemplada en el Reglamento de la Ley de\nConcesiones durante el curso de la negociación.\n\n1.11.3 RECEPCIÓN DE LA CONCESIÓN EN EL CASO DE SU\nEXTINCIÓN POR CUMPLIMIENTO DEL PLAZO O DEL\nVPI\n\nEl MOP exigirá al Concesionario adoptar las medidas que permitan una adecuada continuidad\ndel servicio de cada una de las obras, para lo cual la Sociedad Concesionaria deberá entregar\nal MOP la totalidad de las obras que forman parte del Contrato de Concesión, como son la\ninfraestructura, pavimentos, obras de seguridad vial, obras de iluminación, obras de\nsaneamiento y drenaje, así como las instalaciones, bienes o derechos afectos a la Concesión,\nen las condiciones establecidas en las presentes Bases de Licitación. Las garantías vigentes\nsólo serán devueltas al Concesionario cuando éste cumpla todas las obligaciones contraídas\ncon el MOP, conforme a lo establecido en el Contrato de Concesión.\n\nAl menos, 24 (veinticuatro) meses antes de la extinción de la Concesión por cumplimiento de\nplazo, o cuando se cumpla que el valor del VPI$_m$ supere el 95% del monto del ITC,\nrespectivamente valorizados según lo indicado en los artículos 1.7.6.1 y 1.7.6 de las presentes\nBases de Licitación según corresponda, el Inspector Fiscal levantará un acta de los trabajos\nque debe realizar la Sociedad Concesionaria para que las condiciones de entrega cumplan con\nlas exigencias establecidas en las presentes Bases de Licitación y entregará a la misma, en\nforma oficial, un memorándum en el cual se establezca lo siguiente:\n\n• Todas las reparaciones que debe realizar la Sociedad Concesionaria y los plazos de\nejecución de éstas; y\n\n166"
+}

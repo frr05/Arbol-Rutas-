@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000538,
+ "usage": {
+  "completion_tokens": 486,
+  "prompt_tokens": 4410,
+  "total_tokens": 4896,
+  "completion_tokens_details": {
+   "reasoning_tokens": 156
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.3,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Plazos máximos de porcentajes mínimos de las declaraciones de avance de obras y de PSPP del Sector 1 (Ruta F-20)\", \"encabezados\": [\"Plazo máximo\", \"80%\", \"PSPP\"], \"filas\": [[\"Plazo establecido en Bases de Licitación ampliado por Res. DGC N° 310/2021 y por D.S. MOP N° 90/2021.\", \"20/09/2022\", \"20/02/2023\"], [\"Plazo Máximo ampliado\", \"20/11/2022\", \"20/04/2023\"]], \"notas\": null}, {\"titulo\": \"Plazos máximos de porcentajes mínimos de las declaraciones de avance de obras y de PSPP del Sector 2 (By Pass a Ruta F 30 E)\", \"encabezados\": [\"Plazo máximo\", \"30%\", \"50%\", \"80%\", \"PSPP\"], \"filas\": [[\"Plazo establecido en Bases de Licitación ampliado por Res. DGC N° 310/2021 y por D.S. MOP N° 90/2021.\", \"20/09/2022\", \"20/03/2023\", \"20/08/2023\", \"20/11/2023\"], [\"Plazo Máximo ampliado\", \"20/11/2022\", \"20/05/2023\", \"20/10/2023\", \"20/01/2024\"]], \"notas\": null}]}"
+}

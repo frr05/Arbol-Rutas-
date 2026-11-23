@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000692,
+ "usage": {
+  "completion_tokens": 1257,
+  "prompt_tokens": 4410,
+  "total_tokens": 5667,
+  "completion_tokens_details": {
+   "reasoning_tokens": 563
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.2,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla: Ampliación de Calzadas\", \"encabezados\": [\"\", \"Dm inicio- Dm final (Aprox.)\", \"Calzada Tipo\"], \"filas\": [[\"Ruta F-20.\", \"0 - 4.086.\", \"Doble calzada.\"], [\"Ruta F-20.\", \"4.086 - 5.760.\", \"Calzada bidireccional.\"], [\"Ruta F-20.\", \"5.760 - 20.020.\", \"Doble calzada.\"], [\"Ruta F-20.\", \"20.020 - 23.070.\", \"Calzada bidireccional.\"], [\"Ruta F-20.\", \"23.070 - 25.840 (Fin solución F-20, Empalme solución By Pass Puchuncaví).\", \"Doble calzada.\"], [\"By Pass Puchuncaví.\", \"25.840 – 32.975 (Fin solución F-20, Empalme solución By Pass Puchuncaví hasta empalme de proyecto con camino existente).\", \"Doble calzada.\"], [\"Variante Ventanas\", \"52.500 – 61.000 (*)\", \"Calzada bidireccional\"]], \"notas\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}, {\"titulo\": \"Tabla: Puentes, Muros de Contención y Estructuras a Desnivel\", \"encabezados\": [\"\", \"Nombre de la Estructura\", \"Ubicación Aprox. Dm\"], \"filas\": [[\"1\", \"Puentes Estero Nogales\", \"935\"], [\"2\", \"Paso FFCC\", \"1.555\"], [\"3\", \"Puentes Estero Pucalán\", \"2.410\"], [\"4\", \"Enlace Huellacanal\", \"2.805\"], [\"5\", \"Enlace cruce con Ruta F220 Oriente\", \"11.500\"], [\"6\", \"Muros de Contención\", \"Sector Cuesta\"], [\"7\", \"Enlace cruce con Ruta F220 Poniente\", \"18.430\"], [\"8\", \"Enlace cruce con Ruta F190\", \"24.318\"], [\"9\", \"Puentes Estero Puchuncaví\", \"25.643\"], [\"10\", \"Enlace Puchuncaví – Campiche\", \"26.842\"], [\"11\", \"Atravieso Quirilluca\", \"28.900\"], [\"12\", \"Enlace Las Lomas (Fin By-pass Puchuncaví)\", \"32.500\"], [\"13\", \"Puente 1 y Obras Fluviales\", \"53.300 (*)\"], [\"14\", \"Puente 2 y Obras Fluviales\", \"56.500 (*)\"], [\"15\", \"Enlace Central Variante Ventanas\", \"57.000 (*)\"], [\"16\", \"Atravieso Los Maitenes\", \"57.900 (*)\"], [\"17\", \"Baterías de Tubos y Obras Fluviales\", \"58.100 (*)\"], [\"18\", \"Enlace Cruce Quintero\", \"60.400 (*)\"]], \"notas\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}]}"
+}

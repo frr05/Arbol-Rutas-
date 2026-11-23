@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:07",
+ "costo": 0.000645,
+ "usage": {
+  "completion_tokens": 1126,
+  "prompt_tokens": 4196,
+  "total_tokens": 5322,
+  "completion_tokens_details": {
+   "reasoning_tokens": 564
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "2.2.3.8 NIVEL DE GESTIÓN O SISTEMA DE ATENCIÓN A CLIENTES DEL\nSISTEMA ELECTRÓNICO DE COBRO\n\n2.2.3.8.1 INTRODUCCIÓN\n\nEl Sistema de Atención a Clientes es el punto de interacción entre la Sociedad Concesionaria y\nel Usuario. Dicho sistema se alimenta tanto de la información proveniente de los usuarios,\ncomo del Registro Nacional de Usuarios de Telepeaje y de la data proveniente del Centro de\nOperaciones. El Sistema de Atención a Clientes deberá ofrecer al MOP un diseño con\naplicaciones de software sólido, fácil de usar, eficiente y completamente auditable. El sistema\ndeberá tener incorporado un subsistema automatizado de control interno para los propósitos de\nauditoría y conciliación de datos. El sistema deberá responder a un diseño flexible, para\nresponder a posibles futuros cambios en las políticas, procedimientos y operaciones del\nSistema de Cobro de Peaje.\n\nLa Sociedad Concesionaria deberá establecer si desarrollará su propio Nivel de Gestión o\nSistema de Atención a Clientes o si externalizará sus funciones mediante un contrato con otra\nsociedad concesionaria o multioperador, en este último caso, se deberá presentar previamente\nal Inspector Fiscal, para su aprobación, un documento con las condiciones de funcionamiento\ny el diseño con la implementación de dicha externalización. En todo caso, el Concesionario\nserá el único responsable de la administración, gestión y mantenimiento diarios de todas las\nactividades de la gestión de cuentas de clientes y de garantizar la completa integridad de la\ninformación, es decir, no debe existir la pérdida de datos.\n\nNo obstante de la externalización del Nivel de Gestión, las especificaciones técncias\nestablecidas en el presente artículo, deberán ser cumplidas en su totalidad.\n\nEl Sistema de Atención a Clientes deberá ser capaz de, entre otros, lo siguiente:\n\n• Distribución de Transponder.\n\n• Reemplazo de Transponder ante falla del dispositivo.\n\n• Recepción de devoluciones de Transponder por baja de contrato.\n\n• Establecer, mantener y administrar cuentas de clientes.\n\n• Entregar atención a los clientes en persona, correo, sitio web y telefónicamente.\n\n• Responder a consultas sobre cuentas.\n\n• Realizar la promoción y marketing del sistema.\n\n• Realizar la mantención y conciliación de cuentas de clientes.\n\n• Realizar la auditoría y conciliación del Sistema de Cobro de Peaje.\n\n• Realizar validaciones de las infracciones.\n\n• Mantener el estado de las cuentas.\n\n• Generar estadísticas de flujo vehicular.\n\n• Generar estadísticas de recaudación.\n\n• Emitir y enviar la facturación."
+}

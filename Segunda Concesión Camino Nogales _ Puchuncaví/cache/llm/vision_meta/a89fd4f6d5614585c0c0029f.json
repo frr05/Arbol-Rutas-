@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000692,
+ "usage": {
+  "completion_tokens": 1361,
+  "prompt_tokens": 4196,
+  "total_tokens": 5557,
+  "completion_tokens_details": {
+   "reasoning_tokens": 742
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "Concesionaria deberá optar por una o más de las siguientes alternativas para la reutilización o\ndisposición final de los residuos:\n\n• Reutilización total o parcial en las obras y/o actividades de la concesión;\n• Recuperación para reciclaje, reutilización y/o disposición final previo tratamiento;\n• Disposición final en botaderos para materiales inertes cuyo fin sea la recuperación de\nterrenos;\n• Disposición final en vertederos municipales o rellenos sanitarios;\n• Disposición final en empresas dedicadas a la gestión y tratamiento de residuos peligrosos.\n\nSegún el tipo de residuo, las alternativas probables son las indicadas en la siguiente Tabla Nº\n66 siguiente:\n\nTabla Nº66.: Alternativas de Reutilización y Disposición Final de Residuos\n\nTipo de residuo | Reutilización total o parcial en las obras y/o actividades de la concesión | Recuperación para reciclaje, reutilización y/o disposición final previo tratamiento | Disposición final en botaderos para materiales inertes | Disposición final en vertederos municipales o rellenos sanitarios autorizados | Disposición final en empresas dedicadas a la gestión y tratamiento de residuos peligrosos\nEscombros de pavimento Asfáltico | Sí | Sí | Sí | Sí | No\nEscombros de hormigón | Sí | Sí | Sí | Sí | No\nTierra y material de descarte | Sí | Sí | Sí | Sí | No\nFierros y chatarras | No | Sí | Sí | Sí | No\nOrgánicos vegetales | Sí | Sí | No | Sí | No\nLodos de piscinas de decantación | No | Sí | Sí | Sí | No\nGrasas, aceites y lubricantes | No | Sí | No | No | Sí\nRestos de pinturas y solventes | No | Sí | No | No | Sí\nOrgánicos domésticos | No | No | No | Sí | No\n\nNota:\nSe deberá dar cumplimiento a la normativa vigente, en especial a lo dispuesto en D.S. Nº 148 de 2003 del\nMINSAL, Reglamento Sanitario sobre Manejo de Residuos Peligrosos.\n\nSegún lo indicado en la Tabla Nº66 precedente y en los párrafos siguientes, la Sociedad\nConcesionaria dispone de varias alternativas para el destino final de los residuos, debiendo\naplicarlas según el siguiente orden de preferencia y disponibilidad de la alternativa: reciclaje,\nreutilización y/o disposición final, según corresponda:\n\n• Para la adecuada reutilización de los escombros de pavimento asfáltico y de hormigón\nprovenientes de la demolición de calzadas, se deberán tener presente las especificaciones\ntécnicas de la Dirección de Vialidad. En el caso que la reutilización no sea posible, se\ndeberá proceder a su depósito en botaderos para materiales inertes autorizados por la\nSEREMI de Salud de la Región de Valparaíso."
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000708,
+ "usage": {
+  "completion_tokens": 1440,
+  "prompt_tokens": 4196,
+  "total_tokens": 5636,
+  "completion_tokens_details": {
+   "reasoning_tokens": 751
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.0,
+ "truncado": false,
+ "texto": "1.3 Ámbito de las funciones del sistema SIC-NS\n\nEl SIC-NS deberá proveer todas las funcionalidades requeridas para la contabilización\nindubitable del Nivel de Servicio de la Concesión, de manera que la información\nregistrada y procesada por el SIC-NS permita a ambas partes tener certeza respecto de los\neventos que determinan el cálculo de los Indicadores de Servicio.\n\nEste sistema SIC-NS operará simultáneamente como un Sistema de Control de Gestión y\ncomo un DataMart de todas las actividades unitarias que participan en la determinación\ndel Nivel de Servicio de la Concesión.\n\n1.3.1 SIC-NS como Sistema de Control de Gestión\n\nEn su rol de Sistema de Control de Gestión, ofrecerá a sus usuarios un tablero de control\nque muestre el cálculo de todos los indicadores de servicio, en tiempo real, para los\nperíodos de eventos en curso y en las siguientes series de tiempo: últimos 5 minutos,\núltima media hora, últimas 4 horas, día actual, día anterior, últimos tres días, última\nsemana, mes actual, mes anterior, año actual, año anterior. El tablero de control también\ndeberá desplegar un indicador de autoevaluación de la disponibilidad del Sistema SIC-NS,\nsiguiendo el mecanismo de cálculo definido en el artículo 2.2.1 del presente anexo. Cada\nusuario tendrá la capacidad de seleccionar dinámicamente, en modalidad de autoservicio,\nel subconjunto de indicadores que desea observar y las comparaciones entre las distintas\nseries de tiempo que considere relevantes.\n\nEl SIC-NS ofrecerá un sistema de alarmas en tiempo real de todas las actividades unitarias\nque den cuenta del incumplimiento de cualquiera de las exigencias establecidas para cada\nEstándar de Servicio. Cada usuario tendrá la capacidad de seleccionar dinámicamente, en\nmodalidad de autoservicio, el subconjunto de alarmas que desea observar.\n\n1.3.2 SIC-NS como Sistema DataMart\n\nEn su rol de DataMart, el SIC-NS ofrecerá a sus usuarios acceso a una base de datos que\ncontenga el registro de todas las actividades unitarias asociadas a los eventos ocurridos\ndurante la vigencia de la Concesión. Cada actividad unitaria deberá estar descrita en\nforma exhaustiva para efectos del control del Nivel de Prestación del Servicio, reflejando\nsu tipo de actividad, fecha, hora y toda otra información que permita conocer y evaluar las\ncondiciones en que ocurrió. En esta modalidad, el SIC-NS ofrecerá también a sus usuarios\nen forma preconfigurada todos los algoritmos de cálculo de los indicadores del Nivel de\nPrestación del Servicio, de manera que sus usuarios puedan realizar comparaciones,\nproyecciones y otras operaciones estadísticas en cualquier intervalo de tiempo dentro del\nperíodo de la Concesión.\n\n1.3.3 SIC-NS como Mecanismo para la Verificación del Nivel de Servicio\n\nEl Sistema SIC-NS deberá administrar un sistema de Bitácoras de registro informático\ngeneradas por los sistemas de apoyo a la operación de la Concesión. Estas Bitácoras\ndeberán tener un respaldo activo de todos sus datos en una copia del SIC-NS, que estará\ndispuesta por el Concesionario en las instalaciones del MOP.\n\n450"
+}

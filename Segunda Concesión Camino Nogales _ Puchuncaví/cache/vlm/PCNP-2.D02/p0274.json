@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 274,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 565,
+ "segundos": 8.6,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 377,
+ "frac_rara_vlm": 0.004,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "- Acciones realizadas para corregir la falta.\n\nLas alarmas deberán ser generadas frente a la ocurrencia o frente al despeje de la falla. Cuando\nel operador reconozca en pantalla la alarma, el sistema deberá automáticamente marcar en las\nbases de datos la identificación de quién la reconoció. Sólo podrán ser borradas del sistema\ndespués de tres meses de la ocurrencia y frente a la solicitud del jefe de sistemas de la\nSociedad Concesionaria.\n\n2.2.3.7.7 ANÁLISIS DE TRÁFICO\n\nEl Centro de Operaciones deberá, de acuerdo a los datos que maneja en los Puntos de Cobro,\npoder realizar lo siguiente:\n\n- Generar reportes desde la aplicación de estadísticas de tráfico, tales como:\n\n- Análisis de tráfico.\n\n- Análisis comparativo de ingresos y tráfico.\n\n- Conteo de vehículos, desglosados por tipo y total.\n\n- Generar reportes para un período de tiempo específico, es decir; por hora, diario,\nmensual, anual y para una o más pistas.\n\nEl Concesionario deberá indicar qué otros análisis de tráfico entregará.\n\n2.2.3.7.8 TRANSFERENCIA DE DATOS A LOS PUNTOS DE COBRO\n\nSe deberá considerar que todos los datos son cargados desde y hacia el Centro de Operaciones,\nel cual enviará o recibirá información desde el servidor de Puntos de Cobro. Para efectos de\noperación se deberán considerar, a lo menos, tres formas de transmisión:\n\n- Por defecto. Para cada período de tiempo programado, las tablas son actualizadas.\n\n- A solicitud.\n\n- Automático.\n\nSe deberá contar con las facilidades para cargar un nuevo software en los controladores de\nPuntos de Cobro desde el Centro de Operaciones. Esta modalidad deberá quedar bajo la forma\n“a solicitud”.\n\n2.2.3.7.9 PROCESOS DE AUDITORÍA\n\nSe deberá contar con todas las aplicaciones necesarias para que los auditores puedan seguir la\nhuella dejada por las conciliaciones, cambios y otros. Adicionalmente, se deberá contemplar\ntodos los procesos necesarios para validar la consistencia de las transacciones y de los cargos a\nclientes, de las bases de datos, etc.\n\nTambién, se deberá entregar informes de lo detectado y clasificado por el Subsistema de\nDetección y Clasificación Vehicular v/s lo contabilizado por el Subsistema de Identificación\nAutomática de Vehículos. De igual forma, se deberá proveer de todas las herramientas para\ntener una clara muestra de los vehículos contabilizados, los detectados, los cobrados y los\ninfractores, por tipo de vehículos."
+}

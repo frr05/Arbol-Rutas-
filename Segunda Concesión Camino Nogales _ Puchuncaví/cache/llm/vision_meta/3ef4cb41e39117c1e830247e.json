@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:12",
+ "costo": 0.000568,
+ "usage": {
+  "completion_tokens": 743,
+  "prompt_tokens": 4196,
+  "total_tokens": 4939,
+  "completion_tokens_details": {
+   "reasoning_tokens": 157
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.3,
+ "truncado": false,
+ "texto": "Fiscal, para constatar el Nivel de Servicio de la Concesión, en cualquier momento y para\ncualquier período dentro de la vigencia de la concesión.\n\nAl SIC-NS podrán acceder el Inspector Fiscal y todas las personas que éste autorice, con\nsus respectivos privilegios de acceso, los que se denominarán usuarios SIC-NS. Dichos\nprivilegios no tendrán limitaciones respecto a la información a que estos usuarios SIC-NS\npuedan tener acceso, pudiendo existir restricciones para la modificación o cambio de la\ninformación ya registrada. El Inspector Fiscal informará al Concesionario cada vez que\nsea necesario crear, modificar o eliminar un usuario SIC-NS, el Concesionario deberá\nimplementar dicha acción en un plazo máximo de veinticuatro (24) horas contadas desde\nque recibió la solicitud.\n\nEl Concesionario deberá mantener disponibles en línea los datos unitarios registrados en\nlas Bitácoras y los gestionados por el Sistema SIC-NS, por un periodo mínimo de cinco\naños. Transcurrido este lapso, los datos de mayor antigüedad podrán ser traspasados a un\narchivo de respaldo que deberá ser mantenido durante toda la Concesión, en condiciones\nde accesibilidad que permitan recuperar dichos datos cada vez que el Inspector Fiscal lo\nrequiera.\n\nLas capacidades funcionales y técnicas del SIC-NS deberán garantizar la invariabilidad de\nla información que en él sea registrada.\n\n1.3.6 Registro de actividades unitarias en el Sistema SIC-NS\n\nEn lo sustancial, la contabilización del servicio considera, a lo menos, que el SIC-NS esté\nintegrado con los Sistemas de Información que controlan y apoyan la ejecución de los\nsiguientes procesos de negocios:\n\ni. Procesos generales de operación y explotación.\n\nii. Procesos de gestión de tráfico\n\niii. Procesos de asistencia en ruta\n\niv. Procesos de atención a usuarios y clientes, en todos los canales tanto presenciales\ncomo no presenciales\n\nv. Procesos de facturación y cobro\n\nvi. Procesos asociados a la conservación por Nivel de Servicio gestionados en el\nSIG\n\nvii. Procesos asociados al Sistema de Información de Contratos en Explotación\nSICE, o el sistema que los reemplace para tales efectos\n\nEl propósito principal de dicha integración es lograr que el SIC-NS registre en tiempo real\nla descripción de las actividades unitarias necesarias para la determinación del Nivel de\nPrestación del Servicio y que dicho registro sea automático, sin intervención humana.\n\nEl modelo de registro de actividades unitarias implementado por el Concesionario no\npuede interferir en la operación de los procesos de negocios, para impedir que la acción de\nregistrar reste efectividad o rapidez a las actuaciones necesarias para el cumplimiento de\nlas obligaciones del Concesionario."
+}

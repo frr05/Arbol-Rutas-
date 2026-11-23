@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 188,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 607,
+ "segundos": 7.3,
+ "fecha": "2026-11-23 13:05",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 379,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "1.14.4 TARIFA BASE MÁXIMA, TARIFA MÁXIMA POR TIPO\nDE VEHÍCULO Y FÓRMULA DE REAJUSTE TARIFARIO\n\nSe define la Tarifa Base Máxima (T0) en pesos chilenos, como el monto máximo de la Tarifa\nBase Normal (TBN), que está autorizada a cobrar la Sociedad Concesionaria o el\nAdjudicatario, según corresponda, a los Vehículos Tipo 1 de la Tabla Nº 8 del artículo 1.14.2\nde las presentes Bases de Licitación, que pase por el Punto de Cobro autorizado, según\ncorresponda, a partir de la autorización de la Puesta en Servicio Provisoria de la Fase 1, de\nacuerdo a lo indicado en la letra A del artículo 1.10.1 de las presentes Bases de Licitación.\n\nEl valor de la Tarifa Base Máxima (T0), que corresponde al cobro de peaje a ser aplicada en un\nSistema de Cobro por Derecho a Paso en un sentido, expresado en pesos chilenos de 31 de\ndiciembre del 2013, que regirá a partir de la Puesta en Servicio Provisoria de la Fase 1, se\nindica en la Tabla Nº 11 siguiente:\n\nTabla Nº 11: Tarifa Base Máxima afecta a Cobro\n\nUbicación | Tarifa Base Máxima T0 ($)\nTroncal 1 Dm 6.500 | 1.150\n\nPara la determinación de las Tarifas Base Normal (TBN) máximas, por tipo de vehículo, se\ndeberá multiplicar la Tarifa Base Máxima (T0), por los factores correspondientes al tipo de\nvehículo indicados en el artículo 1.14.6 de las presentes Bases de Licitación.\n\nEl valor de la Tarifa Base Máxima se reajustará a partir del 1º de enero de cada año de\nexplotación o cada vez que se compruebe una inflación acumulada desde la última revisión\ntarifaria igual o superior al 15%. En este último caso la Tarifa Base Máxima se reajustará en\nun valor igual a dicha inflación acumulada.\n\nA partir de la Puesta en Servicio Provisoria de la Fase 1 hasta la extinción de la concesión,\npara el cálculo de la Tarifa Base Máxima reajustada se usará la siguiente expresión:\n\nTt = Tt-1 × (1+ IPCt-1)\n\nDonde,\n\nt : Año calendario de explotación contabilizado desde el 1º de enero del año\nde la Puesta en Servicio Provisoria de la Fase 1.\n\nT0 : Tarifa Base Máxima de acuerdo a Tabla Nº 11.\n\nTt : Tarifa Base Máxima expresada en pesos chilenos en el período t.\n\n183"
+}

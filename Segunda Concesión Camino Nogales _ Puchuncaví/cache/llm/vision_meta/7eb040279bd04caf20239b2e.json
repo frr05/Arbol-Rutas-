@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:13",
+ "costo": 0.00066,
+ "usage": {
+  "completion_tokens": 1208,
+  "prompt_tokens": 4185,
+  "total_tokens": 5393,
+  "completion_tokens_details": {
+   "reasoning_tokens": 603
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "- Donde dice:\n\n“...exigencias establecidas en el Plan de Manejo Ambiental y Territorial Mínimo\ncontenido en el artículo 2.7.2 de las presentes Bases de Licitación, en el Estudio de\nImpacto Ambiental Referencial, en los EIA(s) y/o DIA(s) según corresponda,...”\n\ndebe decir:\n\n“..exigencias establecidas en el Plan de Manejo Ambiental y Territorial Mínimo\ncontenido en el artículo 2.7.2 de las presentes Bases de Licitació; en el Estudio de\nImpacto Ambiental Referencial, incluyendo aquellas medidas y/o exigencias\nestablecidas en dicho Estudio que sean aplicables a las obras correspondientes al By\nPass Puchuncaví y a la Variante Ventanas; en los EIA(s) y/o DIA(s) según\ncorresponda;...”\n\n5. En 1.11.2.5 “EXTINCIÓN ANTICIPADA DE LA CONCESIÓN”, se rectifica el primer\npárrafo del artículo de la siguiente manera:\n\n- Donde dice:\n\n“• Cuando se haya cumplido que el valor del VPIₘ supere el 70% del monto del ITC,\nrespectivamente, valorizado según lo indicado en los artículos 1.7.6.1 y 3.2.2 de las\npresentes Bases de Licitación.”\n\ndebe decir:\n\n“• Cuando se haya cumplido que el valor del VPIₘ supere el 70% del monto del ITC,\nvalorizado según lo indicado en el artículo 1.7.6.1 de las presentes Bases de Licitación.”\n\n6. En 1.12.7.1 “DISTRIBUCIÓN DE RIESGOS DE DEMANDA Y DE COBRO ENTRE\nEL CONCESIONARIO Y EL ESTADO”, se rectifica la Tabla N°7: “Ingresos Mínimos\nGarantizados por el Estado (IMG)” de la siguiente manera:\n\n- Donde dice:\n\n“Nota (*): Año Calendario a partir de Puesta en Servicio Provisoria de la Fase 2.”\n\ndebe decir:\n\n“Nota (*): Año Calendario a partir de la autorización de la Puesta en Servicio Definitiva de\nlas obras.”\n\n7. En 2.1 “INTRODUCCIÓN”, modificado previamente por Circular Aclaratoria N° 2, se\nrectifica la Tabla N° 16: “Configuración del proyecto Base a Licitar” de la siguiente manera:\n\n- Donde dice:\n\n“\n3 | Variante Ventanas | 0 - 9.000 | • Variante Ventanas (en Calzada bidireccional)\n“\n\ndebe decir:\n\n“\n3 | Variante Ventanas | 52.500 – 61.000 (*) | • Variante Ventanas (en Calzada bidireccional)\n”\n\n4"
+}

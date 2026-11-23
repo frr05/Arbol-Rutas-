@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000599,
+ "usage": {
+  "completion_tokens": 898,
+  "prompt_tokens": 4196,
+  "total_tokens": 5094,
+  "completion_tokens_details": {
+   "reasoning_tokens": 257
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "Para la Fase 2 de la Etapa de Explotación, se implementará el Sistema de Peaje Electrónico de\nCobro (Telepeaje) con Peaje Manual, en los cuatro puntos de cobro mencionados en el artículo\n1.13 de las presentes Bases de Licitación, independientemente de lo anterior, se mantendrá la\nclasificación vehicular de la Fase 1, de acuerdo a lo indicado en la siguiente Tabla Nº9;\n\nTabla Nº9: Clasificación Según Tipo de Vehículo para la Fase 2 de la Etapa de Explotación\n\nTipo de Vehículo (V) (1) | Clase de Vehículo\n1 | Autos y camionetas\n2 | Camionetas doble rueda trasera y/o camionetas con remolque\n3 | Camiones de 2 ejes\n4 | Camiones de más de 2 ejes\n5 | Buses de 2 ejes\n6 | Buses de más de 2 ejes\n7 | Motos y motonetas\n\nNota:\n(1) En la vía concesionada regirán las normas de dimensiones máximas de los vehículos establecidas\npara los caminos públicos y contenidas en la Resolución N° 1 de 1995 del MTT y sus modificaciones,\nque establece dimensiones máximas a vehículos que indica.\n\nEn la eventualidad que el Ministerio de Obras Públicas modifique sus criterios de clasificación\nde vehículos para efectos del cobro de tarifas, la Sociedad Concesionaria deberá acogerse a la\nnueva clasificación, manteniendo las restantes condiciones establecidas en las presentes Bases\nde Licitación, en particular, las tarifas asociadas. Esto no dará derecho a la Sociedad\nConcesionaria a alegar indemnizaciones o compensaciones de ningún tipo por este concepto.\n\n1.14.3 DETERMINACIÓN DE LA ESTRUCTURA TARIFARIA\nDURANTE LA ETAPA DE EXPLOTACIÓN DE LA\nCONCESIÓN\n\n1.14.3.1 ESTRUCTURA TARIFARIA INICIAL\n\nEl Adjudicatario o Concesionario, según corresponda, estará facultado para aplicar la siguiente\nEstructura Tarifaria Inicial que regirá desde la autorización de la Puesta en Servicio Provisoria\nde la Fase 1 señalada en el artículo 1.10.1 letra A.\n\nTabla Nº 10: Estructura Tarifaria Inicial\n\nSentido | Tipo de Día y Horario | Tarifa máxima\nAmbos (Oriente – Poniente o Poniente – Oriente, en el caso de la Ruta F-20 y Norte –Sur o Sur –Norte, en el caso del By Pass Puchuncaví y la Variante Ventanas ) | Según artículo 1.14.1 letra a.1 de las presentes Bases de Licitación | TBN\nAmbos (Oriente – Poniente o Poniente – Oriente en el caso de la Ruta F-20 y Norte –Sur o Sur –Norte, en el caso del By Pass Puchuncaví y la Variante Ventanas) | Según artículo 1.14.1 letra a.2 de las presentes Bases de Licitación | TBP"
+}

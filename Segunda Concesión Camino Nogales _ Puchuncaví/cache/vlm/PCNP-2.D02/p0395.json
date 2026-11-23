@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 395,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 491,
+ "segundos": 6.8,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 293,
+ "frac_rara_vlm": 0.02,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• C1 = Nivel de Prestación de la Componente 1: Disponibilidad de la Vía\n• C2 = Nivel de Prestación de la Componente 2: Señalización Variable\n• CEi = Nivel de Cumplimiento del Estándar de Servicio i, i: 1 al 2\n• PEi = Factor de Ponderación del Nivel del Cumplimiento del Estándar de Servicio i, i: 1 al 2\n• PCi = Factor de Ponderación de la Componente i, i: 1 al 2\n\na) Nivel de Prestación por Componente\n\nC1 = CE1xPE1\nC2 = CE2xPE2\n\nb) Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio\nLa siguiente Tabla N° 58 muestra los factores de ponderación asociado a cada componente:\n\nTabla N° 58.: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio por Componente\n\nComponente | N° Estándar de Servicio (ESi) | Factor de Ponderación (PEi)\nComponente 1: Disponibilidad de la Vía | ES1 | PE1 = 100%\nComponente 2: Señalización Variable | ES2 | PE2 = 100%\n\nc) Nivel de Prestación del Servicio de Gestión de Tráfico: se calculará mediante la siguiente ecuación.\n\nNPSG= (C1xPC1)+(C2xPC2) (4)\n\nd) Factores de Ponderación de cada Componente\n\nLa siguiente Tabla N° 59 muestra los factores de ponderación de cada componente asociada al Servicio de Gestión de Tráfico. Estos factores permiten establecer la importancia relativa de cada componente con respecto al cálculo del Nivel de Prestación del Servicio de Gestión de Tráfico.\n\nTabla N° 59.: Factores de Ponderación de cada Componente\n\nNivel de Prestación del Servicio | Componente | Factor de Ponderación\n[NPSG]: Nivel de Prestación del Servicio de Gestión de Tráfico | C1: Disponibilidad de la Vía | PC1 = 70%\n[NPSG]: Nivel de Prestación del Servicio de Gestión de Tráfico | C2: Señalización Variable | PC2 = 30%\n\n390"
+}

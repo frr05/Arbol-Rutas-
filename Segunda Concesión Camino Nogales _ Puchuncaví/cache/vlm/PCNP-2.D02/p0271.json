@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 271,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 509,
+ "segundos": 6.5,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 359,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "distribuida al computador del Centro de Operaciones. En éste, los datos deberán ser\nconsolidados y almacenados.\n\nEl Centro de Operaciones deberá contemplar las estaciones de trabajo necesarias, incluyendo\nla estación de trabajo de auditoría y aplicaciones para facilitar el trabajo de auditoría.\nAdicionalmente, deberá ser capaz de soportar todos los Puntos de Cobro previstos.\n\nLa configuración deberá responder a un diseño que contemple respaldo en las funciones de\nproceso y almacenamiento de la información. El diseño de la configuración contemplará\nsoluciones de ambiente computacional, donde las unidades comparten la carga de proceso,\nhasta que una de ellas entra en falla, desde ese instante la carga es nuevamente repartida entre\nlas unidades que se encuentran en servicio, hasta que la unidad averiada entre en servicio\nnuevamente. De esta manera, en la operación normal, cada computador tendrá asignadas sus\npropias tareas específicas, a fin de maximizar el rendimiento. Sólo durante la falla de un\ncomputador, el computador que quede en funcionamiento realizará las tareas de ambas\nunidades.\n\nSe deberá considerar todos los elementos periféricos necesarios para asegurar el buen\nfuncionamiento y cumplimiento de las necesidades de operación del Sistema Cobro de Peaje.\nAsimismo, deberá considerar todos los elementos necesarios para asegurar que las bases de\ndatos, no puedan ser alteradas ni perdidas. Adicionalmente, deberá considerar las formas de\nrespaldo de las bases en cuestión.\n\nAdicionalmente, el Centro de Operaciones deberá cumplir con los siguientes requerimientos\nde configuración:\n\n• Autonomía del Sistema de Cobro de Peaje.\n\n• Grabación de datos redundante.\n\n• Recuperación automática sin pérdida de información.\n\n• Máxima escalabilidad, asignación y configuración dinámica de los recursos del\nsistema de bases de datos.\n\n• Seguridad de usuarios del sistema por medio de contraseñas e identificaciones.\n\n• Soportar operaciones de control de red, seguridad, monitoreo y administración.\n\n• Biblioteca en línea para todos los respaldos, la documentación y los\nalmacenamientos.\n\n2.2.3.7.3 FUNCIONALIDAD DEL CENTRO DE OPERACIONES\n\nEl Concesionario deberá entregar las aplicaciones de hardware y software para el Centro de\nOperaciones y las licencias aplicables, que proporcionen la siguiente funcionalidad, como\nmínimo:\n\n• Monitoreo de todo el Sistema de Cobro de Peaje.\n\n• Interfaz inteligente para el Sistema de Atención a Clientes."
+}

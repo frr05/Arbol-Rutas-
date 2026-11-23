@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000499,
+ "usage": {
+  "completion_tokens": 289,
+  "prompt_tokens": 4410,
+  "total_tokens": 4699,
+  "completion_tokens_details": {
+   "reasoning_tokens": 154
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla Nº 47: Nivel de Cumplimiento del Estándar de Servicio\", \"encabezados\": [\"Valor del indicador [V APO] (%)\", \"Nivel de cumplimiento del estándar de servicio [CE4]\"], \"filas\": [[\"APO ≥ 98,0\", \"100%\"], [\"95,0 ≤ APO < 98,0\", \"APO\"], [\"90,0 ≤ APO < 95,0\", \"50%\"], [\"APO < 90,0\", \"0%\"]], \"notas\": null}]}"
+}

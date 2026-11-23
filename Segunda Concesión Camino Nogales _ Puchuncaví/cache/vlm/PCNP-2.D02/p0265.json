@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 265,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 609,
+ "segundos": 6.0,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 419,
+ "frac_rara_vlm": 0.014,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "El controlador de los Puntos de Cobro, y por lo tanto su aplicación, deberá ser única.\nSolamente diferirán los dispositivos asociados, pero la aplicación deberá garantizar la\nversatilidad y modularidad de los mismos, a través de bibliotecas independientes de manejo\npara cada dispositivo. De esta manera, el software deberá poseer la cualidad de poder\nconfigurar los dispositivos asociados, con cambios mínimos, con las siguientes características:\n\n• El software del controlador de los Puntos de Cobro deberá permitir una modalidad de\nmantenimiento de manera de poder probar por separado el funcionamiento de los\nperiféricos conectados.\n\n• El software del controlador de los Puntos de Cobro permitirá realizar simulaciones de\ntransacciones ingresando en la modalidad de prueba.\n\n• La autonomía de funcionamiento de los Puntos de Cobro sin conexión con el Centro de\nOperaciones deberá ser de, por lo menos, una semana, en condiciones de máximo flujo.\nLos mensajes acumulados durante ese período, serán enviados en forma automática a la\nestación una vez restablecida la comunicación.\n\n• El software del servidor de los Puntos de Cobro detectará automáticamente el corte de\nlas comunicaciones, y pasará a modalidad de trabajo fuera de línea sin necesidad de\nintervención de ningún operador. Al restablecerse la comunicación, el Punto de Cobro\ncorrespondiente actualizará toda la información generada durante el período de\nincomunicación.\n\n• Cualquier reparación de los equipos o periféricos de ruta, supondrá el reemplazo del\nmódulo averiado y su posterior reparación.\n\n• La alimentación general de los Puntos de Cobro deberá contar con respaldo frente a los\ncortes de suministro de la red eléctrica normal de, a lo menos, 12 horas continuas.\n\n• Todas las alimentaciones eléctricas para periféricos deberán estar protegidas\nindependientemente.\n\n2.2.3.6.4 SERVIDOR DE PUNTOS DE COBRO\n\nEl Servidor de los Puntos de Cobro deberá soportar y manejar fácilmente todas las funciones\nde comunicaciones, y otras, con el Nivel Central. Adicionalmente, junto con su equipamiento\nde respaldo o backup, deberán soportar la expansibilidad futura que el sistema llegara a\nnecesitar.\n\nEl Servidor de los Puntos de Cobro, junto con su software de aplicación, deberá soportar todas\nlas actividades de supervisión, incluyendo el monitoreo de la operación de los Puntos de\nCobro en tiempo real, auditoría de transacciones, y administración de las tareas de\nmantenimiento, entre otras funciones. Los servidores de Puntos de Cobro deberán ser el\ndepósito central para todas las transacciones de peaje de su(s) respectivo(s) pórtico(s) de peaje\nasignado(s), y deberán ofrecer la capacidad de monitorear todos los eventos de transacciones y\nde generar todos los reportes que se requieran."
+}

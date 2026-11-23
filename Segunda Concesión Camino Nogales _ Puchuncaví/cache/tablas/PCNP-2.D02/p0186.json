@@ -1,0 +1,73 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 186,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Días",
+    "Horario (Hrs.)"
+   ],
+   "filas": [
+    [
+     "Viernes",
+     "17:00 a 23:59"
+    ],
+    [
+     "Sábado",
+     "10:01 a 17:59"
+    ],
+    [
+     "Domingo",
+     "10:01 a 17:59"
+    ],
+    [
+     "Lunes",
+     "13:00 a 23:59"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla Nº8: Clasificación Según Tipo de Vehículo para la Fase 1 de la Etapa de Explotación",
+   "encabezados": [
+    "Tipo de Vehículo (V) (1)",
+    "Clase de Vehículo"
+   ],
+   "filas": [
+    [
+     "1",
+     "Autos y camionetas"
+    ],
+    [
+     "2",
+     "Camionetas doble rueda trasera y/o camionetas con remolque"
+    ],
+    [
+     "3",
+     "Camiones de 2 ejes"
+    ],
+    [
+     "4",
+     "Camiones de más de 2 ejes"
+    ],
+    [
+     "5",
+     "Buses de 2 ejes"
+    ],
+    [
+     "6",
+     "Buses de más de 2 ejes"
+    ],
+    [
+     "7",
+     "Motos y motonetas"
+    ]
+   ],
+   "notas": "(1) En la vía concesionada regirán las normas de dimensiones máximas de los vehículos establecidas para los caminos públicos y contenidas en la Resolución Nº 1 de 1995 del MTT y sus modificaciones, que establece dimensiones máximas a vehículos que indica."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:09",
+ "costo": 0.000671,
+ "usage": {
+  "completion_tokens": 1257,
+  "prompt_tokens": 4196,
+  "total_tokens": 5453,
+  "completion_tokens_details": {
+   "reasoning_tokens": 247
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "truncado": false,
+ "texto": "Tabla Nº 19.: Exigencias de Integridad de los Pavimentos\n\nE_i | Exigencias | | Consideraciones\nE1 | IRI promedio en pista | 3,5 m/km máximo | En la medición del IRI promedio se excluyen los sectores de puentes y cruces desnivelados. Los valores de IRI se informarán en m/km con un decimal.\nE2 | IRI puntual en pista | 4,0 m/km máximo | Los valores de IRI se informarán en m/km con un decimal.\nE3 | Agrietamiento en pista de pavimento flexible | 10% máximo | Se consideran las grietas y fisuras de todo tipo descritas en el apartado 1 Fisuras y Grietas de la sección Deterioros de Pavimentos Flexibles del Catálogo de Deterioros de Pavimentos anexo al MC-V7, salvo aquellas con sello íntegro y bien adherido, sin saltaduras ni surgencia de finos desde la base. El área de grietas lineales será el resultado de multiplicar su largo por 0,5 m. El área de grietas no lineales (piel de cocodrilo, en bloque, de borde) será la del cuadrilátero que circunscribe el deterioro. El valor del agrietamiento se determinará como porcentaje sobre el área total de superficie asfáltica por pista para el hectómetro fijo. Cuando se trate de una grieta longitudinal que se desarrolla predominantemente entre dos pistas se le considerará, para efectos de su cuantificación, como perteneciente a una de dichas pistas.\nE4 | Ahuellamiento por huella en pista de pavimento flexible | 10 mm máximo | Se considera el ahuellamiento descrito en la sección 2.4 Ahuellamiento de la sección Deterioros de pavimentos flexibles del Catálogo de deterioros de pavimentos anexo al MC-V7. Se medirá el ahuellamiento en cada huella de cada pista, en milímetros con aproximación al entero.\nE5 | Baches cerrados en pista de pavimento flexible | Máximo 30 m²/cada 200 m lineales | Baches cerrados se considera a todos los sectores del pavimento que hayan sido reparados, por cualquier motivo, con longitudes menores a 200 m. Para cada bache cerrado, se circunscribirá un rectángulo y se medirá sus lados con cinta métrica, para el cálculo de su superficie. La suma de la totalidad de las superficies de los baches cerrados, por cada 200 m - pista, no deberá superar los 30 m².\nE6 | Ondulaciones en pavimento flexible | 30 mm máximo | Se considerará ondulaciones las deformaciones del pavimento descritas en el apartado 2.9 de la sección Deterioros en Pavimentos Flexibles del Catálogo de Deterioros de Pavimentos anexo al MC-V7.\nE7 | Número de losas agrietadas en pista de pavimento de hormigón | 15% máximo por pista | Se considerará agrietada cualquier losa que presente, al menos, una de las grietas descritas en los apartados 2.1, 2.2 y 2.3 de la sección Deterioros en Pavimentos Rígidos del Catálogo de Deterioros de Pavimentos anexo al MC-V7. No más de un 15% de las losas en pista, podrán presentar grietas angostas de cualquier tipo. No se aceptarán grietas medias ni anchas, sean éstas del tipo longitudinales, transversales, oblicuas o esquinas. No se aceptarán reparaciones en asfalto y para el caso de reparaciones en hormigón, sólo se aceptarán reparaciones por losas completas.\nE8 | Escalonamiento de juntas y grietas en pista de pavimento de hormigón | 5 mm máximo | Se considerará que existe escalonamiento cuando se presente el fenómeno descrito en el apartado 4.2 de la sección Deterioros en Pavimentos Rígidos del Catálogo de Deterioros de Pavimentos anexo al MC-V7. Debe cumplirse en cada una de las losas del hectómetro fijo, salvo en puentes donde no se exige.\nE9 | Fricción por pista | Según Tabla 5.408.303 B MC-V5 | La fricción (Resistencia al Deslizamiento Característica o SFC50) es una característica de la superficie de la calzada independiente del tipo de pavimento. La medición se efectuará en forma continua en toda la longitud de la vía, en cada una de las pistas y calzadas, incluyendo singularidades como puentes u otros similares, cubriendo de preferencia sectores de curva y con señalización de advertencia de diversa índole."
+}

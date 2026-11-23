@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000596,
+ "usage": {
+  "completion_tokens": 773,
+  "prompt_tokens": 4410,
+  "total_tokens": 5183,
+  "completion_tokens_details": {
+   "reasoning_tokens": 108
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla: Clasificaci\\u00f3n Seg\\u00fan Tipo de Veh\\u00edculo para la Fase 1 de la Etapa de Explotaci\\u00f3n\", \"encabezados\": [\"Tipo de Veh\\u00edculo (V)\", \"Clase de Veh\\u00edculo\"], \"filas\": [[\"1\", \"Autos y camionetas\"], [\"2\", \"Camionetas doble rueda trasera y/o autos y camionetas con remolque\"], [\"3\", \"Camiones de dos ejes, maquinaria agr\\u00edcola o de construcci\\u00f3n\"], [\"4\", \"Camiones de m\\u00e1s de dos ejes\"], [\"5\", \"Buses de dos ejes\"], [\"6\", \"Buses de m\\u00e1s de dos ejes\"], [\"7\", \"Motos y motonetas\"]], \"notas\": null}, {\"titulo\": \"Tabla: Clasificaci\\u00f3n Seg\\u00fan Tipo de Veh\\u00edculo para la Fase 2 de la Etapa de Explotaci\\u00f3n\", \"encabezados\": [\"Tipo de Veh\\u00edculo (V)\", \"Clase de Veh\\u00edculo\"], \"filas\": [[\"1\", \"Autos y camionetas\"], [\"2\", \"Camionetas doble rueda trasera y/o autos y camionetas con remolque\"], [\"3\", \"Camiones de dos ejes, maquinaria agr\\u00edcola o de construcci\\u00f3n\"], [\"4\", \"Camiones de m\\u00e1s de dos ejes\"], [\"5\", \"Buses de dos ejes\"], [\"6\", \"Buses de m\\u00e1s de dos ejes\"], [\"7\", \"Motos y motonetas\"]], \"notas\": null}, {\"titulo\": \"Tabla: Estructura Tarifaria Inicial\", \"encabezados\": [\"Sentido\", \"Tipo de D\\u00eda y Horario\", \"Tarifa m\\u00e1xima\"], \"filas\": [[\"Ambos (Oriente \\u2013 Poniente o Poniente \\u2013 Oriente, en el caso de la Ruta F-20 y Norte \\u2013Sur o Sur \\u2013Norte, en el caso del By Pass Puchuncav\\u00ed y la Variante Ventanas )\", \"Seg\\u00fan art\\u00edculo 1.14.1 letra a.1 de las Bases de Licitaci\\u00f3n\", \"Tarifa Base Punta (TBP)\"], [\"Ambos (Oriente \\u2013 Poniente o Poniente \\u2013 Oriente en el caso de la Ruta F-20 y Norte \\u2013Sur o Sur \\u2013Norte, en el caso del By Pass Puchuncav\\u00ed y la Variante Ventanas)\", \"Seg\\u00fan art\\u00edculo 1.14.1 letra a.2 de las Bases de Licitaci\\u00f3n\", \"Tarifa Base Normal (TBN)\"]], \"notas\": null}]}"
+}

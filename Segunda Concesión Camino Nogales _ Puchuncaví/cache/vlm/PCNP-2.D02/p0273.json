@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 273,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 502,
+ "segundos": 8.3,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 336,
+ "frac_rara_vlm": 0.004,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "2.2.3.7.4 INTERFACES E INFORMES DE USUARIOS\nEl Concesionario deberá diseñar, desarrollar, instalar, probar y mantener todas las interfaces e\ninformes necesarios requeridos para soportar un Centro de Operaciones totalmente operativo.\nLas pantallas deberán soportar una interfaz gráfica para el usuario del sistema, y deberán ser\nfáciles de usar.\n\nTodos los informes deberán ser definidos y diseñados para proporcionarle a la Sociedad\nConcesionaria y al MOP, información eficiente, precisa y viable sobre el sistema. Todos los\noriginales de los informes y los informes definitivos conciliados, deberán considerar un folio\núnico por el cual serán reconocidos y guardados automáticamente. Los datos originales nunca\ndeberán ser modificados, los ajustes se deberán reflejar en las líneas y columnas de ajuste,\ncuando corresponda. Los ajustes hechos serán aplicados a todos los informes que\ncorrespondan.\n\nEl sistema deberá dejar una clara y completa huella de todas las modificaciones y ajustes para\nfacilitar las labores de auditoría, dicha huella será inalterable, por lo cual no podrá existir\nautorización alguna para estos efectos.\n\nEl Concesionario es responsable de diseñar, desarrollar y proporcionar informes auditables,\nexactos, completos y eficientes, que permitan satisfacer los requerimientos del MOP, en un\ntiempo oportuno.\n\nEl Concesionario deberá contemplar una herramienta computacional que permita al MOP\ninterconectar y desarrollar en el futuro nuevas interfaces e informes con facilidad.\n\n2.2.3.7.5 INTERACCIÓN CON SISTEMAS Y SUBSISTEMAS\nEl Concesionario deberá establecer todos aquellos sistemas o subsistemas con los que el\nCentro de Operaciones deberá interactuar. Todas las transferencias de datos deberán contar\ncon la modalidad de protección para impedir que sean manipulados por terceros o por personal\nno autorizado.\n\n2.2.3.7.6 GESTIÓN DE ALARMAS\nEl Centro de Operaciones deberá contar con las aplicaciones necesarias para la gestión de\nalarmas, el sistema deberá anunciar automáticamente los estados alarmados al operador del\nsistema, identificando a lo menos:\n\n• Nombre de la alarma.\n\n• Descripción del motivo de la alarma.\n\n• Fecha y hora de ocurrencia.\n\n• Hora de la detección de la falla.\n\n• Código(s) de identificación.\n\n• Fecha y hora de cierre de la alarma."
+}

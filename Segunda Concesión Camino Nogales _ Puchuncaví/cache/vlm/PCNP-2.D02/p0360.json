@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 360,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 654,
+ "segundos": 7.9,
+ "fecha": "2026-11-23 13:09",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 412,
+ "frac_rara_vlm": 0.009,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Si el valor calculado es igual o superior al 99,7%, entonces, el estándar de servicio\nalcanza un nivel de cumplimiento de 100%. Asimismo, si el valor del indicador calculado\nes igual o superior al 99,5% y a su vez inferior al 99,7%, entonces, el estándar de servicio\nse encuentra dentro de la holgura permitida y por consiguiente alcanza un nivel de\ncumplimiento de 50%. En todo caso si el valor del indicador es inferior a 99,5% el\nestándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%.\nEn la Tabla N° 34 siguiente se detalla los valores que puede alcanzar el estándar de\nservicio.\n\nTabla N° 34.: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V DEM] (%) | Nivel de cumplimiento del estándar de servicio [CE4]\nDEM ≥ 99,7 | 100%\n99,5 ≤ DEM < 99,7 | 50%\nDEM < 99,5 | 0%\n\nMétodo de Constatación [MC4]: a continuación se establece el método que utilizará el\nInspector Fiscal para constatar el cumplimiento de las exigencias establecidas para este\nestándar de servicio. Los registros obtenidos de las constataciones realizadas por el\nInspector Fiscal serán ingresados por él o su asesoría en la Bitácora que está definida\ncomo parte del SIC-NS, según lo señalado en el Anexo N° 4 de las presentes Bases de\nLicitación. La versión del Manual de Carreteras a utilizar para los siguientes\nprocedimientos, será la vigente a la fecha de la constatación.\n\n1. Para las demarcaciones planas y elevadas se constatará su posición y dimensión\nmediante inspección visual y cinta métrica.\n\n2. Para la retrorreflexión nocturna de la demarcación plana se constatará de acuerdo a lo\nindicado en 8.602.17 MC-V8 en secciones de 200 metros.\n\n3. Para la retrorreflexión diurna de la demarcación plana se utilizará la relación de\ncontraste Rc, para ello, se utilizará equipos especiales (espectrofotómetro, integrador,\ncolorímetro tri-estímulo, prensa mecánica para polvo, entre otros), de acuerdo a lo\nseñalado en 8.602.8 MC-V8 en secciones de 200 metros.\n\n4. Para la retrorreflexión nocturna de tachas se constatará mediante inspección visual\nnocturna.\n\nc) Estándar de servicio [ES5]: que al menos el 99,8% de las exigencias de integridad y\nfuncionalidad de los sistemas de contención se cumplan en todos los hectómetros fijos\nespecificados en el SIG, durante el mes “m”. Dichas exigencias son las definidas en la\nTabla N° 35 siguiente y deberán cumplirse copulativamente.\n\nSe consideran dentro de los sistemas de contención; las barreras de contención, terminales\ny amortiguadores de impacto."
+}

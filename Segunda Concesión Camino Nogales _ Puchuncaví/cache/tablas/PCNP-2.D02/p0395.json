@@ -1,0 +1,51 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 395,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla Nº 58.: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio por Componente",
+   "encabezados": [
+    "Componente",
+    "Nº Estándar de Servicio (ESi)",
+    "Factor de Ponderación (PEi)"
+   ],
+   "filas": [
+    [
+     "Componente 1: Disponibilidad de la Vía",
+     "ES1",
+     "PE1 = 100%"
+    ],
+    [
+     "Componente 2: Señalización Variable",
+     "ES2",
+     "PE2 = 100%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla Nº 59.: Factores de Ponderación de cada Componente",
+   "encabezados": [
+    "Nivel de Prestación del Servicio",
+    "Componente",
+    "Factor de Ponderación"
+   ],
+   "filas": [
+    [
+     "[NPSG]: Nivel de Prestación del Servicio de Gestión de Tráfico",
+     "C1: Disponibilidad de la Vía",
+     "PC1 = 70%"
+    ],
+    [
+     "[NPSG]: Nivel de Prestación del Servicio de Gestión de Tráfico",
+     "C2: Señalización Variable",
+     "PC2 = 30%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

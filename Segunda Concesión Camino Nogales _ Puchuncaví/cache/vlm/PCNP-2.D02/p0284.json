@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 284,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 646,
+ "segundos": 10.0,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 481,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "b) Cuentas de clientes\n\nLa Sociedad Concesionaria deberá contar con la información sobre la historia financiera de la\ncuenta o el uso histórico de un TAG o Transponder específico o de todos los TAG o\nTransponders asignados a una cuenta, pudiendo generar reportes con dicha información.\n\nTodos los pagos y cargos sobre una cuenta deberán ser registrados y debidamente acreditados.\nEl sistema permitirá también el manejo eficaz de reclamos o solicitudes de clientes a través de\nun Call Center, Internet o de un representante del Sistema de Atención a Clientes. Todas las\nconsultas y reclamos de clientes deberán quedar documentadas, para fines de auditoría y\nseguimiento. Las cuentas podrán ser abiertas, suspendidas o cerradas. Cuando se cierre una\ncuenta, la información relacionada con la cuenta no se podrá borrar del sistema hasta que el\nMOP lo autorice. Luego, un proceso de purga borrará los registros relacionados con las\ncuentas cerradas y los grabará en una cinta de archivo o medio de respaldo.\n\nLa Sociedad Concesionaria deberá conservar toda la correspondencia escrita, registros\nfinancieros y registros de transacciones relevantes para cada cuenta establecida, durante un\nperíodo de, a lo menos, seis años. El sistema deberá contar con controles internos para facilitar\nla correcta emisión de reportes y conservación de transacciones financieras, como una forma\nde asegurar que todos los registros son adecuadamente manejados y mantenidos.\n\nc) Control del estado de las cuentas\n\nEl Concesionario deberá considerar que el sistema tendrá que controlar cuentas de abonos a\nfuturos cargos y con pago diferido o post pago.\n\nA lo menos, cada tres meses, se deberá realizar un informe automático de cada cuenta. En\ndicho informe se detallará la historia cronológica completa de todas las transacciones\nrelacionadas con esa cuenta para el período de información precedente. El informe mostrará el\nsaldo inicial y final de la cuenta. También, mostrará las transacciones, los pagos, etc. en el\norden en que ocurrieron y deberá permitir el acceso a los clientes que tengan acceso por\nmedios automáticos a sus cuentas, todas las veces que éstos lo requieran.\n\nd) Control de la morosidad\n\nLa gestión de recaudación deberá llevar el control de todas las cuentas activas con cargos\nvigentes, con cargos vencidos a 30, 60 y 90 días y el total adeudado.\n\nSe debe permitir y facilitar al MOP, toda la documentación y los procesos necesarios, para la\ncomprobación de la información entregada como oficial a las autoridades.\n\ne) Contabilidad y auditoría\n\nSe deberán considerar los ajustes manuales a una cuenta debido a un error cometido por un\nempleado o como consecuencia de la resolución de una controversia con el cliente, dejando\nsiempre la huella de la modificación efectuada. Estos ajustes sólo podrán ser hechos con\nautorización del Inspector Fiscal, de acuerdo a los procedimientos que se definan con el MOP.\nLos ajustes deberán ser registrados en las tablas históricas de transacciones financieras tal que\npermitan ser auditados.\n\n279"
+}

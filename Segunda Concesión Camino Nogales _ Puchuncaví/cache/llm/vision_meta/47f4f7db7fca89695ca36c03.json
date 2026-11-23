@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000606,
+ "usage": {
+  "completion_tokens": 933,
+  "prompt_tokens": 4196,
+  "total_tokens": 5129,
+  "completion_tokens_details": {
+   "reasoning_tokens": 265
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "truncado": false,
+ "texto": "IND = (ITC - VPI_{m-1}) x (1 + r)^{(\\frac{m}{12})} x F + \\sum_{i=m}^{n} \\left[ \\frac{SFC_{i}}{(1 + r)^{(\\frac{i-m}{12})}} \\right] (1)\n\ndonde:\n\nr = 0,07 (7% real anual). (2)\n\nF = Min {M ;0,8} (3)\n\nITC : Corresponde al monto por concepto de Ingresos Totales de la Concesión (ITC),\nsegún lo indicado en el artículo 3.2 de las presentes Bases de Licitación, según\nel tramo que oferte el Licitante o Grupo Licitante.\n\nVPI_{m-1} : Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes \"m-1\" de concesión contado desde la\nfecha de la autorización de Puesta en Servicio Provisoria de la Fase 1 señalada\nen el artículo 1.10.1 letra A de las presentes Bases de Licitación (el mes donde\nse autoriza dicha Puesta en Servicio Provisoria de las obras es m=1), y\nactualizado al mes anterior al de dicha autorización de Puesta en Servicio\nProvisoria de las Obras.\n\nn : Mes en el que se paga la última cuota de Subsidio Fijo a la Construcción,\ncontado desde la fecha de la primera autorización de Puesta en Servicio\nProvisoria de la Fase 1 señalada en el artículo 1.10.1 letra A de las presentes\nBases de Licitación.\n\nSFC_{i} : Subsidio Fijo a la Construcción solicitado por la Sociedad Concesionaria y\ncuyas cuotas estén pendientes de pago al momento de la extinción de la\nconcesión.\n\nM : Corresponde al margen promedio de los últimos 12 trimestres, que resulte de la\ndivisión entre: i) Los \"Ingresos de Actividades Ordinarias\" más \"Otros\nIngresos, por naturaleza\" menos los \"Gastos por Beneficios a los Empleados\"\nmenos \"Otros Gastos, por Naturaleza\"; y ii) Los \"Ingresos de Actividades\nOrdinarias\". El cálculo de cada una de estas partidas, será de acuerdo a la\ndefinición de éstas en los Estados Financieros bajo IFRS del Concesionario.\n\nEl DGOP, dentro de los 8 (ocho) meses contados desde la comunicación a que se refiere el\nsegundo párrafo del presente artículo, propondrá al Ministro de Obras Públicas la extinción\nanticipada del Contrato de Concesión mediante la dictación del correspondiente Decreto\nSupremo fundado, en el cual se dejará constancia de las compensaciones económicas que\nprocedan a favor de la Sociedad Concesionaria y que corresponderán al monto IND calculado\nen virtud del procedimiento definido en el presente artículo. Dicho Decreto Supremo deberá\nllevar la firma del Ministro de Hacienda y deberá cumplir con las formalidades del artículo 8\nde la Ley de Concesiones.\n\nDIRECTOR\n162"
+}

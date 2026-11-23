@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:16",
+ "costo": 0.000489,
+ "usage": {
+  "completion_tokens": 348,
+  "prompt_tokens": 4196,
+  "total_tokens": 4544,
+  "completion_tokens_details": {
+   "reasoning_tokens": 327
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "truncado": false,
+ "texto": "INUTILIZADO\n\nPágina 21 de 22"
+}

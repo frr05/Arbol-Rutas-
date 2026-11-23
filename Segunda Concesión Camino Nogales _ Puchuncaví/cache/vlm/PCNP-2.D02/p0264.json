@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 264,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 478,
+ "segundos": 6.6,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 348,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "• Vehículos sin TAG o Transponders.\n\nAdicionalmente, los Puntos de Cobro deberán tener la capacidad de registrar y clasificar los tránsitos de todos los vehículos que circulen por éste, informando de ello al Centro de Operaciones.\n\nLos Puntos de Cobro deberán disponer de un controlador que será el encargado, sin ser exhaustivo de:\n\n• La comunicación con todos los periféricos.\n\n• Generar mensajes de cambio de estado de elementos.\n\n• Generar mensajes de transacciones.\n\n• Generar mensajes de incidencias.\n\n• Generar mensajes de anomalías.\n\n• Almacenar la mensajería enviada / recibida.\n\n• Transmitir la mensajería al Nivel Central.\n\n• Recibir los mensajes del Centro de Operaciones.\n\n• Registrar los eventos que ocurran en las rutas como las anomalías, discrepancias, fallas, etc.\n\n• Gestionar el autodiagnóstico.\n\nHacia el Centro de Operaciones se deberá enviar la información desde los distintos Puntos de Cobro de manera estandarizada, y ésta debe comprender la identificación y número de pistas.\n\nLos Puntos de Cobro deberán contener todos los Subsistemas de Detección y Clasificación Vehicular, de Infracciones y de Identificación Automática de Vehículos necesarios para el buen cumplimiento de los requerimientos. El software deberá disponer de protecciones que impidan la adulteración de la información, así como la pérdida de información por fallas de algunos de sus componentes, a la vez que la información debe ser almacenada por un período mínimo de un mes, a pesar de haber sido transmitida al Nivel Central.\n\nLos Puntos de Cobro deberán tener la capacidad de operar sin comunicaciones en tiempo real con el Centro de Operaciones, sin que con ello se degrade su funcionalidad. Adicionalmente, ante casos de contingencia deberá contemplar la capacidad de un medio de descarga y carga de las transacciones y bases de datos en forma manual en el Punto Cobro correspondiente.\n\nEl Subsistema de Infracciones de los Puntos de Cobro deberá asegurar la total privacidad y anonimato de los usuarios y deberá reportar la patente del vehículo.\n\nEl diseño estructural del pórtico de cobro deberá responder a una construcción modular, con condiciones que faciliten su instalación, mantención y eventual traslado, si así se requiriere.\n\n259"
+}

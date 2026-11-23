@@ -1,0 +1,83 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 185,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": null,
+   "encabezados": [
+    "Días",
+    "Horario (Hrs.)"
+   ],
+   "filas": [
+    [
+     "Lunes a Jueves",
+     "0:00 a 24:00"
+    ],
+    [
+     "Viernes",
+     "0:01 a 16:59"
+    ],
+    [
+     "Sábado",
+     "0:00 a 10:00 y 18:00 a 24:00"
+    ],
+    [
+     "Domingo",
+     "0:00 a 12:59"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Días",
+    "Horario (Hrs.)"
+   ],
+   "filas": [
+    [
+     "Viernes",
+     "17:00 a 23:59"
+    ],
+    [
+     "Sábado",
+     "10:01 a 17:59"
+    ],
+    [
+     "Domingo",
+     "13:00 a 23:59"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": null,
+   "encabezados": [
+    "Días",
+    "Horario (Hrs.)"
+   ],
+   "filas": [
+    [
+     "Jueves",
+     "17:00 a 23:59"
+    ],
+    [
+     "Viernes",
+     "10:01 a 17:59"
+    ],
+    [
+     "Sábado",
+     "10:01 a 17:59"
+    ],
+    [
+     "Domingo",
+     "13:00 a 23:59"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

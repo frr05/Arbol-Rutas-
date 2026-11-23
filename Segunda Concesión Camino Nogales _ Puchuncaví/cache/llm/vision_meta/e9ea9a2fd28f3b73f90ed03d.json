@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000565,
+ "usage": {
+  "completion_tokens": 726,
+  "prompt_tokens": 4196,
+  "total_tokens": 4922,
+  "completion_tokens_details": {
+   "reasoning_tokens": 302
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.4,
+ "truncado": false,
+ "texto": "REPÚBLICA DE CHILE\nMINISTERIO DE OBRAS PÚBLICAS\nDIRECCIÓN GENERAL DE OBRAS PÚBLICAS\n\nRELICITACIÓN CONCESIÓN CAMINO NOGALES-PUCHUNCAVÍ\nANEXO Nº 1: FORMULARIO DE OFERTA ECONÓMICA\n\nNOMBRE DEL LICITANTE O GRUPO LICITANTE: (Completar)\n\n________________________________________________________________________\n\nTRAMO DE LICITACIÓN AL QUE POSTULA: __________ (Completar con A o B según\nel Tramo de Licitación al que postula)\n\nFactor de Licitación (Completar):\nTRAMO DE LICITACIÓN | FACTOR DE LICITACIÓN\nA | Ingresos Totales de la Concesión ITC ________________\nB | Factor de Subsidio S ________________\n\nNotas:\n1) ITC: Corresponde al monto por concepto de Ingresos Totales de la Concesión (ITC) que postule el Licitante o Grupo Licitante en su Oferta Económica. Éste deberá ser mayor o igual a cero y menor o igual a UF 8.774.500 (ocho millones setecientos setenta y cuatro mil quinientas Unidades de Fomento) (0 ≤ ITC ≤ 8.774.500)\n2) S: Corresponde al valor del Factor de Subsidio que postule el Licitante o Grupo Licitante, deberá ser mayor a cero y menor o igual a 1,000 (0,000 < S ≤ 1,000). El valor de S debe venir expresado con tres decimales.\n\nDeclaramos que la presente Oferta ha sido formulada teniendo en cuenta exclusivamente nuestras propias estimaciones, y que los antecedentes y datos proporcionados por el Ministerio de Obras Públicas tienen un carácter meramente informativo.\n\n_________________________________ _________________________________\nFirma Representante ante el MOP (*) Firma del Director General de Obras Públicas\n\n(*) Representante Designado de Acuerdo al artículo 1.5.5 letra A) Documento Nº 3 de las Bases de Licitación.\n\n435"
+}

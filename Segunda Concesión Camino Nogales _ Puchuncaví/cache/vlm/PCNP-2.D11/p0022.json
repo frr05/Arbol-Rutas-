@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D11",
+ "pagina": 22,
+ "archivo": "2_adjudicacion/Decreto-de-Adjudicacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 994,
+ "segundos": 7.1,
+ "fecha": "2026-11-23 13:15",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 654,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Licitación, durante la etapa de explotación\n\nFv: Factor de Tarifa por Tipo de Vehículo, de acuerdo a lo indicado en el artículo 1.14.6 de\nlas Bases de Licitación.\n\nλv: Factor por período y tipo de vehículo, de acuerdo a lo indicado en la Tabla \"Factor de\nTarifas por Período para la Fase 1 y Fase 2 de la Etapa de Explotación\".\n\nFRAC: Corresponde a la Función de Fraccionamiento, la cual se aplicará con el fin de facilitar el\ncobro de peajes a los usuarios. La función FRAC consiste en ajustar la tarifa cada $50, al\nalza o a la baja, por fraccionamiento. Esta función opera de la siguiente manera:\n\n▪ Si el remanente por sobre las centenas de pesos, del resultado de la multiplicación de la\ntarifa \"Tt\" por el factor \"Fv *λv \", es menor a $50, el fraccionamiento se hará a la baja\nsi dicho remanente se encuentra entre $1 y $24, y se hará al alza si dicho remanente se\nencuentra entre $25 y $49.\n\n▪ Si el remanente por sobre las centenas de pesos, del resultado de la multiplicación de la\ntarifa \"Tt\" por el factor \"Fv *λv \", es mayor a $50, el fraccionamiento se hará a la baja\nsi dicho remanente se encuentra entre $51 y $74, y se hará al alza si dicho remanente\nse encuentra entre $75 y $99.\n\nA partir de la Puesta en Servicio Provisoria de la Fase 2, para los Usuarios Poco Frecuentes, el\nConcesionario deberá implementar un sistema de cobro alternativo que permita la posibilidad a estos\nusuarios, la utilización diaria de tránsito por la concesión, de acuerdo a lo siguiente:\n\nEl cobro fijo por día denominado \"Pase Diario\", dará derecho a aquellos Usuarios Poco Frecuentes, a\ntransitar cuantas veces quieran durante un día calendario por los Puntos de Cobro de esta Concesión y\nen cualquier sentido de tránsito, todo lo anterior, conforme a lo señalado en el artículo 2.2.3.3.2 de las\nBases de Licitación. Este cobro podrá tener un valor máximo equivalente a seis (6) veces el valor de\nla Tarifa a cobrar a los usuarios definida para el troncal 1 (PC1), para el tipo de vehículo \"V\", con un\nfactor por período igual a 1 (λv), redondeada a su entero superior más cercano para el caso que la\nfracción sea igual o superior a cinco décimas, o a su entero inferior más cercano para el caso que la\nfracción sea menor a cinco décimas.\n\niii) Según lo dispuesto en los artículos 1.12.7 y 1.12.7.1, se establece un mecanismo de Ingresos\nMínimos Garantizados (IMG) por el Estado, siempre y cuando la Sociedad Concesionaria no solicite\nrenunciar a éste conforme al artículo 1.12.2.1.2, todos de las Bases de Licitación, el cual permite\ndistribuir los riesgos derivados de la incertidumbre respecto del número de vehículos que circularán\npor los Puntos de Cobro y que pagará su tarifa durante la Etapa de Explotación de la concesión.\n\nPara efectos de este mecanismo de Ingresos Mínimos Garantizados, se establece como primer año\ncalendario de explotación, aquel que comienza el 1º de enero del año en que se hubiere autorizado la\nPuesta en Servicio Definitiva de las obras.\n\nPara los efectos del cálculo del pago de parte del Estado, para el primer y último año calendario de\nexplotación de la concesión, en el caso que considere menos de 12 meses de explotación dentro de\ndicho año calendario, contados desde la Puesta en Servicio Definitiva de las obras, los Ingresos\nMínimos Garantizados serán por la proporción (a razón de 1/12 veces el Ymin,t por mes) de los\nmeses que efectivamente operó la concesión. Para estos efectos solo se considerarán los meses\ncalendarios completos en que se explotó la concesión.\n\nLos Ingresos Mínimos Garantizados se establecen en la Tabla siguiente:\n\nTabla: Ingresos Mínimos Garantizados por el Estado (IMG)\n\nAño Calendario Explotación(*) | Ingresos Mínimos Garantizados (UF)\n1 | 252.178\n2 | 259.743\n3 | 267.535\n4 | 275.561\n\n22"
+}

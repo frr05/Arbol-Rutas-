@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:06",
+ "costo": 0.000747,
+ "usage": {
+  "completion_tokens": 1635,
+  "prompt_tokens": 4196,
+  "total_tokens": 5831,
+  "completion_tokens_details": {
+   "reasoning_tokens": 862
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.3,
+ "truncado": false,
+ "texto": "del estándar de las obras existentes que presenten o hayan presentado problemas de\nfuncionamiento o pudieran tenerlos en el futuro por haber cambiado las condiciones de\nfuncionalidad de las obras existentes en el momento del diseño.\n\nLos aspectos hidrológicos deben incluir las recomendaciones que permitan el funcionamiento\nadecuado de las obras principales y menores que se proyecten.\n\nLos aspectos hidráulicos deben incluir, sin que sea taxativo: diseño hidráulico detallado de\ncunetas, canales, sumideros, fosos, contrafosos, sub-drenes, obras de arte, uniones de calles\ncon bombeos y pendientes adecuadas, evacuación de puntos bajos, etc.\n\nEn aquellos casos que el proyecto requiera desarrollar intersecciones a desnivel que se diseñen\ncon estructuras de pasos soterrados, se deberá privilegiar el diseño con sistemas\ngravitacionales de drenaje y, si la topografía no lo permite, se diseñarán sistemas de bombeo\nelectromecánicos.\n\n2.2.2.2 DISEÑO GEOMÉTRICO\n\nLa Sociedad Concesionaria deberá realizar los diseños geométricos de las obras con\nEstándares Técnicos iguales o superiores a los incluidos en los Antecedentes Referenciales\nseñalado en el artículo 1.4.3 de las presentes Bases de Licitación. La velocidad del proyecto,\njunto con el resto de parámetros de diseño geométrico, para las calzadas proyectadas o\nexistentes mejoradas del proyecto, será como mínimo la indicada en los Antecedentes\nReferenciales señalado en el artículo 1.4.3 de las presentes Bases de Licitación.\n\nPara las calzadas expresas (nuevas y existentes mejoradas) emplazadas fuera del sector de\ncuesta, se deberá considerar una Velocidad de Proyecto de Vp= 100 Km/h para el trazado de\ndichas calzadas, con restricciones puntuales definidas en el mencionado estudio del párrafo\nprecedente. Por otra parte, para las calzadas expresas (nuevas y existentes mejoradas) en el\nsector de cuesta, se deberá considerar una Velocidad de Proyecto de Vp= 70 Km/h.\n\nDeberán incluirse todas las obras de conexión que den continuidad de la vía proyectada, las\nque se precisarán en el Proyecto de Ingeniería de Detalle.\n\nLa geometría de las calzadas proyectadas se concretará mediante la materialización de un\nestacado cada 20 m de dichos ejes, representables en el terreno a partir del sistema geodésico a\nque se refiere el artículo 2.2.2.1.1 de las presentes Bases de Licitación. Además, para efectos\nde definición de la morfología del eje, se deben singularizar aquellos puntos principales de los\nejes que correspondan a sus empalmes con otros ejes viales (inicio y fin); aquellos de contacto\nentre los distintos elementos que lo configuran, sean ellos rectas, arcos circulares o clotoides,\ndato útil para el replanteo de las obras o para la coordinación especial que debe existir entre\ntodas ellas (inicio y fin de muros, puentes, cruces de ejes, etc.).\n\nSe debe realizar el replanteo en terreno de las obras viales y anexas proyectadas.\nEspecialmente se exigirá el replanteo de todos los ejes principales y de las obras estructurales,\nmaterializando los elementos singulares y los hitos de referencia en los que se haya apoyado.\n\nEl replanteo de los ejes se realizará con puntos cada 20 m, disminuyendo esta distancia si es\nque las características topográficas del terreno así lo ameritan."
+}

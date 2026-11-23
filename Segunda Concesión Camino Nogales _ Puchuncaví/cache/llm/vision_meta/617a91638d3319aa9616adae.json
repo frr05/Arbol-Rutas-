@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000601,
+ "usage": {
+  "completion_tokens": 909,
+  "prompt_tokens": 4196,
+  "total_tokens": 5105,
+  "completion_tokens_details": {
+   "reasoning_tokens": 450
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "truncado": false,
+ "texto": "$$AV = Min\\left\\{\\frac{\\sum_{i=1}^{n} INV_{i}}{PO};1\\right\\}$$\n\nEn que:\n\nPO: Corresponde al Presupuesto Oficial Estimado de la Obra, señalado en el\nartículo 1.4.2 de las presentes Bases de Licitación.\n\nINV_i: Definido anteriormente en este mismo artículo.\n\nn: Mes durante la Etapa de Construcción en que se declara la extinción por\ninterés público, contado desde la publicación del Decreto Supremo de\nAdjudicación en el Diario Oficial.\n\nITC: Corresponde al monto por concepto de Ingresos Totales de la Concesión\n(ITC), según lo indicado en el artículo 3.2 de las presentes Bases de\nLicitación, según el Tramo de Licitación en que oferte el Licitante o\nGrupo Licitante.\n\nm: Diferencia en número de meses entre el plazo máximo para la Puesta en\nServicio Provisoria de la Fase 2 indicada en la letra b) del artículo\n1.9.2.7 de las presentes Bases de Licitación, y la fecha de declaración de\nextinción de la concesión por interés público.\n\nS: Factor de Subsidio solicitado por el Licitante o Grupo Licitante\nAdjudicatario en su Oferta Económica, según lo señalado en el artículo\n3.1.2 de las presentes Bases de Licitación.\n\nT_d: Tasa de descuento ajustada por riesgo.\n\nPara lo anterior se considerará:\n\n$$T_d = TCC_n$$\n\nDonde:\n\nTCC_n: Tasa de Costo de Capital Ponderado mensual relevante en UF, para el\nmes “n” de la Etapa de Construcción en que se declara la extinción por\ninterés público contado desde la publicación en el Diario Oficial del\nDecreto Supremo de Adjudicación.\n\n■ De esta forma, el monto de indemnización por extinción por interés público (IND),\nse calculará de acuerdo a la siguiente fórmula:\n\n$$IND = [VF_{inv} + VP_{Bn}] \\times (1 + r)^{\\frac{z}{12}}$$\n\nDonde,\n\n$$r = r_f + \\theta$$\n\nEn que,\n\n165"
+}

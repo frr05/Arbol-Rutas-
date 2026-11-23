@@ -1,0 +1,40 @@
+{
+ "documento": "PCNP-2.D24",
+ "pagina": 9,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:29",
+ "tablas": [
+  {
+   "titulo": "Tabla Nº 4: Plazos máximos de entrega de los “PID extensión del Sector 2”",
+   "encabezados": [
+    "Proyecto",
+    "Plazo máximo de entrega (meses)",
+    "Contabilización del plazo máximo de entrega"
+   ],
+   "filas": [
+    [
+     "Anteproyecto Geométrico",
+     "4",
+     "A partir de la fecha de publicación en el Diario Oficial del presente Decreto Supremo."
+    ],
+    [
+     "Proyecto Vial",
+     "5",
+     "A partir de la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Anteproyecto Geométrico."
+    ],
+    [
+     "Otros proyectos",
+     "5",
+     "Desde la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Proyecto Vial."
+    ],
+    [
+     "Antecedentes de Expropiaciones",
+     "2",
+     "Desde la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obra u oficio, la aprobación del Proyecto Vial."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

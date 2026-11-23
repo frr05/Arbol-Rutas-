@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.0005,
+ "usage": {
+  "completion_tokens": 295,
+  "prompt_tokens": 4410,
+  "total_tokens": 4705,
+  "completion_tokens_details": {
+   "reasoning_tokens": 138
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.6,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 25.: Programación para la conservación del Área de Atención de Emergencias Definitiva\", \"encabezados\": [\"Operación\", \"Frecuencia\"], \"filas\": [[\"Retiro de residuos sólidos\", \"Diariamente\"], [\"Limpieza de instalaciones\", \"4 veces al día\"], [\"Pintura exterior e interior\", \"1 vez al año\"], [\"Fumigación, sanitización y desratización\", \"4 veces al año\"], [\"Revisión de alumbrado interior y exterior\", \"2 veces al mes\"], [\"Revisión y mantenimiento de sistema de tratamiento aguas servidas\", \"1 vez al mes\"]], \"notas\": null}]}"
+}

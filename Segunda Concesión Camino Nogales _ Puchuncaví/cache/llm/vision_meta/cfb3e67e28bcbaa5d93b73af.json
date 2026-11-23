@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:07",
+ "costo": 0.000587,
+ "usage": {
+  "completion_tokens": 835,
+  "prompt_tokens": 4196,
+  "total_tokens": 5031,
+  "completion_tokens_details": {
+   "reasoning_tokens": 277
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.4,
+ "truncado": false,
+ "texto": "Toda la información se mantendrá en forma exacta, así como los registros originales para fines\nde auditoría. Se deberán emplear prácticas contables aceptadas por el Servicio de Impuestos\nInternos (SII) para asegurar que todas las partidas relacionadas estén vinculadas entre sí. El\nSistema de Atención a Clientes deberá contar con las facilidades, entre otras, de informes\nprogramados, y/o manuales, con el fin de facilitar las labores de operación; entre los cuales se\nexigen a lo menos los siguientes:\n\n• Estadística diaria referente al total de cuentas, transacciones, pagos, reposición de\nfondos, saldos y reembolsos, para cada día y mes/año a la fecha.\n\n• Estadística diaria referente a infracciones procesadas, notificadas, pendientes e\nignoradas, e información de pago para cada día y mes/año a la fecha.\n\n• Estadística de Usuarios Poco Frecuentes.\n\n• Reportes administrativos.\n\n• Resumen diario del estado de las cuentas.\n\n• Resumen de conciliación diaria de todos los créditos y débitos asociadas a cuentas de\nclientes.\n\n• Informe diario de todos los ingresos recibidos por infracciones.\n\n• Informes diarios que concilien todo el efectivo y los cheques con las planillas de\ndepósito bancario y de atención a clientes.\n\n• Informe diario de discrepancias.\n\n• Informe diario de los ajustes efectuados.\n\n• Informe de estado de cuenta por cliente.\n\n• Estadística del tiempo de disponibilidad y procesamiento de transacciones.\n\n• Estadística del tiempo de procesamiento de imágenes de infractores.\n\n• Informe sobre el estado de los TAG o Transponders.\n\n• Informe mensual sobre morosidad.\n\n• Informe de datos de clientes y cuentas.\n\n• Todos los informes que sean necesarios para el buen cumplimiento del Sistema de\nAtención a Clientes.\n\nEl Nivel de Gestión o Sistema de Atención a Clientes podrá ser auditado completamente por el\nMOP y la Sociedad Concesionaria deberá incorporar en sus sistemas, las herramientas para\nhacer factible dicha auditoría.\n\n2.2.3.8.5 RECAUDACIÓN\n\na) Procedimiento\n\nSe podrá disponer de sistemas que acepten pagos con tarjetas de débito o crédito, para lo cual\nel sistema deberá sustentar autorizaciones en línea. Las autorizaciones en línea deberán ser\nrecibidas y procesadas a través de terminales de los centros de pago con la capacidad de\ncomunicarse con el Nivel de Gestión. Todas las transacciones de pago u otras transacciones\nfinancieras se registrarán en la base de datos junto con información sobre la identificación del\nempleado receptor y un timbre de fecha y hora."
+}

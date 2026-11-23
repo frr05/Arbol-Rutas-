@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000549,
+ "usage": {
+  "completion_tokens": 542,
+  "prompt_tokens": 4410,
+  "total_tokens": 4952,
+  "completion_tokens_details": {
+   "reasoning_tokens": 240
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Sector\", \"Subsector\", \"Longitud Aproximada (m)\", \"Principales Obras\"], \"filas\": [[\"1\", \"Plaza de Peaje-Fin de Cuesta\", \"12.500\", \"• Doble calzada de dos pistas por sentido. • Rectificaciones geométricas de trazado. • Dos miradores paisajísticos. • Enlace Ruta F220 Oriente (Cumbre de cuesta) y sus respectivas calles locales de conexión. • Enlace Ruta F220 Poniente y sus respectivas calles locales de conexión.\"], [\"1\", \"Fin de Cuesta-Fin Concesión Actual (enlace Puchuncaví, cruce con F30E)\", \"8.300\", \"• Sectores en doble calzada de dos pistas por sentido. • Rectificaciones geométricas del trazado existente. • Enlace Ruta F190 y sus respectivas calles locales de conexión. • Plaza de pesaje. • Nuevos puentes Estero Puchuncaví. • Rediseño de enlace Puchuncaví.\"], [\"2\", \"By Pass Puchuncaví\", \"7.000\", \"• By Pass de Puchuncaví (doble calzada de dos pistas por sentido).\"], [\"3\", \"Variante Ventanas\", \"9.000\", \"• Variante Ventanas (en Calzada Simple)\"]], \"notas\": null}]}"
+}

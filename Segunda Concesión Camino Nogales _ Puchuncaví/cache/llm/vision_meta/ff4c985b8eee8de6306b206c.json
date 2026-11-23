@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000708,
+ "usage": {
+  "completion_tokens": 1442,
+  "prompt_tokens": 4196,
+  "total_tokens": 5638,
+  "completion_tokens_details": {
+   "reasoning_tokens": 759
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.2,
+ "truncado": false,
+ "texto": "Los PSEE deberán incluir una descripción del equipo profesional que tendrá como función\nejecutar el PSEE señalando su organización, metodología de trabajo y el procedimiento que\nutilizará para la adopción de las medidas.\n\n3       BASES ECONÓMICAS\n\nLa Licitación de la concesión denominada “Relicitación Concesión Camino Nogales-\nPuchuncaví” se resolverá evaluando en la forma que se establece en las presentes Bases\nEconómicas, aquellas Ofertas determinadas como técnicamente aceptables según lo dispuesto\nen el artículo 1.6.2 de las presentes Bases de Licitación\n\n3.1       FACTORES DE LICITACIÓN\n\nSe describen a continuación los dos factores de Licitación individuales e independientes,\nsegún el Tramo de Licitación al que postula el Licitante o Grupo Licitante en su Oferta\nEconómica.\n\n          3.1.1       INGRESOS TOTALES DE LA CONCESIÓN (ITC)\n\nEn su Oferta Económica, el Licitante o Grupo Licitante deberá definir el monto de los\nIngresos Totales de la Concesión (ITC) que postule obtener de la Concesión, conforme al\nFormulario de Oferta Económica del Anexo Nº 1 de las presentes Bases de Licitación,\ncalculados en valor presente, en UF, sin decimales.\n\n          3.1.2       FACTOR DE SUBSIDIO (S)\n\nEn su Oferta Económica el Licitante o Grupo Licitante deberá definir el valor para el Factor de\nSubsidio “S” conforme al Formulario de Oferta Económica del Anexo Nº 1 de las presentes\nBases de Licitación, el cual será aplicado para determinar el valor de los montos de subsidio,\nde acuerdo a lo indicado en los artículos 1.12.1 y 1.12.1.1 de las presentes Bases de Licitación.\n\nEl valor de “S” deberá venir expresado en 3 decimales.\n\n3.2       OFERTA ECONÓMICA DEL LICITANTE O GRUPO LICITANTE\n\nLa Oferta Económica del Licitante o Grupo Licitante deberá situarse únicamente en uno de los\ndos Tramos de Licitación que se definen a continuación. Quedarán descalificadas todas las\nOfertas que no se sitúen dentro de alguno de los dos Tramos de Licitación o se sitúen en más\nde un Tramo de Licitación.\n\n          3.2.1       TRAMO DE LICITACIÓN A – INGRESOS TOTALES DE\n                      LA CONCESIÓN (ITC)\n\nEl monto, sin decimales, por concepto de Ingresos Totales de la Concesión (ITC) que postule\nel Licitante o Grupo Licitante en su Oferta Económica deberá ser mayor o igual a cero y\nmenor o igual a UF 8.774.500 (ocho millones setecientos setenta y cuatro mil quinientas\nUnidades de Fomento) (0 ≤ ITC ≤ 8.774.500). El valor de S será igual a 0 (cero), (S=0), es\ndecir, en este caso, el Licitante o Grupo Licitante no solicita subsidio del Estado."
+}

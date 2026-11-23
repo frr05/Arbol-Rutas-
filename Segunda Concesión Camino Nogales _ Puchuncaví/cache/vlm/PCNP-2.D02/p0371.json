@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 371,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 670,
+ "segundos": 5.9,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 466,
+ "frac_rara_vlm": 0.0,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "El inicio de un evento de indisponibilidad de la vía se determinará a partir del primer\nregistro en cualquiera de los sistemas automatizados de control o canales de comunicación\nque disponga el Concesionario. Los eventos de indisponibilidad que requieran de la\nautorización de una autoridad competente previa a la ejecución de las actividades de\ndespeje de la vía, serán medidos a contar del momento en que se cuente con la debida\nautorización.\n\nEl término del evento de indisponibilidad de la vía se constatará a través del Sistema de\nControl de señales variables y estará determinado por la instrucción de despliegue de los\nmensajes que informen a los usuarios de la operación normal de la vía concesionada.\n\nSi existe discrepancia, incertidumbre o ausencia de la información necesaria para la\nconstatación del cumplimiento de este estándar de servicio, el Concesionario deberá\nacreditar mediante sus propios medios de control, el inicio y término de los eventos de\nindisponibilidad de la vía. En caso que el Concesionario no la pueda acreditar, se\nentenderá que el Concesionario no cumple con este estándar de servicio.\n\n2.4.4.2.2 COMPONENTE 2: SEÑALIZACIÓN VARIABLE\n\nLa señalización variable como elemento de apoyo a la operación de la vía, resulta efectiva en\ntérminos de gestión del tráfico en la medida que existan criterios claros y precisos respecto del\ncontenido y la oportunidad en que el mensaje debe ser desplegado.\n\nEn dicho contexto, y cumpliendo con lo dispuesto en los artículos 2.2.2.7 y 2.4.4 de las\npresentes Bases de Licitación, el Concesionario deberá diseñar, construir y mantener un sistema\nde mensajería variable que proporcione información que permita al usuario realizar su viaje de\nmanera más segura y eficiente, informando oportunamente de las distintas situaciones de\nriesgo, demoras u otras variables de interés que le faciliten su toma de decisiones. El servicio\nde mensajería variable comprende los siguientes tipos de señales, como mínimo:\n\n• Paneles de mensajería variable; de 3 líneas más un gráfico y de 1 línea y dos gráficos\n• Cualquier otro tipo que haya sido aprobado en el Proyecto de Ingeniería de Detalle\ndel Sistema de Señalización Variable.\n\nEl nivel de prestación del componente señalización variable se medirá a través de indicadores\nque permitirán asegurar la disponibilidad y funcionalidad de la mensajería variable en las\ndistintas situaciones que pueden producirse a lo largo de la Fase 2 de la Etapa de Explotación\nde la concesión.\n\nEl indicador de la componente se describe a continuación:\n\na) Estándar de Servicio [ES2]: que al menos el 99,95% de la señalización variable se\nencuentre operativa y desplegando correctamente la información definida para los\ndistintos escenarios de operación de la vía.\n\nIndicador 2 [I2]: porcentaje mensual de tiempo en que las señales variables de la vía\nexpresa se encuentran disponibles y funcionales [VAR].\n\nEl indicador será calculado por las siguientes ecuaciones:\n\n366"
+}

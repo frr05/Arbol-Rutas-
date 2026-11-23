@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 287,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 608,
+ "segundos": 8.7,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 409,
+ "frac_rara_vlm": 0.007,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "- Módulo de Tarificación de Transacciones.\n\n- Módulo de Infractores.\n\n- Módulo de Facturación.\n\n- Módulo de Conciliación de Cuentas de Usuarios.\n\n- Módulo de Recaudación y Cobranza.\n\n- Módulo de Gestión a Usuarios (reclamos, consultas, solicitudes, etc.)\n\nCabe señalar, que el perfil de acceso creado para esta finalidad, debe poseer permisos de sólo lectura, debiendo poder visualizar toda la información de los sistemas sin ninguna exclusión.\n\nAdemás, el Concesionario deberá poner a disposición del Inspector Fiscal, los manuales de usuario de los módulos componentes del Sistema Electrónico de Cobro y Sistema de Gestión de Atención a Usuarios, y su actualización cada vez que se realice una modificación a dichos sistemas.\n\nEl incumplimiento de las obligaciones establecidas en el presente artículo, hará incurrir a la Sociedad Concesionaria en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación.\n\n2.2.3.11 REQUERIMIENTO DE SEGURIDAD EN EL MANEJO DE CLAVES DEL SISTEMA ELECTRÓNICO DE COBRO\n\nLas condiciones y manejo de las claves de seguridad en todos los niveles del Sistema de Cobro de Peaje, deberá cumplir a cabalidad con lo establecido en los documentos ST3 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Gestión de Claves de Seguridad” y ST6 - Sistemas de Cobro Electrónicos y Otras Aplicaciones: “Generación de Claves Maestras, Interfaz de Exportación de Claves”.\n\n2.2.3.12 SISTEMA DE COMUNICACIONES\n\nEl sistema de comunicaciones es el encargado de transportar toda la información entre los Niveles de Puntos de Cobro, Nivel Central y Nivel de Gestión, tratándose del sistema de cobro electrónico y entre el Nivel de Vía, Nivel de Plaza y Nivel Central respecto del sistema de cobro manual. Las labores del sistema de comunicación podrán abarcar también las necesidades del sistema de vigilancia y del servicio de Gestión de Tráfico señalado en el artículo 2.4.4 de las presentes Bases de Licitación. El sistema de comunicaciones debe asegurar un nivel de confiabilidad y seguridad para el Sistema de Cobro de Peaje, que lo proteja ante agentes externos. Se entenderá por agente externo a cualquier elemento, circunstancia o perturbación que pueda afectar las operaciones normales del Sistema de Comunicaciones.\n\n2.2.3.12.1 REQUERIMIENTOS\n\nSe deberá instalar una red WAN (World Area Network), utilizando protocolos de comunicación en red tipo TCP/IP entre los Puntos de Cobro. Esta red deberá correr a un lado o ambos lados de la ruta en toda su extensión y se conectará con el Centro de Operaciones. Este sistema de comunicaciones podrá incluir los teléfonos S.O.S."
+}

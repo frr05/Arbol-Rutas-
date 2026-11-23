@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:01",
+ "costo": 0.000561,
+ "usage": {
+  "completion_tokens": 707,
+  "prompt_tokens": 4196,
+  "total_tokens": 4903,
+  "completion_tokens_details": {
+   "reasoning_tokens": 70
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "Hacienda, en el cual se dejará sin efecto la adjudicación de la concesión de acuerdo a los\nartículos 9 de la Ley de Concesiones y 32 de su Reglamento. El MOP hará efectivas las\ngarantías del Adjudicatario que se encuentren vigentes y éste no tendrá derecho a\nindemnización alguna.\n\n1.7.5 INICIO DEL PLAZO DE LA CONCESIÓN\n\nA efectos de lo previsto en el artículo 25 de la Ley de Concesiones, el inicio del plazo de la\nconcesión se contará a partir de la fecha de publicación en el Diario Oficial del Decreto\nSupremo de Adjudicación del Contrato de Concesión.\n\n1.7.6 DURACIÓN DE LA CONCESIÓN\n\nSin perjuicio de lo dispuesto en el artículo 1.7.6.2 de las presentes Bases de Licitación, la\nconcesión se extinguirá el mes \"m\" en que se cumpla la siguiente relación:\n\nVPI_m ≥ ITC (1)\n\nDonde,\n\nVPI_m: Corresponde al Valor Presente de los Ingresos de la Sociedad Concesionaria\n(expresados en UF), calculado en el mes \"m\" de concesión, contado desde la\nfecha de autorización de la Puesta en Servicio Provisoria de la Fase 1, señalada\nen la letra A del artículo 1.10.1 de las presentes Bases de Licitación (el mes en\nque se autoriza la Puesta en Servicio Provisoria de la Fase 1 es m=1), y\nactualizado al mes anterior al de dicha autorización de la Puesta en Servicio\nProvisoria de la Fase 1.\n\nITC: De acuerdo al tramo ofertado por el Licitante o Grupo Licitante en su Oferta\nEconómica según se señala en el artículo 3.2 de las presentes Bases de\nLicitación, el valor del ITC será el siguiente, según corresponda:\n\n• Si el Licitante o Grupo Licitante presenta su Oferta Económica en el\nTramo A – Ingresos Totales de la Concesión (ITC), definido en el artículo\n3.2.1 de las presentes Bases de Licitación, el valor del ITC será el monto\nsolicitado por el Licitante o Grupo Licitante Adjudicatario en su Oferta\nEconómica conforme al Formulario de Oferta Económica del Anexo N°1\nde las presentes Bases de Licitación.\n\nEl valor del ITC deberá ser redondeado a su entero superior más cercano\npara el caso que la fracción sea igual o superior a cinco décimas, o a su\nentero inferior más cercano para el caso que la fracción sea menor a cinco\ndécimas.\n\n• Si el Licitante o Grupo Licitante presenta su Oferta Económica en el\nTramo B –Factor de Subsidio (S), definido en el artículo 3.2.2 de las\npresentes Bases de Licitación, el valor de ITC será el calculado según lo\nindicado en dicho artículo."
+}

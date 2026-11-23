@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:02",
+ "costo": 0.000585,
+ "usage": {
+  "completion_tokens": 825,
+  "prompt_tokens": 4196,
+  "total_tokens": 5021,
+  "completion_tokens_details": {
+   "reasoning_tokens": 289
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.6,
+ "truncado": false,
+ "texto": "68 | 1.8.6.2 | 3.000-3.500 | La entrega de información con datos o antecedentes notoriamente no fidedignos en aquellos casos en que dichos datos o antecedentes alteren o modifiquen cualquiera de las condiciones económicas del Contrato de Concesión. | Cada vez |  | Grave\n69 | 1.8.6.2 | 200-300 | La entrega de información con errores atribuibles a negligencia de la Sociedad Concesionaria. | Cada vez | Si se comprobare, posteriormente a la aplicación de esta multa, que los errores se debían a la entrega de antecedentes notoriamente no fidedignos que alteren o modifiquen cualquiera de las condiciones económicas del contrato de concesión, se aplicará una multa adicional conforme a lo establecido en la multa N° 68. | Menos Grave\n70 | 1.8.6.2, letra k) | 2.500-3.000 | Entrega de información manifiestamente inexacta o no fidedigna. | Cada vez |  | Grave\n71 | 1.8.6.2, letra k) | 60-80 | Negativa o demora injustificada en la entrega de los antecedentes requeridos por el MOP. | Cada día |  | Menos Grave\n72 | 1.8.6.2, letra k) | 200-250 | No efectuar las auditorías a solicitud del MOP, previa aprobación del auditor. | Cada vez |  | Menos Grave\n73 | 1.8.10.2.2 | 80-100 | Incumplimiento de las medidas establecidas en los Programas de Gestión Sustentable para la Fase 1 o la Fase 2 de la Etapa de Explotación. | Cada vez |  | Menos Grave\n74 | 1.8.10.2.2 y 1.9.2.13 | 80-100 | Incumplimiento de los plazos establecidos en el artículo. | Cada día | Multa para 1.9.2.13 se aplica para Plano P2. | Menos Grave\n75 | 1.8.10.2.2 | 80-100 | Incumplimiento de cualquiera de las obligaciones establecidas en el artículo. | Cada vez |  | Menos Grave\n76 | 1.9.2.1 | 80-100 | Incumplimiento del Programa de Información a los Usuarios. | Cada vez |  | Menos Grave"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000566,
+ "usage": {
+  "completion_tokens": 731,
+  "prompt_tokens": 4196,
+  "total_tokens": 4927,
+  "completion_tokens_details": {
+   "reasoning_tokens": 232
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "truncado": false,
+ "texto": "1.14      SISTEMA TARIFARIO\n\nLa Sociedad Concesionaria deberá cumplir las disposiciones que se señalan a continuación\npara establecer sus tarifas.\n\n1.14.1      CONCEPTOS BÁSICOS\n\nPara todos aquellos aspectos relacionados con el Sistema Tarifario, se establecen las siguientes\ndefiniciones:\n\na)      Tarifa\n\nSe establece la existencia de dos tipos de tarifas, en ambos sentidos de tránsito, que se señalan\na continuación:\n\na.1   Tarifa Base Normal (TBN): Esta tarifa será la que rija durante el horario TBN,\ncorrespondiente al conjunto de horas cronológicas distribuidas según el siguiente\ncriterio:\n\nDías | Horario (Hrs.)\nLunes a Jueves | 0:00 a 24:00\nViernes | 0:01 a 16:59\nSábado | 0:00 a 10:00 y 18:00 a 24:00\nDomingo | 0:00 a 12:59\n\na.2 Tarifa Base Punta (TBP): Esta tarifa será la que rija durante el horario TBP,\ncorrespondiente al conjunto de horas cronológicas distribuidas según el siguiente\ncriterio:\n\na.2.1) Todos los fines de semana del año, a excepción de aquellos indicados en los\npuntos a.2.2) y a.2.3) siguientes.\n\nDías | Horario (Hrs.)\nViernes | 17:00 a 23:59\nSábado | 10:01 a 17:59\nDomingo | 13:00 a 23:59\n\na.2.2) Fines de semana largos del año, entendiéndose como tal al conjunto de días\nviernes, sábado y domingo consecutivos, en que el día viernes sea un feriado legal.\n\nDías | Horario (Hrs.)\nJueves | 17:00 a 23:59\nViernes | 10:01 a 17:59\nSábado | 10:01 a 17:59\nDomingo | 13:00 a 23:59\n\na.2.3) Fines de semana largos del año, entendiéndose como tal al conjunto de días\nsábado, domingo y lunes consecutivos, en que el día lunes sea un feriado legal.\n\n180"
+}

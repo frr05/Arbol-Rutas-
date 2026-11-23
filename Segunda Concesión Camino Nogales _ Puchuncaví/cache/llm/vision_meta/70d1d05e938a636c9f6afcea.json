@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:28",
+ "costo": 0.000552,
+ "usage": {
+  "completion_tokens": 553,
+  "prompt_tokens": 4410,
+  "total_tokens": 4963,
+  "completion_tokens_details": {
+   "reasoning_tokens": 206
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": \"Tabla N° 61.: Factores de Ponderación del Nivel de Cumplimiento de los Estándares de Servicio\", \"encabezados\": [\"Nivel de Prestación del Servicio\", \"N° Estándar de Servicio (ESi)\", \"Factor de Ponderación (PEi)\"], \"filas\": [[\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES2\", \"PE2 = 6,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES3\", \"PE3 = 15,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES4\", \"PE4 = 18,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES5\", \"PE5 = 15,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES6\", \"PE6 = 6,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES7\", \"PE7 = 13,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES8\", \"PE8 = 14,0%\"], [\"[NPSU]: Nivel de Prestación del Servicio de Atención de Usuarios\", \"ES9\", \"PE9 = 13,0%\"]], \"notas\": null}]}"
+}

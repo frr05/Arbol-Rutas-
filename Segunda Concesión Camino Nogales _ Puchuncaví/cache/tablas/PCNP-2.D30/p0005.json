@@ -1,0 +1,165 @@
+{
+ "documento": "PCNP-2.D30",
+ "pagina": 5,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:30",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 1 \"Obras que se eliminan del contrato\"",
+   "encabezados": [
+    "ÍTEM",
+    "ÍTEM",
+    "OBRAS ELIMINADAS",
+    "MONTO (UF)"
+   ],
+   "filas": [
+    [
+     "",
+     "Estructura",
+     "Paso Superior Las Lomas, Dm. 32+170 del By Pass Puchuncaví.",
+     "21.293,75"
+    ],
+    [
+     "EJE 1",
+     "Eje Principal (Troncal)",
+     "Se elimina trazado en sector condominios La Divisa y Las Hermanas y Bosque Nativo de Preservación (incluyendo obras de paraderos, con su respectiva conectividad vehicular y peatonal).",
+     "97.671,72"
+    ],
+    [
+     "EJE 14",
+     "Ramal Secundario bajo Paso Superior",
+     "Eliminación de Eje, el tramo abarca aproximadamente 550 metros, bajo el eje del Paso Superior Las Lomas, Dm. 32+170.",
+     "26.365,38"
+    ],
+    [
+     "EJE 15",
+     "Ramal de Entrada Troncal hacia el Sur del By Pass Puchuncaví",
+     "Eliminación de Eje, el tramo abarca desde el Dm. 31+410 al Dm. 32+170.",
+     "29.021,66"
+    ],
+    [
+     "EJE 16",
+     "Ramal de Salida Troncal hacia el Norte del By Pass Puchuncaví",
+     "Eliminación de eje, el tramo abarca desde el Dm. 31+5200 al Dm. 32+170.",
+     "33.815,80"
+    ],
+    [
+     "EJE 17",
+     "Ramal de Salida Troncal desde el Norte del By Pass Puchuncaví",
+     "Eliminación de Eje, el tramo abarca aproximadamente 258 metros.",
+     "12.270,71"
+    ],
+    [
+     "EJE 18",
+     "Ramal de Entrada Troncal desde el Sur del By Pass Puchuncaví",
+     "Eliminación de Eje, el tramo abarca aproximadamente 246 metros.",
+     "11.711,87"
+    ],
+    [
+     "EJE 37",
+     "Conexión entre Camino El Médano y Eje 14 (Bajo Paso Superior)",
+     "Eliminación de Eje, el tramo abarca aproximadamente 458 metros.",
+     "21.782,89"
+    ],
+    [
+     "EJE 50",
+     "Conexión entre Eje 14 (Bajo Paso Superior) y Ruta F-30-E al Norte",
+     "Eliminación de Eje, el tramo abarca aproximadamente 50 metros.",
+     "2.378,04"
+    ],
+    [
+     "EJE 51",
+     "Conexión entre Eje 14 (Bajo Paso Superior) y Camino Público Condominios",
+     "Eliminación de Eje, el tramo abarca aproximadamente 118,5 metros.",
+     "5.636,92"
+    ],
+    [
+     "",
+     "",
+     "TOTAL",
+     "261.948,74"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 2 \"Obras que se incorporan al contrato\"",
+   "encabezados": [
+    "ÍTEM",
+    "ÍTEM",
+    "OBRAS INCORPORADAS",
+    "MONTO (UF)"
+   ],
+   "filas": [
+    [
+     "-",
+     "Estructura 1",
+     "Paso Inferior Las Lomas Sur Dm. 31+830 y Muros Cantiléver Eje 220.",
+     "26.924,89"
+    ],
+    [
+     "-",
+     "Estructura 1",
+     "Paso Superior Las Lomas Norte Dm. 32+300 y Muros TEM Eje 210.",
+     "21.662,40"
+    ],
+    [
+     "",
+     "Pantallas Acústicas",
+     "Se incorporan Pantallas Acústicas en Eje 210.",
+     "12.419,52"
+    ],
+    [
+     "EJE 110",
+     "Eje Principal (Troncal)",
+     "Se incorpora nuevo trazado en sector condominios La Divisa y Las Hermanas y Bosque Nativo de Preservación ubicado en el Lote 43 (se incluyen obras de paraderos, con su respectiva conectividad vehicular y peatonal).",
+     "98.358,27"
+    ],
+    [
+     "EJE 220",
+     "Ramal Secundario bajo Paso Inferior Dm. 31+830",
+     "Incorporación de Eje, el tramo abarca aproximadamente 316 metros bajo el Paso Inferior proyectado en Dm. 31+830 (Mejoramiento Camino Ruperto Vinagres).",
+     "18.519,69"
+    ],
+    [
+     "EJE 221",
+     "Ramal de Salida Troncal hacia el Norte del By Pass Puchuncaví",
+     "Incorporación de Eje, el tramo abarca desde el Dm. 31+560 al Dm. 31+830 (referencia troncal), representa el ramal de salida desde el Troncal a Camino Ruperto Vinagres.",
+     "9.871,28"
+    ],
+    [
+     "EJE 222",
+     "Ramal de Entrada Troncal hacia el Sur del By Pass Puchuncaví",
+     "Incorporación de Eje, el tramo abarca desde el Dm. 31+560 al Dm. 31+830 (referencia troncal), representa el ramal de entrada al Troncal desde Camino Ruperto Vinagres.",
+     "13.546,98"
+    ],
+    [
+     "EJE 211",
+     "Ramal Secundario bajo Paso Superior Dm. 32+300",
+     "Incorporación de Eje, el tramo abarca aproximadamente 419 metros, eje que permite dar continuidad a la Ruta F-30-E.",
+     "21.548,22"
+    ],
+    [
+     "EJE 230",
+     "Eje de transición para Continuidad Ruta F-30-E hacia el Norte del By Pass Puchuncaví",
+     "Incorporación de Eje que permite dar continuidad a la Ruta F-30-E con dirección al Norte del By Pass Puchuncaví, abarca una longitud aproximada de 341 metros.",
+     "21.667,94"
+    ],
+    [
+     "EJE 231",
+     "Eje auxiliar asociado a la pista de viraje del Eje 232",
+     "Incorporación de Eje auxiliar que se encuentra asociado a la pista de viraje a la izquierda en el Eje 211 (Bajo el Paso Superior Dm. 32+300), abarca una longitud aproximadamente 123 metros.",
+     "10.298,86"
+    ],
+    [
+     "EJE 232",
+     "Conexión entre Eje 211 (Bajo Paso Superior Dm. 32+300) y Ruta F-30-E (Retorno a nivel)",
+     "Incorporación de Eje que permite retornar a nivel, desde el Eje 211 (bajo la estructura del Paso Superior Dm. 32+300) a la Ruta F-30-E, con dirección al Norte del By Pass Puchuncaví, abarca una longitud aproximada de 39 metros.",
+     "2.361,31"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

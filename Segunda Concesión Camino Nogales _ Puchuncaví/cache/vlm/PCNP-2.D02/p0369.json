@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 369,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 461,
+ "segundos": 6.9,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 292,
+ "frac_rara_vlm": 0.046,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "el promedio mensual de la disponibilidad de la vía, de todos los kilómetros fijo, sea, al\nmenos, un 97,0%.\n\nIndicador 1 [I1]: porcentaje mensual de disponibilidad de la vía [VIA].\n\nPara determinar el indicador 1 se define como vía al conjunto de las calzadas expresas de\nla concesión, dependiendo del sector del camino, pudiendo ser calzada simple o doble\ncalzada:\n\nSe entenderá como indisponibilidad de la vía, en los casos que se identifican en la\nsiguiente Tabla N° 39.\n\nTabla N° 39.: Nivel de Indisponibilidad de la Vía\n\n| | | N° de pistas obstruidas/calzada |\n| Tipo de Calzada | N° de Pista por sentido | 1 | 2 |\n| Simple | 1 | Alta | - |\n| Doble | 2 | Media | Alta |\n\nEl indicador será calculado por las siguientes ecuaciones:\n\nVIAm { VIAk =100% - sum e i=1 (FIAi,k + FIMi,k + FIBi,k) (1)\nVIA TOT = 1/n sum n k=1 VIAk (2)\n\ndonde:\n\nVIAm : Porcentaje mensual de disponibilidad de la vía\n\nVIAk : Porcentaje mensual de disponibilidad de la vía en el kilómetro k.\n\nVIATOT : Porcentaje mensual de disponibilidad total de la vía.\n\nFIAi,k : Corresponde al factor de indisponibilidad alta para el evento de\nindisponibilidad “i”, en el kilómetro fijo “k”.\n\nFIMi,k : Corresponde al factor de indisponibilidad media para el evento de\nindisponibilidad “i”, en el kilómetro fijo “k”.\n\nFIBi,k : Corresponde al factor de indisponibilidad baja para el evento de\nindisponibilidad “i”, en el kilómetro fijo “k”.\n\ni : Es el sub índice que representa el contador de los eventos.\n\nk : Es el sub índice que representa el contador de los kilómetros fijos.\n\ne : Número total de eventos de interrupción de la vía de nivel alto o"
+}

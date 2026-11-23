@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:19",
+ "costo": 0.000569,
+ "usage": {
+  "completion_tokens": 747,
+  "prompt_tokens": 4196,
+  "total_tokens": 4943,
+  "completion_tokens_details": {
+   "reasoning_tokens": 385
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.5,
+ "truncado": false,
+ "texto": "CONTRALORIA GENERAL\nTOMA DE RAZON\nNUEVA RECEPCION\nCon Oficio Nº\nDEPART. JURIDICO |  | \nDEP. T. R. Y REGISTRO |  | \nDEPART. CONTABIL. |  | \nSUB. DEP. C. CENTRAL |  | \nSUB. DEP. E. CUENTAS |  | \nSUB. DEP. C. P. Y BIENES NAC. |  | \nDEPART. AUDITORIA |  | \nDEPART. V. O. P., U y T. |  | \nSUB. DEP. MUNICIP. |  | \n |  | \nREFRENDACION\nREF. POR $ __________\nIMPUTAC. __________\nANOT. POR $ __________\nIMPUTAC. __________\n__________\nDEDUC DTO. __________\n |  | \nProceso N°: 16308446\nLUIS ELTON SANFUENTES\nDirector General de Concesiones\nde Obras Públicas (s)\nVíctor Neira Rivas\nJefe División de Construcción\nDirección General de Concesiones\nde Obras Públicas\nJAVIER SOTO MUÑOZ\nJefe División Jurídica (S)\nDirección General de Concesiones de Obras Públicas\nAlejandro González Bustamante\nJefe Departamento de Análisis de Contratos\nDirección General de Concesiones\nPágina 16 de 16\nTOMADO DE RAZÓN CON ALCANCE\nOficio: E311515/2023\nFecha: 14/02/2023\nJORGE ANDRES BERMUDEZ SOTO\nContralor General de la República"
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:11",
+ "costo": 0.000677,
+ "usage": {
+  "completion_tokens": 1286,
+  "prompt_tokens": 4196,
+  "total_tokens": 5482,
+  "completion_tokens_details": {
+   "reasoning_tokens": 685
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.5,
+ "truncado": false,
+ "texto": "3.2.2      TRAMO DE LICITACIÓN B - FACTOR DE SUBSIDIO (S)\n\nEl valor del Factor de Subsidio (S) que postule el Licitante o Grupo Licitante en su Oferta\nEconómica deberá ser mayor a cero y menor o igual a 1,000 (0,000 < S ≤ 1,000). El valor del\nITC en este caso se calculará de la siguiente forma:\n\nITC = (8.774.500 – 1.047.930 x S)\n\n3.3      EVALUACIÓN DE LAS OFERTAS ECONÓMICAS\n\nPara efecto de la evaluación de las Ofertas Económicas, el Puntaje P (i) se calculará como\nsigue:\n\n•     Si el Licitante o Grupo Licitante presenta su Oferta en el Tramo A indicado en el artículo\n3.2.1 de las presentes Bases de Licitación, entonces:\n\nP(i) = 1 – ITC (i) / 8.774.500\n\n•     Si el Licitante o Grupo Licitante presenta su Oferta en el Tramo B indicado en el artículo\n3.2.2 de las presentes Bases de Licitación, entonces:\n\nP (i) = – S (i)\n\nDonde:\n\nP (i)     : Es el puntaje obtenido por el Licitante o Grupo Licitante (i).\n\nITC (i)   : Corresponde al monto de los Ingresos Totales de la Concesión (ITC) que postule\nobtener el Licitante o Grupo Licitante (i), sin decimales.\n\nS (i)     : Corresponde al Factor de Subsidio (S) que postule el Licitante o Grupo Licitante (i)\nen su Oferta Económica, con tres decimales.\n\n3.4      ADJUDICACIÓN\n\nLa Concesión se adjudicará a aquel Licitante o Grupo Licitante que postule su Oferta\nEconómica en el Tramo de Licitación A indicado en el artículo 3.2.1 de las presentes Bases de\nLicitación y cuyo puntaje P(i), correspondiente al Tramo de Licitación A calculado conforme\nal procedimiento establecido en el artículo 3.3 de las presentes Bases de Licitación, haya\nresultado mayor.\n\nEn el caso que ningún Licitante o Grupo Licitante haya presentado su Oferta Económica en el\nTramo de Licitación A, la Concesión se adjudicará a aquel Licitante o Grupo Licitante que\npostule en el Tramo de Licitación B indicado en el artículo 3.2.2 de las presentes Bases de\nLicitación y cuyo puntaje P(i) correspondiente al Tramo de Licitación B calculado conforme\nal procedimiento establecido en el artículo 3.3 de las presentes Bases de Licitación, haya\nresultado mayor."
+}

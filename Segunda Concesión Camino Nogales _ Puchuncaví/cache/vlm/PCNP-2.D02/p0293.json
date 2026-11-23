@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 293,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 490,
+ "segundos": 5.8,
+ "fecha": "2026-11-23 13:08",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 337,
+ "frac_rara_vlm": 0.015,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "Cada actividad de mantenimiento que se lleve a cabo en el sistema deberá ser controlada a\ntravés de algún mecanismo de informes de problemas en el Sistema de Cobro de Peaje y el\nservicio de Gestión de Tráfico. Los informes de falla deberán contener datos mínimos como\nlos que se detallan a continuación y sin ser exhaustivo:\n\n• Número correlativo del informe.\n\n• Fecha y hora de falla.\n\n• Lugar de la emergencia.\n\n• Impacto en el sistema.\n\n• Tipo de falla.\n\n• Equipos involucrados.\n\n• Descripción de la falla.\n\n• Descripción de la reparación.\n\n• Fecha y hora de la reparación.\n\n• Repuestos ocupados.\n\n• Tiempo involucrado.\n\nSe deberá considerar en el plan la obligación de programar labores de mantenimiento\npreventivo de acuerdo a la experiencia y recomendaciones de los fabricantes. Las\nprogramaciones de mantenimiento deberán ser ajustadas periódicamente de acuerdo al\nhistorial propio que empiece a generar el Sistema de Cobro de Peaje.\n\nAsimismo, deberá considerar la gestión de inventario de todas las piezas y partes que se\nencuentran en bodega y en reparación. Dicho inventario deberá estar actualizado cada semana,\ny tendrá que estar disponible permanentemente junto a los registros de atenciones de\nemergencia y programas de atención preventiva, para cuando el MOP lo requiera.\n\nSerá responsabilidad del Concesionario realizar las mantenciones al Sistema de Cobro de\nPeaje, de acuerdo a las necesidades del sistema, a su entero cargo y costo y en los tiempos\nrequeridos en los artículos 2.2.3.13 y 2.4.3.1.9, ambos de las presentes Bases de Licitación.\n\n2.2.4 SISTEMA PARA LA CONSTATACIÓN DEL NIVEL DE\nSERVICIO (SIC-NS)\n\nLa constatación y control del Nivel de Servicio de la Concesión será apoyada por un Sistema\nde Información para la Constatación de los Niveles de Servicio, en adelante “SIC-NS”, cuyas\nespecificaciones técnicas y funcionales se encuentran descritas en el Anexo Nº 4 de las\npresentes Bases de Licitación.\n\nEl Sistema SIC-NS es un bien afecto a la Concesión de acuerdo a lo dispuesto en el artículo 15\nde la Ley de Concesiones de Obras Públicas."
+}

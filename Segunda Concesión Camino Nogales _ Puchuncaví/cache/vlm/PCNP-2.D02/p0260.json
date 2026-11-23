@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 260,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 766,
+ "segundos": 7.1,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 509,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "2.2.3.5.2 CONFIGURACIÓN DEL SISTEMA DE COBRO DE PEAJE\n\nLa transacción básica originada en la comunicación entre el TAG o Transponder, instalado a\nbordo de un vehículo que circula por cualquier Punto de Cobro, y las antenas fijas del mismo,\ndebe cumplir con lo establecido en el documento ST1 - Sistemas de Cobro Electrónico y Otras\nAplicaciones: “Especificación para la Interoperabilidad en la Transacción Antena-\nTransponder” y en el documento ST2 - Sistemas de Cobro Electrónico y Otras Aplicaciones:\n“Pruebas de Conformidad con la Especificación para la Interoperabilidad en la Transacción\nAntena - Transponder”. Asimismo, las condiciones y manejo de las claves de seguridad\ndeberán cumplir con lo establecido en los documentos ST3 - Sistemas de Cobro Electrónico y\nOtras Aplicaciones: “Gestión de Claves de Seguridad” y ST6 - Sistemas de Cobro Electrónico\ny Otras Aplicaciones: “Generación de Claves Maestras. Interfaz de Exportación de Claves”.\nPor otro lado, tanto la transacción que se genere en un Punto de Cobro, producto del paso de\nun vehículo, como el conjunto de parámetros mínimos de información, que debe\nnecesariamente estar presente en los registros transaccionales en cada uno de los diferentes\nPuntos de Cobro y niveles de la Tecnología de Cobro de Peaje Electrónico, deberán estar de\nacuerdo con lo establecido en el documento ST4 - Sistemas de Cobro Electrónico y Otras\nAplicaciones: “Especificación para los Parámetros Mínimos de la Transacción de\nInteroperabilidad”. En relación a los datos y estructura de información con el RNUT (Registro\nNacional de Usuario de Telepeaje) deberán regirse por lo establecido en el documento ST5 -\nSistemas de Cobro Electrónico y Otras Aplicaciones: “Especificaciones Registro Nacional de\nUsuarios de Telepeaje”.\n\nEl Sistema de Comunicaciones deberá asegurar la integridad de las transacciones,\nmanteniendo un alto grado de confiabilidad y disponibilidad.\n\nTodos los Puntos de Cobro deberán considerarse del tipo “Identificación Automática de\nVehículos”, sin detención. Cada Punto de Cobro deberá estar provisto de equipos para el cobro\nde peaje electrónico y de cámaras de fiscalización de infracciones para la grabación\nautomática de las placas de patente de los posibles infractores, permitiendo el paso sin\ndetención ni restricción de velocidad. En forma similar, el sistema deberá ser capaz de obtener\nla información en forma correcta y fidedigna en caso de congestión en cualquier Punto de\nCobro por causas de incidentes u otro.\n\nEl método de trabajo de cada Punto de Cobro deberá considerar lo siguiente:\n\n• El equipo de Identificación Automática de Vehículos (AVI) interroga al TAG o\nTransponder cuando éste pasa por el (los) Puntos de Cobro.\n• El detector/clasificador de vehículos determina la categoría.\n• La categoría es comparada con la asociada al TAG o Transponder, para verificar si el tipo\nde TAG o Transponder es el correcto para el vehículo en que está instalado.\n• Adicionalmente la identificación del TAG o Transponder es cotejada para determinar si éste\ncorresponde a un TAG homologado, es decir, que cumple con las especificaciones técnicas\ndel documento ST2 - Sistemas de Cobro Electrónico y Otras Aplicaciones: “Pruebas de\nConformidad con la Especificación para la Interoperabilidad en la Transacción Antena -\nTransponder”."
+}

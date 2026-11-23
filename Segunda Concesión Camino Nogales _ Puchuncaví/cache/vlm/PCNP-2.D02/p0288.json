@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 288,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 520,
+ "segundos": 7.2,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 368,
+ "frac_rara_vlm": 0.016,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "El sistema de comunicaciones deberá ser un elemento integrador de todos los requerimientos\nde comunicaciones de los diferentes sistemas y subsistemas. La solución deberá considerar el\ntransporte de información entre los Puntos de Cobro, o teléfonos S.O.S. y el Centro de\nOperaciones, satisfaciendo las necesidades de datos, video y voz.\n\nLa red deberá posibilitar comunicaciones de alta velocidad, con disponibilidad para todos los\ntipos de información, incluyendo, sin ser exhaustivo:\n\n• Los datos de transacciones electrónicas.\n\n• Imágenes de las transacciones.\n\n• Comunicación entre aplicaciones del Centro de Operaciones y los Puntos de Cobro.\n\n• Transferencia de archivos de datos.\n\n• Administración remota de los Puntos de Cobro.\n\n• Video de las cámaras de vigilancia contínua.\n\n• Voz.\n\n• Citofonía de emergencia o teléfonos S.O.S.\n\nSerá responsabilidad del Concesionario dimensionar las labores del Sistema de\nComunicaciones y elementos necesarios para la realización de todas sus funcionalidades,\nactuales y durante toda la concesión, además de su implementación a su entero cargo y costo.\n\n2.2.3.12.2 TOPOLOGÍA\n\nLa red debe ser de alta velocidad. El recorrido de las comunicaciones deberá viajar por el\nmismo camino físico interconectando los nodos, considerados para concentrar los servicios de\ndatos de los Puntos de Cobro y del sistema de citofonía de emergencia.\n\nCada nodo deberá tener sus propios circuitos de voz, así como también proporcionar la\ninterfaz a los equipos de llamados de emergencia con la red principal de comunicaciones. Los\ncircuitos de video de los Puntos de Cobro se deberán interconectar directamente con el\nServidor de Puntos de Cobro. Con una red de 100 Mbps mínimo para transportar las imágenes\ndel subsistema de infracciones junto con los datos de transacciones del subsistema de\nidentificación automática de vehículos al Centro de Operaciones. Toda la comunicación de los\nPuntos de Cobros se deberá realizar a través de este medio.\n\nPara los requerimientos de video se deberá considerar un ancho de banda, que brinde una\ncalidad similar o superior al video HD (High Definition). Adicionalmente, las cámaras de\nvideo tendrán en su mayoría capacidades para efectuar funciones de giro, inclinación y\nacercamiento real (pan/tilt/zoom=PTZ).\n\nLa red deberá considerar que interconectará todas las redes locales de los Puntos de Cobro con\nla red del Centro de Operaciones.\n\n283"
+}

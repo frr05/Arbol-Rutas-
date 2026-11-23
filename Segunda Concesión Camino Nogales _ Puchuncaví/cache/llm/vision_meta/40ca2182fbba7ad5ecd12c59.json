@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:09",
+ "costo": 0.000731,
+ "usage": {
+  "completion_tokens": 1559,
+  "prompt_tokens": 4196,
+  "total_tokens": 5755,
+  "completion_tokens_details": {
+   "reasoning_tokens": 787
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.4,
+ "truncado": false,
+ "texto": "medición. La constatación también podrá realizarse mediante equipo de alto\nrendimiento o bien equipo topográfico.\n\n8. Fricción por pista: se constatará con equipo SCRIM, de acuerdo al método descrito en\nel tópico 8.502.17 del MC-V8, con valores promedio cada 200 metros-pista.\nAlternativamente se podrá usar el equipo Grip Tester u otro validado por la Dirección\nde Vialidad, expresando sus valores en unidades SFC correlacionado con el SCRIM,\nque en este caso se considera como el equipo patrón. Cuando el Inspector Fiscal lleve\na cabo mediciones de fricción, informará a la Concesionaria, con al menos 48 horas\nde anticipación, sobre los lugares donde realizará las mediciones.\n\n9. Macrotextura: se medirá con el método ensayo del círculo de arena, definido en el\ntópico 8.502.14 del MC - V8. Los valores del círculo de arena serán representativos\nde un cuarto del sector homogéneo o del kilómetro según corresponda.\nAlternativamente podrán usarse equipos perfilométricos, de acuerdo al método\nestablecido en el tópico 8.502.15 del MC - V8, para los cuales la Sociedad\nConcesionaria propondrá un método de correlación de los valores con el\nprocedimiento del círculo de arena, el cual debe ser validado por el Inspector Fiscal.\n\n10. Baches cerrados en pista de hormigón: inspección visual.\n\n11. Separación de berma: se constatará colocando una regla horizontal sobre la berma y\nla calzada, y se medirá su separación en milímetros.\n\n12. Descenso de berma (unión calzada - berma): se constatará colocando una regla\nhorizontal sobre la calzada y se medirá la altura con otra regla vertical dispuesta a 15\ncm de la unión berma-calzada en una zona de la berma cuya superficie esté ausente\nde deterioros o elementos que alteren la medición. Se medirá con una precisión al\nmilímetro.\n\n13. Desnivel de berma (unión berma - sobre ancho de plataforma): se constatará\ncolocando una regla horizontal sobre la berma y se medirá la altura con otra regla\nvertical dispuesta a 15 cm de la unión berma-terreno natural en una zona del terreno\nnatural cuya superficie no altere la medición. Se medirá con una precisión al\nmilímetro.\n\n14. Escalonamiento en veredas o pasillos (incluye áreas de pérdida de material, número\nde trozos, depresión o levantamiento, ancho de grietas y ancho de juntas, en veredas o\npasillos): se constatará a través de inspección visual, regla y cinta métrica. En el caso\nde área con pérdida de material o saltaduras, se circunscribirá un rectángulo y se\nmedirá sus lados con cinta métrica, para el cálculo de su superficie.\n\nMediciones del Concesionario: con la finalidad de asegurar el cumplimiento del estándar de\nservicio establecido para la componente 1: Pavimentos, el Concesionario deberá realizar\nanualmente a su entero cargo, costo y responsabilidad, durante todo el período de concesión,\nlas mediciones pertinentes, sin perjuicio de aquellas mediciones adicionales que deberá\nrealizar ante incumplimientos detectados. Para efectuar dichas mediciones el Concesionario\ndeberá contratar estos servicios a organismos, laboratorios u otras entidades, las que a su vez\ndeberán contar con la aprobación del Inspector Fiscal, quien podrá supervisar las mediciones\nque estime pertinentes.\n\n347"
+}

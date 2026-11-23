@@ -1,0 +1,51 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 124,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla Nº 4: Plazos máximos de entrega de Proyectos de Ingeniería de Detalle(1)",
+   "encabezados": [
+    "Sector",
+    "Subsector",
+    "Plazo Máximo de entrega Proyecto Vial (meses)",
+    "Plazo Máximo de entrega otros Proyectos (meses)"
+   ],
+   "filas": [
+    [
+     "Sector 1 (Ruta F-20)",
+     "Ruta 5 Norte-Plaza Peaje",
+     "10",
+     "14"
+    ],
+    [
+     "Sector 1 (Ruta F-20)",
+     "Plaza Peaje-Fin Cuesta",
+     "9",
+     "12"
+    ],
+    [
+     "Sector 1 (Ruta F-20)",
+     "Fin Cuesta-Fin Concesión Actual",
+     "8",
+     "10"
+    ],
+    [
+     "Sector 2 (By Pass a Ruta F 30E)",
+     "By Pass Puchuncaví",
+     "8",
+     "10"
+    ],
+    [
+     "Sector 3 (Variante Ventanas)",
+     "Variante Ventanas",
+     "8",
+     "10"
+    ]
+   ],
+   "notas": "Nota: (1) Estos Proyectos de Ingeniería de Detalle corresponden a todas las obras incluidas en las presentes Bases de Licitación, en los Antecedentes Referenciales y/o en los Anteproyectos Alternativos que forman parte de la Oferta Técnica."
+  }
+ ]
+}

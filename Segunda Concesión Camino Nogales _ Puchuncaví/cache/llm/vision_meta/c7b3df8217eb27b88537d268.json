@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:05",
+ "costo": 0.000553,
+ "usage": {
+  "completion_tokens": 665,
+  "prompt_tokens": 4196,
+  "total_tokens": 4861,
+  "completion_tokens_details": {
+   "reasoning_tokens": 230
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.8,
+ "truncado": false,
+ "texto": "1.14.8      TARIFAS A COBRAR AL USUARIO\n\nLa tarifa a cobrar por tipo de vehículo, sentido y horario, será determinada, desde la Puesta en\nServicio Provisoria de la Fase 1 y  a partir de la Puesta en Servicio Provisoria de la Fase 2, de\nla siguiente manera:\n\nDurante la Fase 1 de la Etapa de Explotación (Peaje Manual), se considera el Punto de Cobro\nde la actual Concesión, la definición de la tarifa máxima a cobrar será determinada de la\nsiguiente forma;\n\nT_c ≤ FRAC ( T_t * F_v * λ_v )\n\nDurante la Fase 2 de la Etapa de Explotación (Free Flow y Peaje Manual), se consideran los\ncuatro Puntos de Cobro, descritos en el artículo 1.13 de las presentes Bases de Licitación, la\ndefinición de la tarifa máxima a cobrar para cada uno de ellos, será determinada de la\nsiguiente forma;\n\nTroncal 1; Punto de Cobro 1 (PC1); emplazado en Nogales Puchuncaví, Dm 6.500 aproximadamente. | T_C, PC1 ≤ FRAC ( T_t * F_v * λ_v )\nTroncal 2; Punto de Cobro 2 (PC2); emplazado en By Pass Puchuncaví, Dm 29.600 aproximadamente. | T_C, PC2 ≤ FRAC (0,26 * T_t * F_v * λ_v )\nTroncal 3; Punto de Cobro 3 (PC3); emplazado en Variante Ventanas, Dm 55.000 aproximadamente. | T_C, PC3 ≤ FRAC (0,16 * T_t * F_v * λ_v )\nTroncal 4; Punto de Cobro 4 (PC4); emplazado en Variante Ventanas, Dm 59.900 aproximadamente. | T_C, PC4 ≤ FRAC (0,16 * T_t * F_v * λ_v )\n\n186"
+}

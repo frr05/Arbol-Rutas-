@@ -1,0 +1,106 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 190,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla Nº 12: Factor de Tarifas para cada Tipo de Vehículo para Fase 1 y Fase 2 de la Etapa de Explotación (1)",
+   "encabezados": [
+    "Tipo de Vehículo (V)",
+    "Clase de Vehículo",
+    "Factor (Fv)"
+   ],
+   "filas": [
+    [
+     "1",
+     "Autos y camionetas",
+     "1,0"
+    ],
+    [
+     "2",
+     "Camionetas doble rueda trasera y/o camionetas con remolque",
+     "1,5"
+    ],
+    [
+     "3",
+     "Camiones de 2 ejes",
+     "2,2"
+    ],
+    [
+     "4",
+     "Camiones de más de 2 ejes",
+     "3,8"
+    ],
+    [
+     "5",
+     "Buses de 2 ejes",
+     "2,0"
+    ],
+    [
+     "6",
+     "Buses de más de 2 ejes",
+     "3,0"
+    ],
+    [
+     "7",
+     "Motos y motonetas",
+     "0,4"
+    ]
+   ],
+   "notas": "(1) En la vía concesionada regirán las normas de dimensiones máximas de los vehículos establecidos para los caminos públicos contenidas en la Resolución Nº1 de 1995 del MTT y sus modificaciones, que Establece Dimensiones Máximas a los Vehículos que indica."
+  },
+  {
+   "titulo": "Tabla Nº 13: Factor de Tarifas por Periodo para la Fase 1 y Fase 2 de la Etapa de Explotación",
+   "encabezados": [
+    "TARIFAS",
+    "Tipo de Vehículo (V) según tabla Nº8",
+    "Factor por Período (λv)"
+   ],
+   "filas": [
+    [
+     "Tarifa Base Normal (TBN)",
+     "Para todo tipo de vehículo",
+     "1,0"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "1",
+     "2,0"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "2",
+     "2,0"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "3",
+     "3,0"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "4",
+     "2,5"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "5",
+     "2,0"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "6",
+     "2,0"
+    ],
+    [
+     "Tarifa Base Punta (TBP)",
+     "7",
+     "2,0"
+    ]
+   ],
+   "notas": "Nota: λv corresponde al Factor por período de las ecuaciones empleadas en el artículo 1.14.8 de las presentes Bases de Licitación."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:15",
+ "costo": 0.00061,
+ "usage": {
+  "completion_tokens": 952,
+  "prompt_tokens": 4196,
+  "total_tokens": 5148,
+  "completion_tokens_details": {
+   "reasoning_tokens": 136
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.3,
+ "truncado": false,
+ "texto": "- Durante la Fase 1 de la Etapa de Explotación (Peaje Manual), se considera el Punto de Cobro de la actual Concesión, la definición de la tarifa máxima a cobrar será determinada de la siguiente forma:\n\nT_c ≤ FRAC ( T_t * F_v * λ_v )\n\n- Durante la Fase 2 de la Etapa de Explotación (Free Flow y Peaje Manual), se consideran los cuatro Puntos de Cobro, descritos en el artículo 1.13 de las Bases de Licitación, la definición de la tarifa máxima a cobrar para cada uno de ellos, será determinada de la siguiente forma:\n\nTroncal 1; Punto de Cobro 1 (PC1); emplazado en Nogales Puchuncaví, Dm 6.500 aproximadamente. | T_C, PC1 ≤ FRAC ( T_t * F_v * λ_v )\nTroncal 2; Punto de Cobro 2 (PC2); emplazado en By Pass Puchuncaví, Dm 29.600 aproximadamente. | T_C, PC2 ≤ FRAC (0,26 * T_t * F_v * λ_v )\nTroncal 3; Punto de Cobro 3 (PC3); emplazado en Variante Ventanas, Dm 55.000 aproximadamente. | T_C, PC3 ≤ FRAC (0,16 * T_t * F_v * λ_v )\nTroncal 4; Punto de Cobro 4 (PC4); emplazado en Variante Ventanas, Dm 59.900 aproximadamente. | T_C, PC4 ≤ FRAC (0,16 * T_t * F_v * λ_v )\n\nDonde,\n\nT_C, PC1 : Tarifa a cobrar al usuario en pesos ($), en el Troncal 1 (PC1) para el tipo de vehículo \"V\", de acuerdo a la Tabla \"Clasificación Según Tipo de Vehículo para la Fase 2 de la Etapa de Explotación\". Deberá ser redondeada a su entero superior más cercano para el caso que la fracción sea igual o superior a cinco décimas, o a su entero inferior más cercano para el caso que la fracción sea menor a cinco décimas.\n\nT_C, PC2 : Tarifa a cobrar al usuario en pesos ($), en el Troncal 2 (PC2) para el tipo de vehículo \"V\", de acuerdo a la Tabla \"Clasificación Según Tipo de Vehículo para la Fase 2 de la Etapa de Explotación\". Deberá ser redondeada a su entero superior más cercano para el caso que la fracción sea igual o superior a cinco décimas, o a su entero inferior más cercano para el caso que la fracción sea menor a cinco décimas.\n\nT_C, PC3 : Tarifa a cobrar al usuario en pesos ($), en el Troncal 3 (PC3) para el tipo de vehículo \"V\", de acuerdo a la Tabla \"Clasificación Según Tipo de Vehículo para la Fase 2 de la Etapa de Explotación\". Deberá ser redondeada a su entero superior más cercano para el caso que la fracción sea igual o superior a cinco décimas, o a su entero inferior más cercano para el caso que la fracción sea menor a cinco décimas.\n\nT_C, PC4 : Tarifa a cobrar al usuario en pesos ($), en el Troncal 4 (PC4) para el tipo de vehículo \"V\", de acuerdo a la Tabla \"Clasificación Según Tipo de Vehículo para la Fase 2 de la Etapa de Explotación\". Deberá ser redondeada a su entero superior más cercano para el caso que la fracción sea igual o superior a cinco décimas, o a su entero inferior más cercano para el caso que la fracción sea menor a cinco décimas.\n\nT_t: Tarifa determinada de acuerdo a lo señalado en el artículo 1.14.4 de las Bases de\n\n21"
+}

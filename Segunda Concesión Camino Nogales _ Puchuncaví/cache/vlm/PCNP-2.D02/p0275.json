@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 275,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 622,
+ "segundos": 7.1,
+ "fecha": "2026-11-23 13:07",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 456,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "En definitiva, el sistema diseñado deberá estar dotado de todas las herramientas y\nprocedimientos necesarios para realizar auditorías del sistema y su información en forma total\ny completa.\n\nEl Centro de Operaciones podrá ser auditado completamente por el MOP y la Sociedad\nConcesionaria deberá incorporar en sus sistemas, las herramientas para hacer factible dicha\nauditoría.\n\n2.2.3.7.10 PROCESAMIENTO DE INFRACCIONES\n\nUna vez capturada una posible infracción en el o los Puntos de Cobro, deberá ser procesada a\nNivel Central. Asimismo, una vez que los datos han llegado a la estación de trabajo de\ninfracciones, un operador deberá contar con varias opciones para la revisión y/o el\nprocesamiento preliminar de la posible infracción. Adicionalmente a la imagen, la transacción\nde la posible infracción deberá contener datos mínimos, tales como Punto de Cobro, número\nde pista, número de cámara, nombre del lugar, fecha, hora y tipo de infracción, etc.\n\nEl formato de los archivos de las imágenes deberá ser de tipo estándar. Adicionalmente,\ndeberá garantizar que la imagen capturada y comunicada al Centro de Operaciones no se\npueda manipular. Los datos de las imágenes deben asegurarse contra cualquier intento de\nfraude. Se podrá, para estos efectos, utilizar técnicas de encriptación de datos a través de un\nalgoritmo u otro sistema de protección. También se deberá asegurar que tanto las imágenes\ncomo los datos de la transacción de la infracción no puedan ser confundidos cuando se\ncombinen ambos.\n\nEl software de revisión de imágenes deberá estar provisto de características de seguridad que\nno permitan la modificación de estos archivos. Cada una de las estaciones de trabajo deberá\npermitir el procesamiento adicional de las imágenes y datos de la infracción. El operador sólo\npodrá activar una aplicación en la estación de trabajo bajo la utilización de una contraseña. En\nla pantalla de la aplicación deberá aparecer una serie de imágenes y datos. En el caso en que la\nplaca no fuera leída automáticamente, o que el porcentaje de confiabilidad de lectura del OCR\nse encuentre bajo lo establecido, el operador, deberá disponer de herramientas de\nprocesamiento de imágenes para mejorar la visibilidad de la placa patente. Una vez\nidentificada y leída la placa patente en forma visual, el operador deberá ingresar dicha lectura\nal sistema o indicar que es imposible su reconocimiento.\n\nEl subsistema deberá contener algoritmos que permitan identificar al infractor de acuerdo al\nviaje realizado, minimizando la posibilidad de reconocimiento de los infractores. Además, el\noperador deberá tener la opción de insertar información adicional en la transacción de\ninfracción.\n\nEl proceso deberá terminar cuando el operador de la estación de trabajo indique que la\ninformación debe ser almacenada. Todas las herramientas y algoritmos necesarios para los\nprocesos manuales y automáticos deberán ser provistos y detallados por la Sociedad\nConcesionaria."
+}

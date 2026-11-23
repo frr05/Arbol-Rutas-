@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000562,
+ "usage": {
+  "completion_tokens": 607,
+  "prompt_tokens": 4410,
+  "total_tokens": 5017,
+  "completion_tokens_details": {
+   "reasoning_tokens": 264
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.9,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"Sector\", \"Subsector\", \"Ubicaci\\u00f3n / Dm inicio- Dm final (Aprox.)\", \"Principales Obras\"], \"filas\": [[\"1\", \"Fin de Cuesta-Fin Concesi\\u00f3n Actual (enlace Puchuncav\\u00ed, cruce con F30E)\", \"19.000 \\u2013 25.840\", \"\\u2022 Sector en doble calzada de dos pistas por sentido con un tramo en calzada bidireccional. \\u2022 Rectificaciones geom\\u00e9tricas del trazado existente. \\u2022 Enlace Ruta F190 y sus respectivas calles locales de conexi\\u00f3n. \\u2022 Plaza de pesaje. \\u2022 Nuevos puentes Estero Puchuncav\\u00ed.\"], [\"2\", \"By Pass Puchuncav\\u00ed\", \"25.840 \\u2013 32.975\", \"\\u2022 Redise\\u00f1o de enlace Puchuncav\\u00ed. \\u2022 By Pass de Puchuncav\\u00ed (doble calzada de dos pistas por sentido).\"], [\"3\", \"Variante Ventanas\", \"52.500 \\u2013 61.000 (*)\", \"\\u2022 Variante Ventanas (en Calzada bidireccional)\"]], \"notas\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}]}"
+}

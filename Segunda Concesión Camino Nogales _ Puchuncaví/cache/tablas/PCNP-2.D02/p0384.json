@@ -1,0 +1,31 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 384,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 49.: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V CIE] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE6]"
+   ],
+   "filas": [
+    [
+     "CIE ≥ 98,0",
+     "100%"
+    ],
+    [
+     "95,0 ≤ CIE < 98,0",
+     "CIE"
+    ],
+    [
+     "CIE < 95,0",
+     "0%"
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

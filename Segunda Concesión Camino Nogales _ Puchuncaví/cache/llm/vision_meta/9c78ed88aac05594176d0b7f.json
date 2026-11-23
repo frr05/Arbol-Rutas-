@@ -1,0 +1,21 @@
+{
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:29",
+ "costo": 0.000503,
+ "usage": {
+  "completion_tokens": 309,
+  "prompt_tokens": 4410,
+  "total_tokens": 4719,
+  "completion_tokens_details": {
+   "reasoning_tokens": 38
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 369
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.4,
+ "truncado": false,
+ "texto": "{\"tablas\": [{\"titulo\": null, \"encabezados\": [\"ÍTEM\", \"DESIGNACIÓN\", \"UNID.\", \"P.U. (UF)\"], \"filas\": [[\"801-2\", \"Pernos Para Sostenimiento De Rocas (Activos)\", \"N°\", \"6,36\"], [\"801-3\", \"Mallas De Refuerzo\", \"M²\", \"0,313\"], [\"801-4\", \"Marcos Metálicos\", \"KG\", \"0,07\"], [\"802-1\", \"Inyecciones De Relleno De Clave\", \"M³\", \"16,05\"], [\"802-2\", \"Perforaciones Para Inyecciones De Consolidación\", \"M\", \"1,2\"], [\"802-3\", \"Conexiones Para Inyecciones De Consolidación\", \"N°\", \"0,8\"], [\"802-4\", \"Inyecciones De Consolidación\", \"M³\", \"19,13\"], [\"803-1\", \"Modificación Altura Cámaras De Inspección\", \"N°\", \"17,25\"], [\"803-2\", \"Tapas De Cámaras\", \"N°\", \"5,15\"]], \"notas\": null}]}"
+}

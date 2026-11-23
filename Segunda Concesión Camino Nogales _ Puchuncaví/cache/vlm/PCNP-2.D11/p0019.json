@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D11",
+ "pagina": 19,
+ "archivo": "2_adjudicacion/Decreto-de-Adjudicacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 814,
+ "segundos": 8.7,
+ "fecha": "2026-11-23 13:15",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 529,
+ "frac_rara_vlm": 0.003,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "De conformidad con lo establecido en el artículo 1.14.4 de las Bases de Licitación, se define la\nTarifa Base Máxima (T0) en pesos chilenos, como el monto máximo de la Tarifa Base Normal\n(TBN), que está autorizada a cobrar la Sociedad Concesionaria o el Adjudicatario, según\ncorresponda, a los Vehículos Tipo 1 señalados en la Tabla “Clasificación Según Tipo de Vehículo\npara la Fase 1 de la Etapa de Explotación”, que pasen por el Punto de Cobro autorizado, según\ncorresponda, a partir de la autorización de la Puesta en Servicio Provisoria de la Fase 1, de\nacuerdo a lo indicado en la letra A del artículo 1.10.1 de las Bases de Licitación.\n\nEl valor de la Tarifa Base Máxima (T0), que corresponde al cobro de peaje a ser aplicada en un\nSistema de Cobro por Derecho a Paso en un sentido, expresado en pesos chilenos de 31 de\ndiciembre del 2013, que regirá a partir de la Puesta en Servicio Provisoria de la Fase 1, se indica\nen la Tabla siguiente:\n\nTabla: Tarifa Base Máxima afecta a Cobro\nUbicación | Tarifa Base Máxima T0 ($)\nTroncal I Dm 6.500 | 1.150\n\nEl valor de la Tarifa Base Máxima se reajustará a partir del 1º de enero de cada año de explotación\no cada vez que se compruebe una inflación acumulada desde la última revisión tarifaria igual o\nsuperior al 15%. En este último caso la Tarifa Base Máxima se reajustará en un valor igual a dicha\ninflación acumulada.\n\nA partir de la Puesta en Servicio Provisoria de la Fase 1 hasta la extinción de la concesión, para el\ncálculo de la Tarifa Base Máxima reajustada se usará la siguiente expresión:\n\nTt=Tt-1×(1+IPCt-1)\n\nDonde,\n\nt : Año calendario de explotación contabilizado desde el 1º de enero\ndel año de la Puesta en Servicio Provisoria de la Fase 1.\n\nT0 : Tarifa Base Máxima de acuerdo a Tabla “Tarifa Base Máxima\nafecta a Cobro”.\n\nTt : Tarifa Base Máxima expresada en pesos chilenos en el período t.\n\nTt-1 : Es la Tarifa Base Máxima, determinada para el período\ninmediatamente anterior al año t, en pesos, redondeada a su\nentero superior más cercano.\n\nIPC0 : Corresponde a la variación del Índice de Precios al Consumidor\ncobertura nacional entre el 1º de enero del año 2014 y el 31 de\ndiciembre del año anterior al inicio de la Puesta en Servicio\nProvisoria de la Fase 1, en fracción, publicado por el Instituto\nNacional de Estadísticas (INE).\n\nIPCt-1 : Para valores de “t” mayores que “1”, es la variación del Índice de\nPrecios al Consumidor cobertura nacional entre la fecha del IPC\nconsiderada para el último reajuste y el 30 de noviembre del año\nt-1 de explotación de la Concesión, en fracción, publicado por el\nInstituto Nacional de Estadísticas (INE). En caso que dicho\nindicador deje de existir como índice relevante de reajustabilidad\nde costos, se aplicará el mecanismo que lo reemplace.\n\nPara estos efectos, la Sociedad Concesionaria deberá informar el reajuste anual al Inspector Fiscal\ncon, a lo menos, 20 (veinte) días de anticipación al término de cada año calendario de operación,\nmediante carta indicando la tarifa que aplicará en el próximo período.\n\n19"
+}

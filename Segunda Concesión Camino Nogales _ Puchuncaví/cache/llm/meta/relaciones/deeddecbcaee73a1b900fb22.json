@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-23 13:34",
+ "costo": 0.000366,
+ "usage": {
+  "completion_tokens": 1047,
+  "prompt_tokens": 1562,
+  "total_tokens": 2609,
+  "completion_tokens_details": {
+   "reasoning_tokens": 876
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.6\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"El presente contrato regula el costo por el desempe\\u00f1o operacional, denominado CDO, que corresponde a un monto en UF que el concesionario deber\\u00e1 pagar al MOP cuando su desempe\\u00f1o operacional sea insuficiente,\", \"debe_decir\": \"El presente contrato regula el costo por el desempe\\u00f1o operacional, denominado CDO que corresponde a un monto en UF que se cargar\\u00e1 al Fondo al Desempe\\u00f1o Operacional cuando el desempe\\u00f1o operacional del Concesionario sea insuficiente\"}]}"
+}

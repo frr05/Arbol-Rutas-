@@ -1,0 +1,21 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 383,
+ "archivo": "1_licitacion/Bases-de-licitacion-RCNP.pdf",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "modelo_usado": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 1,
+ "dpi": 200,
+ "max_pixels": 1003520,
+ "tokens": 538,
+ "segundos": 7.4,
+ "fecha": "2026-11-23 13:10",
+ "motivos": "todas",
+ "calidad_ocr": null,
+ "n_palabras_vlm": 358,
+ "frac_rara_vlm": 0.005,
+ "similitud": null,
+ "truncado": false,
+ "texto_ocr": "",
+ "texto_vlm": "(web, presencial y telefónico), sean respondidas oportunamente, es decir, en un plazo\nmáximo de cinco (5) días hábiles.\n\nEl plazo es contado desde el día hábil siguiente al ingreso del reclamo en cualquiera de los\ncanales de comunicación del Concesionario, hasta el día en que el Concesionario envía\nuna respuesta por escrito a la dirección registrada en el reclamo. Si los reclamos no\nregistran dirección no serán contabilizados en el cálculo.\n\nIndicador 5 [I5]: porcentaje mensual de respuestas emitidas oportunamente [REO].\n\nEl indicador será calculado por la siguiente ecuación:\n\nREO = NREO / n5 x100\n\ndonde:\n\nNREO : Es el número de respuestas emitidas oportunamente durante el mes\n“j”.\n\nn5 : Es el número de reclamos efectuados por los usuarios a través de\nlos canales de comunicación con el Concesionario durante el mes\n“j”. Si el número de reclamos durante el mes “j” es 0 (cero),\nautomáticamente el nivel de cumplimiento del estándar de servicio\npara ese mes será 100%.\n\nEl resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará\n“valor del indicador REO” [V REO] y será expresado con un decimal. A partir del valor\nde este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del\nestándar de servicio.\n\nSi el valor del indicador calculado es igual o superior al 99,0%, entonces, el estándar de\nservicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del indicador\nes inferior al 99,0% el estándar de servicio se encuentra en un nivel de incumplimiento\ntomando el valor de 0%. En la siguiente Tabla N° 48 se detalla los valores que puede\nalcanzar el estándar de servicio.\n\nTabla N° 48.: Nivel de Cumplimiento del Estándar de Servicio\n\nValor del indicador [V REO] (%) | Nivel de cumplimiento del estándar de servicio [CE5]\nREO ≥ 99,0 | 100%\nREO < 99,0 | 0%\n\nMétodo de Constatación [MC5]: corresponde a los registros efectuados en la Bitácora\nque está definida como parte del SIC-NS según lo señalado en el Anexo N° 4 de las\npresentes Bases de Licitación. Para este caso se utilizará el registro de fecha de ingreso y\nrespuesta de reclamos."
+}

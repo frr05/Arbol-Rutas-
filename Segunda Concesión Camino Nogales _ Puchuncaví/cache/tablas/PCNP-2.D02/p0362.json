@@ -1,0 +1,49 @@
+{
+ "documento": "PCNP-2.D02",
+ "pagina": 362,
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "version_prompt": 2,
+ "fecha": "2026-11-23 13:28",
+ "tablas": [
+  {
+   "titulo": "Tabla N° 36.: Nivel de Cumplimiento del Estándar de Servicio",
+   "encabezados": [
+    "Valor del indicador [V CON] (%)",
+    "Nivel de cumplimiento del estándar de servicio [CE5]"
+   ],
+   "filas": [
+    [
+     "CON ≥ 99,8",
+     "100%"
+    ],
+    [
+     "99,5 ≤ CON < 99,8",
+     "50%"
+    ],
+    [
+     "CON < 99,5",
+     "0%"
+    ]
+   ],
+   "notas": null
+  },
+  {
+   "titulo": "Tabla N° 37.: Exigencias para la Integridad y Funcionalidad de los Sistemas de Citofonía de Emergencia",
+   "encabezados": [
+    "Ei",
+    "Exigencias",
+    "Exigencias",
+    "Consideraciones"
+   ],
+   "filas": [
+    [
+     "E1",
+     "Sistema de citofonía de emergencia",
+     "Íntegro",
+     "Todos los elementos que forman parte del sistema de citofonía de emergencia deberán estar presentes, de acuerdo a lo registrado en el SIG. Los elementos deben estar íntegros con todos sus elementos constitutivos correctamente instalados. Estos elementos no deben presentar saltaduras, óxido, rayados ni incisiones, deformaciones ni pérdidas de material. Todos los elementos deben estar limpios."
+    ]
+   ],
+   "notas": null
+  }
+ ]
+}

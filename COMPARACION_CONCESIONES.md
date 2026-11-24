@@ -1,6 +1,6 @@
 # Comparación entre concesiones
 
-Generado el 2026-11-24 11:40 con `python main.py metricas`. Una fila por concesión con `revision/metricas.json`; el tipo sale de `concesiones.csv` (editable). Tiempo y US$ acumulados de todas las corridas registradas. Detalle de cada concesión en su `revision/metricas.md`.
+Generado el 2026-11-24 11:57 con `python main.py metricas`. Una fila por concesión con `revision/metricas.json`; el tipo sale de `concesiones.csv` (editable). Tiempo y US$ acumulados de todas las corridas registradas. Detalle de cada concesión en su `revision/metricas.md`.
 
 ## interurbana · reforma: post reforma
 
@@ -12,7 +12,7 @@ Generado el 2026-11-24 11:40 con `python main.py metricas`. Una fila por concesi
 
 | Concesión | Estado | Docs | Págs. | Págs. visión | Nodos | Versiones | Modificados | Relaciones aplicadas / pendientes | % Spark / respaldo | Verificación | Tiempo (min) | min/100 págs. | US$ | US$/100 págs. |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|---:|
-| Concesión Ruta Interportuaria Talcahuano - Penco (RITP) | — | 14 | 486 | 486 | 2110 | 1993 | 71 | 97 / 3 | 99.5 / 0.5 | CON PROBLEMAS | 85.7 | 17.6 | 0.6226 | 0.1281 |
+| Concesión Ruta Interportuaria Talcahuano - Penco (RITP) | — | 14 | 486 | 486 | 2111 | 1994 | 71 | 97 / 3 | 99.5 / 0.5 | OK | 86.1 | 17.7 | 0.6235 | 0.1283 |
 | Primera Concesión Vial Rutas del Loa (LOA) | término anticipado | 10 | 686 | 686 | 3702 | 3924 | 223 | 521 / 19 | 98.8 / 1.2 | OK | 109.4 | 16.0 | 1.0797 | 0.1574 |
 
 ## urbana · reforma: post reforma
@@ -32,7 +32,7 @@ Generado el 2026-11-24 11:40 con `python main.py metricas`. Una fila por concesi
 | Concesión | Visión | Nodos | Árbol y salidas | Total |
 |---|---:|---:|---:|---:|
 | AVO | 20.8 | 13.9 | 0.3 | 34.9 |
-| RITP | 18.7 | 66.4 | 0.6 | 85.7 |
+| RITP | 19.0 | 66.5 | 0.6 | 86.1 |
 | CN | 77.3 | 36.2 | 0.3 | 113.8 |
 | LOA | 31.8 | 76.1 | 1.5 | 109.4 |
 | PCNP-2 | 29.8 | 10.6 | 0.1 | 40.5 |

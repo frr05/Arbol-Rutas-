@@ -53,7 +53,22 @@ Solo llamadas a la red (lo que salió de caché no cuenta). Detalle por modelo e
 | 2026-11-24 11:40 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-24 11:40 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-24 11:40 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
-| | **Total** | **85.7 min** | | **943** | **3,937,022** | **1,019,858** | **579,079** | **0.6226** |
+| 2026-11-24 11:56 | vlm | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | texto | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | tablas | 0.2 min | meta:muse-spark-1.3-contributor | 1 | 4,413 | 2,547 | 649 | 0.0010 |
+| 2026-11-24 11:56 | actos | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | bases | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | fragmentos | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | relaciones | 0.1 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | vincular | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:56 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:57 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:57 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:57 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| | **Total** | **86.1 min** | | **944** | **3,941,435** | **1,022,405** | **579,728** | **0.6235** |
 
 ## Por modelo
 
@@ -62,7 +77,7 @@ Solo llamadas a la red (lo que salió de caché no cuenta). Detalle por modelo e
 | deepseek/deepseek-v4-flash | 81 | 404,998 | 130,693 | 112,065 | 0.0715 |
 | deepseek/deepseek-v4.1-flash | 9 | 40,193 | 21,861 | 20,545 | 0.0165 |
 | dots-studio/dots-3-note-preview:free | 3 | 18,440 | 9,107 | 7,346 | 0.0000 |
-| meta:muse-spark-1.3-contributor | 728 | 3,161,309 | 675,205 | 265,660 | 0.4512 |
+| meta:muse-spark-1.3-contributor | 729 | 3,165,722 | 677,752 | 266,309 | 0.4521 |
 | nvidia/nemotron-3-ultra-550b-a55b:free | 3 | 17,450 | 17 | 17 | 0.0000 |
 | qwen/qwen3.7-flash | 69 | 277,339 | 169,379 | 160,094 | 0.0293 |
 | varios (qwen3.7-flash, deepseek-v4.1-flash, gratuitos) | 47 | 0 | 0 | 0 | 0.0453 |

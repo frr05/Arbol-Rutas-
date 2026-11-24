@@ -210,7 +210,8 @@ def palabras_ajenas(p: Proyecto, nodos: dict[str, dict], md: str) -> list[tuple[
             continue
         texto = re.sub(r"<!--.*?-->", " ", linea)
         texto = re.sub(r"</?[a-z]+[^>]*>", " ", texto).replace("&lt;", "<")   # etiquetas y "&lt;" de ensamblar
-        texto = re.sub(r"(?<!\\)\*\*.*?(?<!\\)\*\*|(?<!\\)\*[^*]+?(?<!\\)\*", " ", texto)
+        # rótulos en negrita o cursiva; un "\*" escapado dentro ("Restricción(\*)") no los cierra
+        texto = re.sub(r"(?<!\\)\*\*.*?(?<!\\)\*\*|(?<!\\)\*(?:\\\*|[^*])+?(?<!\\)\*", " ", texto)
         literal = {w.lower() for i in ids for v in nodos[i].get("versiones", []) for w in _RE_PALABRA.findall(v["texto"])}
         literal |= {w.lower() for i in ids for w in _RE_PALABRA.findall(nodos[i].get("titulo") or "")}
         salida += [(ids[0], w) for w in _RE_PALABRA.findall(texto)

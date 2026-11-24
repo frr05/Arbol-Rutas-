@@ -2412,38 +2412,64 @@ La duración máxima permitida para la Etapa de Construcción de la totalidad de
 
 > **Convenio complementario N°2 (2007-04-30), pág. 17:** ANEXO N°1: PRESUPUESTO DE LAS NUEVAS INVERSIONES Y GASTOS ASOCIADOS AL PRESENTE CONVENIO ITEM 2: CRONOGRAMA DE EJECUCION DE LAS OBRAS, INVERSIONES Y GASTOS SEÑALADOS EN EL ITEM 1 ITEM DESIGNACION OCT NOV DIC ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC EJECUTADO EN ETAPA DE CONSTRUCCION EJECUTADO EN ETAPA DE EXPLOTACION
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > \| OBRAS EJECUTADAS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> 
+> </details>
 >
 > 1 IMPERMEABILIZACION LOSAS DE PUENTES 1.607,30 2 CONEXIÓN VIAL ATRAVIESO KM 2,360 1.421,21 3 BERMAS EN ASFALTO 12.188,64 4 OBRAS ATRAVIESO KM 2,580 RAMAL ALESSANDRI 2482 2.482,33 5 PORTONES ASMAR 135,28 6 OBRAS LOTE 14 ARMADA 1.915,35 7 SANEAMIENTO LOTE N°2 1836 1.835,56 8 PANTALLAS ACUSTICAS SANTA CLARA 7702 7.702,00 9 MODIFICACION ACCESOS ASMAR\*\* 263,7 1.318,65 10 MEDIDAS AMBIENTALES ADICIONALES\* 6.928,98 10.081,90 10.1 RUIDO
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > | C 125 A MED. DE RUIDO LAS SALINAS ANTES OPERACIÓN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 24,91 |
 > | C 125 B MED. DE RUIDO LAS SALINAS 1 TRIMESTRAL 1 AÑO |  |  | 24,9 |  |  | 24,9 |  |  | 24,9 |  |  |  |  |  |  |  | 99,64
 > | C 125 E MED. DE RUIDO DESIDERIO GUZMAN 2 TRIMESTRAL 1 AÑO |  |  | 49,8 |  |  | 49,8 |  |  | 49,8 |  |  |  |  |  |  |  | 199,28
+> 
+> </details>
 >
 > 10.2 GEOMORFOLOGIA
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > | D 175 A ESTABILIDAD DE TALUDES Y LADERAS CON HIDROSIEMBRA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.950,00 |
 > | D 176 MANTENCION DE TALUDES ETAPA DE EXPLOTACION |  |  |  |  |  |  |  |  |  |  |  |  |  | 1036 |  |  | 2.071,32
 > | D 196 PLAN DE SEGUIMIENTO AMBIENTAL DE TALUDES |  |  |  |  |  |  |  |  | 49,7 |  |  |  |  |  |  |  | 99,42
+> 
+> </details>
 >
 > 10.3 AGUAS SUPERFICIALES
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > \| F 194 A TRAMPA DE ACEITE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 382,44 |
+> 
+> </details>
 >
 > 10.4 FLORA Y VEGETACION
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > | H 180 REVEGETACION EN LADERA DE RUTA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 141,92 |
 > | H 196 PLAN DE SEGUIMIENTO AMBIENTAL REVEGETACION |  |  | 90,68 |  |  |  |  |  |  |  |  |  |  |  |  |  | 90,68
 > | H 200 PLAN INTEGRADO CALIDAD DE AGUA Y FLORA ACUATICA |  |  |  | 373,8 |  |  |  |  | 373,8 |  |  |  |  |  | 373,8 |  | 1.868,79
 > | H 210 REFORESTACION ARBOLES NATIVOS 14,4 Ha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.903,98 |
+> 
+> </details>
 >
 > 10.5 FAUNA
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > | I 250 SEGUIMIENTO REPRODUCTIVO AVIFAUNA |  |  |  |  |  |  |  |  |  | 567,2 |  |  |  |  |  | 567,2 | 567,2
 > | I 260 REVEGETAR BOCA O.O.A.A. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 67,08 |
+> 
+> </details>
 >
 > 10.6 ASPECTOS SOCIOECONOMICOS Y PROTEC. A LA COMUNIDAD
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > | J 110 PAVIMENTACION CALLE HUALPEN |  |  |  | 1548 |  |  |  |  |  |  |  |  |  |  |  |  | 1.547,63
 > | J 120 AISLACION ACUSTICA EN COLEGIO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 592,72 |
 > | J 130 INSTALACION REJAS PEATONALES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 342,00 |
@@ -2453,17 +2479,73 @@ La duración máxima permitida para la Etapa de Construcción de la totalidad de
 > |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Subtotal | 24.196,76 | 23.420,44
 > |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 47.617,20 |
 > | DISMINUCIONES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> 
+> </details>
 >
 > 1 BERMAS EN TSD 5.590,17 2 MODIFICACION ENLACE ROCUANT 3.765,31
 >
+> <details><summary>Lectura OCR de la tabla (pág. 17; vale la transcrita con visión)</summary>
+> 
 > |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Subtotal | 9.355,48 |
 > |  |  |  |  |  |  |  |  |  |  |  |  |  |  | TOTAL | 38.261,72 |
+> 
+> </details>
 >
 > * De acuerdo al procedimiento de pago establecido en las BALI, Art. 1.14.6.2, corresponde a la Sociedad Concesionaria financiar las primeras UF 12.000 de inversión.
 >
 > \*\* Flujo no considera montos de inversión futuros que se ejecutarán en Junio del año 2007, 2008 y 2009.
 >
 > VALOR PRESENTE AL 31/12/2006 27.829,45 <!-- RITP.D11.F0035 · vigente · Convenio complementario N°2 (2007-04-30) · pág. 17 · limpio -->
+
+*Tabla de la pág. 17 — tabla transcrita con visión (Convenio complementario N°2 (2007-04-30), pág. 17)* <!-- TABLA:RITP.D11.p0017.1 · tabla -->
+
+| ITEM | DESIGNACION | OCT | NOV | DIC | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | EJECUTADO EN ETAPA DE CONSTRUCCION | EJECUTADO EN ETAPA DE EXPLOTACION |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | OBRAS EJECUTADAS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.607,30 |  |
+| 2 | IMPERMEABILIZACION LOSAS DE PUENTES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.421,21 |  |
+| 3 | CONEXIÓN VIAL ATRAVIESO KM 2.360 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 12.188,64 |  |
+| 4 | BERMAS EN ASFALTO |  |  |  |  | 2482 |  |  |  |  |  |  |  |  |  |  |  | 2.482,33 |
+| 5 | OBRAS ATRAVIESO KM 2.580 RAMAL ALESSANDRI |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 135,28 |  |
+| 6 | PORTONES ASMAR |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.915,35 |  |
+| 7 | OBRAS LOTE 14 ARMADA |  |  |  |  | 1836 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 8 | SANEAMIENTO LOTE N° 2 |  | 7702 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.835,56 |
+| 9 | PANTALLAS ACUSTICAS SANTA CLARA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 7.702,00 |
+| 10 | MODIFICACION ACCESOS ASMAR** |  |  |  |  |  |  |  |  | 263,7 |  |  |  |  |  |  |  | 1.318,65 |
+|  | MEDIDAS AMBIENTALES ADICIONALES* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 6.928,98 | 10.087,90 |
+| 10.1 | RUIDO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | C 125 A MED. DE RUIDO LAS SALINAS ANTES OPERACIÓN |  |  | 24,9 |  |  | 24,9 |  |  | 24,9 |  |  |  |  |  |  | 24,91 |  |
+|  | C 125 B MED. DE RUIDO LAS SALINAS 1 TRIMESTRAL 1 AÑO |  |  | 49,8 |  |  | 49,8 |  |  | 49,8 |  |  |  |  |  |  |  | 99,64 |
+|  | C 125 E MED. DE RUIDO DESIDERIO GUZMAN 2 TRIMESTRAL 1 AÑO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 199,28 |
+| 10.2 | GEOMORFOLOGIA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | D 175 A ESTABILIDAD DE TALUDES Y LADERAS CON HIDROSIEMBRA |  |  |  |  |  |  |  |  |  |  |  |  |  | 1036 |  | 1.950,00 |  |
+|  | D 176 MANTENCION DE TALUDES ETAPA DE EXPLOTACION |  |  |  |  |  |  |  |  | 49,7 |  |  |  |  |  |  |  | 2.071,32 |
+|  | D 196 PLAN DE SEGUIMIENTO AMBIENTAL DE TALUDES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 99,42 |
+| 10.3 | AGUAS SUPERFICIALES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 382,44 |  |
+|  | F 194 A TRAMPA DE ACEITE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 10.4 | FLORA Y VEGETACION EN LADERA DE RUTA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 141,92 |  |
+|  | H 180 REVEGETACION |  | 90,68 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 90,68 |
+|  | H 196 PLAN DE SEGUIMIENTO AMBIENTAL REVEGETACION |  |  | 373,8 |  |  |  |  |  | 373,8 |  |  |  |  |  | 373,8 |  | 1.868,79 |
+|  | H 200 PLAN INTEGRADO CALIDAD DE AGUA Y FLORA ACUATICA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.903,98 |  |
+|  | H 210 REFORESTACION ARBOLES NATIVOS 14,4 Ha |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 10.5 | FAUNA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 567,2 | 567,2 |
+|  | 1250 SEGUIMIENTO REPRODUCTIVO AVIFAUNA |  |  |  |  |  |  |  |  |  | 561,2 |  |  |  |  |  | 67,08 |  |
+|  | 1280 REVEGETAR BOCA O.O.A.A. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 10.6 | ASPECTOS SOCIOECONOMICOS Y PROTEC. A LA COMUNIDAD |  |  |  | 1548 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | J 110 PAVIMENTACION CALLE HUALPEN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1.547,63 |
+|  | J 120 AISLACION ACUSTICA EN COLEGIO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 592,72 |  |
+|  | J 130 INSTALACION REJAS PEATONALES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 342,00 |  |
+|  | J 140 INSTALACION SEMAFOROS CRUCE PEATONES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 914,75 |  |
+|  | J 150 FORESTACION EN AV. ALTO HORNO |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 41,98 |  |
+|  | J 160 PAVIMENTACION CALLE ALTO HORNO |  |  |  | 3538 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Subtotal | 24.196,76 | 3.537,94 |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 47.617,20 | 23.420,44 |
+| 1 | DISMINUCIONES |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Subtotal |  |  |
+| 2 | BERMAS EN TSD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 5.590,17 |  |
+|  | MODIFICACION ENLACE ROCUANT |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 3.765,31 |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 9.355,48 |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | TOTAL | 38.261,72 |  |  |
+
+*Notas de la tabla:* \* De acuerdo al procedimiento de pago establecido en las BALI, Art. 1.14.6.2., corresponde a la Sociedad Concesionaria financiar las primeras UF 12.000 de inversión. \*\* Flujo no considera montos de inversión futuros que se ejecutarán en Junio del año 2007, 2008 y 2009. VALOR PRESENTE AL 31/12/2006 27.829,45
 
 ##### 1.9.2.4 Plan y Programa de Conservación de Obras Nuevas y Preexistentes
 
@@ -6615,7 +6697,7 @@ Tabla N°22: Actividades NO ejecutables en Zonas de Restricción(*). <!-- BL:2.9
 
 Nº Actividad 1 Instalación, operación y abandono de faenas (campamentos, estacionamientos, bodegas o almacenajes). 2 Operación de plantas de producción de materiales (chancado, asfalto, hormigón). 3 Apertura, uso y manejo de empréstitos y áridos (canteras, pozos, encauzamientos, nivelaciones, etc.). 4 Apertura, uso y manejo de botaderos. 5 Movimiento de maquinaria. 6 Transporte de material de construcción. (*) Las Zonas de Restricción se localizan fuera de la faja fiscal. <!-- BL:2.9.2-i3 · vigente · Bases licitacion (2001-08) · pág. 154 · limpio -->
 
-*Tabla Nº 22: Actividades NO ejecutables en Zonas de Restricción(*). — tabla transcrita con visión (Bases licitacion (2001-08), pág. 154)* <!-- TABLA:RITP.D01.p0154.1 · tabla -->
+*Tabla Nº 22: Actividades NO ejecutables en Zonas de Restricción(\*). — tabla transcrita con visión (Bases licitacion (2001-08), pág. 154)* <!-- TABLA:RITP.D01.p0154.1 · tabla -->
 
 | Nº | Actividad |
 |---|---|

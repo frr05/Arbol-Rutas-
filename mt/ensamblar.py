@@ -208,7 +208,9 @@ class Escritor:
             return
         t, v = n["tabla"], n["versiones"][0]
         celda = lambda x: x.replace("|", "\\|").replace("<", "&lt;").replace("$", "\\$")
-        self.md += [f"*{md_escapar(' '.join(n['titulo'].split()))} — tabla transcrita con visión ({self.cita(v)})* "
+        # el título va dentro de un rótulo en cursiva: un "*" suyo ("Restricción(*)", RITP p. 154) cerraba la cursiva
+        titulo = re.sub(r"(?<!\\)\*", r"\\*", md_escapar(" ".join(n["titulo"].split())))
+        self.md += [f"*{titulo} — tabla transcrita con visión ({self.cita(v)})* "
                     f"<!-- {n['id']} · tabla -->", "",
                     "| " + " | ".join(celda(h) for h in t["encabezados"]) + " |",
                     "|" + "---|" * len(t["encabezados"])] \

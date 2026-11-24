@@ -82,6 +82,16 @@ numerales de la lista de candidatos."""
 RE_VERBO = re.compile(r"(reempl[aá]z|sustit[uú]y|modif[ií]c|agr[eé]g|incorp[oó]r|elim[ií]n|supr[ií]m|der[oó]g|"
                       r"intercal|donde\s+dice|debe\s+decir|rectif[ií]c|a[nñ]ád)\w*", re.I)
 RE_BASES = re.compile(r"\bBases\b", re.I)
+# La instrucción elimina una parte del artículo, no el artículo ("Se elimina el último párrafo", "eliminando la letra c)")
+RE_ELIMINA_PARTE = re.compile(r"(?:elim[ií]n|supr[ií]m)\w*\s+(?:\S+\s+){0,3}?(?:p[aá]rrafos?|incisos?|letras?|frases?|"
+                              r"palabras?|oraci[oó]n|vi[ñn]etas?|literal(?:es)?)\b", re.I)
+# Punto que agrega un artículo nuevo ("Se adiciona el siguiente artículo 2.2.3.4 …", "Agrégase el nuevo artículo 1.9.11")
+RE_ADICIONA = re.compile(r"(?:adicion|agreg|incorpor|cr[eé])\w*\s+(?:a\s+continuaci[oó]n\s+)?(?:el|un)?\s*"
+                         r"(?:siguiente\s+|nuevo\s+)*art[ií]culo\s+(\d{1,2}(?:\.\d{1,2})+)", re.I)
+# Respuesta de la DGOP a una consulta, y una instrucción afirmativa dentro de ella ("se reemplaza…", no "no se modifica")
+RE_RESPUESTA = re.compile(r"\bRespuesta\s*[:.-]", re.I)
+RE_SE_INSTRUYE = re.compile(r"(?<!no )\bse\s+(reemplaza|sustituye|modifica|agrega|elimina|suprime|rectifica|intercala|"
+                            r"incorpora|añade)\b", re.I)
 
 
 def cita_explicita(texto: str, numero: str, patron: re.Pattern = RE_VERBO, ventana: int = 250) -> bool:
@@ -137,6 +147,17 @@ def _candidatos(estado: Estado, frag: dict, lineas: list[dict]) -> list[Seccion]
         puntaje = [(fuzz.partial_ratio(re.sub(r"^[\d.\s]+", "", s.titulo).lower(), cabeza), s)
                    for s in estado.secciones if len(s.titulo) > 12 and s.numero != "0"]
         secs = [s for sc, s in sorted(puntaje, key=lambda x: -x[0])[:3] if sc >= 85]
+    if not secs and frag["verbo"]:
+        # "31. Se adiciona el siguiente artículo 2.2.3.4 …": el artículo nuevo no existe y el punto no cita otro, así
+        # que no había candidatos y el fragmento ni se consultaba (RITP.D02, 2.2.3.4). Va la sección padre como
+        # contexto para que el LLM pueda responder agrega_articulo.
+        cabeza = " ".join(ln["texto"] for ln in lineas[:3])
+        if (m := RE_ADICIONA.search(cabeza)) and not estado.seccion(m[1]):
+            partes = clave_numero(m[1]).split(".")
+            while len(partes) > 1 and not secs:
+                partes.pop()
+                if padre := estado.seccion(".".join(partes)):
+                    secs = [padre]
     # texto citado tras "Dice:" que no está en los artículos citados (numeral equivocado o que la estructura no
     # encontró): se agrega la sección donde sí está. Si todas las citas están, el prompt no cambia.
     faltan = [t for t in _citas_dice(lineas) if not any(_contiene(s, t) for s in secs)]
@@ -268,6 +289,10 @@ class Procesador:
                     return f"texto_nuevo {op.texto_nuevo} fuera de las líneas del fragmento"
             if op.operacion == "reemplaza_parrafo" and not op.parrafos:
                 return "reemplaza_parrafo sin párrafos"
+            if op.operacion == "elimina" and not op.parrafos and RE_ELIMINA_PARTE.search(texto_frag):
+                # sin párrafos, elimina borra el artículo completo: "¤ Se elimina el último párrafo" del Documento N°9
+                # borraba todo el 1.5.5 (RITP.D02, Circular N°4 punto 7)
+                return "elimina sin párrafos, pero el fragmento elimina solo una parte (párrafo, letra, frase…)"
             if op.operacion in ("reemplaza_texto", "elimina_texto", "agrega_texto"):
                 necesita_donde = op.operacion != "agrega_texto"
                 necesita_debe = op.operacion != "elimina_texto"
@@ -477,6 +502,8 @@ class Procesador:
             print(f"    {getattr(self, '_avance', '')} {frag['id']} → " + ", ".join(f"{op.operacion} {op.articulo or ''}".strip() for op in ops),
                   flush=True)
         modificadas, aclaradas = [], []
+        if origen == "llm" and frag.get("consulta"):
+            ops = self._consulta(frag, acto, ops, lineas)
         candidatos = [s for s in (self.estado.seccion(op.articulo) for op in ops if op.articulo) if s]
         circular = "circular" in acto["tipo"]
         for op in ops:
@@ -525,6 +552,36 @@ class Procesador:
         for sec in (modificadas[1:] + aclaradas[(0 if modificadas else 1):]):
             sec.notas.append({"acto": acto["acto"], "fragmento": frag["id"],
                               "tipo": "referencia", "segmentos": [], "destino": destino.id if destino else None})
+
+    def _consulta(self, frag, acto, ops: list[Operacion], lineas: list[dict]) -> list[Operacion]:
+        """Fragmento de la sección de preguntas y respuestas de una circular: la pregunta de un licitante ("solicitamos
+        se elimine… el 3.1.3") no modifica las Bases, y una respuesta "Remítase a…" tampoco. Una modificación solo se
+        mantiene si la RESPUESTA instruye el cambio sobre ese artículo ("se reemplaza el 1.2.3 de las Bases…"); si
+        no, queda como aclaración del artículo (o anexo si no tiene artículo). RITP.D02.F0071 eliminaba el 3.1.3 y
+        F0145 reemplazaba el 1.3 con su pregunta."""
+        texto = "\n".join(ln["texto"] for ln in lineas)
+        m = RE_RESPUESTA.search(texto)
+        respuesta = texto[m.end():] if m else ""
+        salida, aclarados = [], set()
+        for op in ops:
+            if op.operacion in ("aclara", "anexo"):
+                salida.append(op)
+                aclarados.add(op.articulo)
+                continue
+            numero = clave_numero(op.numero_nuevo if op.operacion == "agrega_articulo" and op.numero_nuevo
+                                  else (op.articulo or "")).split(" ")[0]
+            if respuesta and numero and cita_explicita(respuesta, numero, RE_SE_INSTRUYE):
+                salida.append(op)
+                continue
+            self._fila(frag, acto, op, "descartada: pregunta y respuesta sin instrucción en la respuesta "
+                                       "(queda como aclaración)", "llm")
+            if not self.solo_cache:
+                print(f"      {frag['id']}: {op.operacion} {op.articulo or op.numero_nuevo or ''} → aclaración "
+                      "(pregunta y respuesta)", flush=True)
+            if op.articulo and op.articulo not in aclarados and self.estado.seccion(op.articulo):
+                salida.append(Operacion(operacion="aclara", articulo=op.articulo))
+                aclarados.add(op.articulo)
+        return salida or [Operacion(operacion="anexo")]
 
     def _fila(self, frag, acto, op: Operacion, estado: str, origen: str):
         self.filas.append({"fragmento": frag["id"], "acto": acto["acto"], "acto_nombre": nombre_acto(acto),

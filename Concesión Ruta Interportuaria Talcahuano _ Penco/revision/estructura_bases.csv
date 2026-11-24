@@ -48,7 +48,7 @@ numero;titulo;pagina;linea;parrafos;origen
 1.8.1.2;1.8.1.2 Inspección Técnica de la Explotación (ITE);39;1324;1;indice
 1.8.1.3;1.8.1.3 Relación entre el Concesionario y el Ministerio de Obras Públicas;39;1330;2;indice
 1.8.2;1.8.2 Obligación de la Sociedad Concesionaria de Entregar Información al Inspector Fiscal;39;1338;28;indice
-1.8.3;1.8.3 Garantías del Contrato;42;1449;4;indice
+1.8.3;1.8.3 Garantías del Contrato;42;1449;5;indice
 1.8.3.1;1.8.3.1 Garantía de Construcción;43;1472;7;indice
 1.8.3.2;1.8.3.2 Garantías de Explotación;43;1501;7;indice
 1.8.4;1.8.4      Terrenos Necesarios para Ejecutar las Obras;44;1532;4;indice
@@ -84,7 +84,7 @@ numero;titulo;pagina;linea;parrafos;origen
 1.9.2;1.9.2 De la Etapa de Construcción;70;2302;0;indice
 1.9.2.1;1.9.2.1 Libro de Construcción de la Obra;70;2303;3;indice
 1.9.2.2;1.9.2.2 Sistema de Reclamos y Sugerencias de los Usuarios;70;2319;5;indice
-1.9.2.3;1.9.2.3 Programa de Ejecución de las Obras;70;2339;3;indice
+1.9.2.3;1.9.2.3 Programa de Ejecución de las Obras;70;2339;4;indice
 1.9.2.4;1.9.2.4 Plan y Programa de Conservación de Obras Nuevas y Preexistentes;71;2349;3;indice
 1.9.2.5;1.9.2.5 Plan de Gestión Ambiental de la Obra durante la Etapa de Construcción;71;2353;6;indice
 1.9.3;1.9.3 Inicio de la Construcción de las Obras e inicio de la Etapa de Construcción;72;2368;10;indice
@@ -93,9 +93,9 @@ numero;titulo;pagina;linea;parrafos;origen
 1.9.6;1.9.6      Modificación del Plazo de Puesta en Servicio de las Obras;75;2512;4;indice
 1.9.7;1.9.7      Planos de Construcción;75;2535;3;indice
 1.9.8;1.9.8      Mantenimiento de Desvíos de Tránsito;76;2543;5;indice
-1.9.9;1.9.9      Plan de Desvíos de Tránsito;76;2549;6;indice
+1.9.9;1.9.9      Plan de Desvíos de Tránsito;76;2549;7;indice
 1.9.10;1.9.10 Señalización y Seguridad para el Tránsito;77;2561;2;indice
-1.9.11;1.9.11 Instalación de Faenas y Equipamiento del Inspector Fiscal;77;2564;13;indice
+1.9.11;1.9.11 Instalación de Faenas y Equipamiento del Inspector Fiscal;77;2564;14;indice
 1.9.12;1.9.12 Responsabilidad de la Sociedad Concesionaria frente a la Subcontratación;79;2612;4;indice
 1.9.13;1.9.13 Despeje y Limpieza Final de la Faja;79;2627;3;indice
 1.9.14;1.9.14 Sustitución de Obras y Obras Menores;79;2635;5;indice
@@ -103,9 +103,9 @@ numero;titulo;pagina;linea;parrafos;origen
 1.10;1.10 DE LA EXPLOTACION DE LA OBRA;80;2670;7;indice
 1.10.1;1.10.1 Autorización de Puesta en Servicio Provisoria de las Obras;80;2685;11;indice
 1.10.2;1.10.2 Inicio del Cobro de Tarifas;81;2705;1;indice
-1.10.3;1.10.3 Autorización de Puesta en Servicio Definitiva;82;2709;6;indice
+1.10.3;1.10.3 Autorización de Puesta en Servicio Definitiva;82;2709;7;indice
 1.10.4;1.10.4 Libro de Explotación de la Obra;82;2717;3;indice
-1.10.5;1.10.5 Plazo de Entrega del Reglamento de Servicio de la Obra;83;2723;4;indice
+1.10.5;1.10.5 Plazo de Entrega del Reglamento de Servicio de la Obra;83;2723;5;indice
 1.10.6;1.10.6 Conservación de las Obras;83;2729;7;indice
 1.10.7;1.10.7 Alteración en la Prestación del Servicio;84;2752;3;indice
 1.10.8;1.10.8 Estadísticas, Mediciones y Controles;84;2763;3;indice
@@ -171,7 +171,7 @@ numero;titulo;pagina;linea;parrafos;origen
 2.2.1.4;2.2.1.4 Intersecciones a Desnivel Mínimas;111;3564;4;indice
 2.2.1.5;2.2.1.5 Pasos Interprediales;111;3573;4;indice
 2.2.1.6;2.2.1.6 Cierros Perimetrales;111;3586;15;indice
-2.2.1.7;2.2.1.7 Servicios Especiales Obligatorios;113;3639;1;indice
+2.2.1.7;2.2.1.7 Servicios Especiales Obligatorios;113;3639;2;indice
 2.2.1.7.1;2.2.1.7.1 Servicio de Patrullaje y de Emergencia;113;3642;11;indice
 2.2.1.7.2;2.2.1.7.2 Teléfonos de Emergencia;114;3666;8;indice
 2.2.2;2.2.2 Mejoramiento de Infraestructura y Superestructura Preexistente;114;3675;1;indice
@@ -198,7 +198,7 @@ numero;titulo;pagina;linea;parrafos;origen
 2.3.2.7;2.3.2.7 Proyectos de Seguridad Vial;126;4142;9;indice
 2.3.2.8;2.3.2.8 Desvíos de Tránsito;127;4169;5;indice
 2.3.2.9;2.3.2.9 Modificación de Servicios;127;4175;4;indice
-2.3.2.10;2.3.2.10 Paisajismo;127;4180;2;indice
+2.3.2.10;2.3.2.10 Paisajismo;127;4180;3;indice
 2.3.2.11;2.3.2.11 Iluminación;128;4188;17;indice
 2.3.2.12;2.3.2.12 Diseño de Intersecciones a Desnivel;129;4239;1;indice
 2.3.2.13;2.3.2.13 Presentación de los Proyectos de Ingeniería de Detalle;129;4244;15;indice

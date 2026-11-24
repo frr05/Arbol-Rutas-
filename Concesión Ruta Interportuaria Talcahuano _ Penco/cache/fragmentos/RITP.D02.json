@@ -25,7 +25,8 @@
     "1.4.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0002",
@@ -38,7 +39,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0003",
@@ -57,7 +59,8 @@
     "1.6.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0004",
@@ -78,7 +81,8 @@
     "1.6.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0005",
@@ -98,7 +102,8 @@
     "1.8.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0006",
@@ -121,7 +126,8 @@
     "1.10.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0007",
@@ -138,7 +144,8 @@
     "1.13.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0008",
@@ -161,7 +168,8 @@
     "3.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0009",
@@ -179,7 +187,8 @@
     "1.10.11"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0010",
@@ -197,7 +206,8 @@
     "1.10.11"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0011",
@@ -210,7 +220,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0012",
@@ -228,7 +239,8 @@
     "3.2.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0013",
@@ -249,7 +261,8 @@
     "1.5.5"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0014",
@@ -267,7 +280,8 @@
     "1.7.3"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0015",
@@ -286,7 +300,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0016",
@@ -312,7 +327,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0017",
@@ -330,7 +346,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0018",
@@ -377,7 +394,8 @@
     "1.6.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "RITP.D02.F0019",
@@ -403,7 +421,8 @@
     "1.4.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0020",
@@ -416,7 +435,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0021",
@@ -439,7 +459,8 @@
     "1.5.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0022",
@@ -479,7 +500,8 @@
     "1.13.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0023",
@@ -507,7 +529,8 @@
     "3.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0024",
@@ -560,7 +583,8 @@
     "1.13.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0025",
@@ -584,7 +608,8 @@
     "1.7.5"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0026",
@@ -606,7 +631,8 @@
     "3.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0027",
@@ -624,7 +650,6 @@
     254,
     255,
     256,
-    258,
     259,
     260,
     261,
@@ -647,7 +672,8 @@
     "2.6.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0028",
@@ -683,42 +709,31 @@
     "1.7.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "RITP.D02.F0029",
    "acto": "RITP.D02.A2",
    "lineas": [
     290,
-    291
-   ],
-   "pags": [
-    8
-   ],
-   "refs": [
-    "1.8.5.1"
-   ],
-   "verbo": true,
-   "ajeno": false
-  },
-  {
-   "id": "RITP.D02.F0030",
-   "acto": "RITP.D02.A2",
-   "lineas": [
+    291,
     292
    ],
    "pags": [
     8
    ],
    "refs": [
+    "1.8.5.1",
     "1.7.3",
     "1.8.3"
    ],
-   "verbo": false,
-   "ajeno": false
+   "verbo": true,
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0031",
+   "id": "RITP.D02.F0030",
    "acto": "RITP.D02.A2",
    "lineas": [
     293,
@@ -728,22 +743,21 @@
     297,
     298,
     299,
-    300,
-    304
+    300
    ],
    "pags": [
-    8,
-    9
+    8
    ],
    "refs": [
     "1.9.7",
     "1.10.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0032",
+   "id": "RITP.D02.F0031",
    "acto": "RITP.D02.A2",
    "lineas": [
     305,
@@ -771,10 +785,11 @@
     "2.6.3.7"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0033",
+   "id": "RITP.D02.F0032",
    "acto": "RITP.D02.A2",
    "lineas": [
     320,
@@ -801,10 +816,11 @@
     "1.13.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0034",
+   "id": "RITP.D02.F0033",
    "acto": "RITP.D02.A2",
    "lineas": [
     334,
@@ -824,7 +840,6 @@
     348,
     349,
     350,
-    354,
     355,
     356
    ],
@@ -839,10 +854,11 @@
     "1.7.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0035",
+   "id": "RITP.D02.F0034",
    "acto": "RITP.D02.A2",
    "lineas": [
     357,
@@ -866,10 +882,11 @@
     "1.13.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0036",
+   "id": "RITP.D02.F0035",
    "acto": "RITP.D02.A2",
    "lineas": [
     370,
@@ -886,10 +903,11 @@
     "1.7.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0037",
+   "id": "RITP.D02.F0036",
    "acto": "RITP.D02.A2",
    "lineas": [
     375,
@@ -911,10 +929,11 @@
     "1.14.2.3.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0038",
+   "id": "RITP.D02.F0037",
    "acto": "RITP.D02.A2",
    "lineas": [
     384,
@@ -937,14 +956,16 @@
     "1.14.2.3.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0039",
+   "id": "RITP.D02.F0038",
    "acto": "RITP.D02.A2",
    "lineas": [
     398,
     399,
+    400,
     401,
     402,
     403,
@@ -963,10 +984,11 @@
     "1.8.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0040",
+   "id": "RITP.D02.F0039",
    "acto": "RITP.D02.A2",
    "lineas": [
     410,
@@ -997,10 +1019,11 @@
     "3.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0041",
+   "id": "RITP.D02.F0040",
    "acto": "RITP.D02.A2",
    "lineas": [
     428,
@@ -1018,7 +1041,6 @@
     440,
     441,
     442,
-    446,
     447,
     448,
     449,
@@ -1059,10 +1081,11 @@
     "1.3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0042",
+   "id": "RITP.D02.F0041",
    "acto": "RITP.D02.A2",
    "lineas": [
     477,
@@ -1088,10 +1111,11 @@
     "1.8.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0043",
+   "id": "RITP.D02.F0042",
    "acto": "RITP.D02.A2",
    "lineas": [
     492,
@@ -1114,10 +1138,11 @@
     "2.2.1.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0044",
+   "id": "RITP.D02.F0043",
    "acto": "RITP.D02.A2",
    "lineas": [
     504,
@@ -1134,10 +1159,11 @@
     "2.3.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0045",
+   "id": "RITP.D02.F0044",
    "acto": "RITP.D02.A2",
    "lineas": [
     510,
@@ -1156,10 +1182,11 @@
     "2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0046",
+   "id": "RITP.D02.F0045",
    "acto": "RITP.D02.A2",
    "lineas": [
     518,
@@ -1176,10 +1203,11 @@
     "1.7.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0047",
+   "id": "RITP.D02.F0046",
    "acto": "RITP.D02.A2",
    "lineas": [
     523,
@@ -1198,10 +1226,11 @@
     "1.7.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0048",
+   "id": "RITP.D02.F0047",
    "acto": "RITP.D02.A2",
    "lineas": [
     532,
@@ -1226,10 +1255,11 @@
     "1.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0049",
+   "id": "RITP.D02.F0048",
    "acto": "RITP.D02.A2",
    "lineas": [
     544,
@@ -1256,10 +1286,11 @@
     "1.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0050",
+   "id": "RITP.D02.F0049",
    "acto": "RITP.D02.A2",
    "lineas": [
     557,
@@ -1282,10 +1313,11 @@
     "1.3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0051",
+   "id": "RITP.D02.F0050",
    "acto": "RITP.D02.A2",
    "lineas": [
     567,
@@ -1293,21 +1325,20 @@
     569,
     570,
     571,
-    572,
-    575
+    572
    ],
    "pags": [
-    14,
-    15
+    14
    ],
    "refs": [
     "3.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0052",
+   "id": "RITP.D02.F0051",
    "acto": "RITP.D02.A2",
    "lineas": [
     576,
@@ -1329,10 +1360,11 @@
     "3.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0053",
+   "id": "RITP.D02.F0052",
    "acto": "RITP.D02.A2",
    "lineas": [
     586,
@@ -1349,10 +1381,11 @@
     "3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0054",
+   "id": "RITP.D02.F0053",
    "acto": "RITP.D02.A2",
    "lineas": [
     593,
@@ -1369,10 +1402,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0055",
+   "id": "RITP.D02.F0054",
    "acto": "RITP.D02.A2",
    "lineas": [
     601,
@@ -1387,10 +1421,11 @@
     "1.5.6"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0056",
+   "id": "RITP.D02.F0055",
    "acto": "RITP.D02.A2",
    "lineas": [
     605,
@@ -1404,10 +1439,11 @@
     "1.14.6.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0057",
+   "id": "RITP.D02.F0056",
    "acto": "RITP.D02.A2",
    "lineas": [
     608,
@@ -1458,10 +1494,11 @@
     "1.5.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0058",
+   "id": "RITP.D02.F0057",
    "acto": "RITP.D02.A2",
    "lineas": [
     642,
@@ -1480,10 +1517,11 @@
     "1.5.5"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0059",
+   "id": "RITP.D02.F0058",
    "acto": "RITP.D02.A2",
    "lineas": [
     650
@@ -1493,10 +1531,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0060",
+   "id": "RITP.D02.F0059",
    "acto": "RITP.D02.A2",
    "lineas": [
     651
@@ -1506,10 +1545,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0061",
+   "id": "RITP.D02.F0060",
    "acto": "RITP.D02.A2",
    "lineas": [
     652
@@ -1519,10 +1559,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0062",
+   "id": "RITP.D02.F0061",
    "acto": "RITP.D02.A2",
    "lineas": [
     653
@@ -1532,10 +1573,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0063",
+   "id": "RITP.D02.F0062",
    "acto": "RITP.D02.A2",
    "lineas": [
     654
@@ -1545,10 +1587,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0064",
+   "id": "RITP.D02.F0063",
    "acto": "RITP.D02.A2",
    "lineas": [
     655
@@ -1558,10 +1601,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0065",
+   "id": "RITP.D02.F0064",
    "acto": "RITP.D02.A2",
    "lineas": [
     656
@@ -1571,10 +1615,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0066",
+   "id": "RITP.D02.F0065",
    "acto": "RITP.D02.A2",
    "lineas": [
     657,
@@ -1599,10 +1644,11 @@
     "1.5.5"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0067",
+   "id": "RITP.D02.F0066",
    "acto": "RITP.D02.A2",
    "lineas": [
     672
@@ -1612,10 +1658,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0068",
+   "id": "RITP.D02.F0067",
    "acto": "RITP.D02.A2",
    "lineas": [
     673,
@@ -1642,10 +1689,11 @@
     "1.14.6.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0069",
+   "id": "RITP.D02.F0068",
    "acto": "RITP.D02.A2",
    "lineas": [
     688,
@@ -1669,10 +1717,11 @@
     "1.15.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0070",
+   "id": "RITP.D02.F0069",
    "acto": "RITP.D02.A2",
    "lineas": [
     701,
@@ -1692,10 +1741,11 @@
     "1.8.4.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0071",
+   "id": "RITP.D02.F0070",
    "acto": "RITP.D02.A2",
    "lineas": [
     710,
@@ -1718,10 +1768,11 @@
     "3.1.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0072",
+   "id": "RITP.D02.F0071",
    "acto": "RITP.D02.A2",
    "lineas": [
     722,
@@ -1757,10 +1808,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0073",
+   "id": "RITP.D02.F0072",
    "acto": "RITP.D02.A3",
    "lineas": [
     750,
@@ -1784,10 +1836,11 @@
     "1.4.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0074",
+   "id": "RITP.D02.F0073",
    "acto": "RITP.D02.A3",
    "lineas": [
     764
@@ -1797,10 +1850,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0075",
+   "id": "RITP.D02.F0074",
    "acto": "RITP.D02.A3",
    "lineas": [
     765,
@@ -1819,10 +1873,11 @@
     "1.7.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0076",
+   "id": "RITP.D02.F0075",
    "acto": "RITP.D02.A3",
    "lineas": [
     772,
@@ -1846,10 +1901,11 @@
     "1.13.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0077",
+   "id": "RITP.D02.F0076",
    "acto": "RITP.D02.A3",
    "lineas": [
     785,
@@ -1911,10 +1967,11 @@
     "1.4.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0078",
+   "id": "RITP.D02.F0077",
    "acto": "RITP.D02.A3",
    "lineas": [
     836,
@@ -1932,10 +1989,11 @@
     "2.2.3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0079",
+   "id": "RITP.D02.F0078",
    "acto": "RITP.D02.A3",
    "lineas": [
     843,
@@ -1956,10 +2014,11 @@
     "2.6.1.10"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0080",
+   "id": "RITP.D02.F0079",
    "acto": "RITP.D02.A3",
    "lineas": [
     853,
@@ -1993,13 +2052,13 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0081",
+   "id": "RITP.D02.F0080",
    "acto": "RITP.D02.A4",
    "lineas": [
-    881,
     882,
     883,
     884,
@@ -2018,10 +2077,11 @@
     "1.4.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0082",
+   "id": "RITP.D02.F0081",
    "acto": "RITP.D02.A4",
    "lineas": [
     892
@@ -2031,10 +2091,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0083",
+   "id": "RITP.D02.F0082",
    "acto": "RITP.D02.A4",
    "lineas": [
     893,
@@ -2047,10 +2108,11 @@
     "1.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0084",
+   "id": "RITP.D02.F0083",
    "acto": "RITP.D02.A4",
    "lineas": [
     895,
@@ -2061,7 +2123,6 @@
     900,
     901,
     902,
-    906,
     907,
     908,
     909,
@@ -2076,10 +2137,11 @@
     "1.9.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0085",
+   "id": "RITP.D02.F0084",
    "acto": "RITP.D02.A4",
    "lineas": [
     911,
@@ -2100,10 +2162,11 @@
     "1.14.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0086",
+   "id": "RITP.D02.F0085",
    "acto": "RITP.D02.A4",
    "lineas": [
     918,
@@ -2155,10 +2218,11 @@
     "2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0087",
+   "id": "RITP.D02.F0086",
    "acto": "RITP.D02.A4",
    "lineas": [
     961,
@@ -2178,10 +2242,11 @@
     "2.2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0088",
+   "id": "RITP.D02.F0087",
    "acto": "RITP.D02.A4",
    "lineas": [
     969,
@@ -2199,10 +2264,11 @@
     "1.4.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0089",
+   "id": "RITP.D02.F0088",
    "acto": "RITP.D02.A4",
    "lineas": [
     977,
@@ -2253,13 +2319,15 @@
     "1.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0090",
+   "id": "RITP.D02.F0089",
    "acto": "RITP.D02.A4",
    "lineas": [
     1018,
+    1019,
     1020,
     1021,
     1022
@@ -2271,10 +2339,11 @@
     "1.8.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0091",
+   "id": "RITP.D02.F0090",
    "acto": "RITP.D02.A4",
    "lineas": [
     1023,
@@ -2289,10 +2358,11 @@
     "2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0092",
+   "id": "RITP.D02.F0091",
    "acto": "RITP.D02.A4",
    "lineas": [
     1025,
@@ -2305,63 +2375,24 @@
     "1.8.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0093",
+   "id": "RITP.D02.F0092",
    "acto": "RITP.D02.A4",
    "lineas": [
     1027,
     1028,
-    1029
-   ],
-   "pags": [
-    29
-   ],
-   "refs": [
-    "1.8.5.1"
-   ],
-   "verbo": true,
-   "ajeno": false
-  },
-  {
-   "id": "RITP.D02.F0094",
-   "acto": "RITP.D02.A4",
-   "lineas": [
+    1029,
     1030,
-    1031
-   ],
-   "pags": [
-    29
-   ],
-   "refs": [
-    "1.8.17.1"
-   ],
-   "verbo": true,
-   "ajeno": false
-  },
-  {
-   "id": "RITP.D02.F0095",
-   "acto": "RITP.D02.A4",
-   "lineas": [
+    1031,
     1032,
-    1033
-   ],
-   "pags": [
-    29
-   ],
-   "refs": [
-    "1.8.17"
-   ],
-   "verbo": false,
-   "ajeno": false
-  },
-  {
-   "id": "RITP.D02.F0096",
-   "acto": "RITP.D02.A4",
-   "lineas": [
+    1033,
+    1034,
     1035,
     1038,
+    1039,
     1040
    ],
    "pags": [
@@ -2369,13 +2400,17 @@
     30
    ],
    "refs": [
+    "1.8.5.1",
+    "1.8.17.1",
+    "1.8.17",
     "1.10.10.2"
    ],
-   "verbo": false,
-   "ajeno": false
+   "verbo": true,
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0097",
+   "id": "RITP.D02.F0093",
    "acto": "RITP.D02.A4",
    "lineas": [
     1041,
@@ -2387,7 +2422,6 @@
     1047,
     1048,
     1049,
-    1052,
     1053,
     1054,
     1055,
@@ -2412,10 +2446,11 @@
     "1.10.10"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0098",
+   "id": "RITP.D02.F0094",
    "acto": "RITP.D02.A4",
    "lineas": [
     1066,
@@ -2437,10 +2472,11 @@
     "1.8.11"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0099",
+   "id": "RITP.D02.F0095",
    "acto": "RITP.D02.A4",
    "lineas": [
     1077,
@@ -2491,10 +2527,11 @@
     "1.8.5.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0100",
+   "id": "RITP.D02.F0096",
    "acto": "RITP.D02.A4",
    "lineas": [
     1114,
@@ -2525,10 +2562,11 @@
     "2.2.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0101",
+   "id": "RITP.D02.F0097",
    "acto": "RITP.D02.A4",
    "lineas": [
     1133,
@@ -2549,10 +2587,11 @@
     "1.9.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0102",
+   "id": "RITP.D02.F0098",
    "acto": "RITP.D02.A4",
    "lineas": [
     1143,
@@ -2575,10 +2614,11 @@
     "1.9.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0103",
+   "id": "RITP.D02.F0099",
    "acto": "RITP.D02.A4",
    "lineas": [
     1153,
@@ -2601,10 +2641,11 @@
     "2.6.3.7"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0104",
+   "id": "RITP.D02.F0100",
    "acto": "RITP.D02.A4",
    "lineas": [
     1163,
@@ -2678,10 +2719,11 @@
     "1.8.4.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0105",
+   "id": "RITP.D02.F0101",
    "acto": "RITP.D02.A4",
    "lineas": [
     1226,
@@ -2695,10 +2737,11 @@
     "1.9.1.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0106",
+   "id": "RITP.D02.F0102",
    "acto": "RITP.D02.A4",
    "lineas": [
     1229,
@@ -2717,10 +2760,11 @@
     "1.15.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0107",
+   "id": "RITP.D02.F0103",
    "acto": "RITP.D02.A4",
    "lineas": [
     1237,
@@ -2739,10 +2783,11 @@
     "1.15.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0108",
+   "id": "RITP.D02.F0104",
    "acto": "RITP.D02.A4",
    "lineas": [
     1243,
@@ -2770,10 +2815,11 @@
     "1.16.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0109",
+   "id": "RITP.D02.F0105",
    "acto": "RITP.D02.A4",
    "lineas": [
     1261,
@@ -2793,10 +2839,11 @@
     "1.15.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0110",
+   "id": "RITP.D02.F0106",
    "acto": "RITP.D02.A4",
    "lineas": [
     1269,
@@ -2822,10 +2869,11 @@
     "1.9.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0111",
+   "id": "RITP.D02.F0107",
    "acto": "RITP.D02.A4",
    "lineas": [
     1283,
@@ -2846,10 +2894,11 @@
     "1.9.1.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0112",
+   "id": "RITP.D02.F0108",
    "acto": "RITP.D02.A4",
    "lineas": [
     1291,
@@ -2870,10 +2919,11 @@
     "2.2.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0113",
+   "id": "RITP.D02.F0109",
    "acto": "RITP.D02.A4",
    "lineas": [
     1301,
@@ -2904,10 +2954,11 @@
     "1.9.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0114",
+   "id": "RITP.D02.F0110",
    "acto": "RITP.D02.A4",
    "lineas": [
     1321,
@@ -2923,10 +2974,11 @@
     "2.2.1.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0115",
+   "id": "RITP.D02.F0111",
    "acto": "RITP.D02.A4",
    "lineas": [
     1326,
@@ -2953,10 +3005,11 @@
     "1.8.17"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0116",
+   "id": "RITP.D02.F0112",
    "acto": "RITP.D02.A4",
    "lineas": [
     1341,
@@ -2997,10 +3050,11 @@
     "1.8.9"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0117",
+   "id": "RITP.D02.F0113",
    "acto": "RITP.D02.A4",
    "lineas": [
     1369,
@@ -3016,10 +3070,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0118",
+   "id": "RITP.D02.F0114",
    "acto": "RITP.D02.A4",
    "lineas": [
     1376,
@@ -3044,10 +3099,11 @@
     "2.2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0119",
+   "id": "RITP.D02.F0115",
    "acto": "RITP.D02.A4",
    "lineas": [
     1390,
@@ -3066,10 +3122,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0120",
+   "id": "RITP.D02.F0116",
    "acto": "RITP.D02.A4",
    "lineas": [
     1400,
@@ -3091,10 +3148,11 @@
     "2.3.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0121",
+   "id": "RITP.D02.F0117",
    "acto": "RITP.D02.A4",
    "lineas": [
     1413,
@@ -3110,10 +3168,11 @@
     "2.3.2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0122",
+   "id": "RITP.D02.F0118",
    "acto": "RITP.D02.A4",
    "lineas": [
     1418,
@@ -3153,10 +3212,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0123",
+   "id": "RITP.D02.F0119",
    "acto": "RITP.D02.A4",
    "lineas": [
     1449,
@@ -3177,10 +3237,11 @@
     "2.6.1.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0124",
+   "id": "RITP.D02.F0120",
    "acto": "RITP.D02.A4",
    "lineas": [
     1459,
@@ -3211,10 +3272,11 @@
     "1.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0125",
+   "id": "RITP.D02.F0121",
    "acto": "RITP.D02.A4",
    "lineas": [
     1479,
@@ -3257,10 +3319,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "RITP.D02.F0126",
+   "id": "RITP.D02.F0122",
    "acto": "RITP.D02.A4",
    "lineas": [
     1515
@@ -3270,10 +3333,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0127",
+   "id": "RITP.D02.F0123",
    "acto": "RITP.D02.A4",
    "lineas": [
     1516,
@@ -3288,10 +3352,11 @@
     "1.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0128",
+   "id": "RITP.D02.F0124",
    "acto": "RITP.D02.A4",
    "lineas": [
     1520,
@@ -3309,10 +3374,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0129",
+   "id": "RITP.D02.F0125",
    "acto": "RITP.D02.A4",
    "lineas": [
     1529,
@@ -3327,10 +3393,11 @@
     "2.10.7.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0130",
+   "id": "RITP.D02.F0126",
    "acto": "RITP.D02.A4",
    "lineas": [
     1533,
@@ -3346,10 +3413,11 @@
     "2.3.2.3"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0131",
+   "id": "RITP.D02.F0127",
    "acto": "RITP.D02.A4",
    "lineas": [
     1538,
@@ -3364,10 +3432,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0132",
+   "id": "RITP.D02.F0128",
    "acto": "RITP.D02.A4",
    "lineas": [
     1544,
@@ -3379,10 +3448,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0133",
+   "id": "RITP.D02.F0129",
    "acto": "RITP.D02.A4",
    "lineas": [
     1547,
@@ -3408,10 +3478,11 @@
     "1.16.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0134",
+   "id": "RITP.D02.F0130",
    "acto": "RITP.D02.A4",
    "lineas": [
     1563,
@@ -3440,10 +3511,11 @@
     "1.10.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0135",
+   "id": "RITP.D02.F0131",
    "acto": "RITP.D02.A4",
    "lineas": [
     1577,
@@ -3465,10 +3537,11 @@
     "1.15.4"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0136",
+   "id": "RITP.D02.F0132",
    "acto": "RITP.D02.A4",
    "lineas": [
     1587,
@@ -3482,10 +3555,11 @@
     "1.16.1.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0137",
+   "id": "RITP.D02.F0133",
    "acto": "RITP.D02.A4",
    "lineas": [
     1590,
@@ -3507,10 +3581,11 @@
     "1.3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0138",
+   "id": "RITP.D02.F0134",
    "acto": "RITP.D02.A4",
    "lineas": [
     1600,
@@ -3537,10 +3612,11 @@
     "1.14.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0139",
+   "id": "RITP.D02.F0135",
    "acto": "RITP.D02.A4",
    "lineas": [
     1614,
@@ -3553,10 +3629,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0140",
+   "id": "RITP.D02.F0136",
    "acto": "RITP.D02.A4",
    "lineas": [
     1618,
@@ -3568,10 +3645,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0141",
+   "id": "RITP.D02.F0137",
    "acto": "RITP.D02.A4",
    "lineas": [
     1621,
@@ -3584,10 +3662,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0142",
+   "id": "RITP.D02.F0138",
    "acto": "RITP.D02.A4",
    "lineas": [
     1625,
@@ -3599,10 +3678,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0143",
+   "id": "RITP.D02.F0139",
    "acto": "RITP.D02.A4",
    "lineas": [
     1628,
@@ -3615,10 +3695,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0144",
+   "id": "RITP.D02.F0140",
    "acto": "RITP.D02.A4",
    "lineas": [
     1632,
@@ -3632,10 +3713,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0145",
+   "id": "RITP.D02.F0141",
    "acto": "RITP.D02.A4",
    "lineas": [
     1637,
@@ -3648,10 +3730,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0146",
+   "id": "RITP.D02.F0142",
    "acto": "RITP.D02.A4",
    "lineas": [
     1641,
@@ -3666,10 +3749,11 @@
     "1.8.4.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0147",
+   "id": "RITP.D02.F0143",
    "acto": "RITP.D02.A4",
    "lineas": [
     1647,
@@ -3687,10 +3771,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0148",
+   "id": "RITP.D02.F0144",
    "acto": "RITP.D02.A4",
    "lineas": [
     1656,
@@ -3724,10 +3809,11 @@
     "1.14.2.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0149",
+   "id": "RITP.D02.F0145",
    "acto": "RITP.D02.A4",
    "lineas": [
     1677,
@@ -3745,10 +3831,11 @@
     "2.9.1.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0150",
+   "id": "RITP.D02.F0146",
    "acto": "RITP.D02.A4",
    "lineas": [
     1684,
@@ -3762,10 +3849,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0151",
+   "id": "RITP.D02.F0147",
    "acto": "RITP.D02.A4",
    "lineas": [
     1691,
@@ -3783,10 +3871,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
-   "id": "RITP.D02.F0152",
+   "id": "RITP.D02.F0148",
    "acto": "RITP.D02.A4",
    "lineas": [
     1700,
@@ -3824,7 +3913,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   }
  ]
 }

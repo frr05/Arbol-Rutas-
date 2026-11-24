@@ -62,6 +62,18 @@ def _forma(texto: str) -> str:
     return re.sub(r"[^a-záéíóúñ]", "", texto.lower())[:25]
 
 
+# Rótulo de una cita de circular: es contenido aunque se repita al borde de muchas páginas
+_RE_ROTULO_CITA = re.compile(r"^\W*(donde\s+dice|debe\s+decir)\b", re.I)
+_RE_PAG_EN_LINEA = re.compile(r"p[aá]g(ina)?\.?\s*\d{1,3}(\s*(de|/)\s*\d{1,3})?", re.I)
+LARGA = 8      # palabras: una línea así se compara entera, no por sus primeros 25 caracteres
+
+
+def _forma_larga(texto: str) -> str:
+    """Forma completa de una línea larga (con dígitos, sin "Página 3 de 20"): `_forma` mira solo 25 caracteres y
+    "La Sociedad Concesionaria deberá…" se repetía en muchas páginas (RITP.D01 perdía 8 párrafos como pie)."""
+    return re.sub(r"[^a-z0-9áéíóúñ]", "", _RE_PAG_EN_LINEA.sub("", texto).lower())
+
+
 def variedad(texto: str) -> float:
     """Fracción de secuencias de 6 palabras distintas (≈1 en texto normal, ≈0 en una salida en bucle)."""
     w = re.findall(r"\w+", texto.lower())
@@ -167,13 +179,32 @@ def _marcar_marginales(lineas: list[dict]):
         for k, ln in enumerate(borde):
             if len(formas[k]) >= 8:
                 parecidas[ln["i"]] = len({borde[m]["pag"] for m in matriz[k].nonzero()[0]})
+    # una línea larga es encabezado o pie solo si las líneas de borde que empiezan como ella (los 25 caracteres de
+    # `_forma`) también calzan en todo su largo común: un encabezado corto ("MINISTERIO DE OBRAS PÚBLICAS") calza
+    # con su versión en una línea ("… DIRECCIÓN GENERAL DE OBRAS PÚBLICAS"), dos párrafos distintos no
+    parecidas_largas: dict[int, int] = {}
+    formas_l = [_forma_larga(ln["texto"]) for ln in borde]
+    for k, ln in enumerate(borde):
+        if len(ln["texto"].split()) < LARGA or not len(formas[k]) >= 8:
+            continue
+        a, pags = formas_l[k], set()
+        for m in matriz[k].nonzero()[0]:
+            b = formas_l[m]
+            n = min(len(a), len(b))
+            if n and fuzz.ratio(a[:n], b[:n]) >= 90:
+                pags.add(borde[m]["pag"])
+        parecidas_largas[ln["i"]] = len(pags)
     for ls in por_pag.values():
         for j, ln in enumerate(ls):
             t = ln["texto"]
             en_borde = j < 3 or j >= len(ls) - 3
-            repetida = ((len(paginas_por_forma.get(_forma(t), ())) >= min_paginas
-                         or parecidas.get(ln["i"], 0) >= min_paginas)
-                        and not _NUMERAL_INICIAL.match(t) and not _ANEXO.match(t))
+            if len(t.split()) >= LARGA:
+                repetida = parecidas_largas.get(ln["i"], 0) >= min_paginas
+            else:
+                repetida = (len(paginas_por_forma.get(_forma(t), ())) >= min_paginas
+                            or parecidas.get(ln["i"], 0) >= min_paginas)
+            repetida = repetida and not _NUMERAL_INICIAL.match(t) and not _ANEXO.match(t) \
+                and not _RE_ROTULO_CITA.match(t)
             mancha = len(t) <= 20 and ln["conf"] is not None and ln["conf"] < 0.5   # timbres y firmas
             if en_borde and (repetida or _NUM_PAGINA.fullmatch(t) or mancha):
                 ln["marginal"] = True
@@ -199,7 +230,8 @@ def _marginales_partidas(lineas: list[dict], por_pag: dict, paginas_por_forma: d
         for j in borde:
             ln = ls[j]
             propia = _completa(ln["texto"])
-            if ln["marginal"] or len(propia) < 8 or _NUMERAL_INICIAL.match(ln["texto"]) or _ANEXO.match(ln["texto"]):
+            if ln["marginal"] or len(propia) < 8 or _NUMERAL_INICIAL.match(ln["texto"]) or _ANEXO.match(ln["texto"]) \
+                    or _RE_ROTULO_CITA.match(ln["texto"]):
                 continue
             for k in (j - 1, j + 1):
                 if not (0 <= k < len(ls) and ls[k]["marginal"]):

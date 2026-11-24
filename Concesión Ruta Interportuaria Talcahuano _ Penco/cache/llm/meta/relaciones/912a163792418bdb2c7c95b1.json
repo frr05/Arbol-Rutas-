@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-24 11:28",
+ "costo": 0.000209,
+ "usage": {
+  "completion_tokens": 453,
+  "prompt_tokens": 1188,
+  "total_tokens": 1641,
+  "completion_tokens_details": {
+   "reasoning_tokens": 379
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"DEL PROYECTO\", \"debe_decir\": \"DESCRIPCI\\u00d3N DEL PROYECTO\"}]}"
+}

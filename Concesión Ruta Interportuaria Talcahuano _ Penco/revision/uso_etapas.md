@@ -19,7 +19,41 @@ Solo llamadas a la red (lo que salió de caché no cuenta). Detalle por modelo e
 | 2026-11-11 13:25 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-11 13:35 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-11 13:35 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
-| | **Total** | **76.2 min** | | **791** | **3,211,706** | **924,863** | **515,826** | **0.5313** |
+| 2026-11-24 11:18 | vlm | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:18 | texto | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:18 | tablas | 0.1 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:18 | actos | 0.3 min | meta:muse-spark-1.3-contributor | 3 | 1,837 | 862 | 784 | 0.0004 |
+| 2026-11-24 11:18 | bases | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:23 | fragmentos | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:27 | texto | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:27 | bases | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:27 | fragmentos | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:29 | relaciones | 2.3 min | meta:muse-spark-1.3-contributor, qwen/qwen3.7-flash | 102 | 268,008 | 34,532 | 27,159 | 0.0335 |
+| 2026-11-24 11:31 | vincular | 1.8 min | meta:muse-spark-1.3-contributor | 12 | 134,052 | 18,093 | 10,191 | 0.0170 |
+| 2026-11-24 11:31 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:31 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:31 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:31 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:33 | fragmentos | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:33 | relaciones | 0.5 min | meta:muse-spark-1.3-contributor | 8 | 38,669 | 3,157 | 2,469 | 0.0045 |
+| 2026-11-24 11:35 | vincular | 1.7 min | meta:muse-spark-1.3-contributor | 12 | 134,059 | 18,275 | 10,508 | 0.0171 |
+| 2026-11-24 11:35 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:35 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:35 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:35 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:37 | relaciones | 0.2 min | meta:muse-spark-1.3-contributor | 1 | 1,300 | 388 | 326 | 0.0002 |
+| 2026-11-24 11:39 | vincular | 1.8 min | meta:muse-spark-1.3-contributor | 12 | 134,201 | 18,944 | 11,128 | 0.0172 |
+| 2026-11-24 11:39 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:39 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:39 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:39 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:40 | relaciones | 0.2 min | meta:muse-spark-1.3-contributor | 2 | 13,190 | 744 | 688 | 0.0015 |
+| 2026-11-24 11:40 | vincular | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:40 | arbol | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:40 | ensamblar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:40 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| 2026-11-24 11:40 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
+| | **Total** | **85.7 min** | | **943** | **3,937,022** | **1,019,858** | **579,079** | **0.6226** |
 
 ## Por modelo
 
@@ -28,8 +62,8 @@ Solo llamadas a la red (lo que salió de caché no cuenta). Detalle por modelo e
 | deepseek/deepseek-v4-flash | 81 | 404,998 | 130,693 | 112,065 | 0.0715 |
 | deepseek/deepseek-v4.1-flash | 9 | 40,193 | 21,861 | 20,545 | 0.0165 |
 | dots-studio/dots-3-note-preview:free | 3 | 18,440 | 9,107 | 7,346 | 0.0000 |
-| meta:muse-spark-1.3-contributor | 577 | 2,437,277 | 582,301 | 204,428 | 0.3602 |
+| meta:muse-spark-1.3-contributor | 728 | 3,161,309 | 675,205 | 265,660 | 0.4512 |
 | nvidia/nemotron-3-ultra-550b-a55b:free | 3 | 17,450 | 17 | 17 | 0.0000 |
-| qwen/qwen3.7-flash | 68 | 276,055 | 167,288 | 158,073 | 0.0290 |
+| qwen/qwen3.7-flash | 69 | 277,339 | 169,379 | 160,094 | 0.0293 |
 | varios (qwen3.7-flash, deepseek-v4.1-flash, gratuitos) | 47 | 0 | 0 | 0 | 0.0453 |
 | z-ai/glm-5.3-flash | 3 | 17,293 | 13,596 | 13,352 | 0.0089 |

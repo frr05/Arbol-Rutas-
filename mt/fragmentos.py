@@ -27,11 +27,19 @@ RE_BLOQUE = re.compile(
 # Puntos numerados ("1. En 1.4.1 …", "2.- Se reemplaza …"): abren fragmento solo si siguen la secuencia del acto
 # (1, 2, 3…); así las definiciones o ítems numerados dentro de un texto citado ("3.- Área de Concesión…") no cortan.
 RE_PUNTO = re.compile(r"^\s*(\d{1,2})\s?(?:[.)°º]-?|-)\s*\S")
+# Fila de una tabla citada que empieza con un numeral ("1.8.17.1 | 100 | …" en la tabla de multas): no es el punto 1
+# (RITP.D02, la rectificación de la Tabla N°2 quedaba en 4 fragmentos y el "Donde dice" lejos del "Debe decir")
+RE_FILA_NUMERAL = re.compile(r"^\s*\|?\s*\d{1,2}(?:\s?\.\s?\d{1,2})+\s*\.?\s*\|")
 # Punto de instrucción de una circular ("9. En 1.11.5 Aspectos…"): corta aunque el OCR haya leído mal el número
 RE_PUNTO_EN = re.compile(r"^\s*\S{1,3}\s?[.)°º,-]+\s*En[\s,]+\S{0,2}\d{1,2}[.,]\d")
 RE_INSTRUCCION = re.compile(
     r"\b(reempl[aá]z|sustit[uú]y|modif[ií]c|agr[eé]g|incorp[oó]r|elim[ií]n|supr[ií]m|der[oó]g|intercal|"
     r"donde\s+dice|debe\s+decir|rectific)\w*", re.I)
+# Sección de consultas de los licitantes en una circular ("II. SERIE DE PREGUNTAS Y RESPUESTAS", "B. RESPUESTAS A LAS
+# CONSULTAS…", "II. RESPUESTAS A CONSULTAS", "CONSULTAS:"). En mayúsculas: no es una mención en prosa.
+RE_CONSULTAS = re.compile(r"^\s*(?:(?:[IVX]+|[A-H])\s?[.)]-?\s*)?(?:SERIE\s+DE\s+)?(?:PREGUNTAS|RESPUESTAS|CONSULTAS)\b")
+# Otro bloque rotulado en mayúsculas ("III. ANEXOS", "C. RECTIFICACIONES") cierra la sección de consultas
+RE_FIN_CONSULTAS = re.compile(r"^\s*(?:[IVX]+|[A-H])\s?[.)]-?\s+[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,]{5,}")
 _RE_PUBLICACION = re.compile(r"^\s*N[uú]m[.,]?\s*\d[\d.]*\s*[.\-]", re.I)
 _GENERICAS = {"concesion", "concesión", "primera", "segunda", "tercera", "tramo", "ruta", "camino", "internacional",
               "aeropuerto", "sistema", "acceso", "programa", "mejoramiento"}
@@ -93,15 +101,25 @@ def fragmentar(p: Proyecto, doc: Documento, actos: list[dict], claves_bases: set
             "refs": [c for c in citas(texto) if c in claves_bases],
             "verbo": bool(RE_INSTRUCCION.search(texto)),
             "ajeno": sum(ln["i"] in ajenas for ln in grupo) > len(grupo) / 2,
+            # dentro de la sección de preguntas y respuestas: una consulta no modifica las Bases (relaciones)
+            "consulta": sum(ln["i"] in en_consultas for ln in grupo) > len(grupo) / 2,
         })
 
+    en_consultas: set[int] = set()
     actual: list[dict] = []
-    acto_actual, ultimo_punto = None, 0
+    acto_actual, ultimo_punto, consultas = None, 0, False
     for ln in utiles:
         acto = acto_de_linea(actos, doc.id, ln["pag"])["acto"]
         corta, inicio_parrafo = acto != acto_actual, not actual or ln["parrafo"] != actual[-1]["parrafo"]
         if acto != acto_actual:
-            ultimo_punto = 0
+            ultimo_punto, consultas = 0, False
+        t = ln["texto"]
+        if len(t) < 150 and RE_CONSULTAS.match(t):
+            consultas = True
+        elif consultas and RE_FIN_CONSULTAS.match(t) and t.upper() == t:
+            consultas = False
+        if consultas:
+            en_consultas.add(ln["i"])
         if RE_BLOQUE.match(ln["texto"]) and inicio_parrafo:
             corta = True
             ultimo_punto = 0 if re.match(r"^\s*[IVX]+\s?[.)]", ln["texto"]) else ultimo_punto
@@ -109,7 +127,7 @@ def fragmentar(p: Proyecto, doc: Documento, actos: list[dict], claves_bases: set
             corta = True
             if m := RE_PUNTO.match(ln["texto"]):
                 ultimo_punto = int(m[1])
-        elif m := RE_PUNTO.match(ln["texto"]):
+        elif not RE_FILA_NUMERAL.match(ln["texto"]) and (m := RE_PUNTO.match(ln["texto"])):
             n = int(m[1])
             if n == ultimo_punto + 1 or (n == 1 and inicio_parrafo):
                 corta, ultimo_punto = True, n

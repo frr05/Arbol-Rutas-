@@ -3,14 +3,14 @@
 Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunks siguen literales.
 
 - Diccionario: 0 palabras (modelo `spa` de Tesseract) — no disponible: la regla de vocabulario no corrió.
-- Vocabulario de la concesión: 8,986 palabras; 0 frecuentes (≥ 3 y en el diccionario).
+- Vocabulario de la concesión: 8,998 palabras; 0 frecuentes (≥ 3 y en el diccionario).
 
 | Regla | Cambios |
 |---|---:|
-| barras | 5834 |
-| numero | 966 |
-| espacios | 369 |
-| puntos_indice | 266 |
+| barras | 5557 |
+| numero | 940 |
+| puntos_indice | 265 |
+| espacios | 260 |
 | guion_corte | 72 |
 | grado | 63 |
 
@@ -53,10 +53,10 @@ Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunk
 
 ## guion_corte
 
-- «Licita- ción» → «Licitación»
 - «transcrip- ciones» → «transcripciones»
 - «ar- chivo» → «archivo»
 - «protoco- lización» → «protocolización»
 - «de- creto» → «decreto»
 - «Públi- cas» → «Públicas»
+- «Subse- cretario» → «Subsecretario»
 

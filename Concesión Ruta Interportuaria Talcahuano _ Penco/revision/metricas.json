@@ -1,7 +1,7 @@
 {
  "codigo": "RITP",
  "nombre": "Concesión Ruta Interportuaria Talcahuano – Penco",
- "fecha": "2026-11-18 15:11",
+ "fecha": "2026-11-24 11:40",
  "documentos": 14,
  "paginas": 486,
  "vision": {
@@ -14,61 +14,67 @@
  },
  "actos": 17,
  "articulos": 326,
- "fragmentos": 477,
+ "fragmentos": 470,
  "relaciones": {
-  "aplicada": 106,
-  "nota": 23,
-  "anexo": 14,
-  "pendiente: las líneas del texto nuevo ya fueron usadas por otra operación": 3,
-  "pendiente: las líneas del texto nuevo ya fueron usadas": 1,
-  "pendiente: donde_dice «h) Además deberá entregar información de los ingre» no está en el texto vigente de 1.8.2": 1,
-  "pendiente: donde_dice «1.13.2.1 Recepción de la Concesión en Caso de Exti» no está en el texto vigente de 1.13.2.1": 1,
-  "pendiente: párrafo inexistente en 1.3.2: ['[P1]', '[P2]', '[P3]', '[P4]', '[P5]']": 1,
-  "pendiente: reemplaza_texto necesita donde_dice y debe_decir": 1,
-  "pendiente: donde_dice «El licitante o grupo licitante deberá entregar en » no está en el texto vigente de 1.5.5": 1,
-  "pendiente: donde_dice «El licitante o grupo licitante deberá entregar un » no está en el texto vigente de 1.5.5": 1
+  "aplicada": 97,
+  "anexo": 21,
+  "nota": 19,
+  "pendiente: donde_dice «Recepción de la Concesión en Caso de Extinción por» no está en el texto vigente de 1.13.2.1": 1,
+  "pendiente: donde_dice «1.3.1 Descripción del Proyecto» no está en el texto vigente de 1.3.1": 1,
+  "pendiente: elimina sin párrafos, pero el fragmento elimina solo una parte (párrafo, letra, frase…)": 1
  },
- "articulos_modificados": 73,
- "pendientes": 10,
- "proveedor_nodos": {},
+ "articulos_modificados": 74,
+ "pendientes": 3,
+ "proveedor_nodos": {
+  "actos_meta": {
+   "spark": 3
+  },
+  "relaciones": {
+   "spark": 152,
+   "respaldo": 1
+  },
+  "vincular": {
+   "spark": 36
+  }
+ },
  "vinculos": {
-  "articulo": 169,
-  "tema": 115,
-  "formalidad": 88
+  "articulo": 201,
+  "formalidad": 108,
+  "tema": 63
  },
  "arbol": {
-  "nodos": 2536,
+  "nodos": 2110,
   "por_tipo": {
-   "inciso": 1634,
-   "articulo": 290,
-   "acto_posterior": 284,
-   "tabla": 92,
-   "formalidad": 88,
-   "instruccion": 77,
+   "inciso": 1369,
+   "articulo": 291,
+   "acto_posterior": 204,
+   "instruccion": 84,
+   "tabla": 68,
    "capitulo": 33,
-   "aclaracion": 17,
+   "formalidad": 22,
+   "aclaracion": 14,
    "parte": 7,
+   "inciso_eliminado": 7,
    "tema": 7,
-   "inciso_eliminado": 3,
    "raiz": 2,
    "portada": 1,
    "ficha": 1
   },
-  "versiones": 2390,
-  "modificados": 75,
-  "tablas": 92
+  "versiones": 1993,
+  "modificados": 71,
+  "tablas": 68
  },
  "verificacion": {
   "estado": "CON PROBLEMAS",
   "faltan": 0,
   "repetidas": 0,
   "no_literales": 0,
-  "lineas": 15023
+  "lineas": 15036
  },
  "uso": {
   "vlm": {
-   "corridas": 2,
-   "segundos": 900.9000000000001,
+   "corridas": 3,
+   "segundos": 901.3000000000001,
    "llamadas": 486,
    "tokens_entrada": 2036066,
    "tokens_salida": 490380,
@@ -79,8 +85,8 @@
    }
   },
   "texto": {
-   "corridas": 1,
-   "segundos": 0.7,
+   "corridas": 3,
+   "segundos": 5.3999999999999995,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -89,8 +95,8 @@
    "modelos": {}
   },
   "tablas": {
-   "corridas": 1,
-   "segundos": 213.6,
+   "corridas": 2,
+   "segundos": 217.2,
    "llamadas": 91,
    "tokens_entrada": 401211,
    "tokens_salida": 91921,
@@ -101,21 +107,22 @@
    }
   },
   "actos": {
-   "corridas": 1,
-   "segundos": 40.4,
-   "llamadas": 3,
-   "tokens_entrada": 2084,
-   "tokens_salida": 2649,
-   "tokens_razonamiento": 2568,
-   "costo_usd": 0.000791,
+   "corridas": 2,
+   "segundos": 55.9,
+   "llamadas": 6,
+   "tokens_entrada": 3921,
+   "tokens_salida": 3511,
+   "tokens_razonamiento": 3352,
+   "costo_usd": 0.001147,
    "modelos": {
     "qwen/qwen3.7-flash": 1,
-    "deepseek/deepseek-v4.1-flash": 2
+    "deepseek/deepseek-v4.1-flash": 2,
+    "meta:muse-spark-1.3-contributor": 3
    }
   },
   "bases": {
-   "corridas": 1,
-   "segundos": 0.6,
+   "corridas": 3,
+   "segundos": 3.4,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -124,8 +131,8 @@
    "modelos": {}
   },
   "fragmentos": {
-   "corridas": 1,
-   "segundos": 0.1,
+   "corridas": 4,
+   "segundos": 1.1,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -134,39 +141,41 @@
    "modelos": {}
   },
   "relaciones": {
-   "corridas": 2,
-   "segundos": 3235.5,
-   "llamadas": 199,
-   "tokens_entrada": 628081,
-   "tokens_salida": 329535,
-   "tokens_razonamiento": 308830,
-   "costo_usd": 0.15928,
+   "corridas": 6,
+   "segundos": 3428.1000000000004,
+   "llamadas": 312,
+   "tokens_entrada": 949248,
+   "tokens_salida": 368356,
+   "tokens_razonamiento": 339472,
+   "costo_usd": 0.19892600000000002,
    "modelos": {
     "varios (qwen3.7-flash, deepseek-v4.1-flash, gratuitos)": 47,
     "deepseek/deepseek-v4-flash": 72,
-    "qwen/qwen3.7-flash": 64,
+    "qwen/qwen3.7-flash": 65,
     "deepseek/deepseek-v4.1-flash": 7,
     "z-ai/glm-5.3-flash": 3,
     "nvidia/nemotron-3-ultra-550b-a55b:free": 3,
-    "dots-studio/dots-3-note-preview:free": 3
+    "dots-studio/dots-3-note-preview:free": 3,
+    "meta:muse-spark-1.3-contributor": 112
    }
   },
   "vincular": {
-   "corridas": 1,
-   "segundos": 174.3,
-   "llamadas": 12,
-   "tokens_entrada": 144264,
-   "tokens_salida": 10378,
-   "tokens_razonamiento": 0,
-   "costo_usd": 0.011026,
+   "corridas": 5,
+   "segundos": 495.1,
+   "llamadas": 48,
+   "tokens_entrada": 546576,
+   "tokens_salida": 65690,
+   "tokens_razonamiento": 31827,
+   "costo_usd": 0.062322,
    "modelos": {
     "deepseek/deepseek-v4-flash": 9,
-    "qwen/qwen3.7-flash": 3
+    "qwen/qwen3.7-flash": 3,
+    "meta:muse-spark-1.3-contributor": 36
    }
   },
   "arbol": {
-   "corridas": 1,
-   "segundos": 2.2,
+   "corridas": 5,
+   "segundos": 11.9,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -175,8 +184,8 @@
    "modelos": {}
   },
   "ensamblar": {
-   "corridas": 2,
-   "segundos": 4.699999999999999,
+   "corridas": 6,
+   "segundos": 13.499999999999998,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -185,7 +194,17 @@
    "modelos": {}
   },
   "verificar": {
-   "corridas": 2,
+   "corridas": 6,
+   "segundos": 6.199999999999999,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "chunks": {
+   "corridas": 4,
    "segundos": 2.0,
    "llamadas": 0,
    "tokens_entrada": 0,
@@ -196,13 +215,13 @@
   }
  },
  "segundos": {
-  "vision": 1115.2,
-  "nodos": 3450.9,
-  "arbol": 8.899999999999999,
-  "total": 4575.0
+  "vision": 1123.9,
+  "nodos": 3983.6000000000004,
+  "arbol": 33.599999999999994,
+  "total": 5141.1
  },
- "llamadas": 791,
- "tokens_entrada": 3211706,
- "tokens_salida": 924863,
- "costo_usd": 0.5313
+ "llamadas": 943,
+ "tokens_entrada": 3937022,
+ "tokens_salida": 1019858,
+ "costo_usd": 0.6226
 }

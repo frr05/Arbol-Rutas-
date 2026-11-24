@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-24 11:38",
+ "costo": 0.001409,
+ "usage": {
+  "completion_tokens": 1386,
+  "prompt_tokens": 11317,
+  "total_tokens": 12703,
+  "completion_tokens_details": {
+   "reasoning_tokens": 734
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.9,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[RITP.D10.F0087]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D10.F0088]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[RITP.D10.F0089]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[RITP.D10.F0090]\", \"destino\": \"BL:1.14.3\"}, {\"fragmento\": \"[RITP.D10.F0091]\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"[RITP.D10.F0092]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[RITP.D10.F0093]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[RITP.D10.F0094]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[RITP.D09.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D09.F0004]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D09.F0005]\", \"destino\": \"BL:1.10.1\"}, {\"fragmento\": \"[RITP.D09.F0006]\", \"destino\": \"BL:1.14.2\"}, {\"fragmento\": \"[RITP.D09.F0007]\", \"destino\": \"BL:1.7.4\"}, {\"fragmento\": \"[RITP.D09.F0008]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D06.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D06.F0004]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D06.F0005]\", \"destino\": \"BL:1.10.1\"}, {\"fragmento\": \"[RITP.D06.F0006]\", \"destino\": \"BL:1.10.1\"}, {\"fragmento\": \"[RITP.D06.F0007]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D07.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D07.F0002]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D07.F0004]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[RITP.D07.F0005]\", \"destino\": \"BL:1.10.3\"}, {\"fragmento\": \"[RITP.D07.F0006]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[RITP.D07.F0007]\", \"destino\": \"FORMALIDAD\"}]}"
+}

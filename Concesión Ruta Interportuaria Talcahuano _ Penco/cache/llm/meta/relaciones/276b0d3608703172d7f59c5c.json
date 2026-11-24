@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-24 11:28",
+ "costo": 0.000435,
+ "usage": {
+  "completion_tokens": 709,
+  "prompt_tokens": 2930,
+  "total_tokens": 3639,
+  "completion_tokens_details": {
+   "reasoning_tokens": 524
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.3.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"1.3.1 Descripci\\u00f3n del Proyecto\", \"debe_decir\": \"1.3.1 Ruta Interportuaria Talcahuano - Penco\"}, {\"articulo\": \"1.3.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [899, 899]}, {\"articulo\": \"1.3.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P13\", \"P14\", \"P15\", \"P16\", \"P17\"], \"texto_nuevo\": [901, 910]}]}"
+}

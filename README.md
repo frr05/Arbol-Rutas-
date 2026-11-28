@@ -1,116 +1,134 @@
-# MT-v3 · Documento único y chunks de concesiones DGC
+# MT v4
 
-Convierte los PDF de una concesión (Bases, circulares, decretos, convenios, resoluciones…) en:
-- **`nodos_versionados.json`**: árbol de nodos con versiones. Es la fuente única.
-- **`DOCUMENTO_UNICO_<ID>.md`**: un solo documento para leer, con todos los fragmentos conectados en su artículo o tema.
-- **`CHUNKS_<ID>.jsonl`**: chunks para vectorizar, con su ruta como contexto y sus metadatos aparte.
-- **`TABLAS_<ID>.json` / `.sqlite`**: todas las tablas, transcritas con visión directamente a JSON validado; se consultan por valor exacto.
-- **`EMBEDDINGS_<ID>.npz`**: vectores de los chunks (`baai/bge-m3`), versionados en git para no pagarlos de nuevo.
-- **`python main.py consultar`**: RAG sobre esos vectores, con respuesta citada.
+MT v4 convierte los PDF de una concesión de la DGC (MOP Chile) en un **árbol de nodos versionados**. Los PDF son las Bases de Licitación, las circulares aclaratorias y los decretos, convenios y resoluciones que vienen después.
 
-Todo el texto es literal de los PDF (OCR con Tesseract y transcripción con Qwen3-VL en páginas difíciles y tablas). El LLM solo decide dónde va cada fragmento. Detalle en `PLAN.md`.
+En el árbol, la concesión se ordena como parte → capítulo → artículo → inciso. Cada inciso guarda sus versiones: qué acto lo cambió, con qué operación y cuál era el texto anterior. Los fragmentos de los demás actos quedan colgados del artículo o del tema que tratan.
 
-## Datos y organización
+**Todo el texto es literal de los PDF.** La visión transcribe las páginas. Después, el LLM solo devuelve números de línea, etiquetas de párrafo y trozos que el código busca literalmente en el texto: decide dónde va cada cosa y qué cambia, pero nunca escribe texto.
 
-Se usan los mismos PDF y la misma organización que en `doc-unico` y `doc-unico-v2`: una carpeta por concesión en la raíz, con su `INDICE.md` y sus subcarpetas por etapa. Los documentos se identifican con los mismos IDs (`TERB.D01` = primer documento del INDICE de Temuco–Río Bueno). **Todo lo que se genera queda dentro de la carpeta de la concesión.** El MVP trabaja con una concesión vial: Temuco–Río Bueno (TERB). El plan completo está en `PLAN.md`.
+Concesiones procesadas: AVO, LOA, PCNP-2, RITP y CN (ver [`COMPARACION_CONCESIONES.md`](COMPARACION_CONCESIONES.md)).
+
+## Salidas
+
+Todo lo que se genera queda dentro de la carpeta de la concesión:
+
+| Archivo | Qué es |
+|---|---|
+| `nodos_versionados.json` | El árbol. Es la fuente única de las demás salidas. |
+| `DOCUMENTO_UNICO_<ID>.md` | Documento para leer: las Bases vigentes, con cada cambio citado y su texto anterior. |
+| `CHUNKS_<ID>.jsonl` | Un chunk por nodo, generado desde el árbol (nunca desde el Markdown), con su ruta como contexto. |
+| `TABLAS_<ID>.json` / `.sqlite` | Todas las tablas, transcritas con visión a JSON validado. |
+| `revision/` | Lo que se puede revisar y corregir a mano (CSV con `;`), además de las métricas y la verificación. |
+
+## Funcionamiento
+
+El pipeline tiene dos fases. Entre ellas hay una revisión, que se hace antes de pagar la etapa más cara, `relaciones`.
+
+### Fase 1 · Leer los PDF
+
+1. **`vlm --todas`: transcripción.** Muse Spark (API de Meta) lee cada página del PDF como imagen y devuelve su texto. No se usa OCR.
+2. **`texto`: líneas numeradas.** Une las páginas de cada documento en líneas numeradas (`cache/texto/<doc>.json`). Esos números de línea son la clave de todo lo que sigue. Esta etapa también marca como marginales los encabezados, pies, membretes y números de página que se repiten en muchas páginas; una línea marginal no entra al árbol.
+3. **`tablas`: tablas a JSON.** Detecta las páginas con tablas y pide a la visión cada tabla como JSON validado, con filas del largo de los encabezados. Descarta los timbres de oficina y las tablas repetidas, y une las tablas que continúan en la página siguiente. El texto de la página no cambia: la tabla es una lectura aparte, colgada del nodo que cubre esas páginas.
+4. **`actos`: ficha de cada documento.** Identifica qué es cada documento: Bases, circular, decreto, convenio o resolución, con su número y fecha. Para eso usa primero el nombre del archivo y el texto, y después el LLM. Separa los actos embebidos (una resolución que aprueba una circular dentro del mismo PDF) y los de precalificación, que son otro procedimiento.
+5. **`bases`: estructura de las Bases.** Arma los artículos de las Bases con sus párrafos. Contrasta los encabezados del cuerpo con el índice de las propias Bases y se queda con la secuencia creciente más larga. Lo que falta lo busca primero por título y después con el LLM.
+
+### Revisión
+
+**`revisar`** no usa LLM. Genera `revision/revision_fase1.md` con avisos por reglas, una vista previa de los incisos y una muestra al azar de artículos y tablas, con sus páginas en PNG.
+
+Después, el agente de Claude `revisor-incisos` compara esa muestra con los PDF y da el veredicto: seguir a la fase 2 o corregir antes. Los incisos que deben ir juntos se anotan en `revision/incisos_correcciones.csv`.
+
+### Fase 2 · Aplicar los cambios y armar el árbol
+
+6. **`fragmentos`: cortes de cada acto.** Corta cada acto en sus puntos numerados. Un punto solo corta si sigue la secuencia del acto (1, 2, 3…), para que los ítems de un texto citado no corten. Además, marca la sección de preguntas y respuestas de las circulares.
+7. **`relaciones`: cambios de las circulares.** Para cada fragmento de circular, el LLM indica qué artículo y qué párrafo cambia y con qué operación: reemplazar párrafo, reemplazar texto ("donde dice / debe decir"), agregar, eliminar o agregar un artículo nuevo. Cada respuesta se valida contra el estado vigente. Si no pasa, se prueba con el siguiente modelo. Si pasa, se aplica y el artículo guarda la versión anterior.
+8. **`vincular`: destino del resto.** Lo que no modifica las Bases (decretos, convenios, resoluciones, aclaraciones) se cuelga completo y literal del artículo que trata, de un tema o de las formalidades. Primero se aplican reglas (por ejemplo, una cita "numeral X de las Bases"), y el resto lo clasifica el LLM.
+9. **`arbol`: el árbol de nodos.** Arma el árbol de nodos. Un inciso es un párrafo lógico: une los párrafos que la transcripción cortó, las listas de ítems con su introducción y las filas de tabla seguidas. Los fragmentos seguidos de un mismo acto que van al mismo destino quedan en un solo nodo.
+10. **`ensamblar`: el documento único.** Produce el documento único. Cada artículo trae tres bloques: el texto vigente, los cambios (qué acto cambió qué párrafo, con «antes» → «después») y los otros actos que lo tratan. Una limpieza solo de presentación corrige signos y palabras cortadas en el Markdown, sin tocar el árbol.
+11. **`chunks`: chunks desde el árbol.** Genera los chunks desde el árbol: un chunk por nodo y uno por fila de tabla. Las versiones anteriores llevan `vigente: false`.
+12. **`verificar`: control final.** Controla que cada línea no marginal de los PDF aparezca exactamente una vez en el árbol, y que el documento único no tenga palabras ajenas al texto literal. Debe terminar en **"verificación OK"**.
+13. **`metricas`: tiempo y costo.** Calcula páginas, nodos, relaciones aplicadas y pendientes, proveedor de cada respuesta, tiempo y US$ por concesión → `revision/metricas.md` y `COMPARACION_CONCESIONES.md`.
+
+### Reglas que valen para todo el pipeline
+
+- **Solo las circulares reescriben las Bases.** Los actos posteriores a la adjudicación modifican el contrato (obras, plazos, pagos) y van como fragmentos literales. En las preguntas y respuestas de una circular, un cambio se aplica solo si la respuesta lo instruye.
+- **Orden de aplicación.** Primero van las Bases, luego los actos de las etapas 1–2 y después los de las etapas 3–5, por fecha. Cada cambio se resuelve sobre el texto ya modificado por los anteriores.
+- **Spark primero.** La visión y las tareas de nodos (`actos_meta`, `bases_encabezado`, `relaciones`, `vincular`) se piden primero a Spark. OpenRouter queda de respaldo, con modelos de pago. En `revision/nodos_proveedor.csv` queda quién respondió cada consulta.
+- **Caché.** Toda respuesta del LLM y de la visión se guarda, también las rechazadas por el validador. Repetir una etapa no vuelve a pagar, y la escritura es atómica: un corte no deja archivos a medias.
+- **Nada específico de una concesión en el código.** Lo propio de cada una va en sus archivos de `revision/`.
+
+## Organización
 
 ```
-Concesión Ruta 5 Tramo Temuco _ Río Bueno/
-├── INDICE.md
-├── 1_licitacion/ … 5_otros_documentos/   PDFs originales
-├── DOCUMENTO_UNICO_TERB.html       el documento único para leer en el navegador (Bases vigentes + anexos)
-├── DOCUMENTO_UNICO_TERB.md         Bases vigentes con los cambios de las circulares aplicados y citados
-├── DOCUMENTO_UNICO_TERB_ANEXOS.md  texto completo de los demás actos, en orden cronológico
-├── DOCUMENTO_UNICO_TERB.jsonl      un registro por bloque con sus líneas (para consultas futuras)
+<Concesión>/
+├── INDICE.md                     lista de documentos → IDs <ID>.D01, <ID>.D02…
+├── 1_licitacion/ … 5_otros_documentos/   PDF originales
+├── nodos_versionados.json, DOCUMENTO_UNICO_<ID>.md, CHUNKS_<ID>.jsonl, TABLAS_<ID>.*
 ├── cache/
-│   ├── ocr/TERB.D01/p0001.json …   una página por archivo + _ocr.json (registro)
-│   ├── vlm/TERB.D01/p0005.json …   texto del modelo de visión junto al texto del OCR
-│   ├── texto/TERB.D01.json         líneas numeradas finales (la clave de todo lo que sigue)
-│   ├── estructura/bases.json       artículos de las Bases con sus párrafos
-│   ├── fragmentos/TERB.D02.json    cortes de cada acto
-│   └── llm/                        respuestas del LLM (caché: repetir no gasta cuota)
-└── revision/                       todo revisable y corregible a mano (separador ;)
-    ├── calidad_ocr.md, paginas_marcadas.csv, comparacion_vlm.md
-    ├── actos.csv, estructura_bases.csv, relaciones.csv, pendientes.csv
-    ├── limpieza.md                 qué cambió la limpieza del documento único (reglas y palabras corregidas)
-    └── verificacion.md
-mt/            código (config, indice, ocr, calidad, marcar, vlm, texto, actos, numerales, bases,
-               fragmentos, llm, relaciones, consolidar, limpieza, ensamblar, verificar)
-main.py        línea de comandos
-colab_rescate_vlm.ipynb
+│   ├── vlm/<doc>/pNNNN.json      texto de cada página
+│   ├── texto/<doc>.json          líneas numeradas
+│   ├── tablas/<doc>/pNNNN.json   tablas en JSON
+│   ├── estructura/bases.json     artículos de las Bases
+│   ├── fragmentos/<doc>.json     cortes de cada acto
+│   └── llm/                      respuestas guardadas (meta/ = Spark)
+└── revision/
+    ├── revision_fase1.md, muestra/          revisión antes de la fase 2
+    ├── actos.csv, estructura_bases.csv, relaciones.csv, vinculos.csv, pendientes.csv
+    ├── *_correcciones.csv                   correcciones a mano
+    ├── nodos_proveedor.csv, uso_etapas.md   quién respondió, tiempo y US$ por etapa
+    └── metricas.md, verificacion.md
+mt/        código, un módulo por etapa
+main.py    línea de comandos
 ```
-
-Cada `pNNNN.json` del OCR tiene el mismo formato de página que `doc-unico-v2`: los items `linea` llevan `texto`, `bbox` en píxeles a 300 DPI y `conf` entre 0 y 1. Además trae:
-
-- `texto`: la página completa.
-- `rotacion`: si se giró la página para leerla.
-- `calidad`: un diccionario con estas métricas:
-  - `conf_media`: confianza media, ponderada por el largo de cada palabra.
-  - `frac_baja`: fracción de palabras con confianza menor que 0,60.
-  - `frac_rara`: fracción de palabras que no parecen español.
-  - `n_palabras`.
-  - `tinta`: fracción de píxeles oscuros. Sirve para distinguir una página en blanco de una mal leída.
 
 ## Instalación
 
 ```bash
 pip install -r requirements.txt
-# Tesseract con español: Linux/Colab `apt-get install tesseract-ocr tesseract-ocr-spa`;
-# Windows: instalador de UB Mannheim (marcar Spanish) y, si no queda en el PATH, TESSERACT_CMD en .env
+cp .env.example .env
+```
+
+En `.env` van `MODEL_API_KEY` (API de Meta, para Spark) y `OPENROUTER_API_KEY` (respaldo). Para el flujo actual se activan:
+
+```bash
+VISION_PROVEEDOR=meta
+TEXTO_SOLO_VISION=si
+NODOS_PROVEEDOR=meta
 ```
 
 ## Uso
 
-### Documento único
-
 ```bash
-python main.py todo --proyecto RITP          # texto → tablas → … → arbol → ensamblar → chunks → embeddings → verificar
-python main.py relaciones --proyecto TERB    # solo la etapa con LLM (reanudable; lo ya respondido está en caché)
-python main.py ensamblar --proyecto TERB     # rehace el documento sin llamar al LLM (p. ej. tras corregir CSV)
-python main.py verificar --proyecto TERB
-python main.py vlm --proyecto TERB --openrouter   # rescate de páginas mal leídas con Qwen3-VL vía OpenRouter
+# Fase 1
+python main.py vlm --todas --proyecto AVO
+python main.py texto --proyecto AVO
+python main.py tablas --proyecto AVO
+python main.py actos --proyecto AVO
+python main.py bases --proyecto AVO
+
+# Revisión
+python main.py revisar --proyecto AVO
+
+# Fase 2
+python main.py fragmentos --proyecto AVO
+python main.py relaciones --proyecto AVO
+python main.py vincular --proyecto AVO
+python main.py arbol --proyecto AVO
+python main.py ensamblar --proyecto AVO
+python main.py chunks --proyecto AVO
+python main.py verificar --proyecto AVO
+python main.py metricas --proyecto AVO
 ```
 
-**Qué modifica las Bases.** Solo las circulares aclaratorias reescriben el texto de las Bases: sus cambios se aplican en cada artículo, que guarda sus versiones anteriores. Los decretos, convenios y resoluciones posteriores a la adjudicación modifican el contrato (obras, plazos, pagos): cada fragmento va completo, literal, bajo el artículo que trata o en una sección por tema (`vincular`). Si se trata a esos actos como modificaciones, el LLM confunde las cláusulas numeradas de los convenios ("3.3", "2.12") con artículos de las Bases.
+`vlm`, `tablas` y `relaciones` muestran el avance como porcentaje, tiempo transcurrido y hora estimada de término.
 
-Necesita `OPENROUTER_API_KEY` en `.env` (ver `.env.example`). Primero usa modelos gratuitos y, si se agotan, modelos de pago hasta `LLM_TOPE_USD`. Lo que se corrige a mano en `revision/` (`actos.csv`, `estructura_correcciones.csv`, `relaciones_correcciones.csv`) manda sobre la detección y el LLM; para aplicarlo basta con `ensamblar`.
+**Correcciones a mano.** Lo que se corrige en `revision/` manda sobre la detección y el LLM: `actos.csv`, `estructura_correcciones.csv`, `relaciones_correcciones.csv` e `incisos_correcciones.csv`. Para aplicarlo se rehacen `arbol`, `ensamblar`, `chunks` y `verificar`. Con `--reglas` ninguna etapa llama a la red: solo usa la caché.
 
-### RAG
+**Prueba de regresión.** No hay tests: cualquier cambio en el código se valida con `arbol` + `chunks` + `verificar --reglas`.
 
-```bash
-python main.py embeddings --proyecto RITP    # vectoriza los chunks nuevos o cambiados (el resto se reutiliza)
-python main.py consultar "¿Cuál es el plazo de la concesión?" --proyecto RITP
-python main.py consultar "multas por atraso" --proyecto RITP --solo-buscar --k 10   # solo recuperar
-python main.py consultar "¿Qué decía antes el artículo 1.6.3?" --proyecto RITP --anteriores
-```
+## Fuera del alcance actual
 
-La búsqueda es híbrida: vectores más BM25 por palabras exactas, fusionados con RRF. Filtra `vigente = true` salvo `--anteriores` y pone primero los chunks del artículo citado en la pregunta. Cada fila de tabla es un chunk propio. Al texto OCR se le adjuntan las tablas de visión de su página, y la ficha de actos siempre va en el contexto para las preguntas de conteo.
+- **RAG:** `embeddings`, `consultar` y `evaluar` vectorizan los chunks (`baai/bge-m3`) y responden preguntas citando. Siguen en el código, pero no son parte del flujo de la memoria.
+- **Pipeline con OCR:** `ocr`, `marcar`, `comparar` y `vlm` sin `--todas` son el pipeline anterior, con Tesseract y rescate con visión. Ninguna concesión actual lo usa.
 
-`python main.py evaluar --proyecto RITP` responde las preguntas de `revision/preguntas_rag.csv` y un juez barato las compara con las respuestas revisadas → `revision/evaluacion_rag.csv`. Resultados (correctas / parciales / incorrectas de 50): RITP 36 / 8 / 6 y Camino de la Madera 33 / 10 / 7. Camino de la Madera (CM) no se usó para ajustar el sistema; partió en 29 / 10 / 11. Cambiar el prompt o el chunking mueve el resultado ±3 preguntas, así que las decisiones se toman con el total de las dos concesiones. Para usar los vectores en otra base vectorial: `ids` y `vectores` de `EMBEDDINGS_<ID>.npz` (normalizados, float16) se unen por `id` con `CHUNKS_<ID>.jsonl`, que trae el texto y los metadatos.
-
-### OCR
-
-```bash
-python main.py estado                          # avance por documento: OCR / marcadas / rescatadas
-python main.py ocr --proyecto TERB             # paso 1 (reanudable; no repite documentos ya hechos)
-python main.py ocr --doc TERB.D01 --paginas 5-8 --forzar   # rehacer algunas páginas
-python main.py marcar --proyecto TERB          # paso 2 con los umbrales por defecto
-python main.py marcar --umbral 0.6 --frac-baja 0.4         # … o con otros
-python main.py vlm --proyecto TERB --limite 3  # paso 3 (necesita GPU; ver el notebook)
-python main.py comparar                        # rehace el informe OCR vs modelo
-```
-
-El paso 3 se corre en Colab con `colab_rescate_vlm.ipynb`. Ese notebook clona el repo, rescata las páginas marcadas y sube los resultados al terminar cada documento. Las dependencias del modelo están en `requirements-vlm.txt`.
-
-### Regla de marcado (paso 2)
-
-Una página con tinta se marca si cumple **cualquiera** de estas condiciones:
-
-| Condición | Valor por defecto | Opción en la línea de comandos |
-|---|---|---|
-| Confianza media | < 0,70 | `--umbral` |
-| Palabras con confianza baja | > 30 % | `--frac-baja` |
-| Palabras que no parecen español | > 25 % | `--frac-rara` |
-| Cantidad de palabras | < 15 | `--min-palabras` |
-
-Los mismos umbrales se pueden fijar en `.env` (ver `.env.example`). `revision/calidad_ocr.md` muestra cuántas páginas se marcarían con cada umbral de confianza, para calibrarlo.
+El detalle de cada módulo y de las reglas está en [`CLAUDE.md`](CLAUDE.md).

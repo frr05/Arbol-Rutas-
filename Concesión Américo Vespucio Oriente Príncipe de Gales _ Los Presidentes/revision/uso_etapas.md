@@ -19,12 +19,14 @@ Solo llamadas a la red (lo que salió de caché no cuenta). Detalle por modelo e
 | 2026-11-23 12:49 | ensamblar | 0.1 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-23 12:50 | chunks | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
 | 2026-11-23 12:50 | verificar | 0.0 min | — | 0 | 0 | 0 | 0 | 0.0000 |
-| | **Total** | **34.9 min** | | **1381** | **6,112,190** | **1,209,520** | **455,802** | **0.8513** |
+| 2026-11-24 20:42 | embeddings | 3.4 min | baai/bge-m3 | 63 | 1,060,105 | 0 | 0 | 0.0106 |
+| | **Total** | **38.3 min** | | **1444** | **7,172,295** | **1,209,520** | **455,802** | **0.8619** |
 
 ## Por modelo
 
 | Modelo | Llamadas | Tokens entrada | Tokens salida | Razonamiento | US$ |
 |---|---:|---:|---:|---:|---:|
+| baai/bge-m3 | 63 | 1,060,105 | 0 | 0 | 0.0106 |
 | deepseek/deepseek-v4-flash | 1 | 3,483 | 76 | 0 | 0.0005 |
 | meta:muse-spark-1.3-contributor | 1376 | 6,095,626 | 1,195,554 | 442,521 | 0.8487 |
 | qwen/qwen3.7-flash | 4 | 13,081 | 13,890 | 13,281 | 0.0021 |

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 19:57",
+ "costo": 0.000249,
+ "usage": {
+  "completion_tokens": 297,
+  "prompt_tokens": 1892,
+  "total_tokens": 2189,
+  "completion_tokens_details": {
+   "reasoning_tokens": 215
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.11.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P2\"], \"donde_dice\": \"Al menos, 24 (doce) meses\", \"debe_decir\": \"Al menos, 24 (veinticuatro) meses\"}]}"
+}

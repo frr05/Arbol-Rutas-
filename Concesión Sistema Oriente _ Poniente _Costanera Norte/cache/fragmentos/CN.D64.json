@@ -43,6 +43,7 @@
     36,
     37,
     38,
+    40,
     41,
     42,
     43,
@@ -63,8 +64,7 @@
     58,
     59,
     60,
-    61,
-    62
+    61
    ],
    "pags": [
     1,
@@ -72,12 +72,14 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0002",
    "acto": "CN.D64.A1",
    "lineas": [
+    62,
     63,
     64,
     65,
@@ -110,7 +112,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0003",
@@ -123,7 +126,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0004",
@@ -136,7 +140,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0005",
@@ -149,7 +154,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0006",
@@ -164,7 +170,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0007",
@@ -184,7 +191,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0008",
@@ -204,7 +212,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0009",
@@ -226,7 +235,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0010",
@@ -243,7 +253,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0011",
@@ -263,7 +274,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0012",
@@ -285,7 +297,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0013",
@@ -305,7 +318,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0014",
@@ -326,7 +340,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0015",
@@ -341,7 +356,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0016",
@@ -362,7 +378,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0017",
@@ -378,7 +395,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D64.F0018",
@@ -391,17 +409,59 @@
     182,
     183,
     184,
-    185,
+    185
+   ],
+   "pags": [
+    5
+   ],
+   "refs": [],
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0019",
+   "acto": "CN.D64.A1",
+   "lineas": [
+    186,
+    187,
     189,
     190,
     191,
     192,
     193,
     194,
-    195,
+    195
+   ],
+   "pags": [
+    5,
+    6
+   ],
+   "refs": [],
+   "verbo": true,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0020",
+   "acto": "CN.D64.A1",
+   "lineas": [
     196,
     197,
-    198,
+    198
+   ],
+   "pags": [
+    6
+   ],
+   "refs": [],
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0021",
+   "acto": "CN.D64.A1",
+   "lineas": [
     199,
     200,
     201,
@@ -419,7 +479,20 @@
     213,
     214,
     215,
-    216,
+    216
+   ],
+   "pags": [
+    6
+   ],
+   "refs": [],
+   "verbo": true,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0022",
+   "acto": "CN.D64.A1",
+   "lineas": [
     217,
     218,
     219,
@@ -431,7 +504,20 @@
     225,
     226,
     227,
-    228,
+    228
+   ],
+   "pags": [
+    6
+   ],
+   "refs": [],
+   "verbo": true,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0023",
+   "acto": "CN.D64.A1",
+   "lineas": [
     229,
     230,
     231,
@@ -453,40 +539,92 @@
     248
    ],
    "pags": [
-    5,
     6,
     7
    ],
    "refs": [],
-   "verbo": true,
-   "ajeno": false
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0019",
+   "id": "CN.D64.F0024",
    "acto": "CN.D64.A1",
    "lineas": [
     249,
     250,
     251,
     252,
-    253,
+    253
+   ],
+   "pags": [
+    7
+   ],
+   "refs": [],
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0025",
+   "acto": "CN.D64.A1",
+   "lineas": [
     254,
     255,
     256,
     257,
     258,
-    259,
+    259
+   ],
+   "pags": [
+    7
+   ],
+   "refs": [],
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0026",
+   "acto": "CN.D64.A1",
+   "lineas": [
     260,
     261,
     262,
     263,
     264,
     265,
-    266,
+    266
+   ],
+   "pags": [
+    7
+   ],
+   "refs": [],
+   "verbo": true,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0027",
+   "acto": "CN.D64.A1",
+   "lineas": [
     267,
     268,
     269,
-    270,
+    270
+   ],
+   "pags": [
+    7
+   ],
+   "refs": [],
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
+  },
+  {
+   "id": "CN.D64.F0028",
+   "acto": "CN.D64.A1",
+   "lineas": [
     271,
     272,
     273
@@ -495,11 +633,12 @@
     7
    ],
    "refs": [],
-   "verbo": true,
-   "ajeno": false
+   "verbo": false,
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0020",
+   "id": "CN.D64.F0029",
    "acto": "CN.D64.A1",
    "lineas": [
     274,
@@ -514,16 +653,18 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0021",
+   "id": "CN.D64.F0030",
    "acto": "CN.D64.A1",
    "lineas": [
     280,
     281,
     282,
     283,
+    284,
     286,
     287,
     288,
@@ -539,10 +680,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0022",
+   "id": "CN.D64.F0031",
    "acto": "CN.D64.A1",
    "lineas": [
     294,
@@ -557,10 +699,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0023",
+   "id": "CN.D64.F0032",
    "acto": "CN.D64.A1",
    "lineas": [
     300,
@@ -578,10 +721,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0024",
+   "id": "CN.D64.F0033",
    "acto": "CN.D64.A1",
    "lineas": [
     309,
@@ -595,10 +739,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0025",
+   "id": "CN.D64.F0034",
    "acto": "CN.D64.A1",
    "lineas": [
     314,
@@ -615,10 +760,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0026",
+   "id": "CN.D64.F0035",
    "acto": "CN.D64.A1",
    "lineas": [
     322,
@@ -632,10 +778,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0027",
+   "id": "CN.D64.F0036",
    "acto": "CN.D64.A1",
    "lineas": [
     327,
@@ -654,10 +801,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0028",
+   "id": "CN.D64.F0037",
    "acto": "CN.D64.A1",
    "lineas": [
     337,
@@ -685,10 +833,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0029",
+   "id": "CN.D64.F0038",
    "acto": "CN.D64.A1",
    "lineas": [
     356,
@@ -701,10 +850,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0030",
+   "id": "CN.D64.F0039",
    "acto": "CN.D64.A1",
    "lineas": [
     360,
@@ -717,10 +867,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0031",
+   "id": "CN.D64.F0040",
    "acto": "CN.D64.A1",
    "lineas": [
     364,
@@ -740,10 +891,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0032",
+   "id": "CN.D64.F0041",
    "acto": "CN.D64.A1",
    "lineas": [
     375,
@@ -756,10 +908,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0033",
+   "id": "CN.D64.F0042",
    "acto": "CN.D64.A1",
    "lineas": [
     379,
@@ -781,10 +934,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0034",
+   "id": "CN.D64.F0043",
    "acto": "CN.D64.A1",
    "lineas": [
     392,
@@ -799,10 +953,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0035",
+   "id": "CN.D64.F0044",
    "acto": "CN.D64.A1",
    "lineas": [
     398,
@@ -817,10 +972,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0036",
+   "id": "CN.D64.F0045",
    "acto": "CN.D64.A1",
    "lineas": [
     404,
@@ -836,10 +992,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0037",
+   "id": "CN.D64.F0046",
    "acto": "CN.D64.A1",
    "lineas": [
     411,
@@ -851,10 +1008,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0038",
+   "id": "CN.D64.F0047",
    "acto": "CN.D64.A1",
    "lineas": [
     415,
@@ -867,10 +1025,11 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0039",
+   "id": "CN.D64.F0048",
    "acto": "CN.D64.A1",
    "lineas": [
     419,
@@ -887,10 +1046,11 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
-   "id": "CN.D64.F0040",
+   "id": "CN.D64.F0049",
    "acto": "CN.D64.A1",
    "lineas": [
     427,
@@ -962,7 +1122,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   }
  ]
 }

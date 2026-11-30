@@ -21,7 +21,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D18.F0002",
@@ -68,7 +69,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D18.F0003",
@@ -101,7 +103,8 @@
     "1.14.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D18.F0004",
@@ -119,7 +122,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D18.F0005",
@@ -197,7 +201,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D18.F0006",
@@ -255,7 +260,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   }
  ]
 }

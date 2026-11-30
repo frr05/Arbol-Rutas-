@@ -75,7 +75,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D01.F0002",
@@ -108,7 +109,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D01.F0003",
@@ -133,7 +135,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D01.F0004",
@@ -169,7 +172,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D01.F0005",
@@ -216,7 +220,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   }
  ]
 }

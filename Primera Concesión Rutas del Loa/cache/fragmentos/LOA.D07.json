@@ -5,6 +5,7 @@
    "id": "LOA.D07.F0001",
    "acto": "LOA.D07.A1",
    "lineas": [
+    0,
     1,
     2,
     3,
@@ -41,6 +42,7 @@
     34,
     35,
     36,
+    38,
     39,
     40,
     41,
@@ -61,7 +63,8 @@
     "1.10.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0002",
@@ -91,7 +94,8 @@
     "2.2.2.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0003",
@@ -124,7 +128,8 @@
     "2.2.2.7"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0004",
@@ -204,7 +209,8 @@
     "2.4.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0005",
@@ -234,6 +240,7 @@
     168,
     169,
     170,
+    172,
     173,
     174,
     175,
@@ -257,7 +264,8 @@
     "1.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0006",
@@ -300,7 +308,8 @@
     "1.4.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0007",
@@ -327,7 +336,8 @@
     "2.2.2.14"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0008",
@@ -343,7 +353,8 @@
     "2.2.2.16"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0009",
@@ -422,7 +433,8 @@
     "1.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0010",
@@ -446,7 +458,8 @@
     "1.8.11"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0011",
@@ -477,7 +490,8 @@
     "1.13.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0012",
@@ -499,7 +513,8 @@
     "2.3.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0013",
@@ -521,7 +536,8 @@
     "2.3.1.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0014",
@@ -540,7 +556,8 @@
     "2.3.1.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0015",
@@ -593,7 +610,8 @@
     "2.3.1.8.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0016",
@@ -615,7 +633,8 @@
     "1.8.8.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0017",
@@ -639,7 +658,8 @@
     "2.3.1.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0018",
@@ -715,7 +735,8 @@
     "2.3.1.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0019",
@@ -760,7 +781,8 @@
     "2.3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0020",
@@ -769,6 +791,7 @@
     475,
     476,
     477,
+    479,
     480,
     481
    ],
@@ -780,7 +803,8 @@
     "2.3.1.14"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0021",
@@ -806,7 +830,8 @@
     "3.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0022",
@@ -834,7 +859,8 @@
     "2.3.1.15.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0023",
@@ -858,7 +884,8 @@
     "2.2.2.20"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0024",
@@ -883,7 +910,8 @@
     "2.3.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0025",
@@ -908,7 +936,8 @@
     "2.3.3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0026",
@@ -918,6 +947,7 @@
     538,
     539,
     540,
+    541,
     543
    ],
    "pags": [
@@ -928,7 +958,8 @@
     "2.3.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0027",
@@ -949,7 +980,8 @@
     "1.10.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0028",
@@ -979,7 +1011,8 @@
     "1.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0029",
@@ -1000,7 +1033,8 @@
     "2.4.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0030",
@@ -1013,6 +1047,7 @@
     574,
     575,
     576,
+    578,
     579,
     580,
     581,
@@ -1036,7 +1071,8 @@
     "2.4.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0031",
@@ -1078,7 +1114,8 @@
     "1.8.11"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0032",
@@ -1095,7 +1132,8 @@
     "1.9.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0033",
@@ -1111,7 +1149,8 @@
     "2.4.4.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0034",
@@ -1129,7 +1168,8 @@
     "2.4.5.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0035",
@@ -1209,7 +1249,8 @@
     "1.7.6.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0036",
@@ -1288,7 +1329,8 @@
     "2.4.5.3"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0037",
@@ -1366,7 +1408,8 @@
     "1.13.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0038",
@@ -1412,7 +1455,8 @@
     "2.4.5.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0039",
@@ -1432,7 +1476,8 @@
     "2.4.8.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0040",
@@ -1451,7 +1496,8 @@
     "2.4.5.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0041",
@@ -1473,7 +1519,8 @@
     "2.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0042",
@@ -1494,7 +1541,8 @@
     "2.7"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0043",
@@ -1518,7 +1566,8 @@
     "2.7.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0044",
@@ -1543,7 +1592,8 @@
     "2.7.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0045",
@@ -1566,7 +1616,8 @@
     "2.7.1.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0046",
@@ -1586,7 +1637,8 @@
     "2.7.1.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0047",
@@ -1602,7 +1654,8 @@
     "2.7.1.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0048",
@@ -1618,7 +1671,8 @@
     "2.7.1.10"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0049",
@@ -1646,7 +1700,8 @@
     "2.7.1.11"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0050",
@@ -1659,7 +1714,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0051",
@@ -1680,7 +1736,8 @@
     "3.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0052",
@@ -1706,7 +1763,8 @@
     "3.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0053",
@@ -1727,7 +1785,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0054",
@@ -1743,7 +1802,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0055",
@@ -1792,6 +1852,7 @@
     1011,
     1012,
     1013,
+    1015,
     1016,
     1017,
     1018,
@@ -1807,7 +1868,8 @@
     "1.5.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D07.F0056",
@@ -1831,7 +1893,8 @@
     "1.14"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0057",
@@ -1850,7 +1913,8 @@
     "1.14.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0058",
@@ -1913,7 +1977,8 @@
     "1.5.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0059",
@@ -1945,7 +2010,8 @@
     "1.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0060",
@@ -1981,7 +2047,8 @@
     "1.9.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0061",
@@ -2002,7 +2069,8 @@
     "1.9.2.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0062",
@@ -2027,7 +2095,8 @@
     "1.9.2.5"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0063",
@@ -2055,7 +2124,8 @@
     "1.9.2.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0064",
@@ -2088,7 +2158,8 @@
     "2.2.2.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0065",
@@ -2110,7 +2181,8 @@
     "1.9.1.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0066",
@@ -2131,7 +2203,8 @@
     "2.2.2.14"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0067",
@@ -2146,7 +2219,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0068",
@@ -2163,7 +2237,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0069",
@@ -2185,7 +2260,8 @@
     "1.9.2.12"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0070",
@@ -2205,7 +2281,8 @@
     "2.4.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0071",
@@ -2226,7 +2303,8 @@
     "2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0072",
@@ -2249,7 +2327,8 @@
     "2.2.2.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0073",
@@ -2271,7 +2350,8 @@
     "2.2.2.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0074",
@@ -2292,7 +2372,8 @@
     "2.2.2.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0075",
@@ -2312,7 +2393,8 @@
     "2.2.2.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0076",
@@ -2345,7 +2427,8 @@
     "1.7.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0077",
@@ -2372,7 +2455,8 @@
     "1.7.6.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0078",
@@ -2393,7 +2477,8 @@
     "2.3.1.15.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0079",
@@ -2417,7 +2502,8 @@
     "1.7.6.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0080",
@@ -2441,7 +2527,8 @@
     "1.9.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0081",
@@ -2472,7 +2559,8 @@
     "1.4.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0082",
@@ -2491,7 +2579,8 @@
     "2.2.2.9"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0083",
@@ -2527,7 +2616,8 @@
     "1.5.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0084",
@@ -2544,7 +2634,8 @@
     "1.5.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0085",
@@ -2565,7 +2656,8 @@
     "1.8.16"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0086",
@@ -2588,7 +2680,8 @@
     "1.8.20.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0087",
@@ -2627,7 +2720,8 @@
     "1.8.20"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0088",
@@ -2648,7 +2742,8 @@
     "1.4.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0089",
@@ -2668,7 +2763,8 @@
     "1.8.15"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0090",
@@ -2691,7 +2787,8 @@
     "1.8.16"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0091",
@@ -2709,7 +2806,8 @@
     "2.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0092",
@@ -2736,7 +2834,8 @@
     "2.2.2.18"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0093",
@@ -2756,7 +2855,8 @@
     "1.8.6.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0094",
@@ -2774,7 +2874,8 @@
     "1.8.6.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0095",
@@ -2829,7 +2930,8 @@
     "2.4.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0096",
@@ -2852,7 +2954,8 @@
     "2.4.3.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0097",
@@ -2883,7 +2986,8 @@
     "1.5"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0098",
@@ -2897,7 +3001,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0099",
@@ -2921,7 +3026,8 @@
     "1.8.8.2.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0100",
@@ -2941,7 +3047,8 @@
     "2.2.2.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "LOA.D07.F0101",
@@ -3003,7 +3110,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   }
  ]
 }

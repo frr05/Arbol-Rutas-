@@ -47,7 +47,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0002",
@@ -120,7 +121,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0003",
@@ -133,7 +135,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0004",
@@ -149,7 +152,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0005",
@@ -172,7 +176,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0006",
@@ -192,7 +197,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0007",
@@ -210,7 +216,8 @@
     "1.10.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0008",
@@ -278,7 +285,8 @@
     "1.11.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0009",
@@ -299,7 +307,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0010",
@@ -326,7 +335,8 @@
     "1.7.9.2.2"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0011",
@@ -370,7 +380,8 @@
     "1.10.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0012",
@@ -455,7 +466,8 @@
     "1.13.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0013",
@@ -478,7 +490,8 @@
     "1.13.4"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0014",
@@ -496,7 +509,8 @@
     "1.11.4"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0015",
@@ -523,7 +537,8 @@
     "1.6.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0016",
@@ -597,7 +612,8 @@
     "1.7.18"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0017",
@@ -661,7 +677,8 @@
     "1.11.7.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0018",
@@ -733,7 +750,8 @@
     "1.8.2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0019",
@@ -749,7 +767,8 @@
     "1.7.1"
    ],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0020",
@@ -762,7 +781,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "CN.D03.F0021",
@@ -799,7 +819,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   }
  ]
 }

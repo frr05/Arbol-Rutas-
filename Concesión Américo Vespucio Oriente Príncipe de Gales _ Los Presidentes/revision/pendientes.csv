@@ -1,5 +1,7 @@
 fragmento;acto;articulo;operacion;motivo
 AVO.D12.F0014;AVO.D12.A1;1.8.11;reemplaza_texto;donde_dice «51» aparece en varios párrafos de 1.8.11
+AVO.D12.F0037;AVO.D12.A1;2.4.5.3;reemplaza_texto;donde_dice «$AT_i = \frac{LLA}{n_2}*100$» no está en el texto vigente de 2.4.5.3
+AVO.D12.F0037;AVO.D12.A1;2.4.5.3;reemplaza_texto;donde_dice «$ATO_i = \frac{LLAO}{n_3}*1$» no está en el texto vigente de 2.4.5.3
 AVO.D12.F0037;AVO.D12.A1;2.4.5.3;reemplaza_texto;donde_dice «$REO = \frac{NREO}{n_5}x100$» no está en el texto vigente de 2.4.5.3
 AVO.D12.F0037;AVO.D12.A1;2.4.5.3;reemplaza_texto;donde_dice «$CIE = \frac{NRC}{n_6}x100$» no está en el texto vigente de 2.4.5.3
 AVO.D12.F0037;AVO.D12.A1;2.4.5.3;reemplaza_texto;donde_dice «$DPW = \frac{MDPW}{n_7}*100$» no está en el texto vigente de 2.4.5.3

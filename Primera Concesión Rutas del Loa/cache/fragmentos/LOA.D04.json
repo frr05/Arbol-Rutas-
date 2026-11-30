@@ -22,7 +22,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0002",
@@ -97,7 +98,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0003",
@@ -111,7 +113,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0004",
@@ -139,7 +142,8 @@
     "1.4.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0005",
@@ -157,7 +161,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0006",
@@ -171,7 +176,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0007",
@@ -183,6 +189,7 @@
     104,
     105,
     106,
+    107,
     108,
     109
    ],
@@ -193,13 +200,15 @@
     "1.6.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0008",
    "acto": "LOA.D04.A1",
    "lineas": [
     110,
+    111,
     113,
     114,
     115
@@ -211,7 +220,8 @@
     "1.6.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0009",
@@ -273,7 +283,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0010",
@@ -300,7 +311,8 @@
     "1.4.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0011",
@@ -323,7 +335,8 @@
     "1.6.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "LOA.D04.F0012",
@@ -332,6 +345,10 @@
     191,
     192,
     193,
+    194,
+    195,
+    196,
+    200,
     201,
     202,
     203,
@@ -361,7 +378,8 @@
     227,
     228,
     229,
-    230
+    230,
+    232
    ],
    "pags": [
     5,
@@ -371,7 +389,8 @@
     "1.6.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   }
  ]
 }

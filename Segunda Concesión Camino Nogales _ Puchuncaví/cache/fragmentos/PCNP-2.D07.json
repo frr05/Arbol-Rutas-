@@ -83,7 +83,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0002",
@@ -109,7 +110,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0003",
@@ -139,7 +141,8 @@
     "1.4.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0004",
@@ -157,7 +160,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0005",
@@ -173,7 +177,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0006",
@@ -190,7 +195,8 @@
     "1.4.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0007",
@@ -207,7 +213,8 @@
     "2.7.2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0008",
@@ -216,6 +223,7 @@
     120,
     121,
     122,
+    123,
     124
    ],
    "pags": [
@@ -226,13 +234,15 @@
     "2.7.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0009",
    "acto": "PCNP-2.D07.A1",
    "lineas": [
     125,
+    127,
     128,
     129,
     130,
@@ -253,7 +263,8 @@
     "2.7.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0010",
@@ -278,7 +289,8 @@
     "3.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0011",
@@ -300,7 +312,8 @@
     "1.12.7.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0012",
@@ -310,6 +323,7 @@
     156,
     157,
     159,
+    161,
     163,
     166,
     167,
@@ -324,7 +338,8 @@
     "2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0013",
@@ -355,7 +370,8 @@
     "2.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0014",
@@ -379,7 +395,8 @@
     "1.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0015",
@@ -416,7 +433,8 @@
     "2.4.9.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0016",
@@ -440,7 +458,8 @@
     "2.3.1.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0017",
@@ -478,7 +497,8 @@
     "2.3.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0018",
@@ -490,6 +510,7 @@
     255,
     256,
     257,
+    259,
     260,
     261,
     262,
@@ -504,7 +525,8 @@
     "1.4.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0019",
@@ -536,7 +558,8 @@
     "2.3.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0020",
@@ -550,7 +573,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0021",
@@ -563,7 +587,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0022",
@@ -576,7 +601,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0023",
@@ -597,7 +623,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0024",
@@ -611,7 +638,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0025",
@@ -624,7 +652,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0026",
@@ -637,7 +666,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0027",
@@ -657,7 +687,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0028",
@@ -681,7 +712,8 @@
     "2.2.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0029",
@@ -708,7 +740,8 @@
     "2.3.3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0030",
@@ -721,6 +754,7 @@
     334,
     335,
     336,
+    338,
     339,
     340,
     341,
@@ -740,7 +774,8 @@
     "1.8.10.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0031",
@@ -767,7 +802,8 @@
     "2.7.2.4"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "PCNP-2.D07.F0032",
@@ -801,7 +837,8 @@
     "2.2.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0033",
@@ -810,16 +847,19 @@
     379,
     380,
     381,
-    382
+    382,
+    384
    ],
    "pags": [
-    9
+    9,
+    10
    ],
    "refs": [
     "1.4"
    ],
-   "verbo": false,
-   "ajeno": false
+   "verbo": true,
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0034",
@@ -859,7 +899,8 @@
     "2.3.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0035",
@@ -879,7 +920,8 @@
     "1.4.3"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0036",
@@ -903,7 +945,8 @@
     "1.5.6"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0037",
@@ -921,7 +964,8 @@
     "2.3.1.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0038",
@@ -954,7 +998,8 @@
     "2.7"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0039",
@@ -975,7 +1020,8 @@
     "2.5"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0040",
@@ -1002,7 +1048,8 @@
     "2.4.5.2.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   },
   {
    "id": "PCNP-2.D07.F0041",
@@ -1056,7 +1103,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": true
   }
  ]
 }

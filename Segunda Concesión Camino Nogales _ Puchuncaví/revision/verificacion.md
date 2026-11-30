@@ -1,6 +1,6 @@
 # Verificación · PCNP-2
 
-**OK** · 36099 líneas no marginales en 38 documentos
+**OK** · 36139 líneas no marginales en 38 documentos
 
 - Líneas sin aparecer: 0
 - Líneas repetidas: 0
@@ -17,14 +17,14 @@
 | Tipo | Nodos |
 |---|---:|
 | inciso | 2647 |
-| acto_posterior | 526 |
+| acto_posterior | 490 |
 | articulo | 392 |
 | tabla | 167 |
-| aclaracion | 120 |
-| formalidad | 73 |
+| aclaracion | 126 |
+| formalidad | 83 |
 | instruccion | 61 |
 | capitulo | 26 |
-| tema | 8 |
+| tema | 9 |
 | parte | 7 |
 | raiz | 2 |
 | portada | 1 |
@@ -33,4 +33,4 @@
 
 ## Chunks
 
-- Total: 5021 · vigentes: 4910 · a embeber: 4627 · tablas: 167
+- Total: 5038 · vigentes: 4927 · a embeber: 4590 · tablas: 167

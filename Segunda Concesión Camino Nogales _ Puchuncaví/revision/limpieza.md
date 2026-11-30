@@ -3,13 +3,13 @@
 Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunks siguen literales.
 
 - Diccionario: 0 palabras (modelo `spa` de Tesseract) — no disponible: la regla de vocabulario no corrió.
-- Vocabulario de la concesión: 10,369 palabras; 0 frecuentes (≥ 3 y en el diccionario).
+- Vocabulario de la concesión: 10,373 palabras; 0 frecuentes (≥ 3 y en el diccionario).
 
 | Regla | Cambios |
 |---|---:|
-| barras | 7641 |
-| numero | 2997 |
-| espacios | 490 |
+| barras | 7649 |
+| numero | 3001 |
+| espacios | 493 |
 | puntos_indice | 164 |
 | grado | 76 |
 | guion_corte | 2 |
@@ -45,12 +45,12 @@ Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunk
 
 ## grado
 
-- «artículo 69º» → «artículo 69°»
 - «artículo 44º» → «artículo 44°»
-- «artículos 19º» → «artículos 19°»
 - «artículo 36º» → «artículo 36°»
 - «artículo 19º» → «artículo 19°»
-- «artículo 100º» → «artículo 100°»
+- «artículos 19º» → «artículos 19°»
+- «artículo 69º» → «artículo 69°»
+- «artículos 36º» → «artículos 36°»
 
 ## guion_corte
 

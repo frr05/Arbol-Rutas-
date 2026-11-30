@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 19:58",
+ "costo": 0.00081,
+ "usage": {
+  "completion_tokens": 1281,
+  "prompt_tokens": 5535,
+  "total_tokens": 6816,
+  "completion_tokens_details": {
+   "reasoning_tokens": 979
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.7.13.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P20\"], \"donde_dice\": \"1.11.3.2 | 100 | No entrega de la Boleta Bancaria de Garant\\u00eda para la realizaci\\u00f3n de nuevas inversiones. | Cada D\\u00eda |\", \"debe_decir\": \"1.11.3.3 | 100 | No entrega de la Boleta Bancaria de Garant\\u00eda para la realizaci\\u00f3n de nuevas inversiones. | Cada D\\u00eda |\"}, {\"articulo\": \"1.7.13.1\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P25\"], \"texto_nuevo\": [2072, 2072]}, {\"articulo\": \"1.7.13.1\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P26\", \"P27\", \"P28\", \"P29\", \"P30\", \"P31\", \"P32\", \"P33\", \"P34\", \"P35\", \"P36\", \"P37\", \"P38\", \"P39\", \"P40\", \"P41\", \"P42\", \"P43\", \"P44\", \"P45\"]}]}"
+}

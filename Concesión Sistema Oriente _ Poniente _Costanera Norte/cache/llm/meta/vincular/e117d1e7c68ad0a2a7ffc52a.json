@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:14",
+ "costo": 0.001574,
+ "usage": {
+  "completion_tokens": 1293,
+  "prompt_tokens": 13149,
+  "total_tokens": 14442,
+  "completion_tokens_details": {
+   "reasoning_tokens": 721
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.3,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D13.F0063\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0064\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0065\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0066\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0067\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0068\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0069\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0070\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0071\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0072\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0073\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0074\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0075\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0076\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0077\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0078\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0079\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0080\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0081\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0082\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0083\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D13.F0084\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D13.F0085\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0086\", \"destino\": \"BL:2.2.2.13.2.6\"}, {\"fragmento\": \"CN.D13.F0087\", \"destino\": \"BL:2.2.2.13.2.6\"}]}"
+}

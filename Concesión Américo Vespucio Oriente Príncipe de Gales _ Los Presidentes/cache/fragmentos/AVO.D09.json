@@ -76,7 +76,8 @@
    ],
    "refs": [],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "AVO.D09.F0002",
@@ -117,7 +118,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "AVO.D09.F0003",
@@ -142,7 +144,8 @@
     111,
     112,
     113,
-    114
+    114,
+    115
    ],
    "pags": [
     2
@@ -152,7 +155,8 @@
     "3.2"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "AVO.D09.F0004",
@@ -170,7 +174,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "AVO.D09.F0005",
@@ -194,7 +199,8 @@
     "3.1"
    ],
    "verbo": true,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   },
   {
    "id": "AVO.D09.F0006",
@@ -251,7 +257,8 @@
    ],
    "refs": [],
    "verbo": false,
-   "ajeno": false
+   "ajeno": false,
+   "consulta": false
   }
  ]
 }

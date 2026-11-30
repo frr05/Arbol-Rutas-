@@ -1,6 +1,6 @@
 # Verificación · LOA
 
-**OK** · 23615 líneas no marginales en 10 documentos
+**OK** · 23686 líneas no marginales en 10 documentos
 
 - Líneas sin aparecer: 0
 - Líneas repetidas: 0
@@ -16,15 +16,15 @@
 
 | Tipo | Nodos |
 |---|---:|
-| inciso | 2514 |
-| articulo | 361 |
-| instruccion | 280 |
-| acto_posterior | 184 |
+| inciso | 2521 |
+| articulo | 362 |
+| instruccion | 281 |
+| acto_posterior | 178 |
 | tabla | 156 |
-| aclaracion | 117 |
-| inciso_eliminado | 44 |
+| aclaracion | 126 |
 | capitulo | 25 |
-| formalidad | 9 |
+| inciso_eliminado | 25 |
+| formalidad | 8 |
 | parte | 6 |
 | raiz | 2 |
 | tema | 2 |
@@ -33,4 +33,4 @@
 
 ## Chunks
 
-- Total: 4452 · vigentes: 3493 · a embeber: 4134 · tablas: 156
+- Total: 4466 · vigentes: 3504 · a embeber: 4150 · tablas: 156

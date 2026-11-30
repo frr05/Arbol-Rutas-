@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 19:58",
+ "costo": 0.000784,
+ "usage": {
+  "completion_tokens": 1177,
+  "prompt_tokens": 5482,
+  "total_tokens": 6659,
+  "completion_tokens_details": {
+   "reasoning_tokens": 942
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "texto": "{\"operaciones\": [{\"operacion\": \"agrega_texto\", \"articulo\": \"1.14.3.4\", \"parrafos\": [\"P8\"], \"donde_dice\": \"\", \"debe_decir\": \"Obligaci\\u00f3n de establecer los costos m\\u00e1ximos por gastos de cobranza en el caso de morosidad dentro del marco de la legislaci\\u00f3n vigente, en el momento de producirse dicha morosidad.\"}, {\"operacion\": \"reemplaza_texto\", \"articulo\": \"1.14.3.4\", \"parrafos\": [\"P12\"], \"donde_dice\": \"un dep\\u00f3sito de hasta UTM 0,25\", \"debe_decir\": \"un dep\\u00f3sito de hasta UTM 0,75\"}, {\"operacion\": \"reemplaza_parrafo\", \"articulo\": \"1.14.3.4\", \"parrafos\": [\"P20\"], \"texto_nuevo\": [1016, 1016]}]}"
+}

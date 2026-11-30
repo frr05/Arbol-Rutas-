@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:06",
+ "costo": 0.001623,
+ "usage": {
+  "completion_tokens": 1683,
+  "prompt_tokens": 12862,
+  "total_tokens": 14545,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1025
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 9.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D24.F0015\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D24.F0016\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D24.F0017\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D24.F0018\", \"destino\": \"BL:1.7.13.1\"}, {\"fragmento\": \"CN.D24.F0019\", \"destino\": \"BL:1.7.13.1\"}, {\"fragmento\": \"CN.D24.F0020\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D24.F0022\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D24.F0023\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D24.F0024\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D24.F0025\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D31.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D31.F0003\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D31.F0004\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D31.F0005\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D31.F0006\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D31.F0007\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D31.F0008\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D31.F0009\", \"destino\": \"BL:1.7.8\"}, {\"fragmento\": \"CN.D31.F0010\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D31.F0012\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D31.F0013\", \"destino\": \"BL:1.11.3.3\"}, {\"fragmento\": \"CN.D31.F0014\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D31.F0017\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D31.F0018\", \"destino\": \"BL:1.11.3.1\"}, {\"fragmento\": \"CN.D31.F0019\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:13",
+ "costo": 0.000553,
+ "usage": {
+  "completion_tokens": 1342,
+  "prompt_tokens": 2848,
+  "total_tokens": 4190,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1142
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 10.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.13.2\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [1275, 1277]}, {\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"t : A\\u00f1o calendario de explotaci\\u00f3n contabilizado desde el 1\\u00ba de enero del a\\u00f1o de la Puesta en Servicio Provisoria de las obras.\", \"debe_decir\": \"t : A\\u00f1o calendario de explotaci\\u00f3n contabilizado desde el 1\\u00ba de enero del a\\u00f1o de la Puesta en Servicio Provisoria Parcial de las obras correspondientes al Sector A.\"}]}"
+}

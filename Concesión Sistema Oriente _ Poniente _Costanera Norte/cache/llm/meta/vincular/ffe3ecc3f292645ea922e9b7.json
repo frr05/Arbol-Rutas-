@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:09",
+ "costo": 0.001666,
+ "usage": {
+  "completion_tokens": 1716,
+  "prompt_tokens": 13231,
+  "total_tokens": 14947,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1090
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 11.5,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D71.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D71.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D71.F0010\", \"destino\": \"BL:1.6.2\"}, {\"fragmento\": \"CN.D71.F0011\", \"destino\": \"BL:1.6.2\"}, {\"fragmento\": \"CN.D71.F0012\", \"destino\": \"BL:1.6.4.2\"}, {\"fragmento\": \"CN.D71.F0013\", \"destino\": \"TEMA:otros\"}, {\"fragmento\": \"CN.D71.F0014\", \"destino\": \"BL:1.6.2\"}, {\"fragmento\": \"CN.D71.F0015\", \"destino\": \"BL:1.6.2\"}, {\"fragmento\": \"CN.D71.F0016\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D71.F0017\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D71.F0018\", \"destino\": \"BL:1.2.3\"}, {\"fragmento\": \"CN.D71.F0019\", \"destino\": \"BL:1.9.2\"}, {\"fragmento\": \"CN.D71.F0020\", \"destino\": \"BL:1.13.4\"}, {\"fragmento\": \"CN.D71.F0021\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D71.F0022\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D71.F0023\", \"destino\": \"BL:1.9.5\"}, {\"fragmento\": \"CN.D71.F0024\", \"destino\": \"BL:1.9.5\"}, {\"fragmento\": \"CN.D71.F0025\", \"destino\": \"BL:1.9.9.1\"}, {\"fragmento\": \"CN.D71.F0026\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D71.F0027\", \"destino\": \"BL:1.8.2.16\"}, {\"fragmento\": \"CN.D71.F0028\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D71.F0029\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D71.F0030\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D71.F0031\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D61.F0001\", \"destino\": \"BL:1.11.3.1\"}]}"
+}

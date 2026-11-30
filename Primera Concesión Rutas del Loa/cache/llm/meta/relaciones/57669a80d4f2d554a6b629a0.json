@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:12",
+ "costo": 0.000281,
+ "usage": {
+  "completion_tokens": 528,
+  "prompt_tokens": 1757,
+  "total_tokens": 2285,
+  "completion_tokens_details": {
+   "reasoning_tokens": 359
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.7.7.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"salvo en cuanto a su fecha de vigencia que deber\\u00e1 ser, a lo menos, de 100 (cien) d\\u00edas, y en cuanto a su glosa, deber\\u00e1 ser\", \"debe_decir\": \"salvo en cuanto a su fecha de vigencia que deber\\u00e1 ser, a lo menos, de 100 (cien) d\\u00edas, contados desde la fecha de su presentaci\\u00f3n, y en cuanto a su glosa, deber\\u00e1 ser\"}]}"
+}

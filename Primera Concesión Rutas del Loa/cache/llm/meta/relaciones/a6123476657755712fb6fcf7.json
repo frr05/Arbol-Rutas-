@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:10",
+ "costo": 0.000338,
+ "usage": {
+  "completion_tokens": 518,
+  "prompt_tokens": 2347,
+  "total_tokens": 2865,
+  "completion_tokens_details": {
+   "reasoning_tokens": 402
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.0,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P8\"], \"donde_dice\": \"medios de comunicaci\\u00f3n (Servicio de Antenci\\u00f3n de Usuarios y postes S.O.S\", \"debe_decir\": \"medios de comunicaci\\u00f3n (Servicio de Atenci\\u00f3n de Usuarios y postes S.O.S\"}]}"
+}

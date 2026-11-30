@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:04",
+ "costo": 0.00156,
+ "usage": {
+  "completion_tokens": 1346,
+  "prompt_tokens": 12909,
+  "total_tokens": 14255,
+  "completion_tokens_details": {
+   "reasoning_tokens": 747
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.4,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D21.F0007\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D21.F0008\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D21.F0009\", \"destino\": \"TEMA:garantias_y_seguros\"}, {\"fragmento\": \"CN.D21.F0010\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D21.F0011\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D21.F0012\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D20.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D20.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D20.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D20.F0006\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D20.F0007\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D20.F0008\", \"destino\": \"TEMA:garantias_y_seguros\"}, {\"fragmento\": \"CN.D20.F0009\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D20.F0010\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D20.F0011\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D10.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D10.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D10.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D10.F0006\", \"destino\": \"BL:1.9.2\"}, {\"fragmento\": \"CN.D10.F0007\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"CN.D10.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D22.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D22.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D22.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D22.F0006\", \"destino\": \"BL:1.9.1\"}]}"
+}

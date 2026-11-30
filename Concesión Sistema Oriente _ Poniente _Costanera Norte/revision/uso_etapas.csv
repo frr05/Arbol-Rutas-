@@ -28,3 +28,14 @@ fecha;etapa;segundos;proveedor;modelo;llamadas;tokens_entrada;tokens_salida;toke
 2026-11-19 00:45;relaciones;445.8;openrouter;deepseek/deepseek-v4.1-flash;2;6064;887;792;0.000913
 2026-11-19 00:45;relaciones;445.8;openrouter;z-ai/glm-5.3-flash;2;5791;1864;1767;0.001047
 2026-11-19 08:01;tablas;4.2;-;-;0;0;0;0;0
+2026-11-30 19:56;texto;2.8;-;-;0;0;0;0;0
+2026-11-30 19:57;tablas;1.5;-;-;0;0;0;0;0
+2026-11-30 19:57;actos;0.7;-;-;0;0;0;0;0
+2026-11-30 19:57;bases;0.6;-;-;0;0;0;0;0
+2026-11-30 19:57;fragmentos;0.8;-;-;0;0;0;0;0
+2026-11-30 20:00;relaciones;163.9;meta;meta:muse-spark-1.3-contributor;52;206815;27285;19525;0.026137
+2026-11-30 20:17;vincular;1048.6;meta;meta:muse-spark-1.3-contributor;111;1455693;171477;93152;0.179866
+2026-11-30 20:17;arbol;7.5;-;-;0;0;0;0;0
+2026-11-30 20:17;ensamblar;3.2;-;-;0;0;0;0;0
+2026-11-30 20:17;chunks;0.8;-;-;0;0;0;0;0
+2026-11-30 20:17;verificar;1.6;-;-;0;0;0;0;0

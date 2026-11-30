@@ -7,9 +7,9 @@ Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunk
 
 | Regla | Cambios |
 |---|---:|
-| barras | 12716 |
-| numero | 851 |
-| espacios | 479 |
+| barras | 13074 |
+| numero | 857 |
+| espacios | 483 |
 | puntos_indice | 17 |
 | grado | 6 |
 

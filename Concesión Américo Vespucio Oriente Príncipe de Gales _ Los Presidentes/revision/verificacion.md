@@ -1,6 +1,6 @@
 # Verificación · AVO
 
-**OK** · 33029 líneas no marginales en 26 documentos
+**OK** · 33135 líneas no marginales en 26 documentos
 
 - Líneas sin aparecer: 0
 - Líneas repetidas: 0
@@ -16,21 +16,21 @@
 
 | Tipo | Nodos |
 |---|---:|
-| inciso | 2674 |
+| inciso | 2670 |
 | articulo | 404 |
 | acto_posterior | 254 |
-| aclaracion | 136 |
-| instruccion | 123 |
+| aclaracion | 138 |
+| instruccion | 124 |
 | tabla | 103 |
 | capitulo | 27 |
-| formalidad | 27 |
+| formalidad | 25 |
 | inciso_eliminado | 24 |
 | parte | 7 |
-| tema | 6 |
+| tema | 5 |
 | raiz | 2 |
 | portada | 1 |
 | ficha | 1 |
 
 ## Chunks
 
-- Total: 4214 · vigentes: 3998 · a embeber: 3991 · tablas: 103
+- Total: 4222 · vigentes: 4006 · a embeber: 3999 · tablas: 103

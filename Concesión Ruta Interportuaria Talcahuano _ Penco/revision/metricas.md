@@ -1,6 +1,6 @@
 # Métricas · Concesión Ruta Interportuaria Talcahuano – Penco (RITP)
 
-Calculado el 2026-11-24 11:57 desde los archivos de la concesión (sin LLM). Tiempo y costo acumulados de todas las corridas registradas en `uso_etapas.csv`.
+Calculado el 2026-11-30 20:35 desde los archivos de la concesión (sin LLM). Tiempo y costo acumulados de todas las corridas registradas en `uso_etapas.csv`.
 
 ## Resumen
 
@@ -19,7 +19,7 @@ Calculado el 2026-11-24 11:57 desde los archivos de la concesión (sin LLM). Tie
 | Nodos con más de una versión | 71 |
 | Tablas | 69 |
 | Verificación | OK (faltan 0, repetidas 0) |
-| Tiempo | 86.1 min (visión 19.0 · nodos 66.5 · árbol y salidas 0.6) |
+| Tiempo | 86.2 min (visión 19.0 · nodos 66.6 · árbol y salidas 0.7) |
 | Llamadas · tokens entrada / salida | 944 · 3,941,435 / 1,022,405 |
 | US$ | 0.6235 |
 
@@ -82,14 +82,14 @@ Calculado el 2026-11-24 11:57 desde los archivos de la concesión (sin LLM). Tie
 | Etapa | Corridas | Tiempo | Llamadas | Tokens entrada | Tokens salida | US$ | Modelos |
 |---|---:|---:|---:|---:|---:|---:|---|
 | vlm | 4 | 15.0 min | 486 | 2,036,066 | 490,380 | 0.3017 | meta:muse-spark-1.3-contributor (486) |
-| texto | 4 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
-| tablas | 3 | 3.8 min | 92 | 405,624 | 94,468 | 0.0595 | meta:muse-spark-1.3-contributor (92) |
-| actos | 3 | 0.9 min | 6 | 3,921 | 3,511 | 0.0011 | qwen/qwen3.7-flash (1), deepseek/deepseek-v4.1-flash (2), meta:muse-spark-1.3-contributor (3) |
-| bases | 4 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
-| fragmentos | 5 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
-| relaciones | 7 | 57.2 min | 312 | 949,248 | 368,356 | 0.1989 | varios (qwen3.7-flash, deepseek-v4.1-flash, gratuitos) (47), deepseek/deepseek-v4-flash (72), qwen/qwen3.7-flash (65), deepseek/deepseek-v4.1-flash (7), z-ai/glm-5.3-flash (3), nvidia/nemotron-3-ultra-550b-a55b:free (3), dots-studio/dots-3-note-preview:free (3), meta:muse-spark-1.3-contributor (112) |
-| vincular | 6 | 8.3 min | 48 | 546,576 | 65,690 | 0.0623 | deepseek/deepseek-v4-flash (9), qwen/qwen3.7-flash (3), meta:muse-spark-1.3-contributor (36) |
-| arbol | 6 | 0.2 min | 0 | 0 | 0 | 0.0000 | — |
-| ensamblar | 8 | 0.3 min | 0 | 0 | 0 | 0.0000 | — |
-| verificar | 8 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
-| chunks | 6 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
+| texto | 5 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
+| tablas | 4 | 3.9 min | 92 | 405,624 | 94,468 | 0.0595 | meta:muse-spark-1.3-contributor (92) |
+| actos | 4 | 0.9 min | 6 | 3,921 | 3,511 | 0.0011 | qwen/qwen3.7-flash (1), deepseek/deepseek-v4.1-flash (2), meta:muse-spark-1.3-contributor (3) |
+| bases | 5 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
+| fragmentos | 6 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |
+| relaciones | 8 | 57.2 min | 312 | 949,248 | 368,356 | 0.1989 | varios (qwen3.7-flash, deepseek-v4.1-flash, gratuitos) (47), deepseek/deepseek-v4-flash (72), qwen/qwen3.7-flash (65), deepseek/deepseek-v4.1-flash (7), z-ai/glm-5.3-flash (3), nvidia/nemotron-3-ultra-550b-a55b:free (3), dots-studio/dots-3-note-preview:free (3), meta:muse-spark-1.3-contributor (112) |
+| vincular | 7 | 8.3 min | 48 | 546,576 | 65,690 | 0.0623 | deepseek/deepseek-v4-flash (9), qwen/qwen3.7-flash (3), meta:muse-spark-1.3-contributor (36) |
+| arbol | 7 | 0.2 min | 0 | 0 | 0 | 0.0000 | — |
+| ensamblar | 9 | 0.3 min | 0 | 0 | 0 | 0.0000 | — |
+| verificar | 9 | 0.1 min | 0 | 0 | 0 | 0.0000 | — |
+| chunks | 7 | 0.0 min | 0 | 0 | 0 | 0.0000 | — |

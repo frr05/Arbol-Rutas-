@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:14",
+ "costo": 0.001684,
+ "usage": {
+  "completion_tokens": 1283,
+  "prompt_tokens": 14274,
+  "total_tokens": 15557,
+  "completion_tokens_details": {
+   "reasoning_tokens": 655
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.8,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[LOA.D05.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D05.F0004]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D05.F0005]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D05.F0006]\", \"destino\": \"BL:1.4\"}, {\"fragmento\": \"[LOA.D05.F0029]\", \"destino\": \"BL:1.4.3\"}, {\"fragmento\": \"[LOA.D05.F0041]\", \"destino\": \"BL:1.8.8.2.1\"}, {\"fragmento\": \"[LOA.D05.F0050]\", \"destino\": \"BL:1.8.8\"}, {\"fragmento\": \"[LOA.D05.F0075]\", \"destino\": \"BL:1.8.19.1\"}, {\"fragmento\": \"[LOA.D05.F0076]\", \"destino\": \"BL:1.8.19.1\"}, {\"fragmento\": \"[LOA.D05.F0077]\", \"destino\": \"BL:1.8.19.1\"}, {\"fragmento\": \"[LOA.D05.F0078]\", \"destino\": \"BL:1.8.19.3\"}, {\"fragmento\": \"[LOA.D05.F0083]\", \"destino\": \"TEMA:regimen_economico\"}, {\"fragmento\": \"[LOA.D05.F0116]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D06.F0001]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D06.F0003]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D06.F0005]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D06.F0006]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D06.F0007]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D06.F0011]\", \"destino\": \"BL:1.5.2\"}, {\"fragmento\": \"[LOA.D06.F0012]\", \"destino\": \"BL:1.5.2\"}, {\"fragmento\": \"[LOA.D06.F0013]\", \"destino\": \"BL:1.5.2\"}, {\"fragmento\": \"[LOA.D06.F0014]\", \"destino\": \"BL:1.5.2\"}, {\"fragmento\": \"[LOA.D06.F0089]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D07.F0050]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[LOA.D07.F0053]\", \"destino\": \"BL:A1\"}]}"
+}

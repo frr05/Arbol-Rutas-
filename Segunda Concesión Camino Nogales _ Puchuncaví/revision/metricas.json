@@ -1,7 +1,7 @@
 {
  "codigo": "PCNP-2",
  "nombre": "Segunda Concesión Camino Nogales – Puchuncaví",
- "fecha": "2026-11-23 13:44",
+ "fecha": "2026-11-30 20:35",
  "documentos": 38,
  "paginas": 982,
  "vision": {
@@ -14,11 +14,11 @@
  },
  "actos": 38,
  "articulos": 424,
- "fragmentos": 1235,
+ "fragmentos": 1244,
  "relaciones": {
-  "nota": 195,
+  "nota": 202,
   "aplicada": 75,
-  "anexo": 44,
+  "anexo": 41,
   "pendiente: reemplaza_parrafo sin párrafos": 1,
   "pendiente: párrafo inexistente en 1.14.2: ['P8', 'P9', 'P10']": 1
  },
@@ -29,37 +29,37 @@
    "spark": 2
   },
   "relaciones": {
-   "spark": 231,
-   "sin_respuesta": 1
+   "spark": 257,
+   "sin_respuesta": 2
   },
   "vincular": {
-   "spark": 31
+   "spark": 61
   }
  },
  "vinculos": {
-  "articulo": 456,
-  "formalidad": 374,
-  "tema": 224
+  "formalidad": 422,
+  "articulo": 402,
+  "tema": 233
  },
  "arbol": {
-  "nodos": 4032,
+  "nodos": 4013,
   "por_tipo": {
    "inciso": 2647,
-   "acto_posterior": 526,
+   "acto_posterior": 490,
    "articulo": 392,
    "tabla": 167,
-   "aclaracion": 120,
-   "formalidad": 73,
+   "aclaracion": 126,
+   "formalidad": 83,
    "instruccion": 61,
    "capitulo": 26,
-   "tema": 8,
+   "tema": 9,
    "parte": 7,
    "raiz": 2,
    "portada": 1,
    "inciso_eliminado": 1,
    "ficha": 1
   },
-  "versiones": 3678,
+  "versiones": 3658,
   "modificados": 57,
   "tablas": 167
  },
@@ -68,7 +68,7 @@
   "faltan": 0,
   "repetidas": 0,
   "no_literales": 0,
-  "lineas": 36099
+  "lineas": 36139
  },
  "uso": {
   "vlm": {
@@ -84,8 +84,8 @@
    }
   },
   "texto": {
-   "corridas": 1,
-   "segundos": 3.1,
+   "corridas": 2,
+   "segundos": 4.5,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -94,8 +94,8 @@
    "modelos": {}
   },
   "tablas": {
-   "corridas": 1,
-   "segundos": 310.3,
+   "corridas": 2,
+   "segundos": 311.3,
    "llamadas": 161,
    "tokens_entrada": 709927,
    "tokens_salida": 120137,
@@ -106,8 +106,8 @@
    }
   },
   "actos": {
-   "corridas": 2,
-   "segundos": 9.1,
+   "corridas": 3,
+   "segundos": 9.6,
    "llamadas": 2,
    "tokens_entrada": 1094,
    "tokens_salida": 469,
@@ -118,8 +118,8 @@
    }
   },
   "bases": {
-   "corridas": 1,
-   "segundos": 1.9,
+   "corridas": 2,
+   "segundos": 2.7,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -128,8 +128,8 @@
    "modelos": {}
   },
   "fragmentos": {
-   "corridas": 1,
-   "segundos": 0.9,
+   "corridas": 2,
+   "segundos": 1.2,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -138,15 +138,15 @@
    "modelos": {}
   },
   "relaciones": {
-   "corridas": 1,
-   "segundos": 329.7,
-   "llamadas": 236,
-   "tokens_entrada": 797090,
-   "tokens_salida": 91217,
-   "tokens_razonamiento": 74284,
-   "costo_usd": 0.09908,
+   "corridas": 2,
+   "segundos": 410.29999999999995,
+   "llamadas": 263,
+   "tokens_entrada": 901862,
+   "tokens_salida": 103751,
+   "tokens_razonamiento": 84161,
+   "costo_usd": 0.112065,
    "modelos": {
-    "meta:muse-spark-1.3-contributor": 232,
+    "meta:muse-spark-1.3-contributor": 259,
     "qwen/qwen3.7-flash": 1,
     "deepseek/deepseek-v4-flash": 1,
     "deepseek/deepseek-v4.1-flash": 1,
@@ -154,20 +154,20 @@
    }
   },
   "vincular": {
-   "corridas": 1,
-   "segundos": 294.0,
-   "llamadas": 31,
-   "tokens_entrada": 501518,
-   "tokens_salida": 53340,
-   "tokens_razonamiento": 32259,
-   "costo_usd": 0.060819,
+   "corridas": 2,
+   "segundos": 592.3,
+   "llamadas": 61,
+   "tokens_entrada": 987245,
+   "tokens_salida": 102754,
+   "tokens_razonamiento": 61398,
+   "costo_usd": 0.11927499999999999,
    "modelos": {
-    "meta:muse-spark-1.3-contributor": 31
+    "meta:muse-spark-1.3-contributor": 61
    }
   },
   "arbol": {
-   "corridas": 1,
-   "segundos": 2.9,
+   "corridas": 2,
+   "segundos": 5.699999999999999,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -176,8 +176,8 @@
    "modelos": {}
   },
   "ensamblar": {
-   "corridas": 1,
-   "segundos": 2.0,
+   "corridas": 2,
+   "segundos": 3.9,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -186,8 +186,8 @@
    "modelos": {}
   },
   "chunks": {
-   "corridas": 1,
-   "segundos": 0.5,
+   "corridas": 2,
+   "segundos": 0.9,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -196,8 +196,8 @@
    "modelos": {}
   },
   "verificar": {
-   "corridas": 1,
-   "segundos": 0.9,
+   "corridas": 2,
+   "segundos": 1.8,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -207,13 +207,13 @@
   }
  },
  "segundos": {
-  "vision": 1789.9,
-  "nodos": 635.6,
-  "arbol": 6.3,
-  "total": 2431.8
+  "vision": 1792.3,
+  "nodos": 1016.0999999999999,
+  "arbol": 12.299999999999999,
+  "total": 2820.7
  },
- "llamadas": 1413,
- "tokens_entrada": 6133461,
- "tokens_salida": 1449364,
- "costo_usd": 0.9043
+ "llamadas": 1470,
+ "tokens_entrada": 6723960,
+ "tokens_salida": 1511312,
+ "costo_usd": 0.9758
 }

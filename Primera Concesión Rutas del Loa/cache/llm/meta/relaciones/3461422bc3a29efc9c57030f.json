@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:14",
+ "costo": 0.000405,
+ "usage": {
+  "completion_tokens": 883,
+  "prompt_tokens": 2284,
+  "total_tokens": 3167,
+  "completion_tokens_details": {
+   "reasoning_tokens": 485
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.13.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"Tt : Es la Tarifa Base M\\u00e1xima reajustada para el a\\u00f1o \\u201ct\\u201d de explotaci\\u00f3n de la concesi\\u00f3n en pesos ($). Tt-1 : Es la Tarifa Base M\\u00e1xima determinada para el per\\u00edodo inmediatamente anterior, en pesos, calculada con s\\u00f3lo dos decimales y sin aplicar el fraccionamiento.\", \"debe_decir\": \"$T_t$ : Es la Tarifa Base M\\u00e1xima reajustada para el a\\u00f1o \\u201ct\\u201d de explotaci\\u00f3n de la concesi\\u00f3n en pesos ($), redondeada a su entero superior m\\u00e1s cercano para el caso que la fracci\\u00f3n sea igual o superior a cinco d\\u00e9cimas, o a su entero inferior m\\u00e1s cercano para el caso que la fracci\\u00f3n sea menor a cinco d\\u00e9cimas. $T_{t-1}$ : Es la Tarifa Base M\\u00e1xima determinada para el per\\u00edodo inmediatamente anterior, en pesos, redondeada a su entero superior m\\u00e1s cercano para el caso de fracci\\u00f3n igual o superior a cinco d\\u00e9cimas y para el caso contrario, ser\\u00e1 redondeada al entero inferior cuando la fracci\\u00f3n sea menor a cinco d\\u00e9cimas.\"}]}"
+}

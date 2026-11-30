@@ -1,7 +1,7 @@
 {
  "codigo": "AVO",
  "nombre": "Concesión Américo Vespucio Oriente Príncipe de Gales – Los Presidentes",
- "fecha": "2026-11-23 12:50",
+ "fecha": "2026-11-30 20:35",
  "documentos": 26,
  "paginas": 928,
  "vision": {
@@ -14,12 +14,14 @@
  },
  "actos": 31,
  "articulos": 436,
- "fragmentos": 750,
+ "fragmentos": 753,
  "relaciones": {
   "nota": 410,
-  "aplicada": 164,
-  "anexo": 59,
+  "aplicada": 163,
+  "anexo": 63,
   "pendiente: donde_dice «51» aparece en varios párrafos de 1.8.11": 1,
+  "pendiente: donde_dice «$AT_i = \\frac{LLA}{n_2}*100$» no está en el texto vigente de 2.4.5.3": 1,
+  "pendiente: donde_dice «$ATO_i = \\frac{LLAO}{n_3}*1$» no está en el texto vigente de 2.4.5.3": 1,
   "pendiente: donde_dice «$REO = \\frac{NREO}{n_5}x100$» no está en el texto vigente de 2.4.5.3": 1,
   "pendiente: donde_dice «$CIE = \\frac{NRC}{n_6}x100$» no está en el texto vigente de 2.4.5.3": 1,
   "pendiente: donde_dice «$DPW = \\frac{MDPW}{n_7}*100$» no está en el texto vigente de 2.4.5.3": 1,
@@ -28,45 +30,45 @@
   "pendiente: párrafo inexistente en 1.8.11: ['[P5]', '[P9]', '[P10]', '[P20]', '[P22]', '[P23]']": 1,
   "pendiente: donde_dice «No mantener vigente la póliza de Seguro de Respons» aparece en varios párrafos de 1.8.15": 1
  },
- "articulos_modificados": 88,
- "pendientes": 8,
+ "articulos_modificados": 89,
+ "pendientes": 10,
  "proveedor_nodos": {
   "actos_meta": {
    "spark": 6
   },
   "relaciones": {
-   "spark": 312,
+   "spark": 441,
    "respaldo": 3
   },
   "vincular": {
-   "spark": 8
+   "spark": 15
   }
  },
  "vinculos": {
-  "articulo": 249,
-  "tema": 127,
-  "formalidad": 114
+  "articulo": 245,
+  "tema": 136,
+  "formalidad": 109
  },
  "arbol": {
-  "nodos": 3789,
+  "nodos": 3785,
   "por_tipo": {
-   "inciso": 2674,
+   "inciso": 2670,
    "articulo": 404,
    "acto_posterior": 254,
-   "aclaracion": 136,
-   "instruccion": 123,
+   "aclaracion": 138,
+   "instruccion": 124,
    "tabla": 103,
    "capitulo": 27,
-   "formalidad": 27,
+   "formalidad": 25,
    "inciso_eliminado": 24,
    "parte": 7,
-   "tema": 6,
+   "tema": 5,
    "raiz": 2,
    "portada": 1,
    "ficha": 1
   },
-  "versiones": 3502,
-  "modificados": 99,
+  "versiones": 3499,
+  "modificados": 100,
   "tablas": 103
  },
  "verificacion": {
@@ -74,7 +76,7 @@
   "faltan": 0,
   "repetidas": 0,
   "no_literales": 0,
-  "lineas": 33029
+  "lineas": 33135
  },
  "uso": {
   "vlm": {
@@ -90,8 +92,8 @@
    }
   },
   "texto": {
-   "corridas": 1,
-   "segundos": 1.9,
+   "corridas": 2,
+   "segundos": 3.5999999999999996,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
@@ -100,8 +102,8 @@
    "modelos": {}
   },
   "tablas": {
-   "corridas": 1,
-   "segundos": 142.2,
+   "corridas": 2,
+   "segundos": 143.29999999999998,
    "llamadas": 119,
    "tokens_entrada": 524780,
    "tokens_salida": 77920,
@@ -112,8 +114,8 @@
    }
   },
   "actos": {
-   "corridas": 3,
-   "segundos": 23.400000000000002,
+   "corridas": 4,
+   "segundos": 23.900000000000002,
    "llamadas": 6,
    "tokens_entrada": 3622,
    "tokens_salida": 1538,
@@ -124,6 +126,72 @@
    }
   },
   "bases": {
+   "corridas": 3,
+   "segundos": 2.1,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "fragmentos": {
+   "corridas": 2,
+   "segundos": 0.4,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "relaciones": {
+   "corridas": 2,
+   "segundos": 978.4,
+   "llamadas": 449,
+   "tokens_entrada": 2357279,
+   "tokens_salida": 256918,
+   "tokens_razonamiento": 210402,
+   "costo_usd": 0.285305,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 444,
+    "qwen/qwen3.7-flash": 4,
+    "deepseek/deepseek-v4-flash": 1
+   }
+  },
+  "vincular": {
+   "corridas": 2,
+   "segundos": 169.5,
+   "llamadas": 15,
+   "tokens_entrada": 240764,
+   "tokens_salida": 27028,
+   "tokens_razonamiento": 14719,
+   "costo_usd": 0.029482,
+   "modelos": {
+    "meta:muse-spark-1.3-contributor": 15
+   }
+  },
+  "arbol": {
+   "corridas": 2,
+   "segundos": 17.1,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "ensamblar": {
+   "corridas": 2,
+   "segundos": 6.8,
+   "llamadas": 0,
+   "tokens_entrada": 0,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.0,
+   "modelos": {}
+  },
+  "chunks": {
    "corridas": 2,
    "segundos": 1.3,
    "llamadas": 0,
@@ -133,91 +201,37 @@
    "costo_usd": 0.0,
    "modelos": {}
   },
-  "fragmentos": {
-   "corridas": 1,
-   "segundos": 0.2,
-   "llamadas": 0,
-   "tokens_entrada": 0,
-   "tokens_salida": 0,
-   "tokens_razonamiento": 0,
-   "costo_usd": 0.0,
-   "modelos": {}
-  },
-  "relaciones": {
-   "corridas": 1,
-   "segundos": 719.8,
-   "llamadas": 320,
-   "tokens_entrada": 1561447,
-   "tokens_salida": 174869,
-   "tokens_razonamiento": 144131,
-   "costo_usd": 0.18930699999999998,
-   "modelos": {
-    "meta:muse-spark-1.3-contributor": 315,
-    "qwen/qwen3.7-flash": 4,
-    "deepseek/deepseek-v4-flash": 1
-   }
-  },
-  "vincular": {
-   "corridas": 1,
-   "segundos": 86.4,
-   "llamadas": 8,
-   "tokens_entrada": 128194,
-   "tokens_salida": 12396,
-   "tokens_razonamiento": 7418,
-   "costo_usd": 0.015299,
-   "modelos": {
-    "meta:muse-spark-1.3-contributor": 8
-   }
-  },
-  "arbol": {
-   "corridas": 1,
-   "segundos": 8.2,
-   "llamadas": 0,
-   "tokens_entrada": 0,
-   "tokens_salida": 0,
-   "tokens_razonamiento": 0,
-   "costo_usd": 0.0,
-   "modelos": {}
-  },
-  "ensamblar": {
-   "corridas": 1,
-   "segundos": 4.8,
-   "llamadas": 0,
-   "tokens_entrada": 0,
-   "tokens_salida": 0,
-   "tokens_razonamiento": 0,
-   "costo_usd": 0.0,
-   "modelos": {}
-  },
-  "chunks": {
-   "corridas": 1,
-   "segundos": 0.9,
-   "llamadas": 0,
-   "tokens_entrada": 0,
-   "tokens_salida": 0,
-   "tokens_razonamiento": 0,
-   "costo_usd": 0.0,
-   "modelos": {}
-  },
   "verificar": {
-   "corridas": 1,
-   "segundos": 2.0,
+   "corridas": 3,
+   "segundos": 4.0,
    "llamadas": 0,
    "tokens_entrada": 0,
    "tokens_salida": 0,
    "tokens_razonamiento": 0,
    "costo_usd": 0.0,
    "modelos": {}
+  },
+  "embeddings": {
+   "corridas": 1,
+   "segundos": 204.2,
+   "llamadas": 63,
+   "tokens_entrada": 1060105,
+   "tokens_salida": 0,
+   "tokens_razonamiento": 0,
+   "costo_usd": 0.010601,
+   "modelos": {
+    "baai/bge-m3": 63
+   }
   }
  },
  "segundos": {
-  "vision": 1248.6999999999998,
-  "nodos": 831.0999999999999,
-  "arbol": 15.899999999999999,
-  "total": 2095.7
+  "vision": 1251.5,
+  "nodos": 1174.3,
+  "arbol": 233.39999999999998,
+  "total": 2659.2
  },
- "llamadas": 1381,
- "tokens_entrada": 6112190,
- "tokens_salida": 1209520,
- "costo_usd": 0.8513
+ "llamadas": 1580,
+ "tokens_entrada": 8080697,
+ "tokens_salida": 1306201,
+ "costo_usd": 0.9721
 }

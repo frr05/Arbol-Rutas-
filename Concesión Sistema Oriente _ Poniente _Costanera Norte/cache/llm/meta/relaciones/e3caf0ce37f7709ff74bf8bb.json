@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 19:58",
+ "costo": 0.000579,
+ "usage": {
+  "completion_tokens": 1171,
+  "prompt_tokens": 3447,
+  "total_tokens": 4618,
+  "completion_tokens_details": {
+   "reasoning_tokens": 635
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.7.17\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P1\"], \"texto_nuevo\": [1269, 1278], \"donde_dice\": null, \"debe_decir\": null, \"numero_nuevo\": null}, {\"articulo\": \"1.7.17\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"texto_nuevo\": null, \"donde_dice\": \"Con una anticipaci\\u00f3n de 60 d\\u00edas a la Puesta en Servicio Provisoria de un sector o de la totalidad de las obras, la Sociedad Concesionaria deber\\u00e1 entregar otra p\\u00f3liza de seguro,\", \"debe_decir\": \"Con una anticipaci\\u00f3n de 60 d\\u00edas a la Puesta en Servicio Provisoria de la totalidad de las obras, la Sociedad Concesionaria deber\\u00e1 entregar otra p\\u00f3liza de seguro,\", \"numero_nuevo\": null}, {\"articulo\": \"1.7.17\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P4\"], \"texto_nuevo\": [1287, 1290], \"donde_dice\": null, \"debe_decir\": null, \"numero_nuevo\": null}, {\"articulo\": \"1.7.17\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P7\"], \"texto_nuevo\": null, \"donde_dice\": \"En todo caso, la Sociedad Concesionaria no podr\\u00e1 iniciar la construcci\\u00f3n de las obras ni solicitar la Puesta en Servicio Provisoria de ning\\u00fan Sector ni de la Totalidad de las obras mientras no est\\u00e9n aprobadas las respectivas p\\u00f3lizas de Seguro de responsabilidad civil por da\\u00f1os a terceros.\", \"debe_decir\": \"En todo caso, la Sociedad Concesionaria no podr\\u00e1 iniciar la construcci\\u00f3n de las obras ni solicitar la Puesta en Servicio Provisoria de la Totalidad de las obras mientras no est\\u00e9n aprobadas las respectivas p\\u00f3lizas de Seguro de responsabilidad civil por da\\u00f1os a terceros.\", \"numero_nuevo\": null}]}"
+}

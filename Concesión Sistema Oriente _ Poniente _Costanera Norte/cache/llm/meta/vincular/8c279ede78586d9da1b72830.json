@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:15",
+ "costo": 0.001547,
+ "usage": {
+  "completion_tokens": 1238,
+  "prompt_tokens": 12991,
+  "total_tokens": 14229,
+  "completion_tokens_details": {
+   "reasoning_tokens": 623
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10097
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.5,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D49.F0029\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0030\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0031\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0032\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0033\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0034\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0035\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0036\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0037\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0038\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0039\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0040\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D49.F0041\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0042\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0043\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0044\", \"destino\": \"BL:1.13.1\"}, {\"fragmento\": \"CN.D49.F0045\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0046\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0047\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0048\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0049\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0050\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D49.F0051\", \"destino\": \"BL:1.8.1.4\"}, {\"fragmento\": \"CN.D49.F0052\", \"destino\": \"TEMA:operacion_y_servicios\"}, {\"fragmento\": \"CN.D49.F0053\", \"destino\": \"BL:1.7.8\"}]}"
+}

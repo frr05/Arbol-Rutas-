@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:13",
+ "costo": 0.000842,
+ "usage": {
+  "completion_tokens": 920,
+  "prompt_tokens": 6577,
+  "total_tokens": 7497,
+  "completion_tokens_details": {
+   "reasoning_tokens": 729
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 7.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.5.3\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P22\"], \"donde_dice\": \"Los plazos de revisi\\u00f3n, correcci\\u00f3n y aprobaci\\u00f3n de los antecedentes que, conforme a lo expuesto en las letras A y B precedentes, deba presentar el Concesionario, se regir\\u00e1n por lo dispuesto en\", \"debe_decir\": \"Los plazos de revisi\\u00f3n, correcci\\u00f3n y aprobaci\\u00f3n de los antecedentes que, conforme a lo expuesto en el p\\u00e1rrafo anterior, deba presentar el Concesionario, se regir\\u00e1n por lo dispuesto en\"}]}"
+}

@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:14",
+ "costo": 0.000322,
+ "usage": {
+  "completion_tokens": 701,
+  "prompt_tokens": 1820,
+  "total_tokens": 2521,
+  "completion_tokens_details": {
+   "reasoning_tokens": 404
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 4.8,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.2.2.11\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P2\"], \"texto_nuevo\": [636, 638]}, {\"articulo\": \"2.2.2.11\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"de servicios necesarias para la ejecuci\\u00f3n de la obra en forma oportuna. Para dar cumplimiento\", \"debe_decir\": \"de servicios necesarias para la ejecuci\\u00f3n de la obra en forma oportuna, evitando interrupciones que afecten a la poblaci\\u00f3n. Para dar cumplimiento\"}, {\"articulo\": \"2.2.2.11\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"instituci\\u00f3n o empresa. Su restituci\\u00f3n ser\\u00e1 en condiciones, al menos, similares en cuanto a calidad y operatividad se refiere.\", \"debe_decir\": \"instituci\\u00f3n o empresa. La reposici\\u00f3n del servicio ser\\u00e1 en condiciones, al menos, similares en cuanto a calidad y operatividad se refiere.\"}]}"
+}

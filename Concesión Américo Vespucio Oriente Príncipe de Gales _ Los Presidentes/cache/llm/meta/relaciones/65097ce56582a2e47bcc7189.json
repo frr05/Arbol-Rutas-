@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:00",
+ "costo": 0.000876,
+ "usage": {
+  "completion_tokens": 391,
+  "prompt_tokens": 7982,
+  "total_tokens": 8373,
+  "completion_tokens_details": {
+   "reasoning_tokens": 314
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.3,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.4.6.1\", \"operacion\": \"aclara\"}, {\"articulo\": \"2.6.2\", \"operacion\": \"aclara\"}, {\"articulo\": \"2.2.2.2.6\", \"operacion\": \"aclara\"}]}"
+}

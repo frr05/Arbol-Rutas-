@@ -3,13 +3,13 @@
 Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunks siguen literales.
 
 - Diccionario: 0 palabras (modelo `spa` de Tesseract) — no disponible: la regla de vocabulario no corrió.
-- Vocabulario de la concesión: 10,484 palabras; 0 frecuentes (≥ 3 y en el diccionario).
+- Vocabulario de la concesión: 10,490 palabras; 0 frecuentes (≥ 3 y en el diccionario).
 
 | Regla | Cambios |
 |---|---:|
-| barras | 4587 |
-| numero | 1749 |
-| espacios | 455 |
+| barras | 4581 |
+| numero | 1754 |
+| espacios | 451 |
 | puntos_indice | 450 |
 | grado | 16 |
 
@@ -34,8 +34,8 @@ Reglas deterministas (sin LLM) aplicadas solo al Markdown; el árbol y los chunk
 ## numero
 
 - «Nº » → «N°»
-- «Nº» → «N°»
 - «N° » → «N°»
+- «Nº» → «N°»
 
 ## barras
 

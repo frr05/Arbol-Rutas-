@@ -35,10 +35,10 @@ AVO.D12.F0033;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9;2.2.3.10;reemp
 AVO.D12.F0034;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9;2.3.1.10;reemplaza_texto;P1;;para garantizar tanto el confort y seguridad de de los usuarios de la vía,;para garantizar tanto el confort y seguridad de los usuarios de la vía,;;aplicada;llm
 AVO.D12.F0035;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9;2.4;reemplaza_texto;P3;;"la planificación para la mantención integral de todos los elementos que forman parte del Área de Concesión, según 2.4.3; la Gestión Ambiental establecida en";"la planificación para la mantención integral de todos los elementos que forman parte del Área de Concesión, según 2.4.1; la Gestión Ambiental establecida en";;aplicada;llm
 AVO.D12.F0036;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9;2.4.5.2;reemplaza_texto;P11;;EAO = ES / n1 *100;EAO = ES / n1 *100 (1);;aplicada;llm
-AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P16;;ATi = LLA / n2 *100;$AT_i = \frac{LLA}{n_2}*100$  (1);;aplicada;llm
-AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P25;;CE2 = ∑ i=1 d CEi / d;$CE_2 = \sum_{i=1}^{d} \frac{CE_i}{d}$ (2);;aplicada;llm
-AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P34;;ATOi = LLAO / n3 *100;$ATO_i = \frac{LLAO}{n_3}*100$ (3);;aplicada;llm
-AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P43;;$$CE_3 = \sum_{i=1}^{d} \frac{CE_i}{d}$$;$CE_3 = \sum_{i=1}^{d} \frac{CE_i}{d}$ (4);;aplicada;llm
+AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P16;;$AT_i = \frac{LLA}{n_2}*100$;$AT_i = \frac{LLA}{n_2}*100$  (1);;pendiente: donde_dice «$AT_i = \frac{LLA}{n_2}*100$» no está en el texto vigente de 2.4.5.3;llm
+AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P43;;$CE_2 = \sum_{i=1}^{d} \frac{CE_i}{d}$;$CE_2 = \sum_{i=1}^{d} \frac{CE_i}{d}$ (2);;aplicada;llm
+AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P34;;$ATO_i = \frac{LLAO}{n_3}*1$;$ATO_i = \frac{LLAO}{n_3}*100$ (3);;pendiente: donde_dice «$ATO_i = \frac{LLAO}{n_3}*1$» no está en el texto vigente de 2.4.5.3;llm
+AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;P43;;$CE_3 = \sum_{i=1}^{d} \frac{CE_i}{d}$;$CE_3 = \sum_{i=1}^{d} \frac{CE_i}{d}$ (4);;aplicada;llm
 AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;;;$APO = \frac{UAO}{n_4}*100$;$APO = \frac{UAO}{n_4}*100$ (5);;aplicada;llm
 AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;;;$REO = \frac{NREO}{n_5}x100$;$REO = \frac{NREO}{n_5}x100$ (6);;pendiente: donde_dice «$REO = \frac{NREO}{n_5}x100$» no está en el texto vigente de 2.4.5.3;llm
 AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;reemplaza_texto;;;$CIE = \frac{NRC}{n_6}x100$;$CIE = \frac{NRC}{n_6}x100$ (7);;pendiente: donde_dice «$CIE = \frac{NRC}{n_6}x100$» no está en el texto vigente de 2.4.5.3;llm
@@ -48,7 +48,7 @@ AVO.D12.F0037;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);9,10,11;2.4.5.3;
 AVO.D12.F0038;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);11,12;2.4.5.4;reemplaza_texto;P7;;FE = NFE / n10 *100;$FE=\frac{NFE}{n_{i0}}*100$ (1);;aplicada;llm
 AVO.D12.F0038;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);11,12;2.4.5.4;reemplaza_texto;P20;;FDOF = NFDOF / n11 *100;$FDOF=\frac{NFDOF}{n_{i1}}*100$ (2);;aplicada;llm
 AVO.D12.F0038;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);11,12;2.4.5.4;reemplaza_texto;P34;;FDOE = NFDOE / n12 *100;$FDOE=\frac{NFDOE}{n_{i2}}*100$ (3);;aplicada;llm
-AVO.D12.F0039;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);12;2.4.6.5;reemplaza_parrafo;P2;391-391;;;;aplicada;llm
+AVO.D12.F0039;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);12;2.4.6.5;reemplaza_texto;P2;;ISP_t = 1/3 ∑_{j=1}^{3} NSC_j (6);$ISP_t=\frac{1}{3}\sum_{j=1}^{3}NSC_j$ (6);;aplicada;llm
 AVO.D12.F0040;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);12,13;2.7.1.7;elimina;P6;;;;;aplicada;llm
 AVO.D12.F0042;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);13;A4;reemplaza_texto;P29;;según lo especificado en el artículo 1.3.7 del presente Anexo, permita el registro;según lo especificado en el artículo 1.3.6 del presente Anexo, permita el registro;;aplicada;llm
 AVO.D12.F0043;AVO.D12.A1;Circular aclaratoria N°1 (2016-09-15);13,14;;anexo;;;;;;anexo;llm
@@ -57,30 +57,31 @@ AVO.D13.F0006;AVO.D13.A1;Circular aclaratoria N°2 (2016-10-28);2;1.6.1;reemplaz
 AVO.D13.F0007;AVO.D13.A1;Circular aclaratoria N°2 (2016-10-28);2;1.6.3;reemplaza_parrafo;P1;99-99;;;;aplicada;llm
 AVO.D13.F0008;AVO.D13.A1;Circular aclaratoria N°2 (2016-10-28);3;;anexo;;;;;;anexo;llm
 AVO.D14.F0004;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);2;;anexo;;;;;;anexo;llm
-AVO.D14.F0007;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_texto;P6;;en que se suscriba, y ser debidamente legalizado en Chile según el artículo 345 del Código de Procedimiento Civil.;en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.;;aplicada;llm
-AVO.D14.F0007;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_texto;P9;;en que se suscriba. En este último caso, el documento deberá ser legalizado conforme al artículo 345 del Código de Procedimiento Civil.;en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.;;aplicada;llm
-AVO.D14.F0007;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_texto;P36;;en que se otorgue. En este último caso, el documento deberá ser legalizado conforme el artículo 345 del Código de Procedimiento Civil.;en que se otorgue. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.;;aplicada;llm
-AVO.D14.F0007;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_parrafo;P37,P38;134-143;;;;aplicada;llm
-AVO.D14.F0008;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);4;1.6.2;agrega_parrafo;P3;146-146;;;;aplicada;llm
-AVO.D14.F0009;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);4,5;;anexo;;;;;;anexo;llm
-AVO.D14.F0010;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);5;1.8.2;reemplaza_texto;P27;;Informar a la SMA de incumplimientos, por parte de la Sociedad Concesionaria, de las medidas establecidas;Denunciar a la SMA de incumplimientos, por parte de la Sociedad Concesionaria, de las medidas establecidas;;aplicada;llm
-AVO.D14.F0011;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);5,6;1.8.9;reemplaza_parrafo;P3,P4;198-244;;;;aplicada;llm
-AVO.D14.F0011;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);5,6;1.8.9;reemplaza_texto;P8;;El valor de todas las adquisiciones o expropiaciones de los terrenos, necesarios para la ejecución de las obras del Contrato de Concesión correspondientes a los Servicios Especiales Obligatorios y Complementarios indicados en los artículos;El valor de todas las adquisiciones o expropiaciones de los terrenos, necesarios para la ejecución de los piques indicados en el artículo 2.2.2.2.2, así como de las obras del Contrato de Concesión correspondientes a los Servicios Especiales Obligatorios y Complementarios indicados en los artículos;;aplicada;llm
-AVO.D14.F0012;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7;1.8.11;elimina_texto;P22;;166 | 1.8.16 letra c) | 350-490 | Incumplimiento de la obligación de pago por parte de la Sociedad Concesionaria de la diferencia entre el valor de reconstrucción de la obra y el valor pagado por el seguro respectivo. | Cada vez |  | Grave;;;aplicada;llm
-AVO.D14.F0013;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7;1.8.15;reemplaza_parrafo;P11;263-274;;;;aplicada;llm
-AVO.D14.F0014;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7;1.8.16;reemplaza_parrafo;P14;278-282;;;;aplicada;llm
-AVO.D14.F0015;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7,8;1.9.2.4;reemplaza_texto;P1;;mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial Nº 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y considerando como base, el contenido del documento Nº 7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante Adjudicatario.;mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en la infraestructura de Metro S.A., en otras estructuras colindantes y en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y ajustarse al contenido del documento N° 7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante o Grupo Licitante Adjudicatario.;;aplicada;llm
-AVO.D14.F0016;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);8;;agrega_articulo;;304-315;;;2.2.2.2.9;aplicada;llm
-AVO.D14.F0017;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);8;2.2.2.3;reemplaza_parrafo;P20,P21,P22;318-322;;;;aplicada;llm
-AVO.D14.F0018;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9;2.2.5;agrega_texto;P16;;;• Modelación de interacción suelo – estructuras.;;aplicada;llm
-AVO.D14.F0019;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9;2.3.3.1;reemplaza_parrafo;P3;330-337;;;;aplicada;llm
-AVO.D14.F0020;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9;2.7.1.5;reemplaza_texto;P11;;lo dispuesto en la Ley N°18.902 y sus modificaciones;lo dispuesto en la Ley N°19.821 y sus modificaciones;;aplicada;llm
-AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_parrafo;P1;346-356;;;;aplicada;llm
-AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_texto;P2;;Monitoreo Estructural deberá considerar lo indicado en el Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Base de Licitación e;Monitoreo Estructural deberá considerar lo establecido en la Memoria Técnica del Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación e;;aplicada;llm
-AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_texto;P3;;Monitoreo de las vías de la Líneas 3 y 4 del Metro de Santiago, para lo cual, el Concesionario deberá formular una estrategia y procedimiento que sea acorde con los umbrales de deformación longitudinal relativa de la vía, establecidos en 1 mm por metro como máximo.;Monitoreo de las vías de las Líneas 3 y 4 del Metro de Santiago, para lo cual, el Concesionario deberá formular una estrategia y procedimiento que sea acorde con los umbrales de deformación longitudinal relativa de la vía, establecidos en 1 mm por metro como máximo, así como el resto de los parámetros de Umbrales de Deformación de las Estructuras de Metro establecidos en la Memoria Técnica del Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.;;aplicada;llm
-AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;agrega_texto;P3;;;• Los procedimientos de traspaso y análisis de la información, los protocolos de comunicación entre la Sociedad Concesionaria, el Inspector Fiscal y Metro S.A. y la instrumentación a utilizar. • Un sistema de registro de monitoreo en línea (on line), a través de plataformas web, que permitan el acceso en forma remota y permanente, tanto por parte del Inspector Fiscal, como de Metro S.A. • Planes de Contingencia en caso de ocurrir excedencia en las deformaciones registradas, que establezcan los ajustes a la ejecución de los túneles y trincheras, en materias de secuencias y/o métodos constructivos, teniendo en consideración las distintas medidas de seguridad y mitigación, señaladas en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.;;aplicada;llm
-AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_parrafo;P4;387-393;;;;aplicada;llm
-AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;agrega_parrafo;P4;395-407;;;;aplicada;llm
+AVO.D14.F0007;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);2,3;1.4.3;reemplaza_parrafo;P2,P3;110-114;;;;aplicada;llm
+AVO.D14.F0008;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_texto;P6;;en que se suscriba, y ser debidamente legalizado en Chile según el artículo 345 del Código de Procedimiento Civil.;en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.;;aplicada;llm
+AVO.D14.F0008;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_texto;P9;;en que se suscriba. En este último caso, el documento deberá ser legalizado conforme al artículo 345 del Código de Procedimiento Civil.;en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.;;aplicada;llm
+AVO.D14.F0008;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_texto;P36;;en que se otorgue. En este último caso, el documento deberá ser legalizado conforme el artículo 345 del Código de Procedimiento Civil.;en que se otorgue. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.;;aplicada;llm
+AVO.D14.F0008;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);3,4;1.5.5;reemplaza_parrafo;P37,P38;134-143;;;;aplicada;llm
+AVO.D14.F0009;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);4;1.6.2;agrega_parrafo;P3;146-146;;;;aplicada;llm
+AVO.D14.F0010;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);4,5;;anexo;;;;;;anexo;llm
+AVO.D14.F0011;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);5;1.8.2;reemplaza_texto;P27;;Informar a la SMA de incumplimientos, por parte de la Sociedad Concesionaria, de las medidas establecidas;Denunciar a la SMA de incumplimientos, por parte de la Sociedad Concesionaria, de las medidas establecidas;;aplicada;llm
+AVO.D14.F0012;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);5,6;1.8.9;reemplaza_parrafo;P3,P4;198-244;;;;aplicada;llm
+AVO.D14.F0012;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);5,6;1.8.9;reemplaza_texto;P8;;El valor de todas las adquisiciones o expropiaciones de los terrenos, necesarios para la ejecución de las obras del Contrato de Concesión correspondientes a los Servicios Especiales Obligatorios y Complementarios indicados en los artículos;El valor de todas las adquisiciones o expropiaciones de los terrenos, necesarios para la ejecución de los piques indicados en el artículo 2.2.2.2.2, así como de las obras del Contrato de Concesión correspondientes a los Servicios Especiales Obligatorios y Complementarios indicados en los artículos;;aplicada;llm
+AVO.D14.F0013;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7;1.8.11;elimina_texto;P22;;166 | 1.8.16 letra c) | 350-490 | Incumplimiento de la obligación de pago por parte de la Sociedad Concesionaria de la diferencia entre el valor de reconstrucción de la obra y el valor pagado por el seguro respectivo. | Cada vez |  | Grave;;;aplicada;llm
+AVO.D14.F0014;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7;1.8.15;reemplaza_parrafo;P11;263-274;;;;aplicada;llm
+AVO.D14.F0015;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7;1.8.16;reemplaza_parrafo;P14;278-282;;;;aplicada;llm
+AVO.D14.F0016;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);7,8;1.9.2.4;reemplaza_texto;P1;;mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial Nº 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y considerando como base, el contenido del documento Nº 7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante Adjudicatario.;mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en la infraestructura de Metro S.A., en otras estructuras colindantes y en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y ajustarse al contenido del documento N° 7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante o Grupo Licitante Adjudicatario.;;aplicada;llm
+AVO.D14.F0017;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);8;;agrega_articulo;;304-315;;;2.2.2.2.9;aplicada;llm
+AVO.D14.F0018;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);8;2.2.2.3;reemplaza_parrafo;P20,P21,P22;318-322;;;;aplicada;llm
+AVO.D14.F0019;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9;2.2.5;agrega_texto;P16;;;• Modelación de interacción suelo – estructuras.;;aplicada;llm
+AVO.D14.F0020;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9;2.3.3.1;reemplaza_parrafo;P3;330-337;;;;aplicada;llm
+AVO.D14.F0021;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9;2.7.1.5;reemplaza_texto;P11;;lo dispuesto en la Ley N°18.902 y sus modificaciones;lo dispuesto en la Ley N°19.821 y sus modificaciones;;aplicada;llm
+AVO.D14.F0022;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_parrafo;P1;346-356;;;;aplicada;llm
+AVO.D14.F0022;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_texto;P2;;Monitoreo Estructural deberá considerar lo indicado en el Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Base de Licitación e;Monitoreo Estructural deberá considerar lo establecido en la Memoria Técnica del Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación e;;aplicada;llm
+AVO.D14.F0022;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_texto;P3;;Monitoreo de las vías de la Líneas 3 y 4 del Metro de Santiago, para lo cual, el Concesionario deberá formular una estrategia y procedimiento que sea acorde con los umbrales de deformación longitudinal relativa de la vía, establecidos en 1 mm por metro como máximo.;Monitoreo de las vías de las Líneas 3 y 4 del Metro de Santiago, para lo cual, el Concesionario deberá formular una estrategia y procedimiento que sea acorde con los umbrales de deformación longitudinal relativa de la vía, establecidos en 1 mm por metro como máximo, así como el resto de los parámetros de Umbrales de Deformación de las Estructuras de Metro establecidos en la Memoria Técnica del Antecedente Referencial N° 2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.;;aplicada;llm
+AVO.D14.F0022;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;agrega_texto;P3;;;• Los procedimientos de traspaso y análisis de la información, los protocolos de comunicación entre la Sociedad Concesionaria, el Inspector Fiscal y Metro S.A. y la instrumentación a utilizar. • Un sistema de registro de monitoreo en línea (on line), a través de plataformas web, que permitan el acceso en forma remota y permanente, tanto por parte del Inspector Fiscal, como de Metro S.A. • Planes de Contingencia en caso de ocurrir excedencia en las deformaciones registradas, que establezcan los ajustes a la ejecución de los túneles y trincheras, en materias de secuencias y/o métodos constructivos, teniendo en consideración las distintas medidas de seguridad y mitigación, señaladas en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.;;aplicada;llm
+AVO.D14.F0022;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;reemplaza_parrafo;P4;387-393;;;;aplicada;llm
+AVO.D14.F0022;AVO.D14.A1;Circular aclaratoria N°3 (2016-12-12);9,10;2.8;agrega_parrafo;P4;395-407;;;;aplicada;llm
 AVO.D15.F0004;AVO.D15.A1;Circular aclaratoria N°4 (2017-01-27);2;;anexo;;;;;;anexo;llm
 AVO.D15.F0007;AVO.D15.A1;Circular aclaratoria N°4 (2017-01-27);2;1.6.1;reemplaza_parrafo;P1;117-119;;;;aplicada;llm
 AVO.D15.F0008;AVO.D15.A1;Circular aclaratoria N°4 (2017-01-27);2,3;1.6.3;reemplaza_parrafo;P1;124-127;;;;aplicada;llm
@@ -158,7 +159,7 @@ AVO.D16.F0080;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);30,31;2.2.2.13;r
 AVO.D16.F0081;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);31;2.2.2.21;reemplaza_parrafo;P14;1285-1295;;;;aplicada;llm
 AVO.D16.F0082;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);31;2.2.2.24;reemplaza_texto;P1;;en especial: el Sistema BIM definido en 1.9.1.2.3 ,;en especial: el Sistema BIM definido en 1.9.1.3,;;aplicada;llm
 AVO.D16.F0083;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);31;2.2.3.6.6;reemplaza_texto;P37,P38;;El registro o captura de la imagen del posible infractor deberá ser activado por el Subsistema de Detección y Clasificación Vehicular. La o las imágenes capturadas se almacenarán temporalmente hasta que el vehículo complete (o no) la transacción, momento en que el sistema toma la decisión de descartar la o las imágenes, o almacenarlas para una posible penalización. El siguiente, es un procedimiento genérico para capturar imágenes en una pista de un Punto de Cobro usando el Subsistema de Infracciones, el cual no debe ser tomado como taxativo:;El registro o captura de la imagen del posible infractor deberá ser activado por el Subsistema de Detección y Clasificación Vehicular. La o las imágenes capturadas se almacenarán en el Punto de Cobro hasta el cumplimiento de duplicidad de un mes con el Centro de Operaciones, según se establece en el artículo 2.2.3.7.1 de las presentes Bases de Licitación. El siguiente, es un procedimiento genérico para capturar imágenes en una pista de un Punto de Cobro usando el Subsistema de Infracciones:;;aplicada;llm
-AVO.D16.F0084;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);31,32;2.2.3.12.1;reemplaza_texto;P1;;instalar una red WAN (World Area Network), utilizando protocolos de comunicación;instalar una red WAN (Wide Area Network), utilizando protocolos de comunicación;;aplicada;llm
+AVO.D16.F0084;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);31,32;2.2.3.12.1;reemplaza_texto;P1;;World Area Network;Wide Area Network;;aplicada;llm
 AVO.D16.F0085;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);32;2.2.4.1;reemplaza_texto;P2;;En un plazo máximo de seis (6) meses después de adjudicada la Concesión, el Concesionario deberá poner a disposición del Inspector Fiscal las especificaciones funcionales detalladas del SIC-NS. Una vez entregada, el Inspector Fiscal tendrá un plazo de sesenta (60) días para su revisión.;En un plazo máximo de 12 (doce) meses después de adjudicada la Concesión, el Concesionario deberá poner a disposición del Inspector Fiscal las especificaciones funcionales detalladas del SIC-NS. Una vez entregada, el Inspector Fiscal tendrá un plazo de 90 (noventa) días para su revisión.;;aplicada;llm
 AVO.D16.F0086;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);32;2.2.5;reemplaza_texto;P1;;La presentación de los Proyectos de Ingeniería de Detalle que deberá desarrollar el Concesionario según lo indicado en el artículo 1.9.1.1 de las presentes Bases de Licitación,...;La presentación de los Proyectos de Ingeniería de Detalle que deberá desarrollar el Concesionario según lo indicado en los artículos 1.9.1.1 y 1.9.1.3 de las presentes Bases de Licitación,...;;aplicada;llm
 AVO.D16.F0086;AVO.D16.A1;Circular aclaratoria N°5 (2017-02-27);32;2.2.5;agrega_texto;P3;;;n) Volumen 14: Sistema BIM Entre otros aspectos deberá incluir: – Informe de Plan de Implementación del Sistema BIM. –Archivos digitales de los Modelos Tridimensionales en su formato nativo y en formato de datos de especificación abierta IFC (Industry Foundation Classes). –Archivos digitales de la Coordinación de Especialidades en su formato nativo y en formato de datos de especificación abierta IFC (Industry Foundation Classes).;;aplicada;llm
@@ -199,7 +200,7 @@ AVO.D18.F0020;AVO.D18.A1;Circular aclaratoria N°7 (2017-04-26);8;2.4.3.1.4;reem
 AVO.D18.F0021;AVO.D18.A1;Circular aclaratoria N°7 (2017-04-26);8;2.4.4.1;agrega_parrafo;P12;325-326;;;;aplicada;llm
 AVO.D18.F0021;AVO.D18.A1;Circular aclaratoria N°7 (2017-04-26);8;2.4.4.1;reemplaza_texto;P45;;el factor de indisponibilidad alta descrito en la Tabla N° 40 precedente, para algún;los factores de indisponibilidad alta y media descritos en las tablas N° 40 y N° 41 precedentes, para algún;;aplicada;llm
 AVO.D18.F0022;AVO.D18.A1;Circular aclaratoria N°7 (2017-04-26);8,9;2.4.5.2;agrega_parrafo;;339-347;;;;aplicada;llm
-AVO.D18.F0023;AVO.D18.A1;Circular aclaratoria N°7 (2017-04-26);9;2.4.5.3;reemplaza_texto;;;que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de los días del mes.;que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de las horas del mes.;;aplicada;llm
+AVO.D18.F0023;AVO.D18.A1;Circular aclaratoria N°7 (2017-04-26);9;2.4.5.3;reemplaza_texto;;;h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de los días del mes.;h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de las horas del mes.;;aplicada;llm
 AVO.D19.F0004;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);2;;anexo;;;;;;anexo;llm
 AVO.D19.F0007;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);3;;anexo;;;;;;anexo;llm
 AVO.D19.F0008;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);3,4,5;1.2.2;aclara;;;;;;nota;llm
@@ -210,15 +211,14 @@ AVO.D19.F0009;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);5,6;1.4.5;aclara
 AVO.D19.F0009;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);5,6;1.5.1;aclara;;;;;;nota;llm
 AVO.D19.F0009;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);5,6;1.5.5;aclara;;;;;;nota;llm
 AVO.D19.F0010;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);6,7,8;1.5.5;aclara;;;;;;nota;llm
-AVO.D19.F0010;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);6,7,8;1.6.5;aclara;;;;;;nota;llm
 AVO.D19.F0010;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);6,7,8;1.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0010;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);6,7,8;1.6.5;aclara;;;;;;nota;llm
+AVO.D19.F0010;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);6,7,8;;anexo;;;;;;anexo;llm
 AVO.D19.F0011;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);8,9,10;1.7.6.1;aclara;;;;;;nota;llm
 AVO.D19.F0011;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);8,9,10;1.7.7.3;aclara;;;;;;nota;llm
-AVO.D19.F0011;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);8,9,10;1.7.7.4;aclara;;;;;;nota;llm
-AVO.D19.F0011;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);8,9,10;1.7.7.4;aclara;;;;;;nota;llm
+AVO.D19.F0011;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);8,9,10;1.8.6.2;aclara;;;;;;nota;llm
+AVO.D19.F0012;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);10,11,12;1.5.5;aclara;;;;;;nota;llm
 AVO.D19.F0012;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);10,11,12;1.8.7;aclara;;;;;;nota;llm
-AVO.D19.F0012;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);10,11,12;1.8.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0012;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);10,11,12;1.8.8;aclara;;;;;;nota;llm
 AVO.D19.F0013;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);12,13;1.8.8.2;aclara;;;;;;nota;llm
 AVO.D19.F0013;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);12,13;1.8.8.3;aclara;;;;;;nota;llm
 AVO.D19.F0013;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);12,13;1.8.8.4;aclara;;;;;;nota;llm
@@ -233,13 +233,14 @@ AVO.D19.F0016;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);16,17,18;1.8.18;
 AVO.D19.F0016;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);16,17,18;1.8.19.1;aclara;;;;;;nota;llm
 AVO.D19.F0016;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);16,17,18;1.8.19.4;aclara;;;;;;nota;llm
 AVO.D19.F0016;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);16,17,18;1.8.19.2;aclara;;;;;;nota;llm
+AVO.D19.F0017;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);18,19;1.9.1.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0017;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);18,19;1.9.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0017;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);18,19;1.11.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0017;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);18,19;1.9.2.11;aclara;;;;;;nota;llm
-AVO.D19.F0017;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);18,19;;anexo;;;;;;anexo;llm
+AVO.D19.F0017;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);18,19;1.11.2.3;aclara;;;;;;nota;llm
+AVO.D19.F0018;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);20,21,22;1.11.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0018;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);20,21,22;1.11.2.3.1;aclara;;;;;;nota;llm
 AVO.D19.F0018;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);20,21,22;1.11.2.7;aclara;;;;;;nota;llm
-AVO.D19.F0018;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);20,21,22;1.11.2.7;aclara;;;;;;nota;llm
+AVO.D19.F0018;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);20,21,22;1.12.1;aclara;;;;;;nota;llm
 AVO.D19.F0019;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);22,23;1.14.1;aclara;;;;;;nota;llm
 AVO.D19.F0019;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);22,23;1.14.3.3;aclara;;;;;;nota;llm
 AVO.D19.F0019;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);22,23;1.14.10.1.6;aclara;;;;;;nota;llm
@@ -248,27 +249,31 @@ AVO.D19.F0020;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);24,25;2.2.2.3;ac
 AVO.D19.F0020;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);24,25;2.2.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0020;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);24,25;2.2.2.14;aclara;;;;;;nota;llm
 AVO.D19.F0020;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);24,25;2.2.3.3.2;aclara;;;;;;nota;llm
+AVO.D19.F0021;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);25,26,27;2.2.3.3.2;aclara;;;;;;nota;llm
 AVO.D19.F0021;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);25,26,27;2.4.3.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0021;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);25,26,27;1.3;aclara;;;;;;nota;llm
 AVO.D19.F0021;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);25,26,27;2.4.3.2.3;aclara;;;;;;nota;llm
-AVO.D19.F0021;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);25,26,27;2.2.2.11;aclara;;;;;;nota;llm
+AVO.D19.F0022;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);27,28;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0022;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);27,28;1.9.1.2;aclara;;;;;;nota;llm
 AVO.D19.F0022;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);27,28;1.8.8.3;aclara;;;;;;nota;llm
 AVO.D19.F0022;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);27,28;1.8.9;aclara;;;;;;nota;llm
-AVO.D19.F0022;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);27,28;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;1.8.19.3;aclara;;;;;;nota;llm
 AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;1.5;aclara;;;;;;nota;llm
 AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;1.8.14;aclara;;;;;;nota;llm
 AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;1.8.15;aclara;;;;;;nota;llm
-AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;1.8.10.1;aclara;;;;;;nota;llm
+AVO.D19.F0023;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);28,29,30;;anexo;;;;;;anexo;llm
+AVO.D19.F0024;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);30,31,32;1.9.1.1;aclara;;;;;;nota;llm
 AVO.D19.F0024;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);30,31,32;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0024;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);30,31,32;2.2.2.13;aclara;;;;;;nota;llm
 AVO.D19.F0024;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);30,31,32;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0024;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);30,31,32;2.7.4;aclara;;;;;;nota;llm
+AVO.D19.F0024;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);30,31,32;2.2.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0025;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);32,33;2.7.4;aclara;;;;;;nota;llm
+AVO.D19.F0025;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);32,33;1.9.2.13;aclara;;;;;;nota;llm
 AVO.D19.F0025;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);32,33;1.3;aclara;;;;;;nota;llm
 AVO.D19.F0025;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);32,33;1.7.3;aclara;;;;;;nota;llm
-AVO.D19.F0025;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);32,33;1.7.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0026;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);34,35;1.9.2.4;aclara;;;;;;nota;llm
-AVO.D19.F0026;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);34,35;2.8;aclara;;;;;;nota;llm
-AVO.D19.F0026;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);34,35;2.2.2.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0026;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);33,34;1.14.3.3;aclara;;;;;;nota;llm
+AVO.D19.F0026;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);33,34;1.8.7;aclara;;;;;;nota;llm
+AVO.D19.F0027;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);35;1.3;aclara;;;;;;nota;llm
 AVO.D19.F0027;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);35;1.4.2;aclara;;;;;;nota;llm
 AVO.D19.F0027;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);35;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0028;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);35,36;1.4.3;aclara;;;;;;nota;llm
@@ -278,31 +283,35 @@ AVO.D19.F0029;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37;1.7.6.1;aclar
 AVO.D19.F0030;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37;1.7.6.1;aclara;;;;;;nota;llm
 AVO.D19.F0030;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37;1.8.6.2;aclara;;;;;;nota;llm
 AVO.D19.F0031;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37;1.8.6.2;aclara;P7;;;;;nota;llm
+AVO.D19.F0032;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37,38,39;1.7.6.1;aclara;;;;;;nota;llm
 AVO.D19.F0032;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37,38,39;1.12.7.2;aclara;;;;;;nota;llm
 AVO.D19.F0032;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37,38,39;1.8.1;aclara;;;;;;nota;llm
 AVO.D19.F0032;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);37,38,39;1.8.7;aclara;;;;;;nota;llm
-AVO.D19.F0033;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);39;1.8.8.3;aclara;;;;;;nota;llm
-AVO.D19.F0034;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);40,41;1.8.8.3;aclara;P5;;;;;nota;llm
-AVO.D19.F0034;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);40,41;1.8.10.2.2;aclara;P5;;;;;nota;llm
-AVO.D19.F0034;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);40,41;1.8.12;aclara;P2;;;;;nota;llm
+AVO.D19.F0033;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);39,40;1.8.8.3;aclara;;;;;;nota;llm
+AVO.D19.F0033;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);39,40;1.11.2;aclara;;;;;;nota;llm
+AVO.D19.F0033;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);39,40;1.11.2.7;aclara;;;;;;nota;llm
+AVO.D19.F0034;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);40,41;1.8.8.3;aclara;;;;;;nota;llm
+AVO.D19.F0034;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);40,41;1.8.10.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0034;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);40,41;1.8.12;aclara;;;;;;nota;llm
 AVO.D19.F0035;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41;1.8.15;aclara;;;;;;nota;llm
 AVO.D19.F0036;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41;1.8.15;aclara;;;;;;nota;llm
 AVO.D19.F0037;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41;1.8.15;aclara;;;;;;nota;llm
+AVO.D19.F0039;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41,42,43;1.8.15;aclara;;;;;;nota;llm
 AVO.D19.F0039;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41,42,43;1.8.16;aclara;;;;;;nota;llm
-AVO.D19.F0039;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41,42,43;1.8.19;aclara;;;;;;nota;llm
 AVO.D19.F0039;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41,42,43;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0039;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41,42,43;1.8.19.2;aclara;;;;;;nota;llm
+AVO.D19.F0039;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);41,42,43;1.8.19;aclara;;;;;;nota;llm
 AVO.D19.F0040;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);43;1.11.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0040;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);43;1.8.20.1;aclara;;;;;;nota;llm
 AVO.D19.F0040;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);43;1.8.20.1;aclara;;;;;;nota;llm
-AVO.D19.F0041;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);44,45;1.11.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0041;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);44,45;1.11.2;aclara;;;;;;nota;llm
+AVO.D19.F0041;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);44,45;1.11.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0041;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);44,45;1.8.20.1;aclara;;;;;;nota;llm
 AVO.D19.F0041;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);44,45;1.8.21;aclara;;;;;;nota;llm
+AVO.D19.F0042;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);45;1.9.2.5;aclara;;;;;;nota;llm
 AVO.D19.F0043;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);45,46;1.9.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0046;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);46,47;1.11.2;aclara;;;;;;nota;llm
 AVO.D19.F0046;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);46,47;1.9.2.6;aclara;;;;;;nota;llm
 AVO.D19.F0046;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);46,47;1.9.2.18;aclara;;;;;;nota;llm
+AVO.D19.F0046;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);46,47;1.11.2;aclara;;;;;;nota;llm
 AVO.D19.F0047;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48;2.2.1;aclara;;;;;;nota;llm
 AVO.D19.F0047;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48;2.2.2.2.6;aclara;;;;;;nota;llm
 AVO.D19.F0047;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48;1.8.21;aclara;;;;;;nota;llm
@@ -310,7 +319,7 @@ AVO.D19.F0048;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48;;anexo;;;;;;a
 AVO.D19.F0050;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48,49;1.11.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0050;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48,49;1.9.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0050;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48,49;2.4.6.4;aclara;;;;;;nota;llm
-AVO.D19.F0050;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48,49;1.11.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0050;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);48,49;1.11.2.5;aclara;;;;;;nota;llm
 AVO.D19.F0051;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);49;1.12.7.2;aclara;;;;;;nota;llm
 AVO.D19.F0052;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);49;1.11.2;aclara;;;;;;nota;llm
 AVO.D19.F0053;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);49;1.9.2.6;aclara;;;;;;nota;llm
@@ -319,12 +328,10 @@ AVO.D19.F0054;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);49,50;1.11.2.7;a
 AVO.D19.F0055;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50;1.11.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0056;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50,51,52;1.11.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0056;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50,51,52;1.14.2;aclara;;;;;;nota;llm
-AVO.D19.F0056;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50,51,52;1.14.2;aclara;;;;;;nota;llm
-AVO.D19.F0056;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50,51,52;1.14.3.2;aclara;;;;;;nota;llm
+AVO.D19.F0056;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50,51,52;1.14.1;aclara;;;;;;nota;llm
 AVO.D19.F0056;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);50,51,52;1.14.3.2;aclara;;;;;;nota;llm
 AVO.D19.F0057;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);52;1.14.10.1.6;aclara;;;;;;nota;llm
 AVO.D19.F0057;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);52;1.14.10.2;aclara;;;;;;nota;llm
-AVO.D19.F0057;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);52;1.15.1.2;aclara;;;;;;nota;llm
 AVO.D19.F0059;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);52,53;1.15.1.2;aclara;;;;;;nota;llm
 AVO.D19.F0059;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);52,53;2.2.3.5.2;aclara;;;;;;nota;llm
 AVO.D19.F0059;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);52,53;1.15.2;aclara;;;;;;nota;llm
@@ -333,7 +340,6 @@ AVO.D19.F0062;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);54;2.2.1;aclara;
 AVO.D19.F0066;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);54;;anexo;;;;;;anexo;llm
 AVO.D19.F0068;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);55;2.2.2.4;aclara;;;;;;nota;llm
 AVO.D19.F0068;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);55;2.2.2.11;aclara;;;;;;nota;llm
-AVO.D19.F0068;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);55;;anexo;;;;;;anexo;llm
 AVO.D19.F0069;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);56;2.2.2.13;aclara;;;;;;nota;llm
 AVO.D19.F0070;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);56;2.2.2.13;aclara;P6;;;;;nota;llm
 AVO.D19.F0070;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);56;2.2.2.15;aclara;P13,P14;;;;;nota;llm
@@ -343,13 +349,12 @@ AVO.D19.F0072;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);57,58;2.2.2.16;a
 AVO.D19.F0072;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);57,58;1.10.9.3;aclara;;;;;;nota;llm
 AVO.D19.F0072;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);57,58;2.2.2.17;aclara;;;;;;nota;llm
 AVO.D19.F0072;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);57,58;2.2.2.21;aclara;;;;;;nota;llm
-AVO.D19.F0073;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);58,59;2.2.2.23;aclara;P3,P6;;;;;nota;llm
+AVO.D19.F0073;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);58,59;2.2.2.23;aclara;;;;;;nota;llm
 AVO.D19.F0074;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59;1.3;aclara;;;;;;nota;llm
 AVO.D19.F0074;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59;1.9.2.13;aclara;;;;;;nota;llm
 AVO.D19.F0075;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59,60;2.2.2.25;aclara;;;;;;nota;llm
 AVO.D19.F0075;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59,60;1.7.2;aclara;;;;;;nota;llm
 AVO.D19.F0075;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59,60;2.2.3.3.1;aclara;;;;;;nota;llm
-AVO.D19.F0075;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59,60;2.2.3.6.3;aclara;;;;;;nota;llm
 AVO.D19.F0075;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);59,60;2.2.3.6.3;aclara;;;;;;nota;llm
 AVO.D19.F0076;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);60,61;2.2.3.6.6;aclara;;;;;;nota;llm
 AVO.D19.F0076;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);60,61;2.2.3.6.6;aclara;;;;;;nota;llm
@@ -370,20 +375,21 @@ AVO.D19.F0084;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);65,66;2.7.1.9;ac
 AVO.D19.F0084;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);65,66;2.2.2;aclara;;;;;;nota;llm
 AVO.D19.F0086;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);66,67;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0086;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);66,67;1.8.9;aclara;;;;;;nota;llm
-AVO.D19.F0086;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);66,67;2.2.2.2.2;aclara;;;;;;nota;llm
-AVO.D19.F0086;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);66,67;2.3.3;aclara;;;;;;nota;llm
 AVO.D19.F0087;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67;1.5;aclara;;;;;;nota;llm
 AVO.D19.F0087;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67;1.5.5;aclara;;;;;;nota;llm
 AVO.D19.F0088;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67,68,69;2.2.2.2.2;aclara;;;;;;nota;llm
 AVO.D19.F0088;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67,68,69;1.8.9;aclara;;;;;;nota;llm
 AVO.D19.F0088;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67,68,69;1.9.2.8;aclara;;;;;;nota;llm
 AVO.D19.F0088;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67,68,69;2.8;aclara;;;;;;nota;llm
+AVO.D19.F0088;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);67,68,69;;anexo;;;;;;anexo;llm
 AVO.D19.F0089;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);69,70;2.7.1.2;aclara;;;;;;nota;llm
 AVO.D19.F0089;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);69,70;1.9.2.15;aclara;;;;;;nota;llm
 AVO.D19.F0089;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);69,70;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0090;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);70,71;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0089;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);69,70;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0090;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);70,71;1.12.7.2;aclara;;;;;;nota;llm
+AVO.D19.F0090;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);70,71;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0090;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);70,71;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0090;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);70,71;;anexo;;;;;;anexo;llm
 AVO.D19.F0091;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);71,72;1.8.10.1;aclara;;;;;;nota;llm
 AVO.D19.F0091;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);71,72;2.7.1.2;aclara;;;;;;nota;llm
 AVO.D19.F0091;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);71,72;1.9.2.15;aclara;;;;;;nota;llm
@@ -393,8 +399,10 @@ AVO.D19.F0092;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);72,73,74;2.2.2;a
 AVO.D19.F0093;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);74,75;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0093;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);74,75;2.2.2;aclara;;;;;;nota;llm
 AVO.D19.F0093;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);74,75;1.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0094;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);75,76,77;1.8.8.3;aclara;;;;;;nota;llm
 AVO.D19.F0094;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);75,76,77;2.3.2;aclara;;;;;;nota;llm
 AVO.D19.F0094;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);75,76,77;2.3.1.23;aclara;;;;;;nota;llm
+AVO.D19.F0094;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);75,76,77;;anexo;;;;;;anexo;llm
 AVO.D19.F0095;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);77;;anexo;;;;;;anexo;llm
 AVO.D19.F0097;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);77,78,79,80;1.3;aclara;;;;;;nota;llm
 AVO.D19.F0097;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);77,78,79,80;1.8.22;aclara;;;;;;nota;llm
@@ -405,8 +413,6 @@ AVO.D19.F0098;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);80,81,82;1.4.3;a
 AVO.D19.F0098;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);80,81,82;1.4.4;aclara;;;;;;nota;llm
 AVO.D19.F0098;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);80,81,82;1.7.6.1;aclara;;;;;;nota;llm
 AVO.D19.F0099;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);82,83;1.8;aclara;;;;;;nota;llm
-AVO.D19.F0099;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);82,83;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0099;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);82,83;2.2.2.2.5;aclara;;;;;;nota;llm
 AVO.D19.F0099;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);82,83;1.8.1;aclara;;;;;;nota;llm
 AVO.D19.F0100;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);83,84;1.8.7;aclara;;;;;;nota;llm
 AVO.D19.F0100;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);83,84;1.3;aclara;;;;;;nota;llm
@@ -421,9 +427,9 @@ AVO.D19.F0102;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);86,87;1.8.15;acl
 AVO.D19.F0102;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);86,87;1.8.16;aclara;;;;;;nota;llm
 AVO.D19.F0102;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);86,87;1.8.17;aclara;;;;;;nota;llm
 AVO.D19.F0103;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);87,88,89,90;1.8.19.2;aclara;;;;;;nota;llm
-AVO.D19.F0103;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);87,88,89,90;1.8.19.1;aclara;;;;;;nota;llm
 AVO.D19.F0103;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);87,88,89,90;1.8.20.2;aclara;;;;;;nota;llm
 AVO.D19.F0103;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);87,88,89,90;1.9.1.1;aclara;;;;;;nota;llm
+AVO.D19.F0103;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);87,88,89,90;;anexo;;;;;;anexo;llm
 AVO.D19.F0104;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);90,91,92;1.9.2.18;aclara;;;;;;nota;llm
 AVO.D19.F0104;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);90,91,92;1.9.2.11;aclara;;;;;;nota;llm
 AVO.D19.F0104;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);90,91,92;1.9.2.14;aclara;;;;;;nota;llm
@@ -435,208 +441,207 @@ AVO.D19.F0105;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);92,93,94;1.12.7.
 AVO.D19.F0105;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);92,93,94;1.12.7.1;aclara;;;;;;nota;llm
 AVO.D19.F0105;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);92,93,94;1.12.7.1;aclara;;;;;;nota;llm
 AVO.D19.F0106;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);94,95;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0106;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);94,95;1.13;aclara;;;;;;nota;llm
-AVO.D19.F0107;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);95;1.15.1.2;aclara;;;;;;nota;llm
+AVO.D19.F0107;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);95;1.14.10.1;aclara;;;;;;nota;llm
 AVO.D19.F0109;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);95,96;;anexo;;;;;;anexo;llm
 AVO.D19.F0112;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);96,97;1.15.1.2;aclara;;;;;;nota;llm
-AVO.D19.F0112;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);96,97;2.2.3.2;aclara;;;;;;nota;llm
 AVO.D19.F0112;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);96,97;2.2.2.1.3;aclara;;;;;;nota;llm
-AVO.D19.F0112;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);96,97;2.2.2.1.2;aclara;;;;;;nota;llm
-AVO.D19.F0113;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);97,98,99,100;2.2.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0113;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);97,98,99,100;2.2.2.3;aclara;;;;;;nota;llm
 AVO.D19.F0113;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);97,98,99,100;2.2.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0113;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);97,98,99,100;2.2.2.19;aclara;;;;;;nota;llm
 AVO.D19.F0114;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);100;2.2.3.6.6;aclara;;;;;;nota;llm
 AVO.D19.F0115;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);100,101;2.2.3.7.1;aclara;;;;;;nota;llm
 AVO.D19.F0115;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);100,101;2.2.3.12.5;aclara;;;;;;nota;llm
-AVO.D19.F0115;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);100,101;2.2.3.13;aclara;;;;;;nota;llm
 AVO.D19.F0115;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);100,101;;anexo;;;;;;anexo;llm
 AVO.D19.F0117;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);101,102,103;2.3.1.4;aclara;;;;;;nota;llm
 AVO.D19.F0117;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);101,102,103;2.3.1.5;aclara;;;;;;nota;llm
 AVO.D19.F0117;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);101,102,103;2.3.1.7;aclara;;;;;;nota;llm
 AVO.D19.F0118;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);103,104,105;2.4.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0118;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);103,104,105;2.4.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0118;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);103,104,105;2.4.6.1;aclara;;;;;;nota;llm
 AVO.D19.F0118;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);103,104,105;2.4.5.4;aclara;;;;;;nota;llm
 AVO.D19.F0118;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);103,104,105;2.4.6.5;aclara;;;;;;nota;llm
 AVO.D19.F0118;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);103,104,105;;anexo;;;;;;anexo;llm
+AVO.D19.F0119;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);105,106;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0119;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);105,106;1.8.14;aclara;;;;;;nota;llm
 AVO.D19.F0119;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);105,106;2.1;aclara;;;;;;nota;llm
 AVO.D19.F0119;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);105,106;2.2.2.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0119;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);105,106;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0120;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);106,107,108;1.4.3;aclara;;;;;;nota;llm
 AVO.D19.F0120;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);106,107,108;1.5;aclara;;;;;;nota;llm
 AVO.D19.F0120;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);106,107,108;2.2.2;aclara;;;;;;nota;llm
 AVO.D19.F0120;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);106,107,108;1.9.1.2;aclara;;;;;;nota;llm
-AVO.D19.F0122;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;2.2.2.3;aclara;;;;;;nota;llm
-AVO.D19.F0122;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0122;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;2.8;aclara;;;;;;nota;llm
-AVO.D19.F0122;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.8.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.8.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0124;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);112,113,114;1.8.10.1;aclara;;;;;;nota;llm
-AVO.D19.F0124;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);112,113,114;1.8.19;aclara;;;;;;nota;llm
-AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);114,115;1.11.2.7;aclara;;;;;;nota;llm
-AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);114,115;1.12.4;aclara;;;;;;nota;llm
-AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);114,115;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116,117;2.2.2.12;aclara;;;;;;nota;llm
-AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116,117;2.2.2.4;aclara;;;;;;nota;llm
-AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116,117;2.2.2.13;aclara;;;;;;nota;llm
-AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116,117;2.4.3.3;aclara;;;;;;nota;llm
-AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.12;aclara;;;;;;nota;llm
-AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.12.2;aclara;;;;;;nota;llm
-AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.12.5;aclara;;;;;;nota;llm
-AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.4.3.2.1;aclara;;;;;;nota;llm
-AVO.D19.F0128;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);118,119;2.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0128;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);118,119;2.2.2.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0129;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);119,120,121;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0129;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);119,120,121;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0129;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);119,120,121;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0130;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);121,122;1.8.10.1;aclara;;;;;;nota;llm
-AVO.D19.F0130;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);121,122;1.5.5;aclara;;;;;;nota;llm
-AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123,124;1.8.10.1;aclara;;;;;;nota;llm
-AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123,124;2.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123,124;1.7.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123,124;2.2.1;aclara;;;;;;nota;llm
-AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);124,125;1.8.19.2;aclara;;;;;;nota;llm
-AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);124,125;1.11.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);124,125;1.11.2.7;aclara;;;;;;nota;llm
-AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);124,125;1.12.2.1.1;aclara;;;;;;nota;llm
-AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);124,125;;anexo;;;;;;anexo;llm
-AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;1.14.4;aclara;;;;;;nota;llm
-AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;1.14.8;aclara;;;;;;nota;llm
-AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;1.5.5;aclara;;;;;;nota;llm
-AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;2.2.2.4;aclara;;;;;;nota;llm
-AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;2.7.1.9;aclara;;;;;;nota;llm
-AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;2.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;1.8.10.2.1;aclara;;;;;;nota;llm
-AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;1.7.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0135;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);128,129;;anexo;;;;;;anexo;llm
-AVO.D19.F0136;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);129;2.2.2.13;aclara;;;;;;nota;llm
-AVO.D19.F0136;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);129;2.4.3.1.3;aclara;;;;;;nota;llm
-AVO.D19.F0137;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);129;;anexo;;;;;;anexo;llm
-AVO.D19.F0138;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130;2.2.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;2.2.2.3;aclara;;;;;;nota;llm
+AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;2.8;aclara;;;;;;nota;llm
+AVO.D19.F0123;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);108,109,110;;anexo;;;;;;anexo;llm
+AVO.D19.F0124;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0124;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0124;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);110,111,112;1.8.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);112,113,114;1.8.10.1;aclara;;;;;;nota;llm
+AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);112,113,114;1.8.19;aclara;;;;;;nota;llm
+AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);112,113,114;1.7.6;aclara;;;;;;nota;llm
+AVO.D19.F0125;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);112,113,114;1.11.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);114,115;1.12.4;aclara;;;;;;nota;llm
+AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);114,115;1.12.7.2;aclara;;;;;;nota;llm
+AVO.D19.F0126;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);114,115;;anexo;;;;;;anexo;llm
+AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116;2.2.2.12;aclara;;;;;;nota;llm
+AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116;2.2.2.4;aclara;;;;;;nota;llm
+AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116;2.2.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0127;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);115,116;2.4.3.3;aclara;;;;;;nota;llm
+AVO.D19.F0128;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.8.1;aclara;;;;;;nota;llm
+AVO.D19.F0128;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.12;aclara;;;;;;nota;llm
+AVO.D19.F0128;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.12.2;aclara;;;;;;nota;llm
+AVO.D19.F0128;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);117,118;2.2.3.12.5;aclara;;;;;;nota;llm
+AVO.D19.F0129;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);118,119;2.4.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0129;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);118,119;2.6.2;aclara;;;;;;nota;llm
+AVO.D19.F0129;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);118,119;2.2.2.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0130;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);119,120;1.12.7.2;aclara;;;;;;nota;llm
+AVO.D19.F0130;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);119,120;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0130;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);119,120;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);120,121,122;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);120,121,122;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);120,121,122;1.8.10.1;aclara;;;;;;nota;llm
+AVO.D19.F0131;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);120,121,122;1.5.5;aclara;;;;;;nota;llm
+AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123;1.8.10.1;aclara;;;;;;nota;llm
+AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123;2.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123;1.7.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0132;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);122,123;2.2.1;aclara;;;;;;nota;llm
+AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);123,124,125;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);123,124,125;1.7.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0133;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);123,124,125;1.8.19.2;aclara;;;;;;nota;llm
+AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;1.14.4;aclara;;;;;;nota;llm
+AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;1.14.8;aclara;;;;;;nota;llm
+AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;1.5.5;aclara;;;;;;nota;llm
+AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;2.2.2.4;aclara;;;;;;nota;llm
+AVO.D19.F0134;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);125,126,127;;anexo;;;;;;anexo;llm
+AVO.D19.F0135;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;2.7.1.9;aclara;;;;;;nota;llm
+AVO.D19.F0135;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;2.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0135;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;1.8.10.2.1;aclara;;;;;;nota;llm
+AVO.D19.F0135;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);127,128;1.7.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0136;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);128,129;;anexo;;;;;;anexo;llm
+AVO.D19.F0137;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);129;2.2.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0137;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);129;2.4.3.1.3;aclara;;;;;;nota;llm
+AVO.D19.F0138;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);129;;anexo;;;;;;anexo;llm
 AVO.D19.F0139;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130;2.2.2.13;aclara;;;;;;nota;llm
-AVO.D19.F0139;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130;2.4.3.1.3;aclara;;;;;;nota;llm
-AVO.D19.F0140;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;2.4.3.1.3;aclara;;;;;;nota;llm
-AVO.D19.F0140;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;1.2.2;aclara;;;;;;nota;llm
-AVO.D19.F0140;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0140;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;2.8;aclara;;;;;;nota;llm
-AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;1.8.19;aclara;;;;;;nota;llm
-AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;2.2.2.9;aclara;;;;;;nota;llm
-AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;1.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;1.8.19;aclara;;;;;;nota;llm
-AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;1.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;2.2.2.3;aclara;;;;;;nota;llm
-AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;;anexo;;;;;;anexo;llm
-AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);134,135,136;2.2.2.2.8;aclara;;;;;;nota;llm
-AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);134,135,136;1.8.9;aclara;;;;;;nota;llm
-AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);134,135,136;2.2.2.3;aclara;;;;;;nota;llm
-AVO.D19.F0144;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);136,137;1.7.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0144;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);136,137;1.8.10.1;aclara;;;;;;nota;llm
-AVO.D19.F0144;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);136,137;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;1.8.7;aclara;;;;;;nota;llm
-AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;2.3.3.1;aclara;;;;;;nota;llm
-AVO.D19.F0146;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);140,141;1.8.7;aclara;;;;;;nota;llm
-AVO.D19.F0146;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);140,141;1.7.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0148;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;1.7.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0148;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;1.8.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0149;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;;anexo;;;;;;anexo;llm
-AVO.D19.F0151;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;1.8.8.3;aclara;;;;;;nota;llm
-AVO.D19.F0152;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.8.19;aclara;;;;;;nota;llm
-AVO.D19.F0152;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.8.20;aclara;;;;;;nota;llm
-AVO.D19.F0152;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.8.21;aclara;;;;;;nota;llm
-AVO.D19.F0152;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.12.7.2;aclara;;;;;;nota;llm
-AVO.D19.F0153;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);142;;anexo;;;;;;anexo;llm
+AVO.D19.F0140;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130;2.2.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0140;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130;2.4.3.1.3;aclara;;;;;;nota;llm
+AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;2.4.3.1.3;aclara;;;;;;nota;llm
+AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;1.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;2.8;aclara;;;;;;nota;llm
+AVO.D19.F0141;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);130,131;;anexo;;;;;;anexo;llm
+AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;1.8.19;aclara;;;;;;nota;llm
+AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;2.2.2.9;aclara;;;;;;nota;llm
+AVO.D19.F0142;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);131,132,133;1.7.2;aclara;;;;;;nota;llm
+AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;1.8.19;aclara;;;;;;nota;llm
+AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;1.7.2;aclara;;;;;;nota;llm
+AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;2.2.2.3;aclara;;;;;;nota;llm
+AVO.D19.F0143;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);133,134;;anexo;;;;;;anexo;llm
+AVO.D19.F0144;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);134,135,136;2.2.2.2.8;aclara;;;;;;nota;llm
+AVO.D19.F0144;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);134,135,136;1.8.9;aclara;;;;;;nota;llm
+AVO.D19.F0144;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);134,135,136;2.2.2.3;aclara;;;;;;nota;llm
+AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);136,137;1.7.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);136,137;1.8.10.1;aclara;;;;;;nota;llm
+AVO.D19.F0145;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);136,137;1.12.7.2;aclara;;;;;;nota;llm
+AVO.D19.F0146;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;1.8.7;aclara;;;;;;nota;llm
+AVO.D19.F0146;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0146;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0146;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);137,138,139,140;2.3.3.1;aclara;;;;;;nota;llm
+AVO.D19.F0147;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);140,141;1.8.7;aclara;;;;;;nota;llm
+AVO.D19.F0147;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);140,141;1.7.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0149;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;1.7.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0149;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;1.8.6.2;aclara;;;;;;nota;llm
+AVO.D19.F0150;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;;anexo;;;;;;anexo;llm
+AVO.D19.F0152;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141;1.8.8.3;aclara;;;;;;nota;llm
+AVO.D19.F0153;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.8.19;aclara;;;;;;nota;llm
+AVO.D19.F0153;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.8.20;aclara;;;;;;nota;llm
+AVO.D19.F0153;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.8.21;aclara;;;;;;nota;llm
+AVO.D19.F0153;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);141,142;1.12.7.2;aclara;;;;;;nota;llm
 AVO.D19.F0154;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);142;;anexo;;;;;;anexo;llm
 AVO.D19.F0155;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);142;;anexo;;;;;;anexo;llm
-AVO.D19.F0157;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143;;anexo;;;;;;anexo;llm
+AVO.D19.F0156;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);142;;anexo;;;;;;anexo;llm
 AVO.D19.F0158;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143;;anexo;;;;;;anexo;llm
-AVO.D19.F0159;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143;1.11.2.7;aclara;;;;;;nota;llm
 AVO.D19.F0159;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143;;anexo;;;;;;anexo;llm
-AVO.D19.F0161;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.11.2.7;aclara;;;;;;nota;llm
-AVO.D19.F0161;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.11;aclara;;;;;;nota;llm
-AVO.D19.F0161;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.11.2;aclara;;;;;;nota;llm
-AVO.D19.F0161;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.8.8.3;aclara;;;;;;nota;llm
-AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.12.3;aclara;;;;;;nota;llm
-AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.5.5;aclara;;;;;;nota;llm
-AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;;anexo;;;;;;anexo;llm
-AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);146,147,148;1.8.18;aclara;;;;;;nota;llm
-AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);146,147,148;1.8.22;aclara;;;;;;nota;llm
-AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);146,147,148;1.9.1;aclara;;;;;;nota;llm
-AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;1.8.12;aclara;;;;;;nota;llm
-AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.1;aclara;;;;;;nota;llm
-AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.2.2.5;aclara;;;;;;nota;llm
-AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.2.2.5;aclara;;;;;;nota;llm
-AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;;anexo;;;;;;anexo;llm
-AVO.D19.F0165;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);149,150,151;2.4.4.1;aclara;;;;;;nota;llm
-AVO.D19.F0165;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);149,150,151;2.7.1.9;aclara;;;;;;nota;llm
-AVO.D19.F0166;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);151,152;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0166;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);151,152;2.3.1.4;aclara;;;;;;nota;llm
-AVO.D19.F0166;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);151,152;2.2.2.4;aclara;;;;;;nota;llm
-AVO.D19.F0167;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);152,153;;anexo;;;;;;anexo;llm
-AVO.D19.F0168;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);154,155;2.2.2.11;aclara;;;;;;nota;llm
-AVO.D19.F0168;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);154,155;2.2.2.21;aclara;;;;;;nota;llm
-AVO.D19.F0168;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);154,155;2.2.2.23;aclara;;;;;;nota;llm
-AVO.D19.F0168;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);154,155;2.3.3.1;aclara;;;;;;nota;llm
-AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);155,156;2.2.2.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);155,156;1.3;aclara;;;;;;nota;llm
-AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);155,156;1.9.2.13;aclara;;;;;;nota;llm
-AVO.D19.F0170;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157;2.8;aclara;;;;;;nota;llm
-AVO.D19.F0170;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157;2.2.2.5;aclara;;;;;;nota;llm
-AVO.D19.F0171;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157,158,159;1.2.2;aclara;;;;;;nota;llm
-AVO.D19.F0171;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157,158,159;1.8.8.3;aclara;;;;;;nota;llm
-AVO.D19.F0171;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157,158,159;1.8.9;aclara;;;;;;nota;llm
-AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.4.3;aclara;;;;;;nota;llm
-AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.9.2.13;aclara;;;;;;nota;llm
-AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.8.8.3;aclara;;;;;;nota;llm
-AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.8.9;aclara;;;;;;nota;llm
-AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;;anexo;;;;;;anexo;llm
-AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;2.2.1;aclara;;;;;;nota;llm
-AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;1.2.2;aclara;;;;;;nota;llm
-AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;1.5.5;aclara;;;;;;nota;llm
-AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;1.8.2;aclara;;;;;;nota;llm
-AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.9.1.1;aclara;;;;;;nota;llm
-AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.12.3;aclara;;;;;;nota;llm
-AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.9.1.2.3;aclara;;;;;;nota;llm
-AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0177;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);165,166,167;2.2.2.3;aclara;;;;;;nota;llm
-AVO.D19.F0177;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);165,166,167;1.9.1.1;aclara;;;;;;nota;llm
-AVO.D19.F0177;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);165,166,167;2.2.2.2.7;aclara;;;;;;nota;llm
-AVO.D19.F0183;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);167,168,169;2.4.3.1.1;aclara;;;;;;nota;llm
-AVO.D19.F0183;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);167,168,169;2.2.2.4;aclara;;;;;;nota;llm
-AVO.D19.F0183;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);167,168,169;1.9.2.13;aclara;;;;;;nota;llm
-AVO.D19.F0184;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.4.5;aclara;;;;;;nota;llm
-AVO.D19.F0184;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.2.2;aclara;;;;;;nota;llm
-AVO.D19.F0184;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.8.20;aclara;;;;;;nota;llm
-AVO.D19.F0184;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;2.1;aclara;;;;;;nota;llm
-AVO.D19.F0184;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.4.5;aclara;;;;;;nota;llm
-AVO.D19.F0184;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;;anexo;;;;;;anexo;llm
-AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.9.1.2;aclara;;;;;;nota;llm
-AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.8.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.7.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.8.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0187;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);172,173;;anexo;;;;;;anexo;llm
-AVO.D19.F0189;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173;;anexo;;;;;;anexo;llm
-AVO.D19.F0191;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0191;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.6.1;aclara;;;;;;nota;llm
-AVO.D19.F0191;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.9.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0191;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.9.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0192;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;1.5.5;aclara;;;;;;nota;llm
-AVO.D19.F0192;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;1.8.8;aclara;;;;;;nota;llm
-AVO.D19.F0192;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;1.11.2.5;aclara;;;;;;nota;llm
-AVO.D19.F0192;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;;anexo;;;;;;anexo;llm
-AVO.D19.F0193;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);176,177,178;1.11.2.6;aclara;;;;;;nota;llm
-AVO.D19.F0193;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);176,177,178;1.11.2.7;aclara;;;;;;nota;llm
-AVO.D19.F0194;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);178,179,180;1.12.7.1;aclara;;;;;;nota;llm
-AVO.D19.F0194;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);178,179,180;1.8.6.2;aclara;;;;;;nota;llm
-AVO.D19.F0195;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;1.5;aclara;;;;;;nota;llm
-AVO.D19.F0195;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;2.2.2.2.5;aclara;;;;;;nota;llm
-AVO.D19.F0195;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;1.8.10.1;aclara;;;;;;nota;llm
-AVO.D19.F0195;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;2.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0160;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143;1.11.2.7;aclara;;;;;;nota;llm
+AVO.D19.F0160;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143;;anexo;;;;;;anexo;llm
+AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.11.2.7;aclara;;;;;;nota;llm
+AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.11;aclara;;;;;;nota;llm
+AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.11.2;aclara;;;;;;nota;llm
+AVO.D19.F0162;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);143,144,145;1.8.8.3;aclara;;;;;;nota;llm
+AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.6.2;aclara;;;;;;nota;llm
+AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.12.3;aclara;;;;;;nota;llm
+AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.5.5;aclara;;;;;;nota;llm
+AVO.D19.F0163;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);145,146;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);146,147,148;1.8.18;aclara;;;;;;nota;llm
+AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);146,147,148;1.8.22;aclara;;;;;;nota;llm
+AVO.D19.F0164;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);146,147,148;1.9.1;aclara;;;;;;nota;llm
+AVO.D19.F0165;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.1;aclara;;;;;;nota;llm
+AVO.D19.F0165;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.1;aclara;;;;;;nota;llm
+AVO.D19.F0165;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.2.2.5;aclara;;;;;;nota;llm
+AVO.D19.F0165;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);148,149;2.2.2.2.5;aclara;;;;;;nota;llm
+AVO.D19.F0166;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);149,150;2.3.1.7;aclara;;;;;;nota;llm
+AVO.D19.F0166;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);149,150;2.4.4.1;aclara;;;;;;nota;llm
+AVO.D19.F0166;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);149,150;2.7.1.9;aclara;;;;;;nota;llm
+AVO.D19.F0167;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);150,151,152;2.3.1.4;aclara;;;;;;nota;llm
+AVO.D19.F0167;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);150,151,152;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0167;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);150,151,152;2.2.2.4;aclara;;;;;;nota;llm
+AVO.D19.F0168;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);152,153;2.2.2.11;aclara;;;;;;nota;llm
+AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);153,154,155;2.2.2.11;aclara;;;;;;nota;llm
+AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);153,154,155;2.2.2.21;aclara;;;;;;nota;llm
+AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);153,154,155;2.2.2.23;aclara;;;;;;nota;llm
+AVO.D19.F0169;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);153,154,155;2.3.3.1;aclara;;;;;;nota;llm
+AVO.D19.F0170;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);155,156;2.2.2.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0170;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);155,156;1.3;aclara;;;;;;nota;llm
+AVO.D19.F0170;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);155,156;1.9.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0171;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157;2.2.2.5;aclara;;;;;;nota;llm
+AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157,158,159;1.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157,158,159;1.8.8.3;aclara;;;;;;nota;llm
+AVO.D19.F0172;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);157,158,159;1.8.9;aclara;;;;;;nota;llm
+AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.4.3;aclara;;;;;;nota;llm
+AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.9.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.8.8.3;aclara;;;;;;nota;llm
+AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;1.8.9;aclara;;;;;;nota;llm
+AVO.D19.F0173;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);160,161,162;;anexo;;;;;;anexo;llm
+AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;2.2.1;aclara;;;;;;nota;llm
+AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;1.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;1.5.5;aclara;;;;;;nota;llm
+AVO.D19.F0174;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);162,163;1.8.2;aclara;;;;;;nota;llm
+AVO.D19.F0175;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.9.1.1;aclara;;;;;;nota;llm
+AVO.D19.F0175;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.12.3;aclara;;;;;;nota;llm
+AVO.D19.F0175;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.9.1.2.3;aclara;;;;;;nota;llm
+AVO.D19.F0175;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0175;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);164,165;;anexo;;;;;;anexo;llm
+AVO.D19.F0179;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);165,166,167;2.2.2.3;aclara;;;;;;nota;llm
+AVO.D19.F0179;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);165,166,167;2.2.2.2.7;aclara;;;;;;nota;llm
+AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);167,168,169;2.4.3.1.1;aclara;;;;;;nota;llm
+AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);167,168,169;2.2.2.4;aclara;;;;;;nota;llm
+AVO.D19.F0185;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);167,168,169;1.9.2.13;aclara;;;;;;nota;llm
+AVO.D19.F0186;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.4.5;aclara;;;;;;nota;llm
+AVO.D19.F0186;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.2.2;aclara;;;;;;nota;llm
+AVO.D19.F0186;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.8.20;aclara;;;;;;nota;llm
+AVO.D19.F0186;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;2.1;aclara;;;;;;nota;llm
+AVO.D19.F0186;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);169,170,171;1.4.5;aclara;;;;;;nota;llm
+AVO.D19.F0187;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.9.1.2;aclara;;;;;;nota;llm
+AVO.D19.F0187;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.8.7;aclara;;;;;;nota;llm
+AVO.D19.F0187;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.8.6.2;aclara;;;;;;nota;llm
+AVO.D19.F0187;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);171,172;1.7.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0189;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);172,173;;anexo;;;;;;anexo;llm
+AVO.D19.F0191;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173;;anexo;;;;;;anexo;llm
+AVO.D19.F0193;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0193;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.6.1;aclara;;;;;;nota;llm
+AVO.D19.F0193;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.9.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0193;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);173,174,175;1.9.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0194;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;1.5.5;aclara;;;;;;nota;llm
+AVO.D19.F0194;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;1.8.9;aclara;;;;;;nota;llm
+AVO.D19.F0194;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;1.11.2.5;aclara;;;;;;nota;llm
+AVO.D19.F0194;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);175,176;;anexo;;;;;;anexo;llm
+AVO.D19.F0195;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);176,177,178;1.11.2.6;aclara;;;;;;nota;llm
+AVO.D19.F0195;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);176,177,178;1.11.2.7;aclara;;;;;;nota;llm
+AVO.D19.F0196;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);178,179,180;1.12.7.1;aclara;;;;;;nota;llm
+AVO.D19.F0196;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);178,179,180;1.8.6.2;aclara;;;;;;nota;llm
+AVO.D19.F0197;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;1.5;aclara;;;;;;nota;llm
+AVO.D19.F0197;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;1.4.2;aclara;;;;;;nota;llm
+AVO.D19.F0197;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;2.2.2.2.5;aclara;;;;;;nota;llm
+AVO.D19.F0197;AVO.D19.A1;Circular aclaratoria N°8 (2017-05-15);180,181;1.8.10.1;aclara;;;;;;nota;llm

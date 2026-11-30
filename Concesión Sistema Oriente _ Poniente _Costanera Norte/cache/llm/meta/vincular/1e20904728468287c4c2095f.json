@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:09",
+ "costo": 0.001523,
+ "usage": {
+  "completion_tokens": 1039,
+  "prompt_tokens": 13153,
+  "total_tokens": 14192,
+  "completion_tokens_details": {
+   "reasoning_tokens": 473
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 10097
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 6.5,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D63.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0010\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0011\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0012\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0013\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0014\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0015\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0016\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0017\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0018\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0019\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0020\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0021\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0022\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0023\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0024\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0025\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0026\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D63.F0027\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D63.F0028\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D63.F0029\", \"destino\": \"BL:1.14\"}, {\"fragmento\": \"CN.D63.F0030\", \"destino\": \"TEMA:tarifas_y_peajes\"}, {\"fragmento\": \"CN.D63.F0031\", \"destino\": \"BL:1.13.1\"}, {\"fragmento\": \"CN.D63.F0032\", \"destino\": \"TEMA:tarifas_y_peajes\"}]}"
+}

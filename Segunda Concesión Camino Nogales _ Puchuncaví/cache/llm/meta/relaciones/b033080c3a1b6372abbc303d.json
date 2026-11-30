@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:04",
+ "costo": 0.000314,
+ "usage": {
+  "completion_tokens": 472,
+  "prompt_tokens": 2193,
+  "total_tokens": 2665,
+  "completion_tokens_details": {
+   "reasoning_tokens": 282
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 625
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 3.9,
+ "texto": "{\"operaciones\": [{\"articulo\": \"2.1\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"3 | Variante Ventanas | 0 - 9.000 | \\u2022 Variante Ventanas (en Calzada bidireccional)\", \"debe_decir\": \"3 | Variante Ventanas | 52.500 \\u2013 61.000 (*) | \\u2022 Variante Ventanas (en Calzada bidireccional)\"}, {\"articulo\": \"2.1\", \"operacion\": \"agrega_texto\", \"parrafos\": [\"P5\"], \"donde_dice\": \"\", \"debe_decir\": \"Nota (*): Balizado propio del nuevo trazado de la Variante Ventanas (plano Planta General Alternativa 4).\"}]}"
+}

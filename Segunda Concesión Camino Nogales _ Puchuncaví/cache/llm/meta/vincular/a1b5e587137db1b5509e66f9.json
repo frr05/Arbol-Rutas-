@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:09",
+ "costo": 0.001895,
+ "usage": {
+  "completion_tokens": 1440,
+  "prompt_tokens": 16070,
+  "total_tokens": 17510,
+  "completion_tokens_details": {
+   "reasoning_tokens": 707
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 113
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.1,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"[PCNP-2.D37.F0016]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0017]\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"[PCNP-2.D37.F0018]\", \"destino\": \"BL:1.9.2.11\"}, {\"fragmento\": \"[PCNP-2.D37.F0019]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0020]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0021]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0022]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0023]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0024]\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"[PCNP-2.D37.F0025]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0026]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0027]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0028]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0029]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0030]\", \"destino\": \"BL:1.8.1.1\"}, {\"fragmento\": \"[PCNP-2.D37.F0031]\", \"destino\": \"BL:1.9.1.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0032]\", \"destino\": \"BL:1.8.11\"}, {\"fragmento\": \"[PCNP-2.D37.F0034]\", \"destino\": \"BL:1.10.1\"}, {\"fragmento\": \"[PCNP-2.D37.F0035]\", \"destino\": \"BL:1.9.2.11\"}, {\"fragmento\": \"[PCNP-2.D37.F0036]\", \"destino\": \"BL:1.12.3.3.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0037]\", \"destino\": \"BL:1.12.3.3.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0038]\", \"destino\": \"BL:1.12.3.3.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0039]\", \"destino\": \"BL:1.12.3.3.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0040]\", \"destino\": \"BL:1.12.3.3.2\"}, {\"fragmento\": \"[PCNP-2.D37.F0041]\", \"destino\": \"BL:1.12.3.3.2\"}]}"
+}

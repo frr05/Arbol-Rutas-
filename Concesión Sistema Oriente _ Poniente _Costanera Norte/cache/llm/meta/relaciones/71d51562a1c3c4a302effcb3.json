@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 19:58",
+ "costo": 0.000689,
+ "usage": {
+  "completion_tokens": 717,
+  "prompt_tokens": 5453,
+  "total_tokens": 6170,
+  "completion_tokens_details": {
+   "reasoning_tokens": 536
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 5.7,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.4.5\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P15\"], \"texto_nuevo\": [2051, 2051]}, {\"articulo\": \"1.4.5\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P43\", \"P44\"], \"texto_nuevo\": [2053, 2053]}, {\"articulo\": \"1.4.5\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [], \"donde_dice\": \"- Propuesta preliminar de pruebas al sistema.\", \"debe_decir\": \"- Propuesta preliminar de pruebas al sistema, detallando el procedimiento hasta el nivel de subsistema definidos en el punto 1.14.2.\"}]}"
+}

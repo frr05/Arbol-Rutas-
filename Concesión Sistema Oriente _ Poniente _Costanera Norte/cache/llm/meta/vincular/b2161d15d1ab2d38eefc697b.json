@@ -1,0 +1,21 @@
+{
+ "tarea": "vincular",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:15",
+ "costo": 0.001615,
+ "usage": {
+  "completion_tokens": 1414,
+  "prompt_tokens": 13325,
+  "total_tokens": 14739,
+  "completion_tokens_details": {
+   "reasoning_tokens": 856
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "texto": "{\"asignaciones\": [{\"fragmento\": \"CN.D49.F0054\", \"destino\": \"BL:1.13.4\"}, {\"fragmento\": \"CN.D49.F0055\", \"destino\": \"TEMA:plazos_y_puesta_en_servicio\"}, {\"fragmento\": \"CN.D49.F0056\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0057\", \"destino\": \"TEMA:obras\"}, {\"fragmento\": \"CN.D49.F0058\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D49.F0059\", \"destino\": \"BL:1.6.3\"}, {\"fragmento\": \"CN.D49.F0060\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0001\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0003\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0005\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0006\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0007\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0008\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0009\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0010\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0011\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0012\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0013\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0014\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0015\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0016\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0017\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0018\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0019\", \"destino\": \"FORMALIDAD\"}, {\"fragmento\": \"CN.D50.F0020\", \"destino\": \"FORMALIDAD\"}]}"
+}

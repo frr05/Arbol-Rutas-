@@ -1,0 +1,21 @@
+{
+ "tarea": "relaciones",
+ "modelo": "meta:muse-spark-1.3-contributor",
+ "reasoning_effort": "minimal",
+ "fecha": "2026-11-30 20:12",
+ "costo": 0.000602,
+ "usage": {
+  "completion_tokens": 895,
+  "prompt_tokens": 4226,
+  "total_tokens": 5121,
+  "completion_tokens_details": {
+   "reasoning_tokens": 461
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "segundos": 8.6,
+ "texto": "{\"operaciones\": [{\"articulo\": \"1.8.1.2\", \"operacion\": \"reemplaza_parrafo\", \"parrafos\": [\"P1\", \"P2\"], \"texto_nuevo\": [365, 372]}, {\"articulo\": \"1.8.1.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P3\"], \"donde_dice\": \"previos a la solicitud de la Puesta en Servicio Provisoria de la obra, podr\\u00e1 solicitar entregar garant\\u00edas cuya vigencia sea menor,\", \"debe_decir\": \"previos a la solicitud de la respectiva Puesta en Servicio Provisoria Parcial de las obras, podr\\u00e1 solicitar entregar garant\\u00edas cuya vigencia sea menor,\"}, {\"articulo\": \"1.8.1.2\", \"operacion\": \"reemplaza_texto\", \"parrafos\": [\"P4\"], \"donde_dice\": \"Puesta en Servicio Provisoria se\\u00f1alada en el art\\u00edculo 1.9.2.7 de las presentes Bases de Licitaci\\u00f3n, si no se da cumplimiento a la obligaci\\u00f3n de entregar la Garant\\u00eda de Explotaci\\u00f3n, previamente aprobada por el Inspector Fiscal.\", \"debe_decir\": \"Puesta en Servicio Provisoria Parcial respectiva, se\\u00f1alada en el art\\u00edculo 1.9.2.7 de las presentes Bases de Licitaci\\u00f3n, si no se da cumplimiento a la obligaci\\u00f3n de entregar la Garant\\u00eda de Explotaci\\u00f3n que corresponda al Sector, previamente aprobada por el Inspector Fiscal.\"}, {\"articulo\": \"1.8.1.2\", \"operacion\": \"agrega_parrafo\", \"parrafos\": [\"P4\"], \"texto_nuevo\": [382, 382]}]}"
+}

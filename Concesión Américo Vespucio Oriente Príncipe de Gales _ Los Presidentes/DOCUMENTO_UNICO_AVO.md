@@ -159,6 +159,16 @@ Forman parte integrante de las presentes Bases de Licitación, la Ley de Concesi
 
 En todo caso, ante cualquier discrepancia en la interpretación de los documentos que conforman las Bases de Licitación y la normativa vigente que sea aplicable al Contrato de Concesión, primará lo dispuesto en dicha normativa. <!-- BL:1.2.1-i2 · vigente · Bases licitacion · pág. 12 -->
 
+**Otros actos sobre este artículo**
+
+> **Decreto supremo N°107 (2023-06-20), pág. 2:** 1° Que de conformidad con lo establecido en el artículo 2 de la ley N°21.044 de 2017, desde la fecha de inicio de las funciones de la Dirección General de Concesiones de Obras Públicas fijada en el DFL MOP N°7 de 2018, ésta asumió la totalidad de las competencias, funciones y atribuciones que desempeñaba la Dirección General de Obras Públicas, por sí y a través de la Coordinación de Concesiones de Obras Públicas, dispuestas en el DFL MOP N°850 de 1997, Ley Orgánica del Ministerio de Obras Públicas, relacionadas con la Ley de Concesiones de Obras Públicas, y por tanto, está encargada especialmente de continuar la gestión de los contratos de estudios, asesorías y concesión a través de sus etapas de proyecto, construcción y explotación, respecto de todos los contratos que, hasta la fecha de entrada en vigor de esa ley, la Dirección General de Obras Públicas tenía a su cargo. <!-- AVO.D24.F0005 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 2 · limpio -->
+
+> **Publicacion diario oficial N°149 (2026-05-05), pág. 2:** 1° Que el artículo 19° de la Ley de Concesiones de Obras Públicas establece que el Ministerio de Obras Públicas, en adelante el "MOP", podrá modificar las características de las obras y servicios contratados, a objeto de incrementar los niveles de servicio y estándares técnicos establecidos en las Bases de Licitación, o por otras razones de interés público debidamente fundadas.
+>
+> 2° Que el artículo 69° del reglamento de la Ley de Concesiones de Obras Públicas establece que el Ministerio de Obras Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público, las características de las obras y servicios contratados, agregando en su N°4 que el Director General de Concesiones de Obras Públicas, con el visto bueno del Ministro de Obras Públicas y del Ministro de Hacienda, por razones de urgencia, podrá exigir la modificación de las obras y servicios desde el momento que lo estime conveniente, aunque esté pendiente la determinación sobre la indemnización.
+>
+> 3° Que el inciso tercero del artículo 18 de la ley 21.796, Ley de Presupuestos del Sector Público correspondiente al año 2026, establece que las modificaciones que se incorporen a los contratos de concesión y los convenios en que se pacten las compensaciones derivadas de dichas modificaciones, se realizarán mediante decreto supremo fundado del Ministerio de Obras Públicas, dictado bajo la fórmula "Por orden del Presidente de la República", debiendo llevar, además, la firma del Ministro de Hacienda. <!-- AVO.D26.F0004 · vigente · Publicacion diario oficial N°149 (2026-05-05) · pág. 2 · limpio -->
+
 #### 1.2.2 DEFINICIONES
 
 *Modificado por Circular aclaratoria N°1 (2016-09-15) y Circular aclaratoria N°5 (2017-02-27).*
@@ -394,7 +404,7 @@ Para la correcta interpretación de las presentes Bases de Licitación, los tér
 >
 > 6\. Artículo 1.3 (c) Se solicita aclaración acerca del régimen y responsabilidad, durante la Fase de Explotación, respecto de obras a ejecutar, pero que no formarán parte de la Concesión. Al respecto, agradeceremos indicar en qué momento la Concesionaria dejará de tener responsabilidad por estas obras.
 >
-> mediante Circular Aclaratoria N°5. Con todo se hace presente que, de conformidad a lo establecido en el artículo 1.10 de dichas Bases, la Etapa de Explotación comenzará junto con la autorización de Puesta en Servicio Provisoria de las obras. 7. Artículo 1.3 (a) Inicio de la Concesión.
+> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5. Con todo se hace presente que, de conformidad a lo establecido en el artículo 1.10 de dichas Bases, la Etapa de Explotación comenzará junto con la autorización de Puesta en Servicio Provisoria de las obras. 7. Artículo 1.3 (a) Inicio de la Concesión.
 >
 > Las BALI fijan el inicio de la Concesión en el hito PK 8+280, justo en la intersección del eje de la concesión Américo Vespucio Oriente, Tramo Avenida El Salto – Príncipe de Gales (“AVO I”) con el límite sur de la calle de Las Luciérnagas, hasta donde llega el túnel del tramo anteriormente concesionado con una estructura en falso túnel con calzadas superpuestas. A partir de ese punto ambas calzadas se van separando progresivamente en una longitud aproximada de unos 220 metros, lo cual se consigue a su vez separando progresivamente las pantallas laterales de la estructura de falso túnel inicial para dar siempre cabida a ambas calzadas hasta que se separan en estructuras independientes; a partir de este punto, una vez que la profundidad es suficiente, se puede continuar con el túnel minero. <!-- BL:1.2.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 3–5 · limpio -->
 
@@ -499,45 +509,31 @@ Se exceptúan de la obligación de mantención y conservación antes señalada, 
 >
 > Respuesta: Remítase a lo dispuesto en los artículos 19 del Reglamento de la Ley de Concesiones de Obras Públicas y 1.5.1 de las Bases de Licitación. 12. En el Artículo 1.5.5 de las BALI, letra A), Documento N°4, “Boletas(s) Bancaria(s) de Garantía de Seriedad de la Oferta”, se solicita aclarar si la obligación de prorrogar el plazo de vigencia de la garantía de seriedad de la oferta debe supeditarse a un plazo máximo de vigencia de la misma. Lo anterior, se solicita, ya que las BALI no fijan un plazo máximo para la adjudicación del contrato sino que lo deja abierto a la publicación en el Diario Oficial del Decreto Supremo de Adjudicación, y no existe condicionante alguno para efectuar un re-equilibrio económico-financiero del contrato en caso de que sucedan eventos eximentes de responsabilidad entre la fecha de la entrega de la ofertas y su adjudicación o expire el periodo de validez de la oferta de diseño y construcción ofrecida por el constructor. <!-- BL:1.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 5–6 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 32–33:** a) ¿Forma parte de la franja central del eje Américo Vespucio y por tanto del Área de Concesión el Corredor de Transporte Público? b) ¿Forman parte los paraderos del Área de Concesión? c) ¿Forma la infraestructura correspondiente a Metro parte del Área de Concesión? Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 35:** última.
 >
-> Respecto a las letras a) y b), éstas no forman parte del Área de Concesión de conformidad a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5 y a el Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión.
+> A partir de lo expuesto, por favor, confirmar si se han definido cambios en los valores a cobrar en los pórticos de Vespucio Sur señalados una vez que entre en operación AVO 2.
 >
-> Respecto a la letra c), la infraestructura correspondiente a Metro no forma parte del Área de Concesión.
->
-> 123\. De acuerdo al artículo 1.7.3, la Sociedad Concesionaria deberá pagar \$11.500.000.000 del capital al momento de constitución de la sociedad concesionaria y en un plazo de 12 meses contados a partir de dicha constitución, deberá para el remanente. Considerando el largo proceso de ingeniería y evaluación ambiental del proyecto, se solicita que el momento del pago del capital remanente quede vinculado a la fecha de obtención de la RCA del proyecto.
+> En este sentido, un cambio en dichas condiciones afectaría al estudio de demanda que se está realizando y podría generar problemas jurídicos con los usuarios, que podrían estar pagando dos veces por un mismo tramo de vía.
 >
 > Respuesta:
 >
-> Remítase a la Rectificación N°4 de la Circular Aclaratoria N°5.
+> Respecto al número 1., remítase a la rectificación N°2 de la Circular Aclaratoria N°5.
 >
-> 124\. Se solicita indicar si los ingresos mensuales recaudados IMi según se define en la fórmula de VPI, artículo 1.7.6.1, corresponden a ingresos devengados o percibidos. Eso considerando que la autopista al tener sistema de cobro free flow, los usuarios en su mayoría serán de postpago, por lo que el integro de los pejes y el devengo ocurren en momentos diferentes.
+> Tratándose del número 2., remítase a lo establecido en la tabla N°1 del artículo 1.3 de las Bases de Litación, en cuanto el término del proyecto Concesión Américo Vespucio Oriente, tramo Av. Príncipe de Gales- Los Presidentes, finaliza aproximadamente en el DM 13.480.
 >
-> Respuesta:
+> Con todo se hace presente que la regulación de tarifas en otras concesiones, no es materia de este proyecto.
 >
-> De conformidad a lo indicado en la definición de IMi del artículo 1.7.6.1 de las Bases de Licitación, remítase a lo establecido en la letra e) del artículo 1.8.6.2 de las referidas Bases, conforme al cual cada ingreso debidamente desglosado debe convertirse en UF al día en que efectivamente lo percibió.
->
-> 125\. Respecto al artículo 1.8.7 letra ii) Plan de Mantenimiento de la Infraestructura Preexistente, ¿Cuál será el nivel de exigencia con respecto al estándar de la avenida Ossa? Remítase a lo establecido en la letra ii) del artículo 1.8.7 de las Bases de Licitación, en cuanto el referido Plan de Mantenimiento debe asegurar las condiciones de operatividad y transitabilidad tanto vehicular como peatonal. Con todo téngase presente lo indicado en la definición N°16 del artículo 1.2.2 de las referidas Bases 126. En el artículo 1.8.7.1 Infraestructura común con otras vías concesionadas, se establece una obligación de permitir la construcción de nuevos accesos y conexiones con la obra concesionada por parte del MOP. Se solicita que se confirme que esta obligación solo existirá en el caso de que estos trabajos no generen coste alguno o pérdida de beneficio para la sociedad concesionaria.
+> 134\. Artículo 1.4.2 Por favor, faciliten un desglose en cantidades y precios del Presupuesto Oficial Estimado.
 >
 > Respuesta:
 >
-> No se confirma.
+> Remítase a lo establecido en el artículo 1.4.2 y Anexo N°3 “Precios Unitarios Oficiales”, de las Bases de Licitación.
 >
-> 127\. Respecto a las salidas/entradas contempladas, ¿se ha realizado algún análisis de capacidad de estas vías? Respuesta:
->
-> Remítase a los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación y a lo dispuesto en el artículo 1.5 de las Bases de Licitación.
->
-> 128\. Respecto al artículo 2.4.4.1 sobre la disponibilidad de la vía, se consulta ¿cómo afectará el cumplimiento de dicho indicador en caso de alteraciones del orden público? Respuesta:
->
-> Remítase a lo establecido en la rectificación N°16 de la Circular Aclaratoria N°7.
->
-> 129\. Respecto al artículo 1.14.3.3, es correcta la interpretación que no podrán activarse tarifas puntas (TBP) para en un Bloque Tarifario defino que esté por debajo del umbral definido, si esta condición no se verifica también para el bloque horario anterior y posterior a dicho Bloque Tarifario.
+> 135\. Artículo 1.4.3 Por favor, facilitar un índice con los documentos que forman parte de cada uno de los puntos a los que hace mención el artículo de referencia. Asimismo, por favor, indicar el orden de prelación de los diferentes documentos facilitados por el MOP.
 >
 > Respuesta:
 >
-> Es correcta la interpretación.
->
-> 130\. Confirmar que la Sociedad Concesionaria queda eximida de cualquier responsabilidad por falla o afección a Metro por las obras de refuerzo en el proyecto Línea 3 de Metro en el sector de Plaza Egaña, la cual será proyectada y ejecutada por Metro S.A. y que tiene como objetivo aminorar los efectos por la construcción de las obras incluidas en el Proyecto Referencial del presente contrato de concesión. Confirmar, al mismo tiempo, que dichas obras se ejecutarán con anterioridad al inicio de las obras del proyecto en concesión. <!-- BL:1.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 32–33 -->
+> En relación con el contenido de los Antecedentes Referenciales señalados en el artículo <!-- BL:1.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 35 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 59:** 1\. Entendemos que los costos de mantenimiento y operación del sistema de semáforos, tanto durante la Etapa de Construcción como durante la Etapa de Explotación, no serán asumidos por el Concesionario. Por favor, confirmar si es correcta esta interpretación.
 >
@@ -601,11 +597,13 @@ Se exceptúan de la obligación de mantención y conservación antes señalada, 
 >
 > 313\. * Se solicita flexibilizar la forma de los aportes de los accionistas permitiendo aportes mediante deuda de accionistas (subordinada) * Se solicita flexibilizar los tiempos para los aportes mínimos de capital para que estos puedan ser realizados durante el periodo de construcción y no en 12 meses contados desde la fecha de escritura pública de constitución de la sociedad. Considerar que el plazo esperado para iniciar las Obras es de aproximadamente 27 meses.
 >
-> Circular Aclaratoria N°5.
+> Se mantiene lo establecido en el artículo 1.7.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
 >
 > 314\. Capital social requerido es mayor que AVO1 siendo que el costo referencial es menor. <!-- BL:1.3-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 77–80 · limpio -->
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 77:** En el entendido que se trata del Servicio de Atención de Usuarios y no como se señala en la consulta, remítase a las rectificaciones N°51 de la Circular Aclaratoria N°5 y N°18 de la Circular Aclaratoria N°7.
+> **Circular aclaratoria N°8 (2017-05-15), pág. 77:** Respuesta:
+>
+> En el entendido que se trata del Servicio de Atención de Usuarios y no como se señala en la consulta, remítase a las rectificaciones N°51 de la Circular Aclaratoria N°5 y N°18 de la Circular Aclaratoria N°7.
 >
 > 304\. Artículo 1.3 Antecedentes:
 >
@@ -637,7 +635,9 @@ La Licitación será internacional y podrán participar en ella personas natural
 
 **Otros actos sobre este artículo**
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 173:** 1\. Que, con fecha 14 de Junio de 2016, Vinci Highways presentó ante la Dirección General de Obras Públicas (en adelante e indistintamente la "DGOP") una solicitud de inscripción y precalificación en el Registro Especial Internacional de Precalificación para los "Proyectos de Concesiones de Américo Vespucio" la cual fue autorizada mediante Resolución Exenta No. 2820 con fecha 8 de Agosto de 2016. <!-- AVO.D19.F0188 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 173 -->
+> **Circular aclaratoria N°8 (2017-05-15), págs. 172–173:** 1\. La licitación de la obra pública fiscal "Concesión América Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes" (en adelante indistintamente denominada la "Concesión AVO II") (la "Licitación");
+>
+> 1\. Que, con fecha 14 de Junio de 2016, Vinci Highways presentó ante la Dirección General de Obras Públicas (en adelante e indistintamente la "DGOP") una solicitud de inscripción y precalificación en el Registro Especial Internacional de Precalificación para los "Proyectos de Concesiones de Américo Vespucio" la cual fue autorizada mediante Resolución Exenta No. 2820 con fecha 8 de Agosto de 2016. <!-- AVO.D19.F0188 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 172–173 -->
 
 > **Decreto adjudicacion N°126 (2017-11-15), págs. 2–3:** \- La publicación del Llamado a Licitación Pública Internacional del proyecto “Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes”, efectuada en el Diario Oficial, con fecha 12 de agosto de 2016;
 >
@@ -699,27 +699,62 @@ El Presupuesto Oficial Estimado de la Obra es de UF 19.670.000 (diecinueve millo
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 35:** 134\. Artículo 1.4.2 Por favor, faciliten un desglose en cantidades y precios del Presupuesto Oficial Estimado.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.4.2 y Anexo N°3 “Precios Unitarios Oficiales”, de las Bases de Licitación.
->
-> 135\. Artículo 1.4.3 Por favor, facilitar un índice con los documentos que forman parte de cada uno de los puntos a los que hace mención el artículo de referencia. Asimismo, por favor, indicar el orden de prelación de los diferentes documentos facilitados por el MOP.
->
-> Respuesta:
->
-> En relación con el contenido de los Antecedentes Referenciales señalados en el artículo <!-- BL:1.4.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 35 -->
-
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 9:** 16\. Conforme a lo señalado en el artículo 1.4.2 de las Bases de Licitación, el Presupuesto Oficial Estimado de la Obra es de UF 19.670.000 (diecinueve millones seiscientas setenta mil Unidades de Fomento). Este valor es referencial y considera el valor nominal de las obras del Contrato de Concesión, incluyendo los gastos generales y utilidades, pagos de la Sociedad Concesionaria durante la Etapa de Construcción y los costos para la elaboración de los Proyectos de Ingeniería de Detalle. No se incluye el Impuesto al Valor Agregado (IVA). <!-- AVO.D21.F0020 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 9 -->
 
 > **Decreto adjudicacion N°126 (2017-11-15), pág. 12:** 16\. Conforme a lo señalado en el artículo 1.4.2 de las Bases de Licitación, el Presupuesto Oficial Estimado de la Obra es de UF 19.670.000 (diecinueve millones seiscientas setenta mil Unidades de Fomento). Este valor es referencial y considera el valor nominal de las obras del Contrato de Concesión, incluyendo los gastos generales y utilidades, pagos de la Sociedad Concesionaria durante la Etapa de Construcción y los costos para la elaboración de los Proyectos de Ingeniería de Detalle. No se incluye el Impuesto al Valor Agregado (IVA). <!-- AVO.D22.F0021 · vigente · Decreto adjudicacion N°126 (2017-11-15) · pág. 12 -->
 
 #### 1.4.3 ANTECEDENTES REFERENCIALES
 
-Los Antecedentes Referenciales que serán puestos a disposición de los Licitantes o Grupos Licitantes por el MOP en las oficinas ubicadas en calle Merced 753, 7º piso, Santiago de Chile, son los indicados en la Tabla N°2: Tabla N°2: Antecedentes Referenciales Nº Descripción Autor 1 Antecedentes Ingeniería Básica AMEC Cade Ingenieros Consultores Ltda. 2 Solución de Ingeniería Proyecto “Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”. MOP Los antecedentes entregados por el MOP señalados en el presente artículo tienen el carácter de indicativos siendo de total responsabilidad, cargo y costo de la Sociedad Concesionaria la elaboración del Proyecto de Ingeniería de Detalle de acuerdo a los Estándares Técnicos exigidos en las presentes Bases de Licitación y la materialización de las obras necesarias para el adecuado funcionamiento y cumplimiento de los Niveles de Servicio. <!-- BL:1.4.3-i1 · vigente · Bases licitacion · pág. 25 · limpio -->
+*Modificado por Circular aclaratoria N°3 (2016-12-12).*
+
+Los Antecedentes Referenciales que serán puestos a disposición de los Licitantes o Grupos Licitantes por el MOP en las oficinas ubicadas en calle Merced 753, 7º piso, Santiago de Chile, son los indicados en la Tabla N°2: <!-- BL:1.4.3-i1 · vigente · Bases licitacion · pág. 25 · limpio -->
+
+**[c1]** Tabla N°2: Antecedentes Referenciales Nº Descripción Detalle Autor 1 Antecedentes Ingeniería Básica - Topografía - Mecánica de Suelos - Antecedentes de Demanda - Diagnóstico Territorial - Catastros (Servicio y Pavimentos) AMEC Cade Ingenieros Consultores Ltda. 2 Solución de Ingeniería Proyecto “Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”. - Memoria Técnica - Planos del Proyecto - Anexos - Definición Área de Concesión MOP
+
+\|  | - Estudio Diseño Urbano Territorial | Mario Pérez de Arce <!-- BL:1.4.3-i2 · vigente · Circular aclaratoria N°3 (2016-12-12) · pág. 3 · limpio -->
+
+Los antecedentes entregados por el MOP señalados en el presente artículo tienen el carácter de indicativos siendo de total responsabilidad, cargo y costo de la Sociedad Concesionaria la elaboración del Proyecto de Ingeniería de Detalle de acuerdo a los Estándares Técnicos exigidos en las presentes Bases de Licitación y la materialización de las obras necesarias para el adecuado funcionamiento y cumplimiento de los Niveles de Servicio. <!-- BL:1.4.3-i3 · vigente · Bases licitacion · pág. 25 -->
+
+**Cambios en este artículo**
+
+- **[c1] Circular aclaratoria N°3 (2016-12-12), pág. 3 reemplazó el párrafo 2.** Texto anterior (Bases licitacion, pág. 25): «Tabla N°2: Antecedentes Referenciales»
+  - *Instrucción de la circular:* «1\. En 1.4.3 “ANTECEDENTES REFERENCIALES”, se rectifica el artículo, reemplazando la Tabla N°2 “Antecedentes Referenciales” por la siguiente:» <!-- BL:1.4.3-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · pág. 2 -->
 
 **Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 27–28:** Respuesta:
+>
+> De acuerdo a lo regulado en las Bases de Licitación, la materia que se consulta no forma parte de las mismas.
+>
+> 101\. Punto 7.1.3 Memoria Técnica “Consideraciones de Diseño en Sector de Interferencia con Metro y Otras Estructuras”. En este punto se indica que la Concesionaria debe hacer cálculos en base a modelos tridimensionales para las configuraciones allí descritas. Se solicita indicar cómo se asegurará que la Concesionaria tenga la capacidad de desarrollar dichos modelos y cumpla con los requerimientos exigidos en este punto de la Memoria. Por otra parte, se solicita indicar quién será el responsable de la revisión y aprobación de dichos modelos y el plazo en que los revisará.
+>
+> Respuesta:
+>
+> En el entendido que la consulta dice relación con el punto 7.1.3 de la Memoria Técnica contenida en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, remítase a lo establecido en los artículos 1.7.7.6 de las Bases de Licitación, adicionado mediante Circular Aclaratoria N°3 y 1.9.1.2 de las Bases de Licitación modificado por la Circular Aclaratoria N°5.
+>
+> 102\. Artículo 1.8.8.3 Respecto a los plazos de entrega de los terrenos a expropiar indicados en el punto 1.8.8.3 de las Bases de Licitación, se solicita aclarar si en caso de expropiaciones de vivienda en las que sea necesario relocalizar personas o instituciones, se mantienen los plazos señalados en las Bases de Licitación. En relación al caso indicado en la pregunta anterior, se solicita aclarar si el costo de las posibles relocalizaciones debe considerarse dentro del costo de las expropiaciones.
+>
+> Respuesta:
+>
+> Los plazos para la entrega de los terrenos a expropiar necesarios para ejecutar las obras, se rigen por lo dispuesto en los párrafos primero y segundo del artículo 1.8.8.3 de las Bases de Licitación, ello sin perjuicio del cumplimiento de las demás obligaciones que el contrato contempla, por ejemplo en relación a los temas ambientales y territoriales. Los costos de las posibles relocalizaciones no forman parte de los costos incluidos en el artículo 1.8.9 Pago del concesionario por concepto de adquisiciones y expropiaciones 103. Se solicitan planos de límites de la Faja Fiscal.
+>
+> Remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°569 de 27 de abril de 2017, en particular a los antecedentes denominados "Planos del Proyecto", así como al Antecedente Informativo puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°568 de fecha 27 de abril de 2017.
+>
+> 104\. Artículo1.8.10 ¿Existe obligación de ingresar el proyecto al Sistema de Evaluación Ambiental? Respuesta:
+>
+> Sí, remítase a lo establecido en el artículo 1.8.10.1 de las Bases de Licitación.
+>
+> 105\. Artículo 1.8.10.1 En caso de necesidad de sometimiento del proyecto al Sistema de Evaluación Ambiental: ¿se ha contemplado en los plazos previstos para la PSP la demora que supone el proceso de aprobación por parte del SEIA, estimado en 2,5 a 3 años? Respuesta:
+>
+> Sí, remítase a lo establecido en el artículo 1.9.2.6 de Bases de Licitación modificado por Circulares Aclaratorias N°5 y N°7. 106. ¿Posee el MOP algún catastro detallado y actualizado de los servicios secos y húmedos que se verán afectados por los trabajos de construcción? De tenerlo, se solicita su entrega para su análisis.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación, en el sentido que será de responsabilidad, cargo y costo de los Licitantes y Grupos Licitantes visitar e inspeccionar los terrenos en los cuales se ejecutará el proyecto, debiendo realizar todas las evaluaciones y estimaciones que sean necesarias, debiendo verificar la existencia en interferencias de instalaciones correspondientes a los Servicios Existentes Húmedos y No húmedos.
+>
+> 107\. Se solicitan datos topográficos de los servicios afectados subterráneos.
+>
+> Respuesta: <!-- BL:1.4.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 27–28 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 35–36:** 1.4.3 de las Bases de Licitación, remítase a la rectificación N°1 de la Circular Aclaratoria N°3. En cuanto al orden de prelación de dichos Antecedentes Referenciales, remítase a lo establecido en el artículo 2.2.2 de las Bases de Licitación.
 >
@@ -731,7 +766,7 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > 137\. Artículo 1.4.3 En relación con el párrafo siguiente a la Tabla N°2 en el que se menciona que todos los antecedentes entregados por el MOP tienen el carácter de indicativo, por favor, confirmar si aceptando la totalidad de los Antecedentes Referenciales incluidos en la Tabla N°2 y cumpliendo las Bases podrían interpretarse o no tenerse en cuenta el resto de antecedentes facilitados por el MOP. Por ejemplo, ¿sería posible cumplir las Bases en cuanto a emisiones máximas pero no en cuanto al tipo de instalación propuesto en la Memoria Técnica? Respuesta:
 >
-> de discrepancia en la interpretación del Contrato de Concesión, primará lo dispuesto en las Bases de Licitación y sus Circulares Aclaratorias por sobre lo establecido en la Oferta presentada por el Adjudicatario de la concesión.
+> Remítase a lo establecido en el artículo 1.4.1 de las Bases de Licitación, en cuanto en caso de discrepancia en la interpretación del Contrato de Concesión, primará lo dispuesto en las Bases de Licitación y sus Circulares Aclaratorias por sobre lo establecido en la Oferta presentada por el Adjudicatario de la concesión.
 >
 > Por favor, facilitar antecedentes geológicos del proyecto de la Línea 4 de Metro y sus planos as built. Así como los Antecedentes geológicos de la L3 y el proyecto vigente de la Respuesta:
 >
@@ -755,7 +790,7 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > Respuesta:
 >
-> Remítase a lo establecido en el artículo 1.2.2 N°37 de las Bases de Licitación. Con todo, se puede tener en consideración el Antecedente Informativo puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°568 de 27 de abril de 2017. <!-- BL:1.4.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 35–36 · limpio -->
+> Remítase a lo establecido en el artículo 1.2.2 N°37 de las Bases de Licitación. Con todo, se puede tener en consideración el Antecedente Informativo puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°568 de 27 de abril de 2017. <!-- BL:1.4.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 35–36 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 66–67:** 2\. Se indica que a partir del Dm 13.240 aproximadamente se desarrollan las estructuras de transición. Se solicita aclarar:
 >
@@ -787,33 +822,7 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > En relación a las consulta c), remítase a la Memoria Técnica que forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017.
 >
-> 258\. Se solicita el informe de SYSTRA indicado en la Memoria Técnica, así como la ratificación de Metro S.A. donde se pueda evaluar la metodología de cálculo de las deformaciones relativas y la incidencia en las deformaciones de la vía en operación. <!-- BL:1.4.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 66–67 · limpio -->
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 70–71:** Considerando que la Memoria Técnica forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, las medidas ambientales establecidas en dicho documento, no han de ser consideradas para efecto de la Distribución de Riesgos tratada en el artículo 1.12.7.2 de las mismas Bases.
->
-> Con todo, tener en consideración el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes, en los términos señalados en el ORD. N°0569, de fecha 27 de Abril de 2017. 271. Artículo 1.12.7.2 En caso de encontrar pasivos ambientales en alguna zona dentro del área expropiada que sea necesario gestionar, ¿el coste asociado a la retirada a botadero autorizado para este tipo de materiales se incluirá dentro de las medidas asociadas al punto 1.12.7.2 DISTRIBUCIÓN DE RIESGOS POR MEDIDAS AMBIENTALES DURANTE LA ETAPA DE CONSTRUCCIÓN? Respuesta:
->
-> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
->
-> 272\. En relación a los acueductos ubicados en ambos costados del canal San Carlos, denominados Paralelo y Laguna Negra, y considerando su posible afección por el trazado especialmente por el ramal de Salida Tobalaba, se consulta si se proporcionará información asociada a cotas de clave, dimensiones, materialidad, pendiente y ubicación en planta de los referidos acueductos a fin de estudiar posibles interferencias con el Proyecto. Favor aclarar.
->
-> Respuesta:
->
-> Remítase a la información disponible en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación, puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en los ordinarios N°1192 de fecha 16 de agosto de 2016 y N°569 de fecha 27 de abril de 2017.
->
-> Con todo, remítase a lo establecido en el artículo 1.5 de las Bases de Licitación, en especial su primer párrafo el sentido que será responsabilidad de los Licitantes y Grupos Licitantes recabar toda la información complementaria necesaria de forma de lograr una completa y acabada apreciación de las características de las obras, sus dificultades, normativas aplicables, permisos exigidos y costos asociados.
->
-> 273\. En relación a la interferencia con colector de aguas servidas de D=800 mm por el emplazamiento de la escotilla de salida en el sector de Simón Bolívar, se consulta si se proporcionará información asociada a la profundidad de las cámaras y pendiente del colector. Favor aclarar si existe un catastro de este servicio y se aportarán más antecedentes para el Estudio de la Licitación.
->
-> siguientes, todos de las Bases de Licitación. Con todo, remitirse a la información disponible en el Antecedente Referencial N°1 que ha sido puesto por el MOP a disposición de los Licitante y Grupos Licitantes en los términos señalados en el ORD.N°1312 de fecha 16 de agosto de 2016.
->
-> 274\. ¿Existen pozos profundos para extracción de agua potable en la zona de afección y/o dentro de la Faja Fiscal? Favor aclarar Respuesta:
->
-> Remítase a lo establecido en los artículos 1.5, 1.5.5 letra A) Documento N°2, 1.8.19 y siguientes, todos de las Bases de Licitación. Con todo, remitirse a la información disponible en el Antecedente Referencial N°1 que ha sido puesto por el MOP a disposición de los Licitante y Grupos Licitantes en los términos señalados en el ORD.N°1312 de fecha 16 de agosto de 2016.
->
-> 275\. Debido a la posible interferencia y afección por la ejecución de túneles mineros sobre las calzadas expresas de la Autopista Vespucio Sur, se consulta por la ubicación y distribución de los elementos asociados al colector unitario D=700 mm que cruza la autopista y calles de servicio de oriente a poniente (colector representado en los antecedentes de servicios húmedos ubicado al Sur de la Av. El Valle). Favor aclarar si existe un catastro de este servicio y se aportarán más antecedentes para el Estudio de la Licitación.
->
-> Respuesta: <!-- BL:1.4.3-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 70–71 · limpio -->
+> 258\. Se solicita el informe de SYSTRA indicado en la Memoria Técnica, así como la ratificación de Metro S.A. donde se pueda evaluar la metodología de cálculo de las deformaciones relativas y la incidencia en las deformaciones de la vía en operación. <!-- BL:1.4.3-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 66–67 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 72–74:** Respuesta:
 >
@@ -821,7 +830,7 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > 282\. Aclarar la materialidad de gradas y escaleras de la feria libre sobre la tapa aguas arriba del Canal San Carlos, ya que se encuentra indefinido en planimetría.
 >
-> particular sus párrafos primero, segundo y tercero y 2.2.2, todos de las Bases de Licitación, así como lo señalado en los numerales 7, 8 y 9 del Formulario N°1 del Anexo 2 de las referidas Bases.
+> Remítase a lo establecido en los artículos 1.4.3 1.5, 1.5.5 letra A) Documento N°2, 1.9.1.1 particular sus párrafos primero, segundo y tercero y 2.2.2, todos de las Bases de Licitación, así como lo señalado en los numerales 7, 8 y 9 del Formulario N°1 del Anexo 2 de las referidas Bases.
 >
 > 283\. Aclarar la materialidad de las áreas definidas como "Foodtruck" en Memoria y planos del Estudio de Diseño Urbano y Territorial entregado mediante Oficio ORD. N°1313 del 9 de septiembre de 2016. En los planos se simbolizan con un pavimento especial, mientras que en Memoria no se encuentra ninguna información.
 >
@@ -853,11 +862,11 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > 288\. En el capítulo K.10 de la Memoria del Estudio de Diseño Urbano y Territorial entregado mediante Oficio ORD. N°1313 del 9 de septiembre de 2016 se describe el estándar de los juegos infantiles de las plazas de bolsillo. En los planos estos juegos aparecen representados en las plazas de bolsillo según el estándar indicado en la Memoria, pero además aparecen otros juegos infantiles no descritos en la Memoria. Se solicita más información al respecto y aclarar si han de considerarse estos juegos.
 >
-> Respuesta:
->
-> Remítase a lo establecido en los artículos 1.4.3 1.5, 1.5.5 letra A) Documento N°2, 1.9.1.1 particular sus párrafos primero, segundo y tercero y 2.2.2, todos de las Bases de Licitación, así como lo señalado en los numerales 7, 8 y 9 del Formulario N°1 del Anexo 2 de las referidas Bases. <!-- BL:1.4.3-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 72–74 · limpio -->
+> Respuesta: <!-- BL:1.4.3-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 72–74 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 74–75:** 289\. El catastro de árboles de las láminas CA1 y CA2 del Estudio de Diseño Urbano y Territorial entregado mediante Oficio ORD. N°1313 del 9 de septiembre de 2016 contiene imprecisiones, algunas especies son tratadas de forma genérica y se observan simbologías confusas o no identificadas con ninguna especie, por lo que no se entiende sí forman parte del catastro. Favor Aclarar las indefiniciones del catastro entregado o bien indicar si se realizará un catastro más preciso sobre la materia, ya que en el punto 2.2.2.11 de las bases de licitación no se menciona una descripción detalla de la cantidad y estado de conservación de la arborización existente.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 74–75:** Remítase a lo establecido en los artículos 1.4.3 1.5, 1.5.5 letra A) Documento N°2, 1.9.1.1 particular sus párrafos primero, segundo y tercero y 2.2.2, todos de las Bases de Licitación, así como lo señalado en los numerales 7, 8 y 9 del Formulario N°1 del Anexo 2 de las referidas Bases.
+>
+> 289\. El catastro de árboles de las láminas CA1 y CA2 del Estudio de Diseño Urbano y Territorial entregado mediante Oficio ORD. N°1313 del 9 de septiembre de 2016 contiene imprecisiones, algunas especies son tratadas de forma genérica y se observan simbologías confusas o no identificadas con ninguna especie, por lo que no se entiende sí forman parte del catastro. Favor Aclarar las indefiniciones del catastro entregado o bien indicar si se realizará un catastro más preciso sobre la materia, ya que en el punto 2.2.2.11 de las bases de licitación no se menciona una descripción detalla de la cantidad y estado de conservación de la arborización existente.
 >
 > Respuesta:
 >
@@ -871,7 +880,7 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > 291\. Dado que se intervienen terrenos urbanos consolidados y en Comunas con alta demanda inmobiliaria, valor de mercado y plusvalía, lo que genera una escasez de emplazamientos o sitios eriazos para ubicar el Área de Emergencias previsto en el Numeral 2.2.2.23 de las BALI, se podría destinar algún pique de construcción como Área de Emergencias? Respuesta:
 >
-> señala que la ubicación del Área de Atención de Emergencias deberá ser propuesta por la Sociedad Concesionaria y deberá ser sometida a la aprobación del Inspector Fiscal.
+> Remítase a lo establecido en el artículo 2.2.2.23 de las Bases de Licitación, en cuanto se señala que la ubicación del Área de Atención de Emergencias deberá ser propuesta por la Sociedad Concesionaria y deberá ser sometida a la aprobación del Inspector Fiscal.
 >
 > 292\. En relación al perfil geotécnico proporcionado en los Antecedentes Referenciales, en la zona final del Tramo, conexión con Vespucio Sur, se abandona la Depositación del Rio Mapocho para adentrarse en una zona de arcillas, esto propicia que con la Distancia indicada en la memoria referencial no se cumplan las deformaciones máximas en la línea de Metro indicadas, de ser así, ¿se han contemplado medidas adicionales para tal fin? ¿En qué consisten? ¿Están aprobadas por Metro? Respuesta:
 >
@@ -887,7 +896,39 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > En relación a la interacción con las municipales consultadas, tener presente los antecedentes contenidos en el DVD N°8, entregado a título informativo a través de ORD. N°1523 de 26 de Octubre de 2016, los cuales en el capítulo 12 del Estudio Referencial de Impacto Ambiental, Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”, da cuenta de las actividades de Participación de la Comunidad y Acciones Previas, además de incluir en sus anexos, las Listas de Asistencias Mesas Técnicas. Con respecto a si se requiere aprobación, remítase a lo establecido en el artículo 1.8.10.1 de las Bases de Licitación, en cuanto debe establecerse en el Estudio de Impacto Ambiental del Proyecto, y su respectiva Resolución de Calificación Ambiental favorable, así como eventuales Declaraciones de Impacto Ambiental y/o Estudios de Impacto Ambiental, los horarios de trabajo, y a lo indicado en el artículo 2.7.1.2, ambos de las Bases de Licitación. Con todo, téngase presente lo establecido en el artículo 1.9.2.15 de las citadas Bases; y lo indicado en los artículos 1.5 y 1.7.7.1, ambos de las Bases de Licitación. <!-- BL:1.4.3-a5 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 74–75 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 106–108:** Solicitamos aclarar.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 105–106:** 441\. Se solicita aclarar la cantidad de escapes a superficie que se requieren y su funcionalidad (rampa, escaleras, etc...), ya que en el texto actual de las BALI no ha quedado claro.
+>
+> Respuesta:
+>
+> Remítase al Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
+>
+> 442\. En las BALI no se especifica de quién es la responsabilidad económica en caso de afectación al servicio del Metro, es decir, quién asume económicamente los costos en caso de paralización del servicio durante 15 días. El diseño es responsabilidad del Concesionario, sin embargo éste debe ser aprobado por el MOP, por lo que puede entenderse que este último acepta la responsabilidad.
+>
+> Se solicita aclarar.
+>
+> Respuesta:
+>
+> Remítase a lo dispuesto en los artículos 62 N°2 del Reglamento de la Ley de Concesiones de Obras Concesiones y 1.8.14 de las Bases de Licitación; con todo téngase presente las rectificaciones N°11, 13 y 32 de la Circular Aclaratoria N°5 y N°3, N°4 y N°11 de la Circular Aclaratoria N°7.
+>
+> 443\. El túnel de baja altura, para no expropiar afecta una ventilación actual de la línea de Metro. Se solicita indicar si la ingeniería de la modificación es realizada por el Concesionario o por Metro. En caso del primero, se requieren los diagramas de ventilación de Metro para poder diseñar correctamente.
+>
+> Respuesta:
+>
+> Remítase a lo indicado en los artículos 2.1 y 2.2.2.2.6 de las Bases de Licitación, y a lo indicado en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
+>
+> En relación a los diagramas solicitados, remítase al Antecedente Informativo puesto a disposición de los Licitantes a través del ORD. N°1312 de 09 de septiembre de 2016 y a lo dispuesto en el artículo 1.5 de las Bases de Licitación.
+>
+> 444\. Cuál es el primer punto de estacas, DM8+280 o DM8+278.5? Remítase a lo establecido en la Tabla N°1 artículo 1.3 de las Bases de Licitación, modificado mediante rectificación N°2 de la Circular Aclaratoria N°5.
+>
+> 445\. ¿Cuánto tiempo dura el período de construcción? De acuerdo con la cláusula 1.10.1 el punto a) al menos 45 días antes de la solicitud al DGOP señalada en la letra b) del presente artículo, la Sociedad Concesionaria solicitará al Inspector Fiscal un informe que acredite la ejecución de la totalidad de las obras y la operatividad de los servicios definidos en el artículo 1.10.9 de las presentes Bases de Licitación. Con lo anterior, le agradecería que nos indicara que el plazo de construcción será 87 meses o 87 meses menos 45 día? Respuesta: Remítase a lo establecido en el artículo 1.9 de las Bases de Licitación, en cuanto la Etapa de Construcción finaliza una vez autorizada la Puesta en Servicio Provisoria de las Obras, y a las rectificaciones N°17 de la Circular Aclaratoria N°5 y N°8 y N°9 de la Circular Aclaratoria N°7.
+>
+> 446\. Favor confirmar si se puede ocupar suficiente área en el inicio y el final de AVO II más de 3 años? Respuesta: En el entendido que la consulta se refiere al área requerida para implementar los desvíos de tránsito en dichos sectores, remítase a lo dispuesto en los artículos 1.8.7, 1.9.2.8 y 2.2.2.8 de las Bases de Licitación, y a la Memoria Técnica que forma parte del Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
+>
+> 447\. Si se permite trabajar 24 horas al día? Respuesta: Remítase a lo establecido en el artículo 1.8.10.1, en cuanto debe establecerse en el Estudio de Impacto Ambiental del Proyecto, y su respectiva Resolución de Calificación Ambiental favorable, así como eventuales Declaraciones de Impacto Ambiental y/o Estudios de Impacto Ambiental, los horarios de trabajo, y a lo indicado en el artículo 2.7.1.2, ambos de las Bases de Licitación. Con todo, téngase presente lo establecido en el artículo 1.9.2.15 de las citadas Bases. <!-- BL:1.4.3-a6 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 105–106 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 106–108:** 448\. Artículo 1.4.3 La información vial entregada en los Antecedentes Referenciales a construir de AVO II es incompleta o inconexa respecto de lo exigido en las Bases de Licitación, específicamente para la lámina de perfiles tipo.
+>
+> Solicitamos aclarar.
 >
 > Respuesta: Remítase a lo establecido en los artículos 1.4.3, 1.5, 1.5.5 letra A) Documento N°2, 1.9.1.1 particular sus párrafos primero, segundo y tercero y 2.2.2, todos de las Bases de Licitación, así como lo señalado en los numerales 7, 8 y 9 del Formulario N°1 del Anexo 2 de las referidas Bases.
 >
@@ -921,55 +962,77 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > Con relación a las Secciones Transversales en Ramales de Conectividad, se solicita aclaración de cuales secciones tipo se deberán considerar para este proyecto, ya que existe información contradictoria en diferentes fuentes:
 >
-> a. En Artículo 3.5 del documento Memoria Técnica - Septiembre 2016 señala que el perfil tipo es de 6,2 m, y consiste en una calzada de 5,2 m + berma de 0,5 m = 5,7 m, + 0,5 m pasillo peatonal. En la Figura W 3 que acompaña al texto se indica que dicho perfil sería un perfil único ya que se aplicará en Ramales de Conexión HACIA o DESDE la superficie.
->
-> b. En antecedentes proporcionados del proyecto elaborado por Geoconsult + Amec, en grupo de planos códigos 2644-PLA-021 al 2644-PLA-033 se identifican diversos perfiles tipo, pero hace una distinción: <!-- BL:1.4.3-a6 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 106–108 · limpio -->
+> a. En Artículo 3.5 del documento Memoria Técnica - Septiembre 2016 señala que el perfil tipo es de 6,2 m, y consiste en una calzada de 5,2 m + berma de 0,5 m = 5,7 m, + 0,5 m pasillo peatonal. En la Figura W 3 que acompaña al texto se indica que dicho perfil sería un perfil único ya que se aplicará en Ramales de Conexión HACIA o DESDE la superficie. <!-- BL:1.4.3-a7 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 106–108 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 151–152:** En relación a la Pasarela consultada, sí se debe considerar su desarme o demolición como parte de las obras del proyecto, conforme a lo indicado en el Antecedente Referencial N°2, puestos a disposición de los Licitantes y Grupos Licitantes, en la forma indicada en el Ord. N°569 de 27 de abril de 2017.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 120–122:** Remítase a lo indicado en el Antecedente Referencial N°1: Antecedentes Ingeniería Básica señalado en el artículo 1.4.3 de las Bases de Licitación, puesto a disposición de los Licitantes y Grupos Licitantes en los términos del ORD. N°1192 de 16 de agosto de 2016.
 >
-> 609\. Apartado 2.2.2.2.3. Diseño Geométrico Documento Bases de Licitación En este apartado en lo relativo a superficie (pag 224) dice textualmente: "Asimismo se deberá proyectar un corredor de transporte público en gran parte del trazado del Proyecto, que incorpora bahías, paraderos y equipamientos, en los sectores y de acuerdo a las especificaciones indicadas en el Antecedente Referencial N°2".
->
-> Se pide aclarar si esto quiere decir que son objeto del proyecto a ejecutar por el Concesionario además de los propios paraderos; las marquesinas y habitáculos para baños así como las instalaciones eléctricas, mecánicas, abastecimiento y saneamiento necesarias para su correcto funcionamiento.
->
-> En segundo lugar, en lo relativo al ancho de pistas de las vías para el transporte privado (pag 224) dice textualmente:
->
-> "Ancho de pistas: 3,5 m".
->
-> En el documento "Memoria Técnica (Septiembre 2016), pag 14", perteneciente al Proyecto Referencial N°2, se apunta que el ancho de las pistas de las vías para el transporte privado será de 3,25 m.
->
-> En segundo lugar, en lo relativo al ancho de pistas de las vías para el transporte privado (pag 224) dice textualmente:
->
-> "Ancho de pistas: 3,5 m".
->
-> En el documento "Memoria Técnica (Septiembre 2016), pag 14", perteneciente al Proyecto Referencial N°2, se apunta que el ancho de las pistas de las vías para el transporte privado será de 3,25 m.
->
-> Se pide, aclaración relativa al ancho de las pistas de las vías de transporte privado.
+> 498\. Favor definir los sitios para echar los materiales de excavación y los costos para la expropiación de estos sitios, no ha indicado los sitios para eso, no hay forma definir la distancia de transporte. También solicita indicar el tiempo que se demora para sacar esos permisos.
 >
 > Respuesta:
 >
-> En lo relativo al corredor de transporte público, remítase a lo establecido en los artículos 1.4.3, 2.2.2.3 y 2.3.1.4 de las Bases de Licitación, en cuanto la Sociedad Concesionaria deberá proyectar y construir un corredor de transporte público en gran parte del trazado del Proyecto, que incorpora bahías, paraderos y equipamientos, en los sectores y de acuerdo a las especificaciones indicadas en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación. La materialización de las obras del corredor deberán considerar todo lo necesario para su adecuado funcionamiento, incluyendo paraderos, señalización, demarcación, semaforización, drenaje y saneamiento, seguridad vial, equipamiento, entre otras.
+> Remítase a lo dispuesto en el artículo 1.5 de las Bases de Licitación. Con todo, tener en consideración el Antecedente Informativo entregado mediante ORD. N°1523 de 26 de octubre de 2016, en especial el Anexo N°2 del Estudio Referencial de Impacto Ambiental, Concesión Américo Vespucio Oriente, tramo Av. Príncipe de Gales – Los Presidentes.
 >
-> En relación al ancho de las pistas para el trasporte privado, remítase a la rectificación N°12 de la Circular Aclaratoria N°3.
+> 499\. Se permite instalar la planta de hormigón? Se exige cumplir con algunos requisitos? Respuesta:
 >
-> 610\. Apartado 2.2.2.4.- Diseño de pavimentos. Documento Bases de Licitación. En este apartado en lo relativo a superficie (pag 226) dice textualmente:
+> Remítase a lo dispuesto en el artículo 1.8.10.1 de las Bases de Licitación, en cuanto establece la obligación de la Sociedad Concesionaria de elaborar, a su entera responsabilidad, cargo y costo, el Estudio de Impacto Ambiental del proyecto y someterlo al SEIA y en particular su quinto párrafo.
 >
-> "En lo que se refiere a calzadas en superficie y empalmes con calzadas existentes, puede ser considerada la utilización de pavimentos flexibles" No contemplándose en ningún punto lo indicado en los planos del Proyecto Referencial N°2 y en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales- Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), sobre el pavimento adoquinado en el Hito Urbano de Plaza Egaña.
+> 500\. Es necesario considerar el cálculo sísmico en la etapa de participación de licitación? Respuesta:
 >
-> Por favor, se pide aclarar la necesidad de realizar este último tipo de pavimentación en Plaza Egaña.
+> En el entendido que la consulta dice relación con los documentos de la Oferta, remítase al Documento N°7 del artículo 1.5.5 letra B de las Bases de Licitación, modificado mediante Circulares Aclaratorias N°3, 5 y 7.
+>
+> 501\. En cuento al documento 7, En la base de licitación, se exige como la foto adjuntada: Documento N°7 "Estrategia de Trabajo" El Licitante o Grupo Licitante deberá presentar un documento denominado Estrategia de Trabajo, en el cual deberá describir los sistemas constructivos a emplear conforme a las consideraciones básicas contenidas en las presentes Bases de Licitación en cuanto a minimizar el impacto en superficie. Este documento deberá incluir, como mínimo, una memoria en que describa su estrategia, metodología y sistemas constructivos, incluyendo referencia a los planes de desvío que implementará, con el fin de procurar el mínimo de impacto en el entorno. Este Documento tiene carácter descriptivo y su propósito es evaluar técnicamente la comprensión del proyecto por parte de los Licitantes o Grupos Licitantes. Esta información deberá ser presentada en papel y formato digital en archivo PDF o compatible, versión 2010 o superior mediante CD/DVD.
+>
+> Sin embargo, en la presentación del segundo taller sobre la modificaciones bases de licitación, dice lo siguiente:
+>
+> Modificaciones Bases de Licitación Documentos en Oferta Técnica denominado Documento N°7 "Estrategia de Trabajo" se reemplaza por: 技术标中文件7的工作战略替换为, 文件7施工方法 "Documento N°7 "Metodología de Construcción"" - El Licitante deberá detallar el sistema y secuencias constructivas consideradas para cumplir con las restricciones de deformaciones máximas establecidas en las Bases de Licitación y en el Antecedentes Referencial N°2.
+>
+> \- Se deberá incluir una declaración jurada, en idioma español, suscrita por representante legal del licitante, en la que declaren haber desarrollado la Metodología de Construcción, basados en modelos tridimensionales de interacción suelo-estructura, que den cuenta del cumplimiento de las restricciones de deformaciones máximas establecidas en las Bases de Licitación y en el Antecedentes Referencial N°2.
+>
+> \- Podrá ser suscrito en Chile o en el extranjero (Notario Público/Ministro de fe competente según la legislación del país respectivo) 可以在智利签署或在国外签署 (根据相关国家法律规定在公证处/信用部门进行公证) Favor confirmar entre los documentos que forman parte de oferta técnica, se debe incluir un Programa del Medio Ambiente? Respuesta:
+>
+> Remítase a las rectificaciones efectuadas al artículo 1.5.5. Documento N°7 mediante Circulares Aclaratorias N°3, 5 y 7 502. En el área de expropiación para los piques se permite instalar el campamento temporal y las instalaciones para la vida? En caso que sea posible, favor confirmar cuáles son los permisos relacionados y las entidades a parte de aprobación de MOP? Cuáles son los requisitos para el cerramiento y los carteles que tiene que instalar en los muros y el cerramiento? <!-- BL:1.4.3-a8 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 120–122 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 123–125:** Entendemos que la calificación establecida en el Ordinario actualiza la inicial de las BALI y tiene prelación sobre ésta, por lo que los "Antecedentes de Ingeniería Básica" desarrollados por AMEC Cade Ingenieros Consultores Ltda. han de considerarse como informativos y no referenciales, y por lo tanto han de ser eliminados del Anexo N°2, mediante el cual los licitantes aceptan los antecedentes referenciales. Favor confirmar.
+>
+> El Antecedente Referencial N°1, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°1192 de 16 de agosto de 2016, contiene la Ingeniería Básica, la cual fue desarrollada por Amec - Cade. El Antecedente Informativo entregado mediante ORD. N°1312 de 09 de septiembre de 2016, contiene otras materias del estudio de Amec - Cade que no forman parte de los Antecedentes Referenciales señalados en el artículo 1.4.3 de las Bases de Licitación.
+>
+> Por favor aclarar si en caso de haber cambios de servicios durante la etapa de explotación, éstos también podrán ser incorporados al valor del VPIm. Esto, considerando que la sumatoria de CSI en la fórmula de cálculo del VPIm considera un superíndice "d+m" que incluye tanto la etapa de construcción como la de explotación.
 >
 > Respuesta:
 >
-> Remítase a lo indicado en el artículo 2.2.2.11, en particular a su letra d).
+> Remítase a lo indicado en el artículo 1.7.6.1 de las Bases de Licitación, conforme al cual el valor de CS_t se refiere a los pagos “durante la construcción”, y que corresponde incorporar en el valor de VPI_m de acuerdo a lo indicado en el artículo 1.8.19 de las Bases de Licitación.
 >
-> 611\. Apartado 2.2.2.11.- Paisajismo y espacio público. Tratamiento de escotillas para entradas y salidas. Documento Bases de Licitación.
+> 511\. Artículo 1.8.19.2 Por favor confirmar que en caso que los costos asociados a los cambios de servicios existentes superen el monto total de UF 500.000, la diferencia entre el costo y UF 500.000 será incorporada en el valor del VPIm, y la diferencia entre UF 500.000 y UF 400.000 será reembolsada en un 50% por el MOP (UF 50.000), siendo de cargo de la Sociedad Concesionaria el restante 50% (UF 50.000).
 >
-> En primer lugar en lo relativo a "Tratamiento de escotillas para entradas y salidas", este apartado (pag. 236) dice textualmente:
+> Respuesta:
 >
-> "Todos los muros de las escotillas llevarán en su borde externo un franja de tierra de, al menos, 0.50 m en toda su extensión, plantada con hiedra pata de gallo y guiadas hacia el interior de los muros laterales de la trinchera de manera de cubrirlos".
+> Se confirma.
 >
-> No contemplándose en el mismo lo apuntado en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes. Documento que forma parte del Proyecto Referencial N°2" (Mario Pérez de Arce y Asociados Arquitectos Limitada), relativo a la disposición de pérgolas metálicas entre otros lugares a disponer también en las Escotillas de acceso a autopista. <!-- BL:1.4.3-a7 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 151–152 · limpio -->
+> 512\. Artículo 1.11.2.6 Por favor aclarar si las inversiones a compensar en caso de una extinción anticipada durante la construcción por interés público incluyen los gastos generales y de estructura de la Sociedad Concesionaria así como los gastos de mantención de la infraestructura preexistente.
+>
+> Respuesta:
+>
+> Los gastos por concepto de mantención de la infraestructura preexistente corresponde compensar. En cuanto a los gastos generales y de estructura del concesionario dependerá si estos fueron necesarios para la inteligente administración del contrato.
+>
+> 513\. Artículo 1.11.2.7 Por favor aclarar si las inversiones a compensar en caso de una extinción anticipada durante la etapa de construcción por sobrecostos derivados de medidas ambientales incluyen los gastos generales y de estructura de la Sociedad Concesionaria así como los gastos de mantención de la infraestructura preexistente.
+>
+> Respuesta:
+>
+> En relación a si corresponde compensar los gastos generales y de estructura del Concesionario, dependerá si estos fueron necesarios para la inteligente administración del contrato.
+>
+> Por favor aclarar cómo se aplica el pago al estado por concepto de administración y control del contrato de concesión del último año de explotación, en caso que el último año calendario de la concesión se explote durante menos que 12 meses.
+>
+> De acuerdo a lo indicado en el artículo 1.12.2.1.1, durante la Etapa de Explotación la suma a pagar por Administración y Control del Contrato de Concesión será de UF 34.008 (treinta y cuatro mil ocho Unidades de Fomento) anuales y sucesivas pagaderas el último día hábil del mes de enero de cada año. Lo anterior también es válido para el último año de concesión.
+>
+> Por favor confirmar que en caso que los costos adicionales superen el monto total de UF 700.000, la diferencia entre el costo y UF 700.000 será reembolsada por el MOP, y la diferencia entre UF 700.000 y UF 200.000 será incorporada en el valor del VPIm. Respuesta: Remítase a lo indicado en el artículo 1.12.7.2, modificado por Circular Aclaratoria N°1.
+>
+> 516\. Artículo 1.14.4 1. Por favor aclarar qué valor de Índice de Precios al Consumidor (IPC) debe considerarse para el cálculo de las variaciones IPCO e IPCt-1. Esto, considerando que el IPC es un índice mensual publicado por el Instituto Nacional de Estadísticas (INE) con un desfase de un mes.
+>
+> 2\. Por favor aclarar a cuántos decimales se debe redondear IPCO e IPCt-1, para el cálculo de Tt. <!-- BL:1.4.3-a9 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 123–125 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 160–162:** 625\. (c) Forma parte de los Antecedentes Referenciales el documento "Anexos Arquitectura de edificio", donde se indica un terreno para el Centro de Control de la Concesión, entre las avenidas de Egaña y Los Orientales. Sin embargo, dicha terreno no figura dentro de Antecedente Referencial "4.- Definición Área de Concesión". Al respecto se solicita aclarar los siguientes puntos:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 160–162:** Remítase a lo establecido en el artículo 1.8.9 de las Bases de Licitación, modificado mediante Circulares Aclaratorias N°3, N°5 y N°7.
+>
+> 625\. (c) Forma parte de los Antecedentes Referenciales el documento "Anexos Arquitectura de edificio", donde se indica un terreno para el Centro de Control de la Concesión, entre las avenidas de Egaña y Los Orientales. Sin embargo, dicha terreno no figura dentro de Antecedente Referencial "4.- Definición Área de Concesión". Al respecto se solicita aclarar los siguientes puntos:
 >
 > (i) Es posible interpretar que el área definida para el Centro de Control forma parte del Área de la Concesión en los Antecedentes Referenciales;
 >
@@ -1019,15 +1082,15 @@ Los Antecedentes Referenciales que serán puestos a disposición de los Licitant
 >
 > De acuerdo a lo señalado en las BALI en el artículo 2.2.5 relativos a la presentación de los proyectos de Ingeniería de Detalle, se indica que se deberán respetar los requerimientos técnicos de los organismos competentes, en el caso de estructuras, túneles mineros, se solicita aclarar:
 >
-> (a) Quién será el organismo competente que entregará los requerimientos técnicos; y Respuesta:
->
-> Remítase a lo establecido en los artículos 1.7.7.1, 1.9.1.2 modificado por Circular Aclaratoria N°5, en particular su séptimo párrafo, y 2.2.1 de las Bases de Licitación. <!-- BL:1.4.3-a8 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 160–162 · limpio -->
+> (a) Quién será el organismo competente que entregará los requerimientos técnicos; y Respuesta: <!-- BL:1.4.3-a10 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 160–162 · limpio -->
 
-> **Circular aclaratoria N°8 (2017-05-15), págs. 165–173:** 01\) En páginas 223 - 224 de las BALI se muestra tabla con los Dm de inicio de los ramales, los ramales cercanos a Blest Gana y Los Orientales no coinciden con lo mostrado en Planos de Proyecto. Por favor, aclarar cuál es la última versión.
+> **Circular aclaratoria N°8 (2017-05-15), págs. 108–173:** b. En antecedentes proporcionados del proyecto elaborado por Geoconsult + Amec, en grupo de planos códigos 2644-PLA-021 al 2644-PLA-033 se identifican diversos perfiles tipo, pero hace una distinción:
 >
-> 02\) Se solicita los trazados espaciales de los ramales.
+> i. Si el ramal corresponde a un ingreso al túnel el perfil mide 7,15 m (calzada 5,5 m + 2 bermas de 0,5 = 6,5 m, +pasillo 0,65 m). ii. Si el ramal es de salida del túnel el perfil mide 8,65 m (calzada en 2 pistas de 3,5 m + 2 bermas de 0,5 m = 8,0 m, + 0,65 m de pasillo peatonal).
 >
-> 3\. Que junto a lo anterior, se han publicado de manera constante y continua nuevos Antecedentes Referenciales respecto a la Licitación y que la recepción y conocimiento de cada una de ellas significan para los postulantes una nueva adaptación del diseño y por tanto de la oferta a ser presentada. <!-- AVO.D19.F0175 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 165–173 -->
+> c. En antecedentes correspondientes al proyecto de AVO 1, en revisión O aprobado por el MOP, se aprecia una situación mixta:
+>
+> 3\. Que junto a lo anterior, se han publicado de manera constante y continua nuevos Antecedentes Referenciales respecto a la Licitación y que la recepción y conocimiento de cada una de ellas significan para los postulantes una nueva adaptación del diseño y por tanto de la oferta a ser presentada. <!-- AVO.D19.F0121 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 108–173 · limpio -->
 
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 8:** Las normas técnicas, manuales, instructivos, recomendaciones de diseño y demás documentos antes señalados, deberán ser consultados en su versión vigente al momento de elaborar los Proyectos de Ingeniería de Detalle, incluyendo todas las actualizaciones hasta dicha fecha, a menos que expresamente se señale una versión distinta o la utilización de los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación. Además, el MOP podrá, durante el desarrollo de los Proyectos de Ingeniería de Detalle, solicitar al Concesionario precisar, acotar y/o corregir la información de dichos proyectos, con el objetivo de que se cumplan las condiciones de suficiencia para definir adecuadamente las obras objeto de la concesión, debiendo el Concesionario desarrollar a su entero cargo, costo y responsabilidad todos los Proyectos de Ingeniería que sean necesarios. <!-- AVO.D21.F0018 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 8 -->
 
@@ -1105,7 +1168,9 @@ Las Circulares Aclaratorias que impliquen modificaciones de las presentes Bases 
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 169–171:** 658\. 5. Generar una segunda ronda de consultas, cuyas respuestas esten disponibles un mes previo a la entrega de las Ofertas.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 169–171:** Las Consultas y Aclaraciones Sobre las Bases de Licitación, así como las respuestas a las consultas formuladas por los Licitantes y Grupos Licitantes, se rigen por lo indicado en el artículo 1.4.5 de las Bases de Licitación. Con todo, estese a lo establecido en la presente circular aclaratoria.
+>
+> 658\. 5. Generar una segunda ronda de consultas, cuyas respuestas esten disponibles un mes previo a la entrega de las Ofertas.
 >
 > Respuesta:
 >
@@ -1133,15 +1198,11 @@ Las Circulares Aclaratorias que impliquen modificaciones de las presentes Bases 
 >
 > 664\. Artículo 1.8.8.3 Se solicita que en el 80 % de los terrenos entregado por el MOP se incluyan obligatoriamente los terrenos necesarios para la construcción de los piques, ramales y la estructura de conexión de AVO 1 con AVO 2 a fin de evitar que el Concesionario se vea impedido de cumplir con el avance de las obras estipulado en el plazo máximo y porcentajes mínimos de avance de las obras.
 >
-> Circular Aclaratoria N°5.
->
-> 665\. Se solicita explicar el alcance del apoyo técnico durante la fase de ingeniería por parte de METRO SA y la inspección fiscal.
->
-> Respuesta: Remítase a lo establecido en el artículo 1.9.1.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en particular su séptimo párrafo. <!-- BL:1.4.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 169–171 · limpio -->
+> Se mantiene lo establecido en el artículo 1. 8.8.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5. <!-- BL:1.4.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 169–171 · limpio -->
 
 > **Circular aclaratoria N°8 (2017-05-15), pág. 173:** 2\. Que, en su nueva calidad de Precalificada en la Licitación y en virtud de lo establecido en el artículo 1.4.5 de las BALI, Vinci Highways presentó en tres oportunidades (4 de noviembre y 19 de diciembres de 2016, y 1 7 de febrero de 2017) solicitudes de consultas y aclaraciones sobre las BALI, y respecto a las cuales aún no ha tenido respuesta, ni pronunciamiento por parte de la DGOP.
 >
-> Hacemos presente que las respuestas a las consultas son determinantes para la preparación y elaboración de una oferta que cumpla con todos los estándares exigidos por el MOP, la normativa vigente y las BALI. <!-- AVO.D19.F0189 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 173 -->
+> Hacemos presente que las respuestas a las consultas son determinantes para la preparación y elaboración de una oferta que cumpla con todos los estándares exigidos por el MOP, la normativa vigente y las BALI. <!-- AVO.D19.F0191 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 173 -->
 
 ### 1.5 DE LAS OFERTAS
 
@@ -1161,9 +1222,11 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > 108\. En caso de retrasos en la aprobación y/o ejecución de los proyectos de cambios de servicios, no imputables al Concesionario, se solicita indicar si se aumentarán los plazos de construcción, esto es, en los plazos máximos para obtener los porcentajes mínimos de las Declaraciones de Avance de Obras y el plazo máximo para la PSP, y si se aumentarán los plazos de la Concesión en la misma cantidad de meses en que hayan incurrido en retraso las empresas propietarias de los servicios.
 >
-> tercer párrafo.
+> Remítase a lo establecido en el artículo 1.8.19.3 de las Bases de Licitación, en particular su tercer párrafo.
 >
-> 109 ¿Se ha contemplado en el trazado de los ramales de entrada y salida la posible existencia de servicios de alcantarillado en los sectores afectados? 110. ¿Existe un catastro en la zona de construcción que detalle las pertenencias mineras inscritas, que puedan afectar el desarrollo de los trabajos? Respuesta:
+> 109 ¿Se ha contemplado en el trazado de los ramales de entrada y salida la posible existencia de servicios de alcantarillado en los sectores afectados? Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación, en el sentido que será de responsabilidad, cargo y costo de los Licitantes y Grupos Licitantes visitar e inspeccionar los terrenos en los cuales se ejecutará el proyecto, debiendo realizar todas las evaluaciones y estimaciones que sean necesarias, debiendo verificar la existencia en interferencias de instalaciones correspondientes a los Servicios Existentes Húmedos y No húmedos.
+>
+> 110\. ¿Existe un catastro en la zona de construcción que detalle las pertenencias mineras inscritas, que puedan afectar el desarrollo de los trabajos? Respuesta:
 >
 > No se tiene antecedentes respecto a pertinencias mineras inscritas, sin perjuicio de lo anterior, aun cuando las hubiere la existencia de concesiones mineras no obsta a la expropiación de los predios sobre los que éstas se encuentren constituidas, ni impiden el uso que de la superficie de tales inmuebles o su subsuelo, pueda hacer posteriormente el Fisco.
 >
@@ -1177,9 +1240,11 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > Remítase a lo establecido en el artículo 1.8.10.1 de las Bases de Licitación, en cuanto debe establecerse en el Estudio de Impacto Ambiental del Proyecto, y su respectiva Resolución de Calificación Ambiental favorable, así como eventuales Declaraciones de Impacto Ambiental y/o Estudios de Impacto Ambiental, los horarios de trabajo, y a lo indicado en el artículo 2.7.1.2, ambos de las Bases de Licitación. Con todo, téngase presente lo establecido en el artículo 1.9.2.15 de las citadas Bases.
 >
-> 113\. ¿Cómo se compensará la demora en las aprobaciones por parte de organismos públicos involucrados en este proyecto, principalmente para evitar caer en incumplimiento de hitos contractuales que generen el cobro de multas? 114. En relación al artículo 1.8.10 Obligaciones para el desarrollo sustentable del Proyecto, el cual establece que la SC deberá elaborar un EIA el cual deberá someterlo al SEIA a más tardar hasta 30 días después de la aprobación de los Proyectos Viales, de acuerdo a lo indicado en el artículo 1.9.1.2, tabla N°5: Plazos máximos de entrega de Proyecto de Ingeniería de Detalle, surge la siguiente consulta: ¿Respecto a qué aprobación empieza a regir el plazo máximo de 30 días para presentar el EIA?, entendiendo que se existen 3 sectores donde se debe desarrollar el proyecto vial.
+> 113\. ¿Cómo se compensará la demora en las aprobaciones por parte de organismos públicos involucrados en este proyecto, principalmente para evitar caer en incumplimiento de hitos contractuales que generen el cobro de multas? Remítase a lo establecido en las Bases de Licitación, en especial a lo dispuesto en los artículos 1.8.8.3, 1.9.1.2, séptimo párrafo; 1.9.2.11; 1.9.2.14; 1.11.1; 1.11.2.5; 1.11.2.7; 1.11.2.8;1.12.3.1, 1.12.3.2; 1.12.3.3.2 y 1.12.3.3.3.
 >
-> EIA del proyecto debe ser sometido al SEIA a más tardar hasta 30 días después de la aprobación de los proyectos viales.
+> 114\. En relación al artículo 1.8.10 Obligaciones para el desarrollo sustentable del Proyecto, el cual establece que la SC deberá elaborar un EIA el cual deberá someterlo al SEIA a más tardar hasta 30 días después de la aprobación de los Proyectos Viales, de acuerdo a lo indicado en el artículo 1.9.1.2, tabla N°5: Plazos máximos de entrega de Proyecto de Ingeniería de Detalle, surge la siguiente consulta: ¿Respecto a qué aprobación empieza a regir el plazo máximo de 30 días para presentar el EIA?, entendiendo que se existen 3 sectores donde se debe desarrollar el proyecto vial.
+>
+> Remítase a lo establecido en el artículo 1.8.10.1 de las Bases de Licitación, en cuanto el EIA del proyecto debe ser sometido al SEIA a más tardar hasta 30 días después de la aprobación de los proyectos viales.
 >
 > 115\. Respecto al Artículo 1.12.7.2 Distribución de Riesgos por Medidas Ambientales durante la Etapa de Construcción:
 >
@@ -1193,9 +1258,7 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > 117\. Anexo 3 Respecto al Anexo N°3: Precios Unitarios Oficiales, ¿es correcta la definición del ítem 507-1? Respuesta:
 >
-> Remítase a la rectificación N°54 de la Circular Aclaratoria N°5.
->
-> 118\. El artículo 1.9.1.1 De la Ingeniería de la Obra se establece: “Una vez entregados los Proyectos de Ingeniería de Detalle, y antes de su aprobación por el Inspector Fiscal, tanto la Sociedad Concesionaria como el MOP podrán proponer modificaciones a los Proyectos de Ingeniería de Detalle presentadas …”, al respecto tenemos la siguiente consulta ¿Es posible proponer al IF una modificación de forma previa a la presentación de los Proyectos de Ingeniería de Detalle o por el contrario se deben desarrollar los proyectos referenciales de forma previa? <!-- BL:1.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 28–30 · limpio -->
+> Remítase a la rectificación N°54 de la Circular Aclaratoria N°5. <!-- BL:1.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 28–30 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 61:** ii) ¿Se debe usar cable tendido en otro ducto diferente al ducto que contiene el cable principal? Respuesta:
 >
@@ -1237,7 +1300,7 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > Respuesta:
 >
-> Trabajo.
+> Remítase a lo establecido en el artículo 1.9.2.15 de las Bases de Licitación y el Código del Trabajo.
 >
 > En la letra m) se requiere entregar, a requerimiento del Ministerio de Obras Públicas, información de los subcontratos que haya celebrado para la ejecución de la obra y aquella información cierta relativa a su contabilidad, gestión empresarial y sistemas de atención a usuarios, a objeto de verificar la buena marcha de la concesión y el debido cumplimiento de las obligaciones del Concesionario.
 >
@@ -1277,7 +1340,7 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > 467\. Artículo 1.8.10 En caso que en la participación ciudadana, una vez aprobada la ingeniería básica o el proyecto vial, se requiera de una modificación de diseño geométrico, trazado, entrada y/o salida, etc., o la incorporación de obras adicionales, se consulta:
 >
-> a. ¿cuál será el tratamiento en el contrato de concesión para el financiamiento de los gastos en estudios e ingeniería para aquellas obras que se deba modificar? b. ¿Cuál será el tratamiento de las nuevas obras que se deben realizar cuyos gastos en ingeniería y obras no están incluidas en el proyecto original? c. En caso que el cambio sea sustancial: ¿deberá reingresarse al SEIA un nuevo estudio de impacto ambiental? <!-- BL:1.5-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 110–112 · limpio -->
+> a. ¿cuál será el tratamiento en el contrato de concesión para el financiamiento de los gastos en estudios e ingeniería para aquellas obras que se deba modificar? b. ¿Cuál será el tratamiento de las nuevas obras que se deben realizar cuyos gastos en ingeniería y obras no están incluidas en el proyecto original? <!-- BL:1.5-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 110–112 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 131–133:** Remítase a lo indicado en el artículo 1.5 de las Bases de Licitación.
 >
@@ -1329,7 +1392,7 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > 688\. CANTIDADES DE OBRA Se solicita el listado de cantidades con las cuales se valorizó el proyecto referencial Respuesta:
 >
-> de las Bases de Licitación.
+> Remítase a lo establecido en el artículo 1.4.2 y Anexo N°3 “Precios Unitarios Oficiales”, de las Bases de Licitación.
 >
 > 689\. Memoria Técnica Punto 2.
 >
@@ -1349,7 +1412,7 @@ Cualquier consulta que pueda surgir con ocasión de la visita a terreno deberá 
 >
 > 2\. Las 4 Circulares Aclaratorias de las BALI en virtud de las cuales se han modificado ciertos aspectos de las BALI y en particular las fechas de la Recepción de las Ofertas y Apertura de las Ofertas Técnicas. Así, la Circular Aclaratoria número 1, de fecha 15 de septiembre de 2016, estableció el 6 de enero de 2017 como nueva fecha para la Recepción de las Ofertas y Apertura de las Ofertas Técnicas. Posteriormente, la Circular Aclaratoria número 2, de fecha 28 de octubre de 2016, postergó esta fecha para el 21 de febrero de 2017. Luego, mediante Circular Aclaratoria número 4, de 27 de enero de 2017 se fijó como nueva fecha para la Recepción de las Ofertas y Apertura de las Ofertas Técnicas el 20 de Abril de 2017.
 >
-> B. Al respecto, solicitamos respetuosamente tener en consideración los siguientes antecedentes a efectos de conceder una nueva postergación en la fecha de Recepción de las Ofertas y Apertura de las Ofertas Técnicas, y así dar cumplimiento a lo establecido en el artículo 1.5 de las BALI. <!-- AVO.D19.F0187 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 172–173 -->
+> B. Al respecto, solicitamos respetuosamente tener en consideración los siguientes antecedentes a efectos de conceder una nueva postergación en la fecha de Recepción de las Ofertas y Apertura de las Ofertas Técnicas, y así dar cumplimiento a lo establecido en el artículo 1.5 de las BALI. <!-- AVO.D19.F0189 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 172–173 -->
 
 #### 1.5.1 COSTO DE LA OFERTA
 
@@ -1383,7 +1446,7 @@ OFERTA ECONÓMICA Un (1) Sobre de Oferta cerrado y firmado, conteniendo el origi
 
 A) ANTECEDENTES GENERALES Documento N°1 “Certificado de Inscripción en el REI” <!-- BL:1.5.5-i1 · vigente · Bases licitacion · pág. 29 · limpio -->
 
-Certificado de Inscripción en el Registro Especial Internacional “Proyectos de certificado implica que se considerarán incluidos en la Oferta todos los antecedentes presentados durante el proceso de precalificación. Este certificado podrá ser retirado en las oficinas ubicadas en calle Merced N°753, 7° piso, dentro de los diez (10) días anteriores a la fecha fijada para la Recepción de Ofertas y Apertura de las Ofertas Técnicas. <!-- BL:1.5.5-i2 · vigente · Bases licitacion · págs. 29–30 -->
+Certificado de Inscripción en el Registro Especial Internacional “Proyectos de Concesiones Américo Vespucio Oriente”, otorgado por el MOP. La presentación del certificado implica que se considerarán incluidos en la Oferta todos los antecedentes presentados durante el proceso de precalificación. Este certificado podrá ser retirado en las oficinas ubicadas en calle Merced N°753, 7° piso, dentro de los diez (10) días anteriores a la fecha fijada para la Recepción de Ofertas y Apertura de las Ofertas Técnicas. <!-- BL:1.5.5-i2 · vigente · Bases licitacion · págs. 29–30 -->
 
 Documento N°2 “Declaración Jurada de Responsabilidad” <!-- BL:1.5.5-i3 · vigente · Bases licitacion · pág. 30 · limpio -->
 
@@ -1463,7 +1526,7 @@ En este caso, se entenderá que el Licitante o Grupo Licitante acepta y hace suy
 - **[c2] Circular aclaratoria N°3 (2016-12-12), pág. 30 corrigió el párrafo 8.** El texto anterior está en la instrucción de la circular.
 - **[c3] Circular aclaratoria N°3 (2016-12-12), pág. 33 corrigió el párrafo 27.** El texto anterior está en la instrucción de la circular.
 - **[c4] Circular aclaratoria N°3 (2016-12-12), pág. 4 corrigió el párrafo 28.** El texto anterior está en la instrucción de la circular.
-  - *Instrucción de la circular:* «2\. En 1.5.5 “DOCUMENTOS QUE SE DEBEN INCLUIR EN EL SOBRE DE OFERTA DENOMINADO OFERTA TÉCNICA”, se rectifica el artículo de la siguiente manera: • En la letra A) ANTECEDENTES GENERALES, Documento N°2 “Declaración Jurada de Responsabilidad”, en el segundo párrafo donde dice: “…en que se suscriba, y ser debidamente legalizado en Chile según el artículo 345 del Código de Procedimiento Civil.” debe decir: “…en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.” • En la letra A) ANTECEDENTES GENERALES, Documento N°3 “Designación de representante ante el MOP”, en el segundo párrafo donde dice: “…en que se suscriba. En este último caso, el documento deberá ser legalizado conforme al artículo 345 del Código de Procedimiento Civil.” debe decir: “…en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.” • En la letra B) OFERTA TÉCNICA, Documento N°6 “Aceptación de Antecedentes Referenciales”, en el sexto párrafo donde dice: “…en que se otorgue. En este último caso, el documento deberá ser legalizado conforme al artículo 345 del Código de Procedimiento Civil.” “...en que se otorgue. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.” • En letra B) OFERTA TÉCNICA, se reemplaza el Documento N°7 “Estrategia de Trabajo” por el siguiente:» <!-- BL:1.5.5-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 3–4 -->
+  - *Instrucción de la circular:* «2\. En 1.5.5 “DOCUMENTOS QUE SE DEBEN INCLUIR EN EL SOBRE DE OFERTA DENOMINADO OFERTA TÉCNICA”, se rectifica el artículo de la siguiente manera: • En la letra A) ANTECEDENTES GENERALES, Documento N°2 “Declaración Jurada de Responsabilidad”, en el segundo párrafo donde dice: “…en que se suscriba, y ser debidamente legalizado en Chile según el artículo 345 del Código de Procedimiento Civil.” debe decir: “…en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.” • En la letra A) ANTECEDENTES GENERALES, Documento N°3 “Designación de representante ante el MOP”, en el segundo párrafo donde dice: “…en que se suscriba. En este último caso, el documento deberá ser legalizado conforme al artículo 345 del Código de Procedimiento Civil.” debe decir: “…en que se suscriba. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.” • En la letra B) OFERTA TÉCNICA, Documento N°6 “Aceptación de Antecedentes Referenciales”, en el sexto párrafo donde dice: “…en que se otorgue. En este último caso, el documento deberá ser legalizado conforme al artículo 345 del Código de Procedimiento Civil.” debe decir: “...en que se otorgue. En este último caso, el documento deberá presentarse conforme a lo señalado en los artículos 345 o 345 bis del Código de Procedimiento Civil, según corresponda.” • En letra B) OFERTA TÉCNICA, se reemplaza el Documento N°7 “Estrategia de Trabajo” por el siguiente:» <!-- BL:1.5.5-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 3–4 -->
 - **[c5] Circular aclaratoria N°5 (2017-02-27), pág. 4 corrigió el párrafo 28.** «modelos tridimensionales» → «modelación(es) tridimensional(es)»; «Licitante. Esta información deberá ser presentada en papel y formato digital en archivo PDF o compatible, versión 2010 o superior mediante CD/DVD.”» → «Licitante”».
 - **[c6] Circular aclaratoria N°5 (2017-02-27), pág. 4 corrigió el párrafo 29.** El texto anterior está en la instrucción de la circular.
 - **[c7] Circular aclaratoria N°5 (2017-02-27), pág. 4 corrigió el párrafo 30.** El texto anterior está en la instrucción de la circular.
@@ -1481,7 +1544,7 @@ En este caso, se entenderá que el Licitante o Grupo Licitante acepta y hace suy
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 6–8:** Respuesta: Licitación, en cuanto señala las condiciones de renovación de la Garantía de Seriedad de la Oferta, así como a lo indicado en el artículo 1.7.1 de las referidas Bases.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 6–8:** Respuesta: Remítase a lo establecido en el artículo 1.5.5, letra A) documento N°4 de las Bases de Licitación, en cuanto señala las condiciones de renovación de la Garantía de Seriedad de la Oferta, así como a lo indicado en el artículo 1.7.1 de las referidas Bases.
 >
 > 13\. En el Artículo 1.5.5 de las BALI, y en relación a los documentos solicitados N°2, N°3 y N°6, se especifica que si los mismos se suscriben en el extranjero, deberán otorgarse ante ministro de fe competente y legalizados conforme al Artículo 345 del Código de Procedimiento Civil. En relación con lo anterior, solicitamos que se aclare, que si los instrumentos públicos han sido otorgados por un Estado Parte de la Convención de La Haya, no será necesario someterlos al proceso de legalización, sino que respecto de ellos regirán las apostillas que se coloquen de conformidad a lo dispuesto en el Artículo 345 bis del Código de Procedimiento Civil de Chile.
 >
@@ -1509,11 +1572,55 @@ En este caso, se entenderá que el Licitante o Grupo Licitante acepta y hace suy
 >
 > 17\. En el Artículo 1.7.2 de las BALI, relativo a los costos del Contrato de Concesión y otros, se solicita que los costos de la licitación puedan ser incorporados al total de las necesidades de financiación de la Concesionaria para su financiamiento mediante recursos propios aportados por los accionistas en forma adicional al capital mínimo exigido en las BALI a la Concesionaria y/o con financiación de terceros.
 >
-> Obras Públicas y 1.7.2 de las Bases de Licitación. 18. Artículo 1.7.3 Considerando que la construcción de las obras no se podrá iniciar antes de la obtención de la Resolución de Calificación Ambiental (“RCA”), se solicita incluir en el Artículo 1.7.3 de la BALI, un aumento del plazo que tendrán los accionistas de la Concesionaria para pagar el saldo de capital que quedará pendiente a la fecha de su constitución (es decir, el saldo del capital para completar los \$100.000.000.000), hasta: (i) la obtención de la RCA; o (ii) 36 meses, lo que suceda antes.
+> Remítase a lo establecido en los artículos 19 del Reglamento de la Ley de Concesiones de Obras Públicas y 1.7.2 de las Bases de Licitación. 18. Artículo 1.7.3 Considerando que la construcción de las obras no se podrá iniciar antes de la obtención de la Resolución de Calificación Ambiental (“RCA”), se solicita incluir en el Artículo 1.7.3 de la BALI, un aumento del plazo que tendrán los accionistas de la Concesionaria para pagar el saldo de capital que quedará pendiente a la fecha de su constitución (es decir, el saldo del capital para completar los \$100.000.000.000), hasta: (i) la obtención de la RCA; o (ii) 36 meses, lo que suceda antes.
+>
+> Respuesta: <!-- BL:1.5.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 6–8 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 10–12:** Definición gráfica de la Faja Fiscal. En las BALI se hacen numerosas referencias a la Faja Fiscal del proyecto, pero en la documentación gráfica entregada a los Licitantes, no se encuentra una definición de la misma. En el ORD. N°1312 se entrega el DVD N°3 que reemplaza al DVD N°2, entregado en ORD. N°1192 de 16 de agosto de 2016. En esta documentación la “Definición del Área de la Concesión”, no define con exactitud la faja fiscal y no coincide exactamente con la Línea Oficial definida en el “Estudio del Anteproyecto de la Concesión” definida en los antecedentes informativos del ORD. N°1313 (DVD N°4). Al respecto, se solicita aclarar mediante una representación gráfica el sector correspondiente a la Faja Fiscal resultante del Proyecto Referencial.
 >
 > Respuesta:
 >
-> Remítase a la rectificación N°4 de la Circular Aclaratoria N°5. 19. En el Artículo 1.7.6.1, se solicita confirmar si los Ingresos mensuales por recaudación de peajes o tarifas definidos como “IMi” excluyen los ingresos por Servicios Complementarios del Artículo 1.10.9.3. <!-- BL:1.5.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 6–8 · limpio -->
+> Remítase a los artículos 1.4.3, 1.5 y 1.5.5 letra a) Documento N°2 de las Bases de Licitación. Con todo, téngase presente el Antecedente Informativo entregado mediante ORD. N°568 de 27 de abril de 2017, en cuanto señala la faja disponible para este proyecto de acuerdo a las condiciones territoriales presentadas.
+>
+> 31\. En relación con el Artículo 1.8.7 de las BALI, referido a la infraestructura preexistente que se entrega a la Concesionaria, se solicita confirmar que no se hará exigible a la Concesionaria cumplir con niveles de servicio respecto de la infraestructura preexistente antes de la aprobación de la puesta en servicio provisoria parcial de las obras.
+>
+> Respuesta:
+>
+> Se confirma. Respecto a las obligaciones de la Sociedad Concesionaria relativa a la infraestructura preexistente, remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, en particular sus cuarto y último párrafos.
+>
+> 32\. En el Artículo 1.8.7, en relación con las obras existentes, se solicita aclaración respecto de cuál será el régimen de responsabilidad legal que se le aplicará a la Concesionaria, en particular respecto de las Líneas del Metro, que no dejarán de funcionar. Entendemos que la Concesionaria no será responsable en ningún caso de los defectos o desperfectos que puedan aparecer durante la vigencia del Contrato de Concesión en las Líneas de Metro cercanas, siempre que haya realizado diligentemente las medidas preventivas y/u obras exigidas por el MOP en los Antecedentes Referenciales y/o las BALI. Se solicita confirmar este entendimiento.
+>
+> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5, en cuanto la infraestructura bajo tuición de Metro S.A., no forma parte del contrato de concesión. Con todo, ténganse presente las rectificaciones N°2, N°4, N°11 y N°16 de la Circular Aclaratoria N°3, rectificaciones N°3, N°7, N°11 y N°13 de la Circular Aclaratoria N°5 y lo establecido en los artículos 1.9.2.4 y 2.8, ambos modificados por Circular Aclaratoria N°3, y 2.2.2.2.6, modificado por Circular Aclaratoria N°5, todos de las Bases de Licitación.
+>
+> 33\. En el Artículo 1.8.7 de las BALI, se indica que se excluye a la Concesionaria de la obligación de realizar las obras de mantenimiento de la infraestructura preexistente bajo tuición de Metro S.A., pero no se excluyen de esta obligación las obras nuevas a ejecutar por parte de la Concesionaria en relación a dicha infraestructura. Dado lo anterior, se solicita confirmar si la Concesionaria será la que se deberá hacer cargo de la conservación y mantenimiento de las estructuras nuevas a ejecutar en relación a Metro S.A. referentes a la ventilación, la Plaza Egaña y la estructura de continuidad en Avenida El Valle en la Etapa de Explotación.
+>
+> Respuesta:
+>
+> No se confirma. Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación y al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
+>
+> 34\. En el Artículo 1.8.7 de las BALI, en lo relativo a la infraestructura preexistente, se solicita que en caso de retardo del MOP en la entrega de la misma se contemple un aumento del plazo de construcción y de Concesión y una compensación económica que cubra los costes asociados a dicho retraso, para restablecer el equilibrio económico del contrato, toda vez que es responsabilidad del MOP la entrega de dichas infraestructuras.
+>
+> Respuesta:
+>
+> Se mantiene lo dispuesto en el artículo 1.8.7 de las Bases de Licitación. 35. En el Artículo 1.8.7 se solicita aclarar que el riesgo de deterioro o pérdida de la infraestructura preexistente en el periodo de tiempo que medie entre la presentación de la Oferta y la entrega efectiva de la misma a la Concesionaria, no será de cargo de esta última por lo que deberá ser compensada en caso de que sufra algún daño.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, en especial su tercer párrafo.
+>
+> 36\. Artículo 1.8.7.1, último párrafo. En relación con la conectividad e interconexión con el proyecto “Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales” (AVO I).
+>
+> (a) ¿Qué sucede si se finaliza la interconexión con la Sección I, pero el proyecto “Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales” no ha sido completado? (b) ¿Qué sucede si quien no facilita la realización de la ejecución e impone cualquier tipo de entorpecimiento es la concesionaria del proyecto con el que se pretende conectar? (c) ¿Se prevé algún tipo de mediación o actuación por parte del MOP? Respuesta:
+>
+> En relación a la consulta (a), remítase a las rectificaciones N°17 y N°23 de la Circular Aclaratoria N°5. Con respecto a las consultas (b) y (c), a título informativo se puede indicar que esta materia se encuentra considerada en el contrato de concesión “Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales”.
+>
+> 37\. Artículo 1.8.7.1, último párrafo. En el Artículo 1.8.7.1, último párrafo, referido a la construcción de nuevos accesos y conexiones con la obra concesionada, se solicita eliminar la frase, “sin derecho a indemnización ni compensación alguna”, ya que expone a la Concesionaria a soportar daños y riesgos no determinados cuya compensación debería poder solicitarse al MOP o, en último caso, quedar regulada por las disposiciones generales sobre la materia (como el Artículo 19 de la Ley de Concesiones de Obras Públicas).
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.8.7.1 de las Bases de Licitación.
+>
+> 38\. En el Artículo 1.8.8 de las BALI, en lo relativo a los Terrenos Necesarios Para Ejecutar las Obras, en relación con lo dispuesto en el Artículo 39 de la Ley de Concesiones de Obras Públicas y en el Artículo 96 del Reglamento de Concesiones de Obras Públicas, y atendido a que es posible que existan otros organismos del Estado, competentes en la administración o propiedad de los bienes inmuebles requeridos por las obras, los cuales deberían ser incorporados a la Concesión, a través de un convenio de mandato suscrito entre el MOP y el mencionado organismo, se solicita aclarar cuál será el procedimiento previsto para estos casos y cuáles serán las funciones u obligaciones de la Concesionaria en caso que se deban suscribir los mencionados acuerdos. <!-- BL:1.5.5-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 10–12 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 175–176:** Remítase a las rectificaciones N°17 de la Circular Aclaratoria N°5 y N°8 de la Circular Aclaratoria N°7.
 >
@@ -1537,7 +1644,7 @@ En este caso, se entenderá que el Licitante o Grupo Licitante acepta y hace suy
 >
 > Por favor confirmar dicho entendimiento.
 >
-> Circular Aclaratoria N°3, N°5 y N°7, en particular su quinto párrafo.
+> Remítase a lo establecido en el artículo 1.8.9 de las Bases de Licitación, modificado por Circular Aclaratoria N°3, N°5 y N°7, en particular su quinto párrafo.
 >
 > 677\. BALI, Artículo 1.11.2.5 Extinción Anticipada de la Concesión.
 >
@@ -1549,7 +1656,7 @@ En este caso, se entenderá que el Licitante o Grupo Licitante acepta y hace suy
 >
 > 678\. BALI, Artículo 1.11.2.8 (introducido por la Circular Aclaratoria N°5), Extinción Anticipada Durante la Etapa de Construcción por No Obtención de la(s) RCA(s).
 >
-> Con la actual redacción de las BALI, los pagos que deberá efectuar la Concesionaria al Metro y al MOP distintos de los pagos por concepto de expropiaciones no se considerarían incluidos dentro del concepto INVi. Lo anterior, dado que el valor PSExi se referirla exclusivamente a los pagos a ser efectuados por la Concesionaria al MOP por concepto de expropiaciones, remitiéndose al artículo 1.8.9 de las BALI en que tales pagos están regulados (los demás pagos a ser realizados por la Concesionaria se encuentran en el Artículo 1.12.2 de las BALI). <!-- BL:1.5.5-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 175–176 · limpio -->
+> Con la actual redacción de las BALI, los pagos que deberá efectuar la Concesionaria al Metro y al MOP distintos de los pagos por concepto de expropiaciones no se considerarían incluidos dentro del concepto INVi. Lo anterior, dado que el valor PSExi se referirla exclusivamente a los pagos a ser efectuados por la Concesionaria al MOP por concepto de expropiaciones, remitiéndose al artículo 1.8.9 de las BALI en que tales pagos están regulados (los demás pagos a ser realizados por la Concesionaria se encuentran en el Artículo 1.12.2 de las BALI). <!-- BL:1.5.5-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 175–176 · limpio -->
 
 > **Oferta economica N°1, pág. 1:** 2\) S: Corresponde al valor del Factor de Subsidio que postule el Licitante o Grupo Licitante, deberá ser mayor a cero y menor o igual a 1,000 (0,000 &lt; S ≤ 1,000). El valor de S debe venir expresado con tres decimales.
 >
@@ -1770,8 +1877,6 @@ Mientras no opere la sustitución de la Garantía de Seriedad de la Oferta por l
 
 **Otros actos sobre este artículo**
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 62:** 1\. Confirmación de que la fecha de comienzo del plazo máximo de 6 meses se refiere a la fecha de la publicación del Decreto Supremo de Adjudicación. <!-- AVO.D19.F0079 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 62 -->
-
 > **Publicacion diario oficial N°42.024 (2017-11-15), págs. 1–10:** DIARIO OFICIAL DE LA REPUBLICA DE CHILE Ministerio del Interior y Seguridad Pública SECCIÓN DECRETOS, RESOLUCIONES, SOLICITUDES Y NORMAS DE INTERÉS PARTICULAR Núm. 42.024 Jueves 5 de Abril de 2018 Página 1 de 24 Normas Particulares CVE 1376411 MINISTERIO DE OBRAS PÚBLICAS Subsecretaría de Obras Públicas ADJUDICA CONTRATO DE CONCESIÓN PARA LA EJECUCIÓN, REPARACIÓN, CONSERVACIÓN Y EXPLOTACIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA “CONCESIÓN AMÉRICO VESPUCIO ORIENTE, TRAMO AV. PRÍNCIPE DE GALES - LOS PRESIDENTES” A EJECUTAR POR EL SISTEMA DE CONCESIONES Núm. 126.- Santiago,15 de noviembre de 2017.
 >
 > 20\. Las obligaciones y derechos del Adjudicatario o bien de la Sociedad Concesionaria, según sea el caso, son los establecidos en los cuerpos legales citados en el presente decreto supremo y la normativa legal vigente que le sea aplicable, en las Bases de Licitación, en sus Circulares Aclaratorias y en las Ofertas Técnica y Económica presentadas por el Licitante Adjudicatario “Grupo Costanera SpA”, en la forma aprobada por el MOP. Sin perjuicio de lo anterior y en forma no taxativa, se indican como obligaciones y derechos, los siguientes:
@@ -1846,6 +1951,8 @@ La Sociedad Concesionaria, dentro del plazo de 60 (sesenta) días contados desde
 >
 > 318\. Artículo 1.7.6.1 Los valores de compensaciones por servicios públicos y sobrecosto ambiental debiesen estar ajustados a valor a la fecha de la PSP. Las inversiones pueden haber sido realizadas en el año 2 de construcción y ese valor debe ser ajustado a la fecha de la PSP.
 >
+> Se mantiene lo establecido en el artículo de las Bases de Licitación.
+>
 > 319\. En general con las compensaciones por plazo:
 >
 > Toda extensión de plazo tiene un costo de operación asociado, por lo que las compensaciones deben ser ajustadas con un factor de riesgo.
@@ -1879,6 +1986,8 @@ La Sociedad Concesionaria, dentro del plazo de 60 (sesenta) días contados desde
 > 323\. Artículo 1.7.7.4 Sugerimos limitar la discrecionalidad para aceptar la reducción del capital de la Sociedad Concesionaria.
 >
 > Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.7.7.4 de las Bases de Licitación.
 >
 > Precisar si proveedores de cobertura también son considerados como financistas para efectos de constituir la prenda.
 >
@@ -1991,7 +2100,9 @@ Saldo_FDOi:	Corresponde al saldo del Fondo al Desempeño Operacional (expresado 
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 8–10:** Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 8–10:** Remítase a la rectificación N°4 de la Circular Aclaratoria N°5. 19. En el Artículo 1.7.6.1, se solicita confirmar si los Ingresos mensuales por recaudación de peajes o tarifas definidos como “IMi” excluyen los ingresos por Servicios Complementarios del Artículo 1.10.9.3.
+>
+> Respuesta:
 >
 > Para efectos de los ingresos mensuales estipulados en el artículo 1.7.6.1 de las Bases de Licitación, se confirma que sólo se consideran los ingresos por recaudación de peajes o tarifas en el mes “i” de la Etapa de Explotación, sobre la base de la información señalada en artículo 1.8.6.2 letra e), de las referidas Bases.
 >
@@ -2039,19 +2150,13 @@ Saldo_FDOi:	Corresponde al saldo del Fondo al Desempeño Operacional (expresado 
 >
 > 28\. Artículo 1.8.6.2 letra l). Consideramos oportuno incluir un número máximo de auditorías por año. Igualmente, si en las auditorías de comprobación se verifica la exactitud de la información proporcionada por la Concesionaria, solicitamos establecer que el costo de las mismas será del MOP.
 >
+> Se mantiene lo establecido en el artículo 1.8.6.2 letra l) de las Bases de Licitación.
+>
 > 29\. Artículo 1.8.6.2 letra l). En relación con las informaciones a entregar durante la fase de explotación, donde se solicita un reporte mensual con las denuncias realizadas al seguro, que por razones administrativas, se solicita ampliar la periodicidad de los reportes de forma que se proporcionen al menos trimestralmente.
 >
-> 30\. Artículo 1.8.7 Definición gráfica de la Faja Fiscal. En las BALI se hacen numerosas referencias a la Faja Fiscal del proyecto, pero en la documentación gráfica entregada a los Licitantes, no se encuentra una definición de la misma. En el ORD. N°1312 se entrega el DVD N°3 que reemplaza al DVD N°2, entregado en ORD. N°1192 de 16 de agosto de 2016. En esta documentación la “Definición del Área de la Concesión”, no define con exactitud la faja fiscal y no coincide exactamente con la Línea Oficial definida en el “Estudio del Anteproyecto de la Concesión” definida en los antecedentes informativos del ORD. N°1313 (DVD N°4). Al respecto, se solicita aclarar mediante una representación gráfica el sector correspondiente a la Faja Fiscal resultante del Proyecto Referencial.
+> Se mantiene lo establecido en el artículo 1.8.6.2 letra l) de las Bases de Licitación.
 >
-> Respuesta:
->
-> Remítase a los artículos 1.4.3, 1.5 y 1.5.5 letra a) Documento N°2 de las Bases de Licitación. Con todo, téngase presente el Antecedente Informativo entregado mediante ORD. N°568 de 27 de abril de 2017, en cuanto señala la faja disponible para este proyecto de acuerdo a las condiciones territoriales presentadas.
->
-> 31\. En relación con el Artículo 1.8.7 de las BALI, referido a la infraestructura preexistente que se entrega a la Concesionaria, se solicita confirmar que no se hará exigible a la Concesionaria cumplir con niveles de servicio respecto de la infraestructura preexistente antes de la aprobación de la puesta en servicio provisoria parcial de las obras.
->
-> Respuesta:
->
-> Se confirma. Respecto a las obligaciones de la Sociedad Concesionaria relativa a la infraestructura preexistente, remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, en particular sus cuarto y último párrafos. <!-- BL:1.7.6.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 8–10 · limpio -->
+> 30\. Artículo 1.8.7 <!-- BL:1.7.6.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 8–10 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 37:** 2\. Confirmación de que a efectos de cálculo del VPI los ingresos a computar por vehículos exentos de pago de peaje o tarifa (gendarmería, ambulancias, etc.) que pasen por los puntos de cobro son cero.
 >
@@ -2061,6 +2166,36 @@ Saldo_FDOi:	Corresponde al saldo del Fondo al Desempeño Operacional (expresado 
 >
 > 147\. Artículo 1.7.6.1 <!-- BL:1.7.6.1-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 37 -->
 
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 37–39:** 4\. Incluir en la fórmula que determina el cálculo del VPI (artículo 1.7.6.1) los pagos del Concesionario por Cambios de Servicios Existentes por un importe superior a UF 500.000, de la misma manera en que dicha fórmula recoge los pagos medioambientales del Concesionario por los importes entre UF 200.000 y UF 700.000, conforme al artículo 1.12.7.2.
+>
+> Se mantiene lo establecido en el artículo 1.7.6.1 de las Bases de Licitación. Con todo y tratándose del artículo 1.12.7.2 téngase presente la rectificación N°13 de la Circular Aclaratoria N°1.
+>
+> 149\. Artículo 1.8.1 Por favor, solicitamos que se modifique quienes deben ser los tomadores de la Garantía de Construcción, de Explotación y resto de garantías, en el sentido de permitir que el tomador de las mismas sea una persona distinta a Licitante o la Sociedad Concesionaria.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en las Bases de Licitación. Con todo remítase a lo establecido en el artículo 33 del Reglamento de la Ley de Concesiones de Obras Públicas 150. Artículo 1.8.7 1. En el segundo párrafo de la página 56, se contempla la exclusión de las obligaciones del Concesionario el mantenimiento de la infraestructura bajo la tuición de Metro S.A. Por favor, determinar mediante un inventario, cuáles son los elementos de esa infraestructura a los que se hace referencia.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación. Con todo, téngase en consideración el Antecedente Informativo puesto a disposición por el MOP a los Licitantes y Grupos Licitantes, en los términos indicados en el ORD. N°1523 de fecha 26 de octubre de 2016.
+>
+> 151\. Artículo 1.8.7 2. En el mismo párrafo, también se menciona la exclusión de las obligaciones del Concesionario del costo de la iluminación de las aceras. Por favor, confirmar si esto significa que también se excluyen de las obligaciones del Concesionario los costos de mantenimiento y los costos del consumo de energía eléctrica.
+>
+> Respuesta:
+>
+> Remítase a la rectificación N°7 de la Circular Aclaratoria N°5.
+>
+> 152\. Artículo 1.8.7 3. Por último, se indica que “la Sociedad Concesionaria recibirá la infraestructura preexistente en el estado en que se encuentre en el momento de su entrega y será de su entera responsabilidad, cargo y costo, realizar las obras de mantenimiento de la infraestructura exigidas en los documentos que conforman el Contrato de Concesión. Se excluye de esta obligación, la infraestructura bajo la tuición de Metro S.A., así como el costo de iluminación de las aceras”. Desde el punto de vista de las pólizas de seguro, es complicado que las aseguradoras no excluyan de las coberturas los defectos preexistentes. Por favor, se solicita que se elimine o se modifique este requerimiento en el sentido de que los defectos preexistentes deban ser asumidos por el MOP y no por el Concesionario, dada la imposibilidad para este último de evitar cualquier deterioro de la infraestructura preexistente desde el momento de presentación de la oferta hasta el momento en que recibirá la infraestructura preexistente por parte del MOP (60 días desde la constitución de la Sociedad Concesionaria).
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.8.7 de las Bases de Licitación. Asimismo, respecto de la cobertura del Seguro de Catástrofe durante la Etapa de Construcción, se mantiene lo dispuesto en el artículo 1.8.16 letra a), modificado por Circular Aclaratoria Según este artículo, las expropiaciones serán las de los terrenos necesarios para realizar las obras, considerando las áreas que sean definidas en los Antecedentes de Expropiaciones elaborados por la Sociedad Concesionaria y aprobados por el Inspector Fiscal. Por favor confirmar si a la hora de la realización del Proyecto se podrán elegir las parcelas que más convenga expropiar para la realización de las obras, independientemente de las áreas marcadas para los piques de excavación en el documento Memoria Técnica, entregado durante la licitación.
+>
+> Respuesta:
+>
+> En relación a los terrenos a expropiar, remítase a lo establecido en el artículo 1.8.8 de las Bases de Licitación, en cuanto deberán ser expropiados los terrenos necesarios para la ejecución de las obras; con respecto a la expropiación de los terrenos necesarios para efectuar los piques señalados en el Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°569 de fecha 27 de abril de 2017, remítase a lo establecido en las rectificaciones N°6 de la Circular Aclaratoria N°3; N°9 de la Circular Aclaratoria N°5 y N°5 de la Circular Aclaratoria N°7. <!-- BL:1.7.6.1-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 37–39 · limpio -->
+
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 141:** 2\) Confirmar que, a fines del cálculo del VPIm, no suman los potenciales recaudos para vehículos infractores y para vehículos exentos (policía, ambulancias, etc.).
 >
 > Respuesta:
@@ -2069,9 +2204,9 @@ Saldo_FDOi:	Corresponde al saldo del Fondo al Desempeño Operacional (expresado 
 >
 > 581\. ENTREGA DE LOS TERRENOS A EXPROPIAR (Ref. Art. 1.8.8.3.)
 >
-> En base a lo establecido en el presente artículo, se solicita: 1) La previsión de un hito inferior a 18 meses para la entrega de parte de terrenos necesarios a la ejecución de la obra (Es. "[.. . ]en un plazo máximo de 12 (doce) meses para la entrega del 60%, 18 (dieciocho) meses para la entrega del 80% y de 21 (veintiún) meses para la entrega del 100% de dichos terrenos, contados desde la fecha en que hayan sido aprobados los Antecedentes de Expropiaciones. [ ... ]") 2) Confirmar que, en el caso de atraso en los tiempos de entrega de los tenenos necesarios para la ejecución de la obra, se otorgaran extensiones del periodo de construcción, las cuales implicarán automáticamente una igual extensión del periodo máximo de concesión, y el MOP compensará la Sociedad Concesionaria teniendo en cuenta de los eventuales incrementos de costos de construcción y de los costos financieros. <!-- BL:1.7.6.1-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 141 -->
+> En base a lo establecido en el presente artículo, se solicita: 1) La previsión de un hito inferior a 18 meses para la entrega de parte de terrenos necesarios a la ejecución de la obra (Es. "[.. . ]en un plazo máximo de 12 (doce) meses para la entrega del 60%, 18 (dieciocho) meses para la entrega del 80% y de 21 (veintiún) meses para la entrega del 100% de dichos terrenos, contados desde la fecha en que hayan sido aprobados los Antecedentes de Expropiaciones. [ ... ]") 2) Confirmar que, en el caso de atraso en los tiempos de entrega de los tenenos necesarios para la ejecución de la obra, se otorgaran extensiones del periodo de construcción, las cuales implicarán automáticamente una igual extensión del periodo máximo de concesión, y el MOP compensará la Sociedad Concesionaria teniendo en cuenta de los eventuales incrementos de costos de construcción y de los costos financieros. <!-- BL:1.7.6.1-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 141 -->
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 141:** 1\) Confirmar que el factor "IMi= Ingresos mensuales por recaudación de peajes o tarifas (expresados en UF) en el m es "i" de la Etapa de Explotación", haga referencia a los recaudos efectivos/reales da la Concesionaria en aquel mes, mas no a recaudos que se tiene derecho a cobrar en el mismo mes, pero todavía no devengados. <!-- AVO.D19.F0147 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 141 -->
+> **Circular aclaratoria N°8 (2017-05-15), pág. 141:** 1\) Confirmar que el factor "IMi= Ingresos mensuales por recaudación de peajes o tarifas (expresados en UF) en el m es "i" de la Etapa de Explotación", haga referencia a los recaudos efectivos/reales da la Concesionaria en aquel mes, mas no a recaudos que se tiene derecho a cobrar en el mismo mes, pero todavía no devengados. <!-- AVO.D19.F0148 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 141 -->
 
 ##### 1.7.6.2 PLAZO MÁXIMO DE LA CONCESIÓN
 
@@ -2222,7 +2357,7 @@ Con todo, de conformidad con lo dispuesto en el artículo 1.11.2.3 letra o) de l
 >
 > 328\. Artículo 1.8.1.2 Se señala que la(s) Garantía(s) de Explotación serán devuelta(s) dentro del plazo en que el Inspector Fiscal certifique que el Concesionario ha cumplido todas las obligaciones contraídas por el MOP. ¿Cuál es el plazo dentro del cual el Inspector Fiscal deberá realizar dicha certificación? Respuesta: Remítase a lo indicado en el artículo 1.8.1.2 de las Bases de Licitación.
 >
-> 329\. Artículo 1.8.1.2 En caso de tratarse de póliza de seguro, averiguar si aseguradores no tienen derechos de subrogación. Respuesta: dispuesto en el artículo 1.8.1.3 de las citadas Bases, en cuanto la póliza de seguro tendrá como asegurado al Director General de Obras Públicas.
+> 329\. Artículo 1.8.1.2 En caso de tratarse de póliza de seguro, averiguar si aseguradores no tienen derechos de subrogación. Respuesta: Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación. Con todo estese a lo dispuesto en el artículo 1.8.1.3 de las citadas Bases, en cuanto la póliza de seguro tendrá como asegurado al Director General de Obras Públicas.
 >
 > Se consulta el nivel de servicio que se requiere, ya que puede afectar de forma importante la inversión. Por ejemplo, si se exigen los niveles de servicio indicados en las BALI, supondría un recarpeteo completo de la infraestructura preexistente y una inversión inicial muy grande. Respuesta: Respecto a las obligaciones de la Sociedad Concesionaria relativa a la infraestructura preexistente, remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación.
 >
@@ -2526,16 +2661,6 @@ z) Cualesquiera otras establecidas por las Bases de Licitación. <!-- BL:1.8.2-i
 - **[c2] Circular aclaratoria N°7 (2017-04-26), pág. 3 agregó el párrafo 15.** El texto anterior está en la instrucción de la circular.
   - *Instrucción de la circular:* «4\. En 1.8.2 "DEL INSPECTOR FISCAL", previamente modificado por Circular Aclaratoria N°3, se rectifica el tercer párrafo del artículo adicionando a continuación de la letra t) la siguiente letra t'):» <!-- BL:1.8.2-ins2 · vigente · Circular aclaratoria N°7 (2017-04-26) · pág. 3 -->
 
-#### 1.8.3 ATRIBUCIONES DEL DIRECTOR GENERAL DE OBRAS PÚBLICAS
-
-Durante la vigencia del contrato, el DGOP tendrá todas las facultades y atribuciones que conforme al ordenamiento jurídico le correspondan, teniendo, a lo menos, las siguientes funciones y atribuciones: a) Recomendar al Ministro de Obras Públicas las autorizaciones que correspondan, según las solicitudes planteadas por la Sociedad Concesionaria. b) Otorgar a la Sociedad Concesionaria autorización expresa para la modificación de los estatutos de la sociedad, para enajenar y gravar bienes y derechos, según lo establecido en el artículo 15 de la Ley de Concesiones, y para otros actos que establezcan las presentes Bases de Licitación. c) Proponer al Ministro de Obras Públicas las modificaciones al contrato que sean necesarias por razones de interés público, conforme al inciso tercero del artículo 19 de la Ley de Concesiones, así como las indemnizaciones o compensaciones que procedan en caso de perjuicio. d) Proponer al Ministro de Obras Públicas la aceptación o rechazo de la revisión del sistema tarifario, de su fórmula de ajuste o del plazo de concesión por causas sobrevinientes que así lo justifiquen. e) Proponer al Ministro de Obras Públicas los convenios a que se refiere el artículo 20 de la Ley de Concesiones. f) Autorizar las Puestas en Servicio Provisoria y Definitiva de las obras. g) Poner término a la Puesta en Servicio Provisoria, cuando procediere. <!-- BL:1.8.3-i1 · vigente · Bases licitacion · págs. 54–55 -->
-
-h) Informar acerca de las controversias que hayan sido sometidas a la Comisión Arbitral, a los acreedores que lo soliciten y que tengan constituida a su favor la prenda sin desplazamiento a que se refiere el artículo 1.7.8 de las presentes Bases de Licitación. <!-- BL:1.8.3-i2 · vigente · Bases licitacion · pág. 55 -->
-
-i) Aprobar las multas propuestas por el Inspector Fiscal, según lo dispuesto en el artículo 1.8.11 de las presentes Bases de Licitación, toda vez que el Concesionario incurra en alguna de las infracciones establecidas en el Contrato de Concesión en cuanto proceda. <!-- BL:1.8.3-i3 · vigente · Bases licitacion · pág. 55 -->
-
-j) En general, tendrá todas las facultades y atribuciones que le correspondan como parte del Contrato de Concesión. <!-- BL:1.8.3-i4 · vigente · Bases licitacion · pág. 55 -->
-
 **Otros actos sobre este artículo**
 
 > **Decreto adjudicacion N°126 (2017-11-15), págs. 31–33:** 27\. La Dirección General de Obras Públicas será el servicio del Ministerio de Obras Públicas que fiscalizará el Contrato de Concesión en sus diversos aspectos y etapas.
@@ -2551,6 +2676,20 @@ j) En general, tendrá todas las facultades y atribuciones que le correspondan c
 > Nº de Proceso: 11363167.- RODRIGO URZUA ALVAREZ Jefe División de Desarrollo y Licitación de Proyectos Coordinación de Concesiones de Obras Públicas EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obras Públicas CONTRALORÍA GENERAL DE LA REPÚBLICA DIVISIÓN DE INFRAESTRUCTURA Y REGULACIÓN MFP GRS CURSA CON ALCANCE EL DECRETO N°126, DE 2017, DEL MINISTERIO DE OBRAS PÚBLICAS.
 >
 > CONTRALORÍA GENERAL DE LA REPÚBLICA REGIÓN 130 SANTIAGO, 26 MAR 2018 N°8.142 2130201803268142 La Contraloría General ha dado curso al instrumento del rubro, que adjudica el contrato de concesión para la ejecución, reparación, conservación y explotación de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", pero cumple con manifestar, respecto a la ecuación contenida en el numeral 20, acápite "Derechos", literal iii), del acto administrativo en estudio, que la expresión definida como "Año calendario de explotación contabilizado desde el 1º de enero del año de la Puesta en Servicio Provisoria de las Obras" debe entenderse conforme a lo indicado en el artículo 1.14.4 "Tarifa Base Máxima, Tarifa Máxima por Tipo de Vehículo y Fórmula de Reajuste Tarifario" de las bases de licitación, en cuanto corresponde a "t" y no como allí se indica. <!-- AVO.D22.F0057 · vigente · Decreto adjudicacion N°126 (2017-11-15) · págs. 31–33 · limpio -->
+
+> **Decreto supremo N°107 (2023-06-20), págs. 7–9:** 16° Que para efectos de formalizar lo señalado en los considerandos precedentes, una vez definidos los aspectos técnicos y económicos respecto a la materia, mediante Oficio Ord. N°4950, de fecha 7 de marzo de 2023, el Inspector Fiscal informó al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, que: (i) el presupuesto que tuvo en consideración la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social al emitir su informe adjunto al Oficio Ord. N°050/111, de fecha 11 de mayo de 2016, que contiene el análisis del proyecto "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", se incrementaría en un 3,64% al incorporar las modificaciones descritas en los considerandos 7° a 15° del presente decreto supremo, por lo que se cumple con mantener la rentabilidad social requerida y con lo dispuesto en el N°2 del Oficio Circular N°12, de fecha 5 de julio de 2022, del Ministro de Hacienda; y (ii) la ejecución de las obras descritas en los considerandos 7° a 15° del presente decreto supremo deberá ser realizada en conjunto con las restantes obras del contrato de concesión en forma integrada, lo cual impacta en los plazos de construcción originalmente previstos para las obras contempladas en las Bases de Licitación, conforme se detalla en la minuta adjunta al citado Oficio Ord. N°4950.
+>
+> 19° Que el Inspector Fiscal, a través de su Oficio Ord. N°4962, de fecha 16 de marzo de 2023, informó formalmente al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas su opinión favorable con respecto a las modificaciones detalladas en su Oficio Ord. N°4952, de fecha 8 de marzo de 2023, en los términos, plazos, condiciones y valorizaciones allí indicados. En virtud de lo anterior, el Inspector Fiscal recomendó la dictación del acto administrativo correspondiente en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento, atendidas las razones de interés público expuestas en el citado Oficio Ord. N°4962, de fecha 16 de marzo de 2023. <!-- AVO.D24.F0021 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 7–9 · limpio -->
+
+#### 1.8.3 ATRIBUCIONES DEL DIRECTOR GENERAL DE OBRAS PÚBLICAS
+
+Durante la vigencia del contrato, el DGOP tendrá todas las facultades y atribuciones que conforme al ordenamiento jurídico le correspondan, teniendo, a lo menos, las siguientes funciones y atribuciones: a) Recomendar al Ministro de Obras Públicas las autorizaciones que correspondan, según las solicitudes planteadas por la Sociedad Concesionaria. b) Otorgar a la Sociedad Concesionaria autorización expresa para la modificación de los estatutos de la sociedad, para enajenar y gravar bienes y derechos, según lo establecido en el artículo 15 de la Ley de Concesiones, y para otros actos que establezcan las presentes Bases de Licitación. c) Proponer al Ministro de Obras Públicas las modificaciones al contrato que sean necesarias por razones de interés público, conforme al inciso tercero del artículo 19 de la Ley de Concesiones, así como las indemnizaciones o compensaciones que procedan en caso de perjuicio. d) Proponer al Ministro de Obras Públicas la aceptación o rechazo de la revisión del sistema tarifario, de su fórmula de ajuste o del plazo de concesión por causas sobrevinientes que así lo justifiquen. e) Proponer al Ministro de Obras Públicas los convenios a que se refiere el artículo 20 de la Ley de Concesiones. f) Autorizar las Puestas en Servicio Provisoria y Definitiva de las obras. g) Poner término a la Puesta en Servicio Provisoria, cuando procediere. <!-- BL:1.8.3-i1 · vigente · Bases licitacion · págs. 54–55 -->
+
+h) Informar acerca de las controversias que hayan sido sometidas a la Comisión Arbitral, a los acreedores que lo soliciten y que tengan constituida a su favor la prenda sin desplazamiento a que se refiere el artículo 1.7.8 de las presentes Bases de Licitación. <!-- BL:1.8.3-i2 · vigente · Bases licitacion · pág. 55 -->
+
+i) Aprobar las multas propuestas por el Inspector Fiscal, según lo dispuesto en el artículo 1.8.11 de las presentes Bases de Licitación, toda vez que el Concesionario incurra en alguna de las infracciones establecidas en el Contrato de Concesión en cuanto proceda. <!-- BL:1.8.3-i3 · vigente · Bases licitacion · pág. 55 -->
+
+j) En general, tendrá todas las facultades y atribuciones que le correspondan como parte del Contrato de Concesión. <!-- BL:1.8.3-i4 · vigente · Bases licitacion · pág. 55 -->
 
 #### 1.8.4 RECURSOS
 
@@ -2730,38 +2869,6 @@ Una vez aprobada la Puesta en Servicio Provisoria de las obras, según lo señal
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 10–12:** 32\. En el Artículo 1.8.7, en relación con las obras existentes, se solicita aclaración respecto de cuál será el régimen de responsabilidad legal que se le aplicará a la Concesionaria, en particular respecto de las Líneas del Metro, que no dejarán de funcionar. Entendemos que la Concesionaria no será responsable en ningún caso de los defectos o desperfectos que puedan aparecer durante la vigencia del Contrato de Concesión en las Líneas de Metro cercanas, siempre que haya realizado diligentemente las medidas preventivas y/u obras exigidas por el MOP en los Antecedentes Referenciales y/o las BALI. Se solicita confirmar este entendimiento.
->
-> 33\. En el Artículo 1.8.7 de las BALI, se indica que se excluye a la Concesionaria de la obligación de realizar las obras de mantenimiento de la infraestructura preexistente bajo tuición de Metro S.A., pero no se excluyen de esta obligación las obras nuevas a ejecutar por parte de la Concesionaria en relación a dicha infraestructura. Dado lo anterior, se solicita confirmar si la Concesionaria será la que se deberá hacer cargo de la conservación y mantenimiento de las estructuras nuevas a ejecutar en relación a Metro S.A. referentes a la ventilación, la Plaza Egaña y la estructura de continuidad en Avenida El Valle en la Etapa de Explotación.
->
-> Respuesta:
->
-> No se confirma. Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación y al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
->
-> 34\. En el Artículo 1.8.7 de las BALI, en lo relativo a la infraestructura preexistente, se solicita que en caso de retardo del MOP en la entrega de la misma se contemple un aumento del plazo de construcción y de Concesión y una compensación económica que cubra los costes asociados a dicho retraso, para restablecer el equilibrio económico del contrato, toda vez que es responsabilidad del MOP la entrega de dichas infraestructuras.
->
-> Respuesta:
->
-> Se mantiene lo dispuesto en el artículo 1.8.7 de las Bases de Licitación. 35. En el Artículo 1.8.7 se solicita aclarar que el riesgo de deterioro o pérdida de la infraestructura preexistente en el periodo de tiempo que medie entre la presentación de la Oferta y la entrega efectiva de la misma a la Concesionaria, no será de cargo de esta última por lo que deberá ser compensada en caso de que sufra algún daño.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, en especial su tercer párrafo.
->
-> 36\. Artículo 1.8.7.1, último párrafo. En relación con la conectividad e interconexión con el proyecto “Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales” (AVO I).
->
-> (a) ¿Qué sucede si se finaliza la interconexión con la Sección I, pero el proyecto “Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales” no ha sido completado? (b) ¿Qué sucede si quien no facilita la realización de la ejecución e impone cualquier tipo de entorpecimiento es la concesionaria del proyecto con el que se pretende conectar? (c) ¿Se prevé algún tipo de mediación o actuación por parte del MOP? Respuesta:
->
-> En relación a la consulta (a), remítase a las rectificaciones N°17 y N°23 de la Circular Aclaratoria N°5. Con respecto a las consultas (b) y (c), a título informativo se puede indicar que esta materia se encuentra considerada en el contrato de concesión “Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales”.
->
-> 37\. Artículo 1.8.7.1, último párrafo. En el Artículo 1.8.7.1, último párrafo, referido a la construcción de nuevos accesos y conexiones con la obra concesionada, se solicita eliminar la frase, “sin derecho a indemnización ni compensación alguna”, ya que expone a la Concesionaria a soportar daños y riesgos no determinados cuya compensación debería poder solicitarse al MOP o, en último caso, quedar regulada por las disposiciones generales sobre la materia (como el Artículo 19 de la Ley de Concesiones de Obras Públicas).
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.8.7.1 de las Bases de Licitación.
->
-> 38\. En el Artículo 1.8.8 de las BALI, en lo relativo a los Terrenos Necesarios Para Ejecutar las Obras, en relación con lo dispuesto en el Artículo 39 de la Ley de Concesiones de Obras Públicas y en el Artículo 96 del Reglamento de Concesiones de Obras Públicas, y atendido a que es posible que existan otros organismos del Estado, competentes en la administración o propiedad de los bienes inmuebles requeridos por las obras, los cuales deberían ser incorporados a la Concesión, a través de un convenio de mandato suscrito entre el MOP y el mencionado organismo, se solicita aclarar cuál será el procedimiento previsto para estos casos y cuáles serán las funciones u obligaciones de la Concesionaria en caso que se deban suscribir los mencionados acuerdos. <!-- BL:1.8.7-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 10–12 -->
-
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 83–84:** 333\. Artículo 1.8.7 Por favor confirmar que la Concesionaria tendrá uso y goce de tales bienes durante toda la vigencia de la concesión. Respuesta: Remítase a lo establecido en los artículos 1.3 modificado por la Circular Aclaratoria N°5, en particular su último párrafo y 1.8.7, ambos de las Bases de Licitación. Con todo, tener en consideración el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión.
 >
 > 334\. Artículo 1.8.7 Por favor confirmar que la Concesionaria pagará impuesto territorial sobre infraestructura preexistente y entregada a la Concesionaria en uso y goce. Respuesta: Remítase a lo indicado en el artículo 1.7.7.1 de las Bases de Licitación.
@@ -2794,7 +2901,7 @@ Una vez aprobada la Puesta en Servicio Provisoria de las obras, según lo señal
 >
 > Remítase a lo establecido en los artículos 1.5 y 1.8.7 de las Bases de Licitación.
 >
-> 340\. Artículo 1.8.7.1 Agradeceremos confirmar que este Artículo no impide la posibilidad al Concesionario de pedir una compensación por la pérdida de ingresos en caso que las obras mencionadas en ésta Artículo afecten negativamente los ingresos del Concesionario. <!-- BL:1.8.7-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 83–84 -->
+> 340\. Artículo 1.8.7.1 Agradeceremos confirmar que este Artículo no impide la posibilidad al Concesionario de pedir una compensación por la pérdida de ingresos en caso que las obras mencionadas en ésta Artículo afecten negativamente los ingresos del Concesionario. <!-- BL:1.8.7-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 83–84 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 137–140:** Respuesta:
 >
@@ -2868,7 +2975,7 @@ Una vez aprobada la Puesta en Servicio Provisoria de las obras, según lo señal
 >
 > 574\. ¿Será responsabilidad de la concesionaria el retiro de elementos que bloqueen la circulación vehicular en la vialidad superficial durante la fase de construcción? En ese caso, ¿qué equipamiento se debe considerar? De acuerdo a lo indicado en 1.8.7, el Plan de mantenimiento de la infraestructura preexistente que la Sociedad Concesionaria deberá someter a aprobación del Inspector Fiscal, deberá asegurar las condiciones de operatividad y transitabilidad tanto vehicular como peatonal. En el plan quedará definido el equipamiento para lograr dicho objetivo.
 >
-> 575\. En caso que sea responsabilidad de la Sociedad Concesionaria el traslado de vehículos siniestrados en la vialidad superficial durante la fase de construcción, indicar a qué lugar deberán ser estos trasladados. <!-- BL:1.8.7-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 137–140 · limpio -->
+> 575\. En caso que sea responsabilidad de la Sociedad Concesionaria el traslado de vehículos siniestrados en la vialidad superficial durante la fase de construcción, indicar a qué lugar deberán ser estos trasladados. <!-- BL:1.8.7-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 137–140 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 140–141:** Respuesta:
 >
@@ -2894,7 +3001,7 @@ Una vez aprobada la Puesta en Servicio Provisoria de las obras, según lo señal
 >
 > 580\. CALCULO DE VPIm (Ref. Art.1.7.6.1.)
 >
-> Relativamente al cálculo de VPim, se solicita: <!-- BL:1.8.7-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 140–141 · limpio -->
+> Relativamente al cálculo de VPim, se solicita: <!-- BL:1.8.7-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 140–141 · limpio -->
 
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 5:** 8\. De acuerdo a lo establecido en el artículo 1.8.7 de las Bases de Licitación, el MOP entregará al Concesionario la infraestructura preexistente que se encuentre en la Faja Fiscal señalada en dicho artículo, en la cual se deberán ejecutar las obras mínimas definidas en las citadas Bases de Licitación. La Sociedad Concesionaria recibirá la infraestructura preexistente en el estado en que se encuentre en el momento de su entrega y será de su entera responsabilidad, cargo y costo, realizar las obras de mantenimiento de la infraestructura exigidas en los documentos que conforman el Contrato de Concesión. Se excluye de esta obligación, la infraestructura bajo la tuición de Metro S.A., así como los costos de consumo eléctrico para la iluminación de las aceras y los costos de operación y mantención de los semáforos y de las cámaras de supervisión del uso de vías exclusivas, los que no formarán parte del contrato de concesión. <!-- AVO.D21.F0011 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 5 -->
 
@@ -3021,6 +3128,10 @@ Será responsabilidad de la Sociedad Concesionaria la ejecución del replanteo d
 >
 > 44\. Artículo 1.8.9 Se solicita confirmar que en el evento que el monto requerido para las expropiaciones y adquisiciones de terrenos sea superior a UF 1.540.000, será el MOP quién aportará directamente estos recursos, sin que se requiera ningún pago de la Concesionaria para estos efectos. <!-- BL:1.8.8.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 12–13 · limpio -->
 
+> **Circular aclaratoria N°8 (2017-05-15), pág. 66:** 1\. Se indica que, "para las calzadas expresas, el trazado subterráneo se emplaza principalmente por la faja pública actualmente disponible, en forma independiente a que el ancho dispuesto en el PRMS no esté totalmente consolidado".
+>
+> Se solicita confirmar que, en caso de necesidad de expropiación adicional a la contemplada en la información referencial, cualquier sobrecoste derivado de dicha expropiación será reembolsado al Concesionario. <!-- AVO.D19.F0085 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 66 -->
+
 ##### 1.8.8.3 ENTREGA DE LOS TERRENOS A EXPROPIAR
 
 *Modificado por Circular aclaratoria N°5 (2017-02-27).*
@@ -3054,11 +3165,11 @@ El incumplimiento de los plazos o de cualquiera de las obligaciones establecidas
 - **[c1] Circular aclaratoria N°5 (2017-02-27), pág. 70 corrigió el párrafo 1.** «—» → «Será requisito para la entrega de los terrenos en dichos plazos que, al menos, 60 (sesenta) días antes del plazo de entrega para el 80% de los terrenos, se haya obtenido la RCA favorable del EIA del Proyecto; en caso que dicha RCA se hubiese obtenido con posterioridad al plazo antes indicado, la entrega del 80% y 100% de los terrenos, se efectuará en un plazo máximo de 3 (tres) y 6 (seis) meses respectivamente, contados desde la fecha de obtención del RCA favorable del EIA del Proyecto».
 - **[c2] Circular aclaratoria N°5 (2017-02-27), pág. 70 corrigió el párrafo 2.** El texto anterior está en la instrucción de la circular.
 - **[c3] Circular aclaratoria N°5 (2017-02-27), págs. 71–72 corrigió el párrafo 8.** El texto anterior está en la instrucción de la circular.
-  - *Instrucción de la circular:* «8\. En 1.8.8.3 “ENTREGA DE LOS TERRENOS A EXPROPIAR”, se rectifica el artículo de la siguiente manera: • En el primer párrafo donde dice: “...según el procedimiento indicado en el artículo 1.9.1.2 de las presentes Bases de Licitación.” debe decir: “...según el procedimiento indicado en el artículo 1.9.1.2 de las presentes Bases de Licitación. Será requisito para la entrega de los terrenos en dichos plazos que, al menos, 60 (sesenta) días antes del plazo de entrega para el 80% de los terrenos, se haya obtenido la RCA favorable del EIA del Proyecto; en caso que dicha RCA se hubiese obtenido con posterioridad al plazo antes indicado, la entrega del 80% y 100% de los terrenos, se efectuará en un plazo máximo de 3 (tres) y 6 (seis) meses respectivamente, contados desde la fecha de obtención del RCA favorable del EIA del Proyecto.” • En el segundo párrafo donde dice: “...procedimiento indicado en el undécimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación, que la Sociedad Concesionaria deberá elaborar conforme a lo establecido en el artículo 2.2.2.22 de las presentes Bases de Licitación.” “...procedimiento indicado en el undécimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación, que la Sociedad Concesionaria deberá elaborar conforme a lo establecido en el artículo 2.2.2.22 de las presentes Bases de Licitación. En caso que los proyectos asociados a estos terrenos, requieran ser sometidos al SEIA, será requisito para la entrega de éstos en dicho plazo, que se haya(n) obtenido(s) la(s) respectiva(s) RCA(s) favorable(s), al menos, 60 (sesenta) días antes del plazo de 18 (dieciocho) meses antes señalado; si la(s) RCA(s) favorable(s) se hubiese(n) obtenido(s) con posterioridad, el plazo de entrega será de 4 (cuatro) meses contados desde la respectiva RCA." • En el octavo párrafo donde dice: "...a los lugares de depósito que éste le señale. Todas las labores de desmantelamiento y traslado de los bienes serán de entero cargo, costo y responsabilidad de la Sociedad Concesionaria." debe decir: "... a los lugares de depósito que éste le señale. En casos justificados y a petición de la Sociedad Concesionaria, el plazo señalado anteriormente podrá ser ampliado por el Inspector Fiscal hasta en 30 (treinta) días. Todas las labores de desmantelamiento y traslado de los bienes serán de entero cargo, costo y responsabilidad de la Sociedad Concesionaria."» <!-- BL:1.8.8.3-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 6–7 -->
+  - *Instrucción de la circular:* «8\. En 1.8.8.3 “ENTREGA DE LOS TERRENOS A EXPROPIAR”, se rectifica el artículo de la siguiente manera: • En el primer párrafo donde dice: “...según el procedimiento indicado en el artículo 1.9.1.2 de las presentes Bases de Licitación.” debe decir: “...según el procedimiento indicado en el artículo 1.9.1.2 de las presentes Bases de Licitación. Será requisito para la entrega de los terrenos en dichos plazos que, al menos, 60 (sesenta) días antes del plazo de entrega para el 80% de los terrenos, se haya obtenido la RCA favorable del EIA del Proyecto; en caso que dicha RCA se hubiese obtenido con posterioridad al plazo antes indicado, la entrega del 80% y 100% de los terrenos, se efectuará en un plazo máximo de 3 (tres) y 6 (seis) meses respectivamente, contados desde la fecha de obtención del RCA favorable del EIA del Proyecto.” • En el segundo párrafo donde dice: “...procedimiento indicado en el undécimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación, que la Sociedad Concesionaria deberá elaborar conforme a lo establecido en el artículo 2.2.2.22 de las presentes Bases de Licitación.” debe decir: “...procedimiento indicado en el undécimo párrafo del artículo 1.9.1.2 de las presentes Bases de Licitación, que la Sociedad Concesionaria deberá elaborar conforme a lo establecido en el artículo 2.2.2.22 de las presentes Bases de Licitación. En caso que los proyectos asociados a estos terrenos, requieran ser sometidos al SEIA, será requisito para la entrega de éstos en dicho plazo, que se haya(n) obtenido(s) la(s) respectiva(s) RCA(s) favorable(s), al menos, 60 (sesenta) días antes del plazo de 18 (dieciocho) meses antes señalado; si la(s) RCA(s) favorable(s) se hubiese(n) obtenido(s) con posterioridad, el plazo de entrega será de 4 (cuatro) meses contados desde la respectiva RCA." • En el octavo párrafo donde dice: "...a los lugares de depósito que éste le señale. Todas las labores de desmantelamiento y traslado de los bienes serán de entero cargo, costo y responsabilidad de la Sociedad Concesionaria." debe decir: "... a los lugares de depósito que éste le señale. En casos justificados y a petición de la Sociedad Concesionaria, el plazo señalado anteriormente podrá ser ampliado por el Inspector Fiscal hasta en 30 (treinta) días. Todas las labores de desmantelamiento y traslado de los bienes serán de entero cargo, costo y responsabilidad de la Sociedad Concesionaria."» <!-- BL:1.8.8.3-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 6–7 -->
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 39:** 154\. Artículo 1.8.8.3 1. Según este artículo, los terrenos serán entregados en un plazo máximo de 18 meses para el 80% de los terrenos y de 21 meses para el 100%, a contar desde la aprobación de los Antecedentes de Expropiaciones. Teniendo en cuenta que la mayoría de los terrenos a expropiar se encuentran en la zona de la conexión con AVO 1, área donde se deberían realizar los primeros trabajos, se solicita establecer un plazo diferenciado para la entrega de los terrenos de dicha zona de doce (12) meses a partir de la aprobación de los Antecedentes de Expropiación.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 39–40:** 154\. Artículo 1.8.8.3 1. Según este artículo, los terrenos serán entregados en un plazo máximo de 18 meses para el 80% de los terrenos y de 21 meses para el 100%, a contar desde la aprobación de los Antecedentes de Expropiaciones. Teniendo en cuenta que la mayoría de los terrenos a expropiar se encuentran en la zona de la conexión con AVO 1, área donde se deberían realizar los primeros trabajos, se solicita establecer un plazo diferenciado para la entrega de los terrenos de dicha zona de doce (12) meses a partir de la aprobación de los Antecedentes de Expropiación.
 >
 > Respuesta:
 >
@@ -3076,7 +3187,9 @@ El incumplimiento de los plazos o de cualquiera de las obligaciones establecidas
 >
 > No se confirma. Remítase a lo establecido en el artículo 1.8.8.3 de las Bases de Licitación, en especial su tercer párrafo.
 >
-> 157\. Artículo 1.8.8.3 4. Incorporación de un plazo máximo de retraso en la entrega de terrenos por parte del MOP, de tal forma que su incumplimiento otorgue al Concesionario el derecho a obtener la extinción de la concesión y a solicitar una indemnización conforme al artículo 1.11.2.7, incluyendo los costes de ruptura de los instrumentos de cobertura de riesgos financieros. <!-- BL:1.8.8.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 39 -->
+> 157\. Artículo 1.8.8.3 4. Incorporación de un plazo máximo de retraso en la entrega de terrenos por parte del MOP, de tal forma que su incumplimiento otorgue al Concesionario el derecho a obtener la extinción de la concesión y a solicitar una indemnización conforme al artículo 1.11.2.7, incluyendo los costes de ruptura de los instrumentos de cobertura de riesgos financieros.
+>
+> Se mantiene lo establecido en los artículos 1.8.8.3 y 1.11.2, modificados por Circular Aclaratoria N°5; y 1.11.2.7, todos de las Bases de Licitación. <!-- BL:1.8.8.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 39–40 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 40–41:** 5\. En la página 62, párrafo segundo se indica que “La falta de individualización de los lotes que serán entregados, no invalidará en caso alguno y en ningún sentido la notificación a la Sociedad Concesionaria”. Al respecto, proponemos modificar la redacción en el sentido de que debe ser obligación del Inspector Fiscal, singularizar los lotes entregados, dado el plano regulador de Santiago, por lo que la redacción debería quedar: “El Inspector Fiscal deberá singularizar los lotes que serán entregados en la notificación a la Sociedad Concesionaria, para efectos de que ésta pueda realizar ingreso a los mismos, por lo que la falta de individualización de los mismos invalidará la notificación a la Sociedad Concesionaria.”
 >
@@ -3094,11 +3207,55 @@ El incumplimiento de los plazos o de cualquiera de las obligaciones establecidas
 >
 > Respuesta:
 >
+> Remítase a lo establecido en el artículo 1.8.12, en cuanto los equipos de pesaje móviles, deben ser instalados en sectores especialmente habilitados, independientes de la calzada, de manera de no alterar el normal funcionamiento del tránsito de la vía, en cuanto a fluidez, velocidad, continuidad y seguridad en el flujo vehicular y a lo establecido en el D.S. MOP N°158 de 1980 y en la Resolución N°1 de 1995 del Ministerio de Transportes y Telecomunicaciones y el “Instructivo de Pesaje Móvil en Rutas Concesionadas”.
+>
 > 2\. En el artículo se indica que el Concesionario podrá instalar equipos de pesaje móviles en sectores especialmente habilitados, independientes de las calzadas. Por otra parte, en la Memoria Técnica que se pone a disposición como parte de los Antecedentes Referenciales, se habla acerca de un Sistema de Pesaje Dinámico, sobre el que no se menciona nada en las Bases de Licitación. Entendemos que la disposición de dicho Sistema de Pesaje es opcional para el Concesionario y sólo se aceptará que sean equipos de pesaje móviles. Por favor, confirmar si es correcto nuestro entendimiento.
 >
-> Se confirma. <!-- BL:1.8.8.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 40–41 -->
+> Se confirma. <!-- BL:1.8.8.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 40–41 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 141:** 2\) No se confirma, remítase a lo indicado en el tercer párrafo del artículo 1.8.8.3 de las Bases de Licitación. <!-- BL:1.8.8.3-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 141 -->
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 75–77:** 295\. ¿Se encuentra aprobada por la municipalidad de Peñalolén la solución prevista respecto al Viaducto Oriente de Rotonda Grecia? Respuesta:
+>
+> Tener presente los antecedentes contenidos en el DVD N°8, entregado a título informativo a través de ORD. N°1523 de 26 de Octubre de 2016, los cuales en el capítulo 12 del Estudio Referencial de Impacto Ambiental, Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”, da cuenta de las actividades de Participación de la Comunidad y Acciones Previas, además de incluir en sus anexos, las Listas de Asistencias Mesas Técnicas.
+>
+> 296\. Respecto a los Bienes Fiscales, se ruega aclarar qué bienes existentes son susceptibles de ser declarados como recuperables.
+>
+> Remítase a lo establecido en el artículo 1.8.8.3 de las Bases de Licitación, en particular su octavo párrafo.
+>
+> Respecto a los lugares para construir los Depósitos de Bienes Fiscales indicados en el punto 2.3.2 de las Bases se ruega aclarar si estos lugares se deben disponer en terrenos expropiados y qué obras se deben realizar para el acopio y protección de los bienes fiscales.
+>
+> Respuesta:
+>
+> De conformidad a lo indicado en el artículo 2.3.2, la obligación de la Sociedad Concesionario es poner a disposición del MOP los depósitos y al término de la construcción, trasladar a las bodegas del MOP los bienes que se encuentren en tales depósitos Respecto a las obras para el acopio y protección, remítase a lo establecido en el segundo párrafo de dicho artículo, en cuanto las características de tales depósitos serán las necesarias para permitir un adecuado acopio y protección de los bienes.
+>
+> 298\. Se solicita indicar la Bodega del MOP a trasladar los bienes fiscales recuperables.
+>
+> Respuesta:
+>
+> La bodega del MOP que se encuentre disponible, será autorizada en su momento por el Inspector Fiscal.
+>
+> 299\. Artículo 2.3.1.23 Respecto al punto 2.3.1.23 de las Bases, se solicita confirma r que las luminarias a revisar, rehabilitar o reemplazar, en caso de ser afectadas por las obras, son las que se encuentran dentro del Área de Concesión Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación modificado por Circular Aclaratoria N°5, en particular su cuarto párrafo y su numeral ii) “Plan de Mantenimiento de la Infraestructura Preexistente”, así como la definición N°16 del artículo 1.2.2 de las citadas Bases.
+>
+> 300\. Art. 2.4.3.1.2 COMPONENTE 2: SISTEMA DE ILUMINACIÓN, Apartado a) (ES2) se especifica que al menos el 99,9 % de las exigencias para la funcionalidad de la iluminación en túneles y trincheras se cumplan, en cada zona especificada en al Sistema BIM, durante el mes "m" … Se entiende que estas zonas vendrán definidas en el Proyecto de Ingeniería Definitiva para cada uno de los tramos reflejados en la tabla 24 de las BALI. Esta tramificación será la que se recoja en el Sistema BIM. Se solicita información sobre los tramos y/o zonas que se utilizarán para determinar el coeficiente "E_{i,z,j}", y "n" en el análisis de este indicador. ¿se podría considerar los tramos o zonas, por hectómetros en trincheras de acceso y por hectómetros de túnel?.
+>
+> Remítase a lo establecido en el artículo 2.4.3.1.2 de las Bases de Licitación y su rectificación N°46 de la Circular Aclaratoria N°5, en cuanto las zonas L\_{20}, L\_{th}, L\_{tri}, L\_{i} y L\_{sal}, serán definidas en el Proyecto de Ingeniería de Detalle de Iluminación, las cuales deberán especificarse en el Sistema BIM. Cada zona precisada en el proyecto de ingeniería de detalle tendrá asociada una longitud. Sin embargo, la ecuación ILUT\_{m} se contabiliza por zona, por exigencia y por día. La exigencia está asociada a la zona. El total de zonas “n” también será definido por el Proyecto de Ingeniería de Detalle.
+>
+> 301\. Art. 2.4.3.1.3 COMPONENTE 3: SISTEMA DE VENTILACIÓN, Apartado a) (ES4) se especifica que al menos el 99,7 % de las exigencias para la funcionalidad del sistema de ventilación se cumpla, en los túneles y trincheras, durante el mes m … No está clara la tramificación, y coeficiente "n", que habrá que disponer para la medida y cálculo de este indicador, no está claro si será por túneles, trincheras, si es por hectómetros, etc. Se solicita información sobre los tramos y/o zonas que se utilizarán para determinar el coeficiente "E_{i,z,j}", y "n" en el análisis de este indicador. ¿Se podría considerar, la tramificación por zona de influencia de cada grupo de Ventiladores, tanto en trincheras de acceso como en los túneles?.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el Método de Constatación MC_4 indicado en el artículo 2.4.3.1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°7, en cuanto el registro de lecturas de las distintas variables consideradas, del Sistema de Medición de Concentraciones de Gases y Opacidad o su símil según se defina en el Proyecto de Ingeniería de Detalle respectivo aprobado por el Inspector Fiscal, mediciones que se efectuarán durante intervalos de 5 minutos, de conformidad a lo señalado en la Tabla N°28 de dicho artículo.
+>
+> 302\. Art. 2.4.3.1.4 COMPONENTE 4: ELEMENTOS DE SEGURIDAD, Apartado e) (ES7) especifica que al menos el 99,9 % de las exigencias de integridad y funcionalidad del sistema de contención se cumple en todos los hectómetros fijos especificados en el Sistema BIM, durante … ¿Los hectómetros fijos que se refiere el artículo, son hectómetros fijos del tramo, o son hectómetros de barrera instalada?.
+>
+> Respuesta:
+>
+> Remítase a la definición N°40 del artículo 1.2.2 de las Bases de Licitación, modificada por Circular Aclaratoria N°5.
+>
+> 303\. Art. 2.4.5.3 SERVICIO DE ATENCION AL CIUDADANO, Apartado h) (ES9) el indicados 19, que marca el porcentaje de disponibilidad del canal telefónico, en el mes. Si se considera el n° de días como unidad NDCT que determina el valor del indicador DCT, sin fracción o decimales, el fallo del sistema en un día del mes daría un valor del indicador del 96,6 % (&lt;98%) que arrojaría un nivel de incumplimiento del 0%, según Tabla n2 55. Con ello los tramos previstos en la Tabla N°55 (DCT: 2:99,5; 98,0 DCT&lt; 99,5; DCT &lt;98,8) no tendría aplicación. Se solicita información sobre la unidad de medida del indicador NDCT y los decimales que a utilizar. Para el análisis del indicador ¿Se podría medir en horas (NDCT y n)?. Por ejemplo: un fallo de 6 horas del canal telefónico, en un mes, sería NDCT=29,50, lo que sería un valor del indicador de 98,33, y según la tabla N°55 (98,0 DCT &lt; 99,5) arrojaría un nivel de cumplimiento de 98,33 %. <!-- BL:1.8.8.3-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 75–77 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 141:** 2\) No se confirma, remítase a lo indicado en el tercer párrafo del artículo 1.8.8.3 de las Bases de Licitación. <!-- BL:1.8.8.3-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 141 -->
 
 > **Decreto supremo N°107 (2023-06-20), págs. 9–11:** 2\. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que "Sociedad Concesionaria Américo Vespucio Oriente II S.A." deberá: (i) ejecutar las obras adicionales individualizadas en el Cuadro N°1 siguiente; y (ii) reparar, conservar y explotar la obra individualizada en el N°1 del Cuadro N°1 siguiente, que se ejecute en virtud de lo establecido en el presente Cuadro N°1 Obras adicionales N° Obra 1 Modificación del ramal de Salida Tobalaba Conexión Oriente (STO) e incorporación del nuevo ramal de Salida Tobalaba Conexión Norte (STN) 2 Modificación de la ubicación del corredor de transporte público, desde un corredor central hacia los costados derechos de Av. Américo Vespucio/Av. Ossa, entre Av. Príncipe de Gales y rotonda Grecia, lo que que implica la ampliación y mejoramiento del bandejón central existente con áreas verdes, además de ciclovías a nivel de calzada en los costados de dicho bandejón 3 Tratamiento especial de pavimentos de superficie, para reducción de velocidad vehicular y facilidad de desplazamiento peatonal, en 4 sectores 4 Nuevo Acceso Central semaforizado a Parque Los Presidentes, frente a calle A. Ríos Valdivia 5 Mejoramiento de cruce peatonal semaforizado existente en superficie, sector sur-poniente rotonda Grecia, para acceso norte al Parque Los Presidentes 6 Modificación geométrica entre Dm 12.700 y Dm 12.900, para no afectar el diseño del futuro Centro de Formación Técnica (CFT) ni cancha de fútbol Honorino Landa 2.1. Ejecución de las Obras La Sociedad Concesionaria deberá ejecutar la totalidad de las obras adicionales señaladas en el Cuadro N°1 del presente N°2, en conjunto con las restantes obras que forman parte del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", conforme a los Proyectos de Ingeniería de Detalle del contrato de concesión con las modificaciones a que se refiere el N°1 del presente decreto supremo, aprobados por el Inspector Fiscal, los cuales tienen carácter de indivisible.
 >
@@ -3108,7 +3265,7 @@ El incumplimiento de los plazos o de cualquiera de las obligaciones establecidas
 >
 > En el evento que el MOP no cumpla con los plazos de entrega de los terrenos expropiados, en los términos señalados en el párrafo precedente, éste compensará a la Sociedad Concesionaria otorgándole aumentos en los plazos máximos de construcción de las obras señaladas en el Cuadro N°1 del presente N°2 que se vean afectadas, igual al tiempo del atraso efectivo, lo que será formalizado mediante el acto administrativo correspondiente.
 >
-> 2.3. Cambios de servicios y modificación de canales cambios de servicios y canales que se requieran para la ejecución de las obras señaladas en el Cuadro N°1 del presente N°2, los que se regirán de acuerdo con lo establecido en los artículos 1.8.19, 1.8.20, 2.2.2.9 y 2.2.2.10 de las Bases de Licitación. Los montos que pague la Sociedad Concesionaria a los concesionarios, propietarios de los servicios, asociación de canalistas o contratistas, según sea el caso, por concepto de los cambios de servicios y canales que se requieran para la ejecución de las obras señaladas en el Cuadro N°1 del presente N°2, recibirán el tratamiento establecido en el artículo 1.8.19.2 de las Bases de Licitación.
+> 2.3. Cambios de servicios y modificación de canales La Sociedad Concesionaria deberá proyectar, tramitar, gestionar y ejecutar los cambios de servicios y canales que se requieran para la ejecución de las obras señaladas en el Cuadro N°1 del presente N°2, los que se regirán de acuerdo con lo establecido en los artículos 1.8.19, 1.8.20, 2.2.2.9 y 2.2.2.10 de las Bases de Licitación. Los montos que pague la Sociedad Concesionaria a los concesionarios, propietarios de los servicios, asociación de canalistas o contratistas, según sea el caso, por concepto de los cambios de servicios y canales que se requieran para la ejecución de las obras señaladas en el Cuadro N°1 del presente N°2, recibirán el tratamiento establecido en el artículo 1.8.19.2 de las Bases de Licitación.
 >
 > 2.4. Obligación de la Sociedad Concesionaria de entregar información al Inspector Fiscal La Sociedad Concesionaria deberá incorporar las obras señaladas en el Cuadro N°1 del presente N°2, en los informes que deba entregar al Inspector Fiscal de conformidad a lo establecido en el contrato de concesión.
 >
@@ -3367,7 +3524,9 @@ El incumplimiento del plazo o de cualquiera de las obligaciones establecidas en 
 >
 > CCi: Corresponderá al total de la inversión facturada al MOP en el mes "i" por el servicio de construcción que haya realizado la Sociedad Concesionaria, valorizados en UF. <!-- AVO.D16.F0064 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 22–24 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 71–72:** Remítase a lo establecido en los artículos 1.5, 1.5.5 letra A) Documento N°2, 1.8.19 y siguientes, todos de las Bases de Licitación. Con todo, remitirse a la información disponible en el Antecedente Referencial N°1 que ha sido puesto por el MOP a disposición de los Licitante y Grupos Licitantes en los términos señalados en el ORD.N°1312 de fecha 16 de agosto de 2016.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 71–72:** Respuesta:
+>
+> Remítase a lo establecido en los artículos 1.5, 1.5.5 letra A) Documento N°2, 1.8.19 y siguientes, todos de las Bases de Licitación. Con todo, remitirse a la información disponible en el Antecedente Referencial N°1 que ha sido puesto por el MOP a disposición de los Licitante y Grupos Licitantes en los términos señalados en el ORD.N°1312 de fecha 16 de agosto de 2016.
 >
 > 276\. No se entrega un Catastro de elementos de la Unidad Operativa de Control de Tránsito (UOCT) siendo que los semáforos están considerados dentro de la modificación de servicios. Favor aclarar si existe un catastro de este servicio y se aportarán más antecedentes para el Estudio de la Licitación.
 >
@@ -3399,7 +3558,7 @@ El incumplimiento del plazo o de cualquiera de las obligaciones establecidas en 
 >
 > 281\. Dada la indefinición de la Memoria del Estudio de Diseño Urbano y Territorial entregado mediante Oficio ORD. N°1313 del 9 de septiembre de 2016, se solicita definir el criterio o materialidad que tendrán las piezas de atravieso de la calzada en la zona de Plaza Egaña. <!-- BL:1.8.10.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 71–72 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 112–114:** d. De reingresarse el nuevo estudio de impacto ambiental en el SEIA. ¿Cuál será el tratamiento de los nuevos plazos requeridos, el aplazamiento del inicio de la construcción en función del tiempo adicional que tarde en obtenerse la nueva RCA(s)? Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 112–114:** c. En caso que el cambio sea sustancial: ¿deberá reingresarse al SEIA un nuevo estudio de impacto ambiental? d. De reingresarse el nuevo estudio de impacto ambiental en el SEIA. ¿Cuál será el tratamiento de los nuevos plazos requeridos, el aplazamiento del inicio de la construcción en función del tiempo adicional que tarde en obtenerse la nueva RCA(s)? Respuesta:
 >
 > Remítase a lo establecido en el artículo 1.8.10.1 de las Bases de Licitación, en particular sus párrafos primero y tercero y a las rectificaciones N°17 y N°8 de las Circulares Aclaratorias N°5 y N°7 respectivamente.
 >
@@ -3437,31 +3596,13 @@ El incumplimiento del plazo o de cualquiera de las obligaciones establecidas en 
 >
 > 474\. Artículo 1.11 En caso de que el MOP decida extinguir la concesión en forma anticipada, solicitamos aclarar cuál será el tratamiento de los subsidios devengados, en caso que el licitante haya optado por esta variable de licitación. Por ejemplo, si la extinción de la concesión es en el año 12 que sucederá con los subsidios devengados futuros. <!-- BL:1.8.10.1-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 112–114 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 121–122:** 499\. Se permite instalar la planta de hormigón? Se exige cumplir con algunos requisitos? Respuesta:
->
-> Remítase a lo dispuesto en el artículo 1.8.10.1 de las Bases de Licitación, en cuanto establece la obligación de la Sociedad Concesionaria de elaborar, a su entera responsabilidad, cargo y costo, el Estudio de Impacto Ambiental del proyecto y someterlo al SEIA y en particular su quinto párrafo.
->
-> 500\. Es necesario considerar el cálculo sísmico en la etapa de participación de licitación? Respuesta:
->
-> En el entendido que la consulta dice relación con los documentos de la Oferta, remítase al Documento N°7 del artículo 1.5.5 letra B de las Bases de Licitación, modificado mediante Circulares Aclaratorias N°3, 5 y 7.
->
-> 501\. En cuento al documento 7, En la base de licitación, se exige como la foto adjuntada: Documento N°7 "Estrategia de Trabajo" El Licitante o Grupo Licitante deberá presentar un documento denominado Estrategia de Trabajo, en el cual deberá describir los sistemas constructivos a emplear conforme a las consideraciones básicas contenidas en las presentes Bases de Licitación en cuanto a minimizar el impacto en superficie. Este documento deberá incluir, como mínimo, una memoria en que describa su estrategia, metodología y sistemas constructivos, incluyendo referencia a los planes de desvío que implementará, con el fin de procurar el mínimo de impacto en el entorno. Este Documento tiene carácter descriptivo y su propósito es evaluar técnicamente la comprensión del proyecto por parte de los Licitantes o Grupos Licitantes. Esta información deberá ser presentada en papel y formato digital en archivo PDF o compatible, versión 2010 o superior mediante CD/DVD.
->
-> Sin embargo, en la presentación del segundo taller sobre la modificaciones bases de licitación, dice lo siguiente:
->
-> Modificaciones Bases de Licitación Documentos en Oferta Técnica denominado Documento N°7 "Estrategia de Trabajo" se reemplaza por: 技术标中文件7的工作战略替换为, 文件7施工方法 "Documento N°7 "Metodología de Construcción"" - El Licitante deberá detallar el sistema y secuencias constructivas consideradas para cumplir con las restricciones de deformaciones máximas establecidas en las Bases de Licitación y en el Antecedentes Referencial N°2.
->
-> \- Se deberá incluir una declaración jurada, en idioma español, suscrita por representante legal del licitante, en la que declaren haber desarrollado la Metodología de Construcción, basados en modelos tridimensionales de interacción suelo-estructura, que den cuenta del cumplimiento de las restricciones de deformaciones máximas establecidas en las Bases de Licitación y en el Antecedentes Referencial N°2.
->
-> \- Podrá ser suscrito en Chile o en el extranjero (Notario Público/Ministro de fe competente según la legislación del país respectivo) 可以在智利签署或在国外签署 (根据相关国家法律规定在公证处/信用部门进行公证) Favor confirmar entre los documentos que forman parte de oferta técnica, se debe incluir un Programa del Medio Ambiente? Respuesta:
->
-> Remítase a las rectificaciones efectuadas al artículo 1.5.5. Documento N°7 mediante Circulares Aclaratorias N°3, 5 y 7 502. En el área de expropiación para los piques se permite instalar el campamento temporal y las instalaciones para la vida? En caso que sea posible, favor confirmar cuáles son los permisos relacionados y las entidades a parte de aprobación de MOP? Cuáles son los requisitos para el cerramiento y los carteles que tiene que instalar en los muros y el cerramiento? Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 122–123:** Respuesta:
 >
 > Remítase a lo dispuesto en el artículo 1.8.10.1 de las Bases de Licitación, en cuanto establece la obligación de la Sociedad Concesionaria de elaborar, a su entera responsabilidad, cargo y costo, el Estudio de Impacto Ambiental del proyecto y someterlo al SEIA.
 >
-> 503\. Cuáles son los requisitos para el agua para uso doméstico y el agua para el uso de construcción? Y Favor indicar las normas de la descarga de aguas residuales, y sus respectivas entidades para realizar la revisión? Respuesta: <!-- BL:1.8.10.1-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 121–122 · limpio -->
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 122–124:** Remítase a lo dispuesto en los artículos 1.5, 1.8.10.1, 2.7.1, todos de las Bases de Licitación y a lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a lo señalado en el artículo 7 de dicho documento.
+> 503\. Cuáles son los requisitos para el agua para uso doméstico y el agua para el uso de construcción? Y Favor indicar las normas de la descarga de aguas residuales, y sus respectivas entidades para realizar la revisión? Respuesta:
+>
+> Remítase a lo dispuesto en los artículos 1.5, 1.8.10.1, 2.7.1, todos de las Bases de Licitación y a lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a lo señalado en el artículo 7 de dicho documento.
 >
 > 504\. Se permite usar los materiales de acero de China? Los materiales que se utilizará para este proyecto en caso que sean importando de China, cuáles son los trámites tiene que hacer? Y los documentos para entregar? Cuáles son las entidades que relaciona con esta aprobación? Cuándo tiempo se demora desdé que los materiales lleguen a Chile (se refiere los tiempos que se demora para hacer la liquidación de aduana y terminación de la revisión de los entidades) para poder ser utilizado para la obra? Remítase a lo dispuesto en los artículos 1.5, 1.7.7.1 y 2.2.1 de las Bases de Licitación.
 >
@@ -3479,17 +3620,7 @@ El incumplimiento del plazo o de cualquiera de las obligaciones establecidas en 
 >
 > 509\. La Tabla N°2 del artículo 1.4.3 de las Bases de Licitación establece que los "Antecedentes de Ingeniería Básica" desarrollados por AMEC Cade Ingenieros Consultores Ltda. tienen carácter referencial.
 >
-> Sin embargo, el Ordinario N°1312, mediante el cual se daba traslado a los licitadores del DVD N°4, del que formaba parte la referida documentación, bajo el epígrafe "Estudio Anteproyecto AVO (Amec - Cade)", calificaba dicha documentación como antecedentes informativos.
->
-> Entendemos que la calificación establecida en el Ordinario actualiza la inicial de las BALI y tiene prelación sobre ésta, por lo que los "Antecedentes de Ingeniería Básica" desarrollados por AMEC Cade Ingenieros Consultores Ltda. han de considerarse como informativos y no referenciales, y por lo tanto han de ser eliminados del Anexo N°2, mediante el cual los licitantes aceptan los antecedentes referenciales. Favor confirmar.
->
-> El Antecedente Referencial N°1, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°1192 de 16 de agosto de 2016, contiene la Ingeniería Básica, la cual fue desarrollada por Amec - Cade. El Antecedente Informativo entregado mediante ORD. N°1312 de 09 de septiembre de 2016, contiene otras materias del estudio de Amec - Cade que no forman parte de los Antecedentes Referenciales señalados en el artículo 1.4.3 de las Bases de Licitación.
->
-> Por favor aclarar si en caso de haber cambios de servicios durante la etapa de explotación, éstos también podrán ser incorporados al valor del VPIm. Esto, considerando que la sumatoria de CSI en la fórmula de cálculo del VPIm considera un superíndice "d+m" que incluye tanto la etapa de construcción como la de explotación.
->
-> Respuesta:
->
-> Remítase a lo indicado en el artículo 1.7.6.1 de las Bases de Licitación, conforme al cual el valor de CS_t se refiere a los pagos “durante la construcción”, y que corresponde incorporar en el valor de VPI_m de acuerdo a lo indicado en el artículo 1.8.19 de las Bases de Licitación. <!-- BL:1.8.10.1-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 122–124 · limpio -->
+> Sin embargo, el Ordinario N°1312, mediante el cual se daba traslado a los licitadores del DVD N°4, del que formaba parte la referida documentación, bajo el epígrafe "Estudio Anteproyecto AVO (Amec - Cade)", calificaba dicha documentación como antecedentes informativos. <!-- BL:1.8.10.1-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 122–123 · limpio -->
 
 > **Publicacion diario oficial N°42.024 (2017-11-15), págs. 12–13:** vii) De conformidad con lo dispuesto en el artículo 1.8.10.1 de las Bases de Licitación, la Sociedad Concesionaria deberá elaborar a su entera responsabilidad, cargo y costo, el EIA del Proyecto. Adicionalmente, corresponderá a la Sociedad Concesionaria elaborar cualquier otro EIA o DIA necesario para la ejecución o desarrollo del Proyecto o las actividades relacionadas con la construcción u operación de la obra, de conformidad a la normativa ambiental vigente.
 >
@@ -3977,48 +4108,6 @@ El MOP otorgará como beneficio adicional a la Sociedad Concesionaria los montos
 >
 > Dada la importancia de los cambios de servicios, se solicita que en caso que la Empresa de Servicios no diere cumplimiento y el Concesionario se deba hacer cargo, el Concesionario sea compensado con un mayor plazo adicional (siempre que el Concesionario cumpla oportunamente con los trámites y plazos y la responsabilidad sea de un tercero). Respuesta: Se mantiene lo establecido en el artículo 1.18.19.1 de las Bases de Licitación. <!-- BL:1.8.12-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 86–87 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 148–149:** Respuesta:
->
-> Remítase a lo indicado en el segundo párrafo del artículo 1.8.12 de las Bases de Licitación, conforme al cual la instalación de equipos de pesajes móviles es facultativa. 600. Artículo 2.2.1 El texto dice que" ... ante el interés del Concesionario por innovar, éste deberá someter a la consideración del Inspector Fiscal". En el caso que el Concesionario presente una innovación, se solicita indicar los criterios de aceptación o rechazo de la propuesta. Se entiende que para cualquier rechazo por parte del Inspector Fiscal debe haber una justificación técnica que lo sustente.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 2.2.1 de las Bases de Licitación.
->
-> 601\. Artículo 2.2.2.2.5 El texto describe de forma general la estructura de transición entre AVO1 y AVO2 que constituye parte de este proyecto.
->
-> Se consulta confirmar que la ingeniería definitiva de la transición es responsabilidad del Concesionario. Por tanto el Concesionario es responsable de la metodología a utilizar siempre que se cumplan los requerimientos técnicos del Proyecto.
->
-> Respuesta:
->
-> Se confirma que la Sociedad Concesionaria es responsable de desarrollar la Ingeniería de Detalle de la Estructura de Transición, teniendo presente lo indicado en los artículos 2.2.2.2.3 y 2.2.2.2.5, y lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos del ORD. N°569 de 27 de abril de 2017.
->
-> 602\. Artículo 2.2.2.2.5 Se solicita confirmar que el diseño y la metodología de la estructura de transición del sector 1 es responsabilidad del Concesionario, considerando que en todo caso debe cumplirse con los estándares técnicos indicados en las Bases y el diseño geométrico de acuerdo a lo establecido en el Art. 2.2.2.3 de las Bases Respuesta:
->
-> Se confirma que la Sociedad Concesionaria es responsable de desarrollar la Ingeniería de Detalle de la Estructura de Transición, teniendo presente lo indicado en los artículos 2.2.2.2.3 y 2.2.2.2.5, y lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos del ORD. N°569 de 27 de abril de 2017.
->
-> El texto dice que se debe obtener previamente la aprobación de Metro. Se solicita indicar el procedimiento para la aprobación de Metro: persona de contacto, plazo de respuesta, plazo para formular observaciones o comentarios a la respuesta.
->
-> No debe quedar tan abierto cuando el riesgo del plazo es responsabilidad del Concesionario.
->
-> Respuesta:
->
-> Remítase a la rectificación N°13 y N°32 de la Circular Aclaratoria N°5.
->
-> 604\. Artículo 2.2.2.11 a) El texto dice que se deberán proyectar parques y áreas verdes continuos. El proyecto entregado en Ant. Referencial N°2 no lo considera, ni existe la posibilidad física por falta de espacio. Se solicita confirmar que no es posible y que se deberá dar cumplimiento a lo indicado en al Ant. Referencial N°2.
->
-> Respuesta:
->
-> De conformidad a lo dispuesto en el artículo 2.2.2.11 de las Bases de Licitación, la Sociedad Concesionaria deberá desarrollar proyectos de paisajismo y espacio público, en las distintas zonas que se señalan, todo de acuerdo a lo indicado en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD N°569 de 27 de abril de 2017.
->
-> 605\. Artículo 2.3.1.7 El texto dice que se debe delimitar el área de concesión mediante cierras perimetrales. Se solicita confirmar que no se requiere en este proyecto por su carácter urbano.
->
-> Respuesta:
->
-> No se confirma. Remítase a lo establecido en el artículo 2.3.1.7 de las Bases de Licitación.
->
-> 606\. Artículo 2.4.4.1 Solicitamos que se aumenten los tiempos de obstrucción de los factores de indisponibilidad FIA; FIM y FIB. Teniendo en cuenta el nivel de tráfico durante la fase operacional y la configuración física del túnel, que no dispone de carril de emergencia, consideramos que es imposible respetar el indicador [VIA], porcentaje mensual de disponibilidad de la vía. No es posible respetar los tiempos máximos de indisponibilidad de la vía que permitirían cumplir las exigencias de las componentes VIAk y VIAtot. Por ejemplo, siendo optimistas y considerando únicamente un número razonable de accidentes materiales y corporales, de acuerdo con el nivel de tráfico, y excluyendo al mismo tiempo cualquier otro evento que también implicaría el cierre de una vía (averías de vehículos, presencia anormal de objetos, averías de equipos, etc.), el valor de VIAk y VIAtot estaría por debajo de 95 y 97 respectivamente durante todo el año. De esta forma el valor de ISP se situaría por debajo de 0,84, provocando que el NSC anual caiga por debajo de 0,98. Por último, el CDO alcanzaría un valor de 20.000-25.000 UF anual, activando así dos posibles cláusulas de terminación del contrato, saldo FDO negativo durante dos años consecutivos y saldo FDO negativo en seis ocasiones a lo largo de la concesión. <!-- BL:1.8.12-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 148–149 · limpio -->
-
 #### 1.8.13 OCUPACIÓN, CIERRE, OBSTRUCCIÓN O DESVÍO DE LA VÍA CONCESIONADA
 
 En caso que se requiera otorgar permisos a municipalidades, organismos fiscales, empresas o particulares que necesiten hacer en la vía obras que exijan su ocupación o rotura, el MOP procederá a comunicar esta situación al Concesionario para que éste se pronuncie, en el plazo máximo de 30 (treinta) días, acerca de cuál es la mejor oportunidad para realizar los trabajos. El MOP, si es que procede, autorizará la ejecución de las obras teniendo en cuenta las recomendaciones del Concesionario en cuanto a la oportunidad para realizar las obras. No obstante lo anterior, el MOP podrá autorizar directamente los casos que califique como urgentes, informando a la Sociedad Concesionaria mediante anotación en el Libro correspondiente por parte del Inspector Fiscal. <!-- BL:1.8.13-i1 · vigente · Bases licitacion · pág. 105 -->
@@ -4033,39 +4122,11 @@ La Sociedad Concesionaria será la única responsable de todo daño o perjuicio,
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 105–106:** Respuesta:
->
-> Remítase al Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
->
-> 442\. En las BALI no se especifica de quién es la responsabilidad económica en caso de afectación al servicio del Metro, es decir, quién asume económicamente los costos en caso de paralización del servicio durante 15 días. El diseño es responsabilidad del Concesionario, sin embargo éste debe ser aprobado por el MOP, por lo que puede entenderse que este último acepta la responsabilidad.
->
-> Se solicita aclarar.
->
-> Respuesta:
->
-> Remítase a lo dispuesto en los artículos 62 N°2 del Reglamento de la Ley de Concesiones de Obras Concesiones y 1.8.14 de las Bases de Licitación; con todo téngase presente las rectificaciones N°11, 13 y 32 de la Circular Aclaratoria N°5 y N°3, N°4 y N°11 de la Circular Aclaratoria N°7.
->
-> 443\. El túnel de baja altura, para no expropiar afecta una ventilación actual de la línea de Metro. Se solicita indicar si la ingeniería de la modificación es realizada por el Concesionario o por Metro. En caso del primero, se requieren los diagramas de ventilación de Metro para poder diseñar correctamente.
->
-> Respuesta:
->
-> Remítase a lo indicado en los artículos 2.1 y 2.2.2.2.6 de las Bases de Licitación, y a lo indicado en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
->
-> En relación a los diagramas solicitados, remítase al Antecedente Informativo puesto a disposición de los Licitantes a través del ORD. N°1312 de 09 de septiembre de 2016 y a lo dispuesto en el artículo 1.5 de las Bases de Licitación.
->
-> 444\. Cuál es el primer punto de estacas, DM8+280 o DM8+278.5? modificado mediante rectificación N°2 de la Circular Aclaratoria N°5.
->
-> 445\. ¿Cuánto tiempo dura el período de construcción? De acuerdo con la cláusula 1.10.1 el punto a) al menos 45 días antes de la solicitud al DGOP señalada en la letra b) del presente artículo, la Sociedad Concesionaria solicitará al Inspector Fiscal un informe que acredite la ejecución de la totalidad de las obras y la operatividad de los servicios definidos en el artículo 1.10.9 de las presentes Bases de Licitación. Con lo anterior, le agradecería que nos indicara que el plazo de construcción será 87 meses o 87 meses menos 45 día? Respuesta: Remítase a lo establecido en el artículo 1.9 de las Bases de Licitación, en cuanto la Etapa de Construcción finaliza una vez autorizada la Puesta en Servicio Provisoria de las Obras, y a las rectificaciones N°17 de la Circular Aclaratoria N°5 y N°8 y N°9 de la Circular Aclaratoria N°7.
->
-> 446\. Favor confirmar si se puede ocupar suficiente área en el inicio y el final de AVO II más de 3 años? Respuesta: En el entendido que la consulta se refiere al área requerida para implementar los desvíos de tránsito en dichos sectores, remítase a lo dispuesto en los artículos 1.8.7, 1.9.2.8 y 2.2.2.8 de las Bases de Licitación, y a la Memoria Técnica que forma parte del Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
->
-> 447\. Si se permite trabajar 24 horas al día? Respuesta: Remítase a lo establecido en el artículo 1.8.10.1, en cuanto debe establecerse en el Estudio de Impacto Ambiental del Proyecto, y su respectiva Resolución de Calificación Ambiental favorable, así como eventuales Declaraciones de Impacto Ambiental y/o Estudios de Impacto Ambiental, los horarios de trabajo, y a lo indicado en el artículo 2.7.1.2, ambos de las Bases de Licitación. Con todo, téngase presente lo establecido en el artículo 1.9.2.15 de las citadas Bases.
->
-> 448\. Artículo 1.4.3 La información vial entregada en los Antecedentes Referenciales a construir de AVO II es incompleta o inconexa respecto de lo exigido en las Bases de Licitación, específicamente para la lámina de perfiles tipo. <!-- BL:1.8.14-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 105–106 · limpio -->
-
 > **Circular aclaratoria N°8 (2017-05-15), pág. 41:** 4\. Igualmente, en el apartado c) se indica que en el evento de que el MOP se encontrase obligado a pagar algún tipo de indemnización por daños a terceros, el Concesionario será la única parte responsable pecuniariamente de las diferencias entre el monto pagado con cargo a la póliza y los daños que efectivamente deban ser indemnizados o reparados, en caso de que la cuantía de la póliza no fuera suficiente para pagar dichas indemnizaciones. No obstante, cabe la posibilidad de que el MOP tuviese que compensar a terceros por hechos que no se deriven directamente de la ejecución de este contrato por parte del Concesionario. Por ejemplo, reclamaciones por la mera decisión de llevar a cabo el proyecto, que serían ajenas a la póliza y no debieran ser imputadas al Concesionario. Por favor, revisar la redacción de este artículo a efectos de excluir las reclamaciones no atribuibles al Concesionario.
 >
-> Respuesta: <!-- AVO.D19.F0038 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 41 -->
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 62 número 2 del Reglamento de la Ley de Concesiones de Obras Públicas. <!-- AVO.D19.F0038 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 41 -->
 
 #### 1.8.15 SEGUROS DE RESPONSABILIDAD CIVIL POR DAÑOS A TERCEROS
 
@@ -4138,7 +4199,7 @@ No mantener vigente la póliza de Seguro de Responsabilidad Civil por Daños a T
 >
 > 54\. En el Artículo 1.8.16 de las BALI, relativo al Seguro de Catástrofe durante la etapa de construcción de las obras asociadas a la infraestructura existente, se solicita al MOP aclarar e informar la valoración de dicho activo descrita en Artículo 1.8.7, para su correcto aseguramiento.
 >
-> Circular Aclaratoria N°5 y al artículo 1.8.16 de las Bases de Licitación.
+> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, modificado por Circular Aclaratoria N°5 y al artículo 1.8.16 de las Bases de Licitación.
 >
 > 55\. En el Artículo 1.8.16 de las BALI, relativo al Seguro de Catástrofe, estando las pólizas basadas en los valores de reposición, se solicita aclarar si es posible la inclusión de límites de indemnización calculados en base a estimaciones de pérdidas máximas, estando siempre éstas calculadas según valores de reposición a nuevo de la obra (nunca residuales o depreciados).
 >
@@ -4177,6 +4238,46 @@ No mantener vigente la póliza de Seguro de Responsabilidad Civil por Daños a T
 > Remítase a la rectificación N°8 de la Circular Aclaratoria N°3.
 >
 > 165\. Artículo 1.8.15 <!-- BL:1.8.15-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 41 -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 41–43:** 5\. Por último, también en el apartado c), párrafo tercero, se indica que el Inspector Fiscal podrá rechazar las pólizas entregadas por el Concesionario “si no cumplen los requisitos mínimos para una efectiva cobertura de riesgos de responsabilidad civil”. Consideramos que este requerimiento tal y como está redactado es difuso y puede ser subjetivo, por lo que proponemos se modifique de acuerdo a la siguiente propuesta: “El Inspector Fiscal rechazará la póliza si no cumplen los requisitos mínimos de cobertura que exige las presentes Bases de Licitación.”
+>
+> Se mantiene lo establecido en el artículo 1.8.15 letra c) de las Bases de Licitación.
+>
+> 167\. Artículo 1.8.16 En el apartado c) se indica que las pólizas de Seguro por Catástrofe, tanto de construcción como de explotación, deberán tener como beneficiario único al MOP. Dado que el contrato requerirá de financiación externa, se solicita, por favor, que también se pueda incluir a las Entidades Financiadoras como beneficiarias.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.8.16 letra c) de las Bases de Licitación, modificado por Circular Aclaratoria N°3.
+>
+> 168\. Artículo 1.8.19 1. Se solicita incorporar una obligación por parte del MOP en el sentido de que éste deberá informar de modo referencial a la Sociedad Concesionaria cuáles son los Servicios Húmeros y No Húmedos existentes, como la indicación de cuáles son las Empresas de Servicios, que la Sociedad Concesionaria debe contactar para efectos de cambiar los servicios existentes.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en los artículos 1.5 y 1.8.19 de las Bases de Licitación.
+>
+> 169\. Artículo 1.8.19 2. Se solicita, por favor, que en el caso de que los costos asociados a los Cambios de Servicios Existentes superen el monto total de UF 500.000, éstos sean reembolsados dentro de ciento ochenta (180) días contados desde la fecha en que el Inspector Fiscal apruebe la correcta ejecución del Cambio de Servicio Existente correspondiente.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.8.19.2 de las Bases de Licitación.
+>
+> 170\. Artículo 1.8.19 3. En caso de que la solicitud anterior sea denegada, por favor, contemplar la opción de extinción anticipada del contrato tanto por parte del MOP como del Concesionario durante la etapa de construcción para el caso de que se produzcan sobrecostos derivados de Cambio de Servicios Existentes superiores a UF 500.000, puesto que se trataría de un cambio sustancial e imprevisible sobre el proyecto original, que podría llegar a imposibilitar su financiación. Con la solución que presentan las BALI de incorporar el exceso sobre las UF 500.000 al VPI se perjudica gravemente la financiabilidad del proyecto, puesto que su valor presente neto sería prácticamente nulo y al Concesionario le resultaría inviable financiar montos adicionales contra la cola de la concesión.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en los artículos 1.7.6.1 y 1.8.19.2 de las Bases de Licitación.
+>
+> 4\. Los Cambios de Servicios Existentes pueden resultar no sólo en incrementos de inversión, sino normalmente también en incrementos en los plazos de ejecución del proyecto. Por favor, confirmar que tales incrementos de plazo serían reconocidos por el MOP, dando lugar al correspondiente aumento de los plazos de construcción (tanto de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras como del plazo máximo para cumplir con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones.
+>
+> No se confirma. Remítase a lo establecido en el artículo 1.8.19.3 de las Bases de Licitación, en especial su tercer párrafo.
+>
+> 172\. Artículo 1.8.9 5. Se solicita, por favor, que igualmente se establezca el derecho para el MOP y para el Concesionario de extinguir la Concesión en caso de que los Cambios de Servicios Existentes supongan un incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original, que pudieran motivar la imposibilidad de financiar el proyecto.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.11.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
+>
+> 173\. Artículo 1.8.9 <!-- BL:1.8.15-a5 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 41–43 -->
 
 #### 1.8.16 SEGURO POR CATÁSTROFE
 
@@ -4222,42 +4323,6 @@ No mantener vigente la póliza de Seguro por Catástrofe, hará incurrir a la So
   - *Instrucción de la circular:* «9\. En 1.8.16 “SEGURO POR CATÁSTROFE”, se rectifica el artículo, reemplazando el séptimo párrafo de la letra c) Requisitos Comunes a las Etapas de Construcción y Explotación, por el siguiente:» <!-- BL:1.8.16-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · pág. 7 -->
 
 **Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 41–43:** 5\. Por último, también en el apartado c), párrafo tercero, se indica que el Inspector Fiscal podrá rechazar las pólizas entregadas por el Concesionario “si no cumplen los requisitos mínimos para una efectiva cobertura de riesgos de responsabilidad civil”. Consideramos que este requerimiento tal y como está redactado es difuso y puede ser subjetivo, por lo que proponemos se modifique de acuerdo a la siguiente propuesta: “El Inspector Fiscal rechazará la póliza si no cumplen los requisitos mínimos de cobertura que exige las presentes Bases de Licitación.”
->
-> 167\. Artículo 1.8.16 En el apartado c) se indica que las pólizas de Seguro por Catástrofe, tanto de construcción como de explotación, deberán tener como beneficiario único al MOP. Dado que el contrato requerirá de financiación externa, se solicita, por favor, que también se pueda incluir a las Entidades Financiadoras como beneficiarias.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.8.16 letra c) de las Bases de Licitación, modificado por Circular Aclaratoria N°3.
->
-> 168\. Artículo 1.8.19 1. Se solicita incorporar una obligación por parte del MOP en el sentido de que éste deberá informar de modo referencial a la Sociedad Concesionaria cuáles son los Servicios Húmeros y No Húmedos existentes, como la indicación de cuáles son las Empresas de Servicios, que la Sociedad Concesionaria debe contactar para efectos de cambiar los servicios existentes.
->
-> Respuesta:
->
-> Se mantiene lo establecido en los artículos 1.5 y 1.8.19 de las Bases de Licitación.
->
-> 169\. Artículo 1.8.19 2. Se solicita, por favor, que en el caso de que los costos asociados a los Cambios de Servicios Existentes superen el monto total de UF 500.000, éstos sean reembolsados dentro de ciento ochenta (180) días contados desde la fecha en que el Inspector Fiscal apruebe la correcta ejecución del Cambio de Servicio Existente correspondiente.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.8.19.2 de las Bases de Licitación.
->
-> 170\. Artículo 1.8.19 3. En caso de que la solicitud anterior sea denegada, por favor, contemplar la opción de extinción anticipada del contrato tanto por parte del MOP como del Concesionario durante la etapa de construcción para el caso de que se produzcan sobrecostos derivados de Cambio de Servicios Existentes superiores a UF 500.000, puesto que se trataría de un cambio sustancial e imprevisible sobre el proyecto original, que podría llegar a imposibilitar su financiación. Con la solución que presentan las BALI de incorporar el exceso sobre las UF 500.000 al VPI se perjudica gravemente la financiabilidad del proyecto, puesto que su valor presente neto sería prácticamente nulo y al Concesionario le resultaría inviable financiar montos adicionales contra la cola de la concesión.
->
-> Respuesta:
->
-> 4\. Los Cambios de Servicios Existentes pueden resultar no sólo en incrementos de inversión, sino normalmente también en incrementos en los plazos de ejecución del proyecto. Por favor, confirmar que tales incrementos de plazo serían reconocidos por el MOP, dando lugar al correspondiente aumento de los plazos de construcción (tanto de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras como del plazo máximo para cumplir con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones.
->
-> No se confirma. Remítase a lo establecido en el artículo 1.8.19.3 de las Bases de Licitación, en especial su tercer párrafo.
->
-> 172\. Artículo 1.8.9 5. Se solicita, por favor, que igualmente se establezca el derecho para el MOP y para el Concesionario de extinguir la Concesión en caso de que los Cambios de Servicios Existentes supongan un incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original, que pudieran motivar la imposibilidad de financiar el proyecto.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.11.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
->
-> 173\. Artículo 1.8.9 <!-- BL:1.8.16-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 41–43 -->
 
 > **Decreto adjudicacion N°126 (2017-11-15), pág. 19:** xi) Contratar los seguros de responsabilidad civil por daños a terceros y por catástrofe de acuerdo a lo señalado en los artículos 1.8.15 y 1.8.16, respectivamente, sin perjuicio de lo indicado en el artículo 1.8.14, todos de las Bases de Licitación. <!-- AVO.D22.F0034 · vigente · Decreto adjudicacion N°126 (2017-11-15) · pág. 19 -->
 
@@ -4381,9 +4446,7 @@ En todo caso, en el desarrollo de los Proyectos de Ingeniería de Detalle deber�
 >
 > 598\. Artículo 2.1 El texto dice: "De igual modo, la concesión considera además, la conservación o mantenimiento de las obras construidas, preexistentes, equipamientos y sistemas implementados, de acuerdo a lo indicado en el artículo 1.3 de las presentes Bases de Licitación". Sin embargo en el documento "Área Referencial de Concesión" dice que las vías locales no es parte del alcance del mantenimiento. Se solicita aclarar el alcance de las obras a mantener durante las etapas de pre-construcción, construcción y explotación.
 >
-> modificado mediante Circular Aclaratoria N°5, en particular su último párrafo, en cuanto las obras y equipamientos que allí se indican, no formarán parte de la concesión durante la Etapa de Explotación.
->
-> 599\. Artículo 2.2.1 El texto dice que se debe considerar el Instructivo de Pesaje Móvil en Rutas Concesionadas. Se solicita confirmar si es necesario instalar un área de pesaje y en caso positivo se solicita indicar la ubicación que se requiere. <!-- BL:1.8.18-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 146–148 · limpio -->
+> Remítase a lo establecido en el último párrafo del artículo 1.3 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5, en particular su último párrafo, en cuanto las obras y equipamientos que allí se indican, no formarán parte de la concesión durante la Etapa de Explotación. <!-- BL:1.8.18-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 146–148 · limpio -->
 
 #### 1.8.19 CAMBIOS DE SERVICIOS EXISTENTES
 
@@ -4433,7 +4496,7 @@ En todo caso, en el desarrollo de los Proyectos de Ingeniería de Detalle deber�
 >
 > Estas condiciones podrían tener implicaciones negativas en relación a la financiación del Proyecto en su totalidad, por lo cual se solicita: <!-- BL:1.8.19-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 141–142 -->
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 142:** 2\) Incluir los costos asociados a la Modificación de Canales y a la Modificación o Constitución de Servidumbres en los importes máximos previstos para el Cambios de Servicios Existentes. <!-- AVO.D19.F0154 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 142 -->
+> **Circular aclaratoria N°8 (2017-05-15), pág. 142:** 2\) Incluir los costos asociados a la Modificación de Canales y a la Modificación o Constitución de Servidumbres en los importes máximos previstos para el Cambios de Servicios Existentes. <!-- AVO.D19.F0155 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 142 -->
 
 ##### 1.8.19.1 RESPONSABILIDADES
 
@@ -4452,7 +4515,7 @@ No obstante todo lo anterior, y para cualquiera sea el tipo de Servicio Húmedo 
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 113 corrigió el párrafo 4.** «850» → «N°850»; «1998» → «1997».
-  - *Instrucción de la circular:* «8\. En 1.8.19.1 “RESPONSABILIDADES”, se rectifica el cuarto párrafo del artículo de la siguiente manera: Donde dice: “...en virtud de lo señalado en los artículos 41 y 51 del D.F.L. MOP 850 de 1998 notifique a estas empresas...” “...en virtud de lo señalado en los artículos 41 y 51 del D.F.L. MOP N°850 de 1997 notifique a estas empresas...”» <!-- BL:1.8.19.1-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 4 -->
+  - *Instrucción de la circular:* «8\. En 1.8.19.1 “RESPONSABILIDADES”, se rectifica el cuarto párrafo del artículo de la siguiente manera: Donde dice: “...en virtud de lo señalado en los artículos 41 y 51 del D.F.L. MOP 850 de 1998 notifique a estas empresas...” Debe decir: “...en virtud de lo señalado en los artículos 41 y 51 del D.F.L. MOP N°850 de 1997 notifique a estas empresas...”» <!-- BL:1.8.19.1-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 4 -->
 
 ##### 1.8.19.2 RESPONSABILIDAD PECUNIARIA
 
@@ -4500,6 +4563,8 @@ La no entrega de esta información en el plazo que el Inspector Fiscal determine
 >
 > Respuesta:
 >
+> Se mantiene lo establecido en el artículo 1.9.1.1, modificado mediante Circular Aclaratoria N°5. Respecto de los párrafos 10 y 11 del mencionado artículo, no se advierte contradicción alguna en la regulación, por cuanto la Sociedad Concesionaria deberá elaborar el Proyecto de Ingeniería de Detalle, a su entero cargo, costo y responsabilidad.
+>
 > Esta sección contempla las modificaciones que propongan la Concesionaria y el MOP al Proyecto de Ingeniería de Detalle. Sin embargo, no nos queda claro qué procedimiento debe seguirse en caso que sea necesario introducir estos cambios a raíz de requerimientos o modificaciones exigidas por la Autoridad Ambiental en el marco de la evaluación ambiental del Proyecto.
 >
 > Remítase a lo indicado en los artículos 1.8.10.1 de las Bases de Licitación, en particular su tercer párrafo, en cuanto será de exclusiva responsabilidad, cargo y costo de la Sociedad Concesionaria, la implementación de las medidas de mitigación, compensación o reparación que emanen de la Resolución de Calificación Ambiental y 1.9.1.1 de las citadas Bases.
@@ -4526,39 +4591,9 @@ La no entrega de esta información en el plazo que el Inspector Fiscal determine
 >
 > ¿Se puede presentar un plan de obra que no contemple las obras para servicios complementarios? Remítase a lo establecido en los artículos 1.9.2.4, 1.10.1 y 1.10.9.3, todos de las Bases de Licitación.
 >
-> 368\. Artículo 1.9.2.18 Antes del inicio de la construcción de las obras y por todo el tiempo que dure la construcción de las mismas, la Sociedad Concesionaria deberá establecer un Sistema de Sugerencias, Consultas y Reclamos a través del sistema de respuesta por voz, Internet o de manera escrita. El canal telefónico y el canal web así como el libro de Sugerencias, Consultas y Reclamos deberán estar a disposición de los usuarios en cualquier instante que ellos lo soliciten, las 24 horas del día, todos los días del año.
->
-> Asignar recursos para poder atender por teléfono o de manera escrita un servicio durante noches y festivos tendrá un impacto operativo importante. Se requiere disminuir exigencias horarias de disponibilidad durante la fase de construcción. <!-- BL:1.8.19.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 87–90 · limpio -->
+> 368\. Artículo 1.9.2.18 Antes del inicio de la construcción de las obras y por todo el tiempo que dure la construcción de las mismas, la Sociedad Concesionaria deberá establecer un Sistema de Sugerencias, Consultas y Reclamos a través del sistema de respuesta por voz, Internet o de manera escrita. El canal telefónico y el canal web así como el libro de Sugerencias, Consultas y Reclamos deberán estar a disposición de los usuarios en cualquier instante que ellos lo soliciten, las 24 horas del día, todos los días del año. <!-- BL:1.8.19.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 87–90 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 124–125:** 511\. Artículo 1.8.19.2 Por favor confirmar que en caso que los costos asociados a los cambios de servicios existentes superen el monto total de UF 500.000, la diferencia entre el costo y UF 500.000 será incorporada en el valor del VPIm, y la diferencia entre UF 500.000 y UF 400.000 será reembolsada en un 50% por el MOP (UF 50.000), siendo de cargo de la Sociedad Concesionaria el restante 50% (UF 50.000).
->
-> Respuesta:
->
-> Se confirma.
->
-> 512\. Artículo 1.11.2.6 Por favor aclarar si las inversiones a compensar en caso de una extinción anticipada durante la construcción por interés público incluyen los gastos generales y de estructura de la Sociedad Concesionaria así como los gastos de mantención de la infraestructura preexistente.
->
-> Respuesta:
->
-> Los gastos por concepto de mantención de la infraestructura preexistente corresponde compensar. En cuanto a los gastos generales y de estructura del concesionario dependerá si estos fueron necesarios para la inteligente administración del contrato.
->
-> 513\. Artículo 1.11.2.7 Por favor aclarar si las inversiones a compensar en caso de una extinción anticipada durante la etapa de construcción por sobrecostos derivados de medidas ambientales incluyen los gastos generales y de estructura de la Sociedad Concesionaria así como los gastos de mantención de la infraestructura preexistente.
->
-> Respuesta:
->
-> En relación a si corresponde compensar los gastos generales y de estructura del Concesionario, dependerá si estos fueron necesarios para la inteligente administración del contrato.
->
-> Por favor aclarar cómo se aplica el pago al estado por concepto de administración y control del contrato de concesión del último año de explotación, en caso que el último año calendario de la concesión se explote durante menos que 12 meses.
->
-> De acuerdo a lo indicado en el artículo 1.12.2.1.1, durante la Etapa de Explotación la suma a pagar por Administración y Control del Contrato de Concesión será de UF 34.008 (treinta y cuatro mil ocho Unidades de Fomento) anuales y sucesivas pagaderas el último día hábil del mes de enero de cada año. Lo anterior también es válido para el último año de concesión.
->
-> Por favor confirmar que en caso que los costos adicionales superen el monto total de UF 700.000, la diferencia entre el costo y UF 700.000 será reembolsada por el MOP, y la diferencia entre UF 700.000 y UF 200.000 será incorporada en el valor del VPIm. Respuesta: Remítase a lo indicado en el artículo 1.12.7.2, modificado por Circular Aclaratoria N°1.
->
-> 516\. Artículo 1.14.4 1. Por favor aclarar qué valor de Índice de Precios al Consumidor (IPC) debe considerarse para el cálculo de las variaciones IPCO e IPCt-1. Esto, considerando que el IPC es un índice mensual publicado por el Instituto Nacional de Estadísticas (INE) con un desfase de un mes.
->
-> 2\. Por favor aclarar a cuántos decimales se debe redondear IPCO e IPCt-1, para el cálculo de Tt. <!-- BL:1.8.19.2-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 124–125 · limpio -->
-
-> **Circular aclaratoria N°8 (2017-05-15), pág. 142:** 1\) Con referencia al párrafo b) -Distribución de Riesgos entre el MOP y la Concesionaria-, del Art. 1.8.19.2, fijar umbrales más bajos (Es. "El Concesionario asumirá el pago de hasta UF 200.000; [ ... ] En el evento que los costos asociados a las Cambios de Servicios Existentes superen el monto máximo de UF 200.000 y hasta por un monto de UF 100.000 adicionales, la Sociedad Concesionaria deberá concurrir al pago de dicho excedente. El MOP en forma posterior reembolsará este excedente en un 50%, siendo el otro 50% de entero cargo y costo de la Sociedad Concesionaria.[ ... ]; [ ... ]El 50o/c del excedente los 200.000 UF y hasta 300.000 UF será reembolsado por el MOP adentro de los 30 días siguientes de la fecha en que el inspector fiscal apruebe la correcta ejecución … Si fuese el caso que el total de las costos asociados a las Cambios de Servicios Existentes superen el monto total de UF 300.000 la Sociedad Concesionaria deberá concurrir al pago del excedente y el MOP reembolsará a 30 días [ .. ]") <!-- AVO.D19.F0153 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 142 · limpio -->
+> **Circular aclaratoria N°8 (2017-05-15), pág. 142:** 1\) Con referencia al párrafo b) -Distribución de Riesgos entre el MOP y la Concesionaria-, del Art. 1.8.19.2, fijar umbrales más bajos (Es. "El Concesionario asumirá el pago de hasta UF 200.000; [ ... ] En el evento que los costos asociados a las Cambios de Servicios Existentes superen el monto máximo de UF 200.000 y hasta por un monto de UF 100.000 adicionales, la Sociedad Concesionaria deberá concurrir al pago de dicho excedente. El MOP en forma posterior reembolsará este excedente en un 50%, siendo el otro 50% de entero cargo y costo de la Sociedad Concesionaria.[ ... ]; [ ... ]El 50o/c del excedente los 200.000 UF y hasta 300.000 UF será reembolsado por el MOP adentro de los 30 días siguientes de la fecha en que el inspector fiscal apruebe la correcta ejecución … Si fuese el caso que el total de las costos asociados a las Cambios de Servicios Existentes superen el monto total de UF 300.000 la Sociedad Concesionaria deberá concurrir al pago del excedente y el MOP reembolsará a 30 días [ .. ]") <!-- AVO.D19.F0154 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 142 · limpio -->
 
 > **Decreto supremo N°107 (2023-06-20), págs. 12–13:** 1.8.19.2 de las Bases de Licitación.
 >
@@ -4570,7 +4605,7 @@ La no entrega de esta información en el plazo que el Inspector Fiscal determine
 >
 > El incumplimiento del plazo antes señalado, hará incurrir a la Sociedad Concesionaria en la multa N°37A establecida en el artículo 1.8.11 de las Bases de Licitación.
 >
-> 5.2. Programa de Ejecución de las Obras Se modifica la regulación establecida en el artículo 1.9.2.4 de las Bases de Licitación, en el sentido que el Programa de Ejecución de las Obras de la concesión, incluyendo las obras a las que hacen referencia el N°2 y el N°3 del aprobación del Inspector Fiscal dentro del plazo máximo de 10 días hábiles, contado desde la fecha de publicación del presente decreto supremo en el Diario Oficial. El Inspector Fiscal deberá revisar y aprobar o rechazar el Programa de Ejecución de las Obras, para lo cual dispondrá de un plazo de 10 días hábiles, contado desde la recepción del mismo. En caso que el citado Programa fuera rechazado, la Sociedad Concesionaria tendrá un plazo de 5 días hábiles para subsanar las observaciones, a partir de la fecha de notificación del rechazo a la Sociedad Concesionaria, y el Inspector Fiscal tendrá un plazo de 5 días hábiles para revisar y aprobar o rechazar el referido Programa, contado desde la recepción del mismo. En caso que el Programa de Ejecución de las Obras fuera nuevamente rechazado por el Inspector Fiscal, el procedimiento antes señalado será iterativo hasta que el Inspector Fiscal apruebe el referido Programa, sin perjuicio de la multa señalada en el párrafo siguiente. En caso de atraso en la entrega del Programa de Ejecución de las Obras, o de las correcciones a éste si las hubiere, se aplicará a la Sociedad Concesionaria una multa equivalente a la multa N°24 establecida en el artículo 1.8.11 de las Bases de Licitación.
+> 5.2. Programa de Ejecución de las Obras Se modifica la regulación establecida en el artículo 1.9.2.4 de las Bases de Licitación, en el sentido que el Programa de Ejecución de las Obras de la concesión, incluyendo las obras a las que hacen referencia el N°2 y el N°3 del presente acto administrativo, deberá ser sometido por la Sociedad Concesionaria a la aprobación del Inspector Fiscal dentro del plazo máximo de 10 días hábiles, contado desde la fecha de publicación del presente decreto supremo en el Diario Oficial. El Inspector Fiscal deberá revisar y aprobar o rechazar el Programa de Ejecución de las Obras, para lo cual dispondrá de un plazo de 10 días hábiles, contado desde la recepción del mismo. En caso que el citado Programa fuera rechazado, la Sociedad Concesionaria tendrá un plazo de 5 días hábiles para subsanar las observaciones, a partir de la fecha de notificación del rechazo a la Sociedad Concesionaria, y el Inspector Fiscal tendrá un plazo de 5 días hábiles para revisar y aprobar o rechazar el referido Programa, contado desde la recepción del mismo. En caso que el Programa de Ejecución de las Obras fuera nuevamente rechazado por el Inspector Fiscal, el procedimiento antes señalado será iterativo hasta que el Inspector Fiscal apruebe el referido Programa, sin perjuicio de la multa señalada en el párrafo siguiente. En caso de atraso en la entrega del Programa de Ejecución de las Obras, o de las correcciones a éste si las hubiere, se aplicará a la Sociedad Concesionaria una multa equivalente a la multa N°24 establecida en el artículo 1.8.11 de las Bases de Licitación.
 >
 > 5.3. Declaraciones de Avance Se modifica la regulación dispuesta en el artículo 1.9.2.6 de las Bases de Licitación, en el sentido que se modifican los plazos máximos establecidos en la Tabla N°6 del citado artículo para las Declaraciones de Avance de las Obras, por los indicados en la Tabla siguiente, los que se contabilizarán a partir del inicio de las obras a que se refiere el numeral 5.1 del presente decreto supremo:
 >
@@ -4624,10 +4659,6 @@ La Sociedad Concesionaria será responsable de proyectar, tramitar, gestionar y/
 (ii) El Concesionario deberá gestionar la aprobación de dichos Proyectos de Ingeniería ante las Empresas de Servicios que correspondan. Una vez acordado los precios de los Cambios de Servicios Existentes con dichas empresas, el Inspector Fiscal aprobará el presupuesto y los planos de Cambios de Servicios Existentes en lo relativo a la compatibilidad técnica del traslado propuesto por las Empresas de Servicios, respecto de las obras a ejecutar por la Sociedad Concesionaria. <!-- BL:1.8.19.4-i3 · vigente · Bases licitacion · pág. 117 -->
 
 #### 1.8.20 MODIFICACIÓN DE CANALES
-
-**Otros actos sobre este artículo**
-
-> **Circular aclaratoria N°8 (2017-05-15), pág. 142:** 3\) En alternativa al punto 2), fijar un importe máximo (en UF) de los costos asociados a la Modificación de Canales (por ejemplo 50.000 UF) y a la Modificación o Constitución de Servidumbres (por ejemplo UF50.000), superados los cuales, los cotos adicionales deberán ser reembolsados por el MOP al Concesionario adentro de los 30 días de la fecha en que el inspector fiscal apruebe la conecta ejecución de la Modificación de Canales o de la Modificación o Constitución de Servidumbres correspondientes. <!-- AVO.D19.F0155 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 142 -->
 
 ##### 1.8.20.1 RESPONSABILIDADES
 
@@ -4724,9 +4755,27 @@ De acuerdo a lo expresado en las presentes Bases de Licitación, el Concesionari
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°5 (2017-02-27), pág. 119 corrigió el párrafo 3.** «Detalle» → «Detalle, Modelos Tridimensionales, Coordinación de Especialidades y Obtención de Cantidades de Obras,».
-  - *Instrucción de la circular:* «12\. En 1.9.1.1 “DE LA INGENIERÍA DE LA OBRA” se rectifica el tercer párrafo del artículo donde dice: “La Sociedad Concesionaria será responsable de ejecutar la totalidad de los Proyectos de Ingeniería de Detalle que sean necesarios para la correcta ejecución de las obras, los que...” “La Sociedad Concesionaria será responsable de ejecutar la totalidad de los Proyectos de Ingeniería de Detalle, Modelos Tridimensionales, Coordinación de Especialidades y Obtención de Cantidades de Obras, que sean necesarios para la correcta ejecución de las obras, los que...”» <!-- BL:1.9.1.1-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 10–11 -->
+  - *Instrucción de la circular:* «12\. En 1.9.1.1 “DE LA INGENIERÍA DE LA OBRA” se rectifica el tercer párrafo del artículo donde dice: “La Sociedad Concesionaria será responsable de ejecutar la totalidad de los Proyectos de Ingeniería de Detalle que sean necesarios para la correcta ejecución de las obras, los que...” debe decir: “La Sociedad Concesionaria será responsable de ejecutar la totalidad de los Proyectos de Ingeniería de Detalle, Modelos Tridimensionales, Coordinación de Especialidades y Obtención de Cantidades de Obras, que sean necesarios para la correcta ejecución de las obras, los que...”» <!-- BL:1.9.1.1-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 10–11 -->
 
 **Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 30–32:** 118\. El artículo 1.9.1.1 De la Ingeniería de la Obra se establece: “Una vez entregados los Proyectos de Ingeniería de Detalle, y antes de su aprobación por el Inspector Fiscal, tanto la Sociedad Concesionaria como el MOP podrán proponer modificaciones a los Proyectos de Ingeniería de Detalle presentadas …”, al respecto tenemos la siguiente consulta ¿Es posible proponer al IF una modificación de forma previa a la presentación de los Proyectos de Ingeniería de Detalle o por el contrario se deben desarrollar los proyectos referenciales de forma previa? Remítase a lo establecido en el artículo 1.9.1.1 de las Bases de Licitación, en especial a su quinto párrafo.
+>
+> 119\. En el apartado 4.3.2 Seguridad vial y re-ruteos, de la Memoria Técnica, se define el diseño vial para la superficie, generándose re ruteos por la eliminación de los virajes a izquierda en la vialidad superficial. Se solicita conocer si dada la doctrina que viene manteniendo él SEA de responsabilizar al titular del proyecto de las emisiones atmosféricas generadas por los vehículos que circulan por el área afectada por la concesión y como resultado del Estudio de emisiones atmosféricas a realizar en el trámite ambiental surgiese la obligación de compensar durante la etapa de operación derivado de mayores emisiones como consecuencia de una mayor distancia de recorrido por el re ruteo, ¿estaría cubierta esta medida por el mecanismo de distribución de riesgos ambientales establecidas en las bases de licitación, artículo 1.12.7.2? Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
+>
+> 120\. En apartado 10.1 Principio de Funcionamiento del sistema de ventilación en condiciones normales de la Memoria Técnica, se establece que no debería haber más de 2 puntos de extracción de gases a la superficie. Se solicita aclarar lo siguiente:
+>
+> a. ¿Esta limitación es condición de borde para el diseño de la ventilación?. ¿Se limita sólo las extracciones?, ¿Qué sucede con las captaciones para impulsar aire al interior del túnel? b. ¿Qué sucede si como resultado del Proyecto de Ingeniería de Detalle es necesario disponer de más extracciones y/o impulsiones de aire para dar cumplimiento a los parámetros exigidos en artículo 2.2.2.13 de las Bases de Licitación? c. Dado que se están limitando el número de extracciones a superficie para renovación del aire del interior del túnel, ¿qué sucede si como resultado del proceso de tramitación ambiental, el estudio de emisiones establece que se superan los límites de concentración permitidos en la zona de ubicación de los piques al estar extrayendo todo el aire viciado del túnel por 2 únicos puntos? ¿Estarían cubiertas las medidas por el mecanismo de distribución de riesgos ambientales aquellos costes generados por mitigar, reparar o compensar las emisiones en etapa de explotación? Respuesta:
+>
+> Respecto a las letras a y b, remítase a los artículos 1.4.1, 1.4.3, 1.5, 2.2.2.2.4 y 2.2.2.13 de las Bases de Licitación y al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
+>
+> Con respecto a la letra c) remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
+>
+> 121\. Según el artículo 7.1.1.3 del Plan Regulador Metropolitano de Santiago, la Secretaría Regional Ministerial de Vivienda y Urbanismo debe sancionar las intersecciones y enlaces viales, definiendo como intersecciones a los cruces, empalmes o encuentros (convergentes o divergentes) en un mismo plano de dos o más vías y definiendo como enlace a los cruces y sus correspondientes ramales de conexión en diferentes planos de dos o más vías. Por ello se solicita:
+>
+> a. Se informe del estado de tramitación para la aprobación ante el antedicho organismo de los anteproyectos de los cruces y enlaces existentes en el presente proyecto <!-- BL:1.9.1.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 30–32 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 164–165:** proyectos de ingeniería de detalle es aquella vigente a la fecha de entrega al Inspector Fiscal de los proyectos de ingeniería de detalle. Favor confirmar.
 >
@@ -4752,7 +4801,7 @@ De acuerdo a lo expresado en las presentes Bases de Licitación, el Concesionari
 >
 > 643\. Artículo 1.11.1 Suspensión de la Concesión En caso de destrucción de la infraestructura por razones de fuerza mayor, aun cuando el Fisco no contribuya a los gastos de reparación de la infraestructura, la Concesionaria será compensada de otras indemnizaciones o perjuicios sufridos producto de la suspensión de la concesión según lo establecido en el mismo artículo? Respuesta:
 >
-> la Ley de Concesiones de Obras Públicas y artículo 74 de su Reglamento.
+> Remítase a lo establecido en el artículo 1.11.1 de las Bases de Licitación y al artículo 26 de la Ley de Concesiones de Obras Públicas y artículo 74 de su Reglamento.
 >
 > 644\. Artículo 1.14.10.1 Disminución de Tarifas en Caso de Catástrofe (i) Letra a): En caso de una catástrofe, en vez de no cobrar la "tarifa" a lo largo de la Concesión por un período de tiempo determinado, ¿se puede permitir suspender toda la circulación de los vehículos en el túnel aprovechando la excepción de fuerza mayor? (ii) Letra d): Favor aclarar después de cuántos días a partir de la fecha del decreto supremo referido las nuevas "tarifas" entrarán realmente en vigor? Respuesta:
 >
@@ -4768,7 +4817,7 @@ De acuerdo a lo expresado en las presentes Bases de Licitación, el Concesionari
 >
 > La Sociedad Concesionaria podrá gestionar las autorizaciones para los eventuales sondajes que requiera realizar en la faja pública, de acuerdo a la normativa vigente.
 >
-> 647\. Artículo 2.2.2.3 Diseño Geométrico En lo relativo a los ramales de acceso/egreso: <!-- BL:1.9.1.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 164–165 · limpio -->
+> 647\. Artículo 2.2.2.3 Diseño Geométrico <!-- BL:1.9.1.1-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 164–165 · limpio -->
 
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 5:** 11\. La Sociedad Concesionaria, de acuerdo a lo establecido en los artículos 1.9.1.1 y 1.9.1.2 de las Bases de Licitación, deberá elaborar los Proyectos de Ingeniería de Detalle de todas las obras incluidas en las Bases de Licitación y en los Antecedentes Referenciales aceptados en su totalidad por el Licitante Adjudicatario en su Oferta Técnica, conforme a los Estándares Técnicos establecidos en dichos antecedentes entregados por el MOP, en las Bases de Licitación y en los demás documentos que forman parte del Contrato de Concesión. El Concesionario, sólo podrá iniciar la construcción de aquella parte de la obra que cuente con la aprobación de los Proyectos Viales de Ingeniería correspondientes y con los terrenos necesarios para la ejecución de las obras, y siempre que cumpla con los demás requisitos establecidos en las Bases de Licitación. <!-- AVO.D21.F0014 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 5 -->
 
@@ -4870,47 +4919,19 @@ El incumplimiento de cualquiera de las obligaciones y/o los plazos establecidos 
 >
 > El Concesionario deberá entregar al Inspector Fiscal, como parte de los Proyectos de Ingeniería de Detalle, las cantidades obtenidas a partir de los Modelos Tridimensionales, en los plazos definidos en la Tabla N°5 del artículo 1.9.1.2 de las presentes Bases de Licitación. <!-- AVO.D16.F0030 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 14–15 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 27–28:** Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 171–172:** 665\. Se solicita explicar el alcance del apoyo técnico durante la fase de ingeniería por parte de METRO SA y la inspección fiscal.
 >
-> De acuerdo a lo regulado en las Bases de Licitación, la materia que se consulta no forma parte de las mismas.
+> Respuesta: Remítase a lo establecido en el artículo 1.9.1.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en particular su séptimo párrafo.
 >
-> 101\. Punto 7.1.3 Memoria Técnica “Consideraciones de Diseño en Sector de Interferencia con Metro y Otras Estructuras”. En este punto se indica que la Concesionaria debe hacer cálculos en base a modelos tridimensionales para las configuraciones allí descritas. Se solicita indicar cómo se asegurará que la Concesionaria tenga la capacidad de desarrollar dichos modelos y cumpla con los requerimientos exigidos en este punto de la Memoria. Por otra parte, se solicita indicar quién será el responsable de la revisión y aprobación de dichos modelos y el plazo en que los revisará.
->
-> Respuesta:
->
-> En el entendido que la consulta dice relación con el punto 7.1.3 de la Memoria Técnica contenida en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, remítase a lo establecido en los artículos 1.7.7.6 de las Bases de Licitación, adicionado mediante Circular Aclaratoria N°3 y 1.9.1.2 de las Bases de Licitación modificado por la Circular Aclaratoria N°5.
->
-> 102\. Artículo 1.8.8.3 Respecto a los plazos de entrega de los terrenos a expropiar indicados en el punto 1.8.8.3 de las Bases de Licitación, se solicita aclarar si en caso de expropiaciones de vivienda en las que sea necesario relocalizar personas o instituciones, se mantienen los plazos señalados en las Bases de Licitación. En relación al caso indicado en la pregunta anterior, se solicita aclarar si el costo de las posibles relocalizaciones debe considerarse dentro del costo de las expropiaciones.
->
-> Respuesta:
->
-> Los plazos para la entrega de los terrenos a expropiar necesarios para ejecutar las obras, se rigen por lo dispuesto en los párrafos primero y segundo del artículo 1.8.8.3 de las Bases de Licitación, ello sin perjuicio del cumplimiento de las demás obligaciones que el contrato contempla, por ejemplo en relación a los temas ambientales y territoriales. Los costos de las posibles relocalizaciones no forman parte de los costos incluidos en el artículo 1.8.9 Pago del concesionario por concepto de adquisiciones y expropiaciones 103. Se solicitan planos de límites de la Faja Fiscal.
->
-> Remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°569 de 27 de abril de 2017, en particular a los antecedentes denominados "Planos del Proyecto", así como al Antecedente Informativo puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°568 de fecha 27 de abril de 2017.
->
-> 104\. Artículo1.8.10 ¿Existe obligación de ingresar el proyecto al Sistema de Evaluación Ambiental? Respuesta:
->
-> Sí, remítase a lo establecido en el artículo 1.8.10.1 de las Bases de Licitación.
->
-> 105\. Artículo 1.8.10.1 En caso de necesidad de sometimiento del proyecto al Sistema de Evaluación Ambiental: ¿se ha contemplado en los plazos previstos para la PSP la demora que supone el proceso de aprobación por parte del SEIA, estimado en 2,5 a 3 años? Respuesta:
->
-> Sí, remítase a lo establecido en el artículo 1.9.2.6 de Bases de Licitación modificado por Circulares Aclaratorias N°5 y N°7. 106. ¿Posee el MOP algún catastro detallado y actualizado de los servicios secos y húmedos que se verán afectados por los trabajos de construcción? De tenerlo, se solicita su entrega para su análisis.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación, en el sentido que será de responsabilidad, cargo y costo de los Licitantes y Grupos Licitantes visitar e inspeccionar los terrenos en los cuales se ejecutará el proyecto, debiendo realizar todas las evaluaciones y estimaciones que sean necesarias, debiendo verificar la existencia en interferencias de instalaciones correspondientes a los Servicios Existentes Húmedos y No húmedos.
->
-> 107\. Se solicitan datos topográficos de los servicios afectados subterráneos.
->
-> Respuesta: <!-- BL:1.9.1.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 27–28 -->
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 171–172:** 666\. Se solicita aclarar el plazo máximo que tiene el inspector fiscal para la aprobación del Proyecto presentados por el Concesionario.
+> 666\. Se solicita aclarar el plazo máximo que tiene el inspector fiscal para la aprobación del Proyecto presentados por el Concesionario.
 >
 > Respuesta: Remítase a lo dispuesto en el artículo 1.9.1.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en particular su undécimo párrafo, en cuanto se establece el procedimiento que ha de seguirse en los casos allí señaladas, para la revisión y aprobación del Inspector Fiscal, de diversos documentos.
 >
 > 667\. El numeral 1.8.7 "Infraestructura preexistente que se entrega al concesionario" de las Bases de Licitación establece que: "El MOP entregará al Concesionario la infraestructura preexistente que se encuentre en la Faja Fiscal en la cual se deberán ejecutar las obras mínimas definidas en las BALI, las cuales deberán ser mantenidas y conservadas conforme a lo señalado en los documentos que conforman el Contrato de Concesión", "La entrega de la infraestructura preexistente importará la cesión al Concesionario del uso y goce de los Bienes Nacionales y todos los Elementos o Activos Viales que la conforman, respondiendo el Concesionario hasta del caso fortuito y fuerza mayor que afectare a dicha infraestructura preexistente durante toda la Etapa de Construcción." " … será de su entera responsabilidad, cargo y costo, realizar las obras de mantenimiento de la infraestructura exigidas en los documentos que conforman el Contrato de Concesión. Se excluye de esta obligación, la infraestructura bajo la tuición de Metro S.A., así como el costo de iluminación de las aceras, los que no formarán parte del contrato de concesión." Dado lo anterior, agradeceremos aclarar si el paisajismo preexistente se considera como Infraestructura Preexistente, Bien Nacional, o Elemento o Activo Vial. Además, en caso de que lo anterior sea afirmativo y el paisajismo preexistente deba ser mantenido y conservado durante la etapa de construcción, agradeceremos aclarar si las franjas de áreas verdes entre calzada y vereda, las franjas de áreas verdes entre vereda y límite de propiedad privada, el paisajismo y jardineras frente a centros comerciales, malls, o edificios, y otras áreas verdes en la Faja Fiscal (exceptuando áreas bajo tuición de Metro S.A.), deben ser mantenidas por la Sociedad Concesionaria en esta etapa.
 >
 > Por otra parte, las áreas verdes entre calzada y vereda, las áreas verdes entre vereda y límite de propiedad privada, y el paisajismo y jardineras frente a centros comerciales, malls, o edificios no están achuradas como espacio público del proyecto concesiones en el antecedente referencial N°2 "Definición Área Concesión Etapa de Explotación". Agradeceremos aclarar si estas áreas de paisajismo deben ser mantenidas y conservadas en Etapa de Explotación por la Sociedad Concesionaria.
+>
+> Remítase a lo establecido en el artículo N°1.8.7 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en particular su cuarto párrafo. Con todo, remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017 y al Antecedente Informativo entregado mediante ORD. N°568 de 27 de abril de 2017.
 >
 > Atendido que, conforme lo señala el numeral 1.8.6.2 letra e) en relación a la definición de IMi, Ingresos mensuales por recaudación de peajes o tarifas, del numeral 1.7.6.1, todo de las BALI, el VPI debe calcularse convertido en UF valor del día que efectivamente se hubiere percibido pero, que la información de ingresos de la concesión se requiere a la fecha del devengo, se solicita aclarar la forma y/o documentación en la se debe aportar al Inspector Fiscal respecto de los ingresos efectivos reales percibidos, necesarios para el cálculo del VPI.
 >
@@ -4920,19 +4941,15 @@ El incumplimiento de cualquiera de las obligaciones y/o los plazos establecidos 
 >
 > Respuesta: Se confirma.
 >
-> 670\. Artículo 1.6.1 A. Por medio de la presente, nos dirigimos a Ud. en representación de la sociedad Highways Investment Chile SpA, (en adelante indistintamente denominado "Vinci Highways"), en relación con: <!-- BL:1.9.1.2-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 171–172 · limpio -->
+> 670\. Artículo 1.6.1 A. Por medio de la presente, nos dirigimos a Ud. en representación de la sociedad Highways Investment Chile SpA, (en adelante indistintamente denominado "Vinci Highways"), en relación con: <!-- BL:1.9.1.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 171–172 · limpio -->
+
+> **Decreto supremo N°107 (2023-06-20), pág. 3:** 6° Que durante el desarrollo de los proyectos de ingeniería de detalle del contrato de concesión, surgió, por una parte, la necesidad de compatibilizar las obras de AVO II con las obras del proyecto de AVO I, debido a los cambios implementados en las obras a ser finalmente ejecutadas como parte del proyecto de AVO I en la vialidad local en superficie, y por otra parte, la necesidad de abordar diversos requerimientos de entidades y organismos públicos, de manera de lograr que el proyecto de AVO II se inserte de una mejor forma en un sector de la ciudad altamente transitado. Para ello, el MOP ha estimado de interés público implementar las modificaciones que se describen en los considerandos 7° a 15° siguientes, toda vez que ellas permitirán mejorar los estándares técnicos del proyecto, además de lograr una inserción adecuada del contrato de concesión de acuerdo con las necesidades y requerimientos comunitarios en su área de influencia. <!-- AVO.D24.F0010 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 3 -->
 
 > **Decreto supremo N°107 (2023-06-20), págs. 6–7:** 14° Que, para efectos de lo señalado en los considerandos anteriores, y dada la intención manifestada por el MOP de incorporar al contrato de concesión las obras y medidas descritas en los considerandos precedentes del presente decreto supremo, la Sociedad Concesionaria incorporó dichas obras en el desarrollo de los Proyectos de Ingeniería de Detalle del contrato de concesión. Lo anterior, atendidos los plazos requeridos para el desarrollo de los proyectos de ingeniería correspondientes y la necesidad de poder someter a evaluación ambiental las obras descritas en los considerandos precedentes en conjunto con las restantes obras del contrato de concesión de forma integrada, lo cual no resultaba del todo compatible con los plazos requeridos para la definición de los aspectos técnicos, económicos y regulatorios necesarios para la dictación del respectivo acto administrativo previsto en el procedimiento establecido en el artículo 19° de la Ley de Concesiones de Obras Públicas.
 >
 > En virtud de lo anterior, el MOP ha estimado de interés público modificar las características de las obras y servicios del contrato de concesión, de conformidad con lo dispuesto en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, en el sentido de sancionar la obligación asumida por la Sociedad Concesionaria de realizar los ajustes necesarios a los respectivos Proyectos de Ingeniería de Detalle del contrato de concesión para la incorporación de las obras descritas en los considerandos 7° a 13° del presente decreto supremo. Lo anterior, toda vez que ello resulta necesario para efectos de poder implementar las obras descritas en los considerandos precedentes del presente acto administrativo, las cuales permitirán mejorar los estándares técnicos del proyecto y mitigar los impactos que las obras del contrato de concesión generan en su zona de influencia, logrando de este modo una inserción adecuada del contrato de concesión de acuerdo con las necesidades y requerimientos comunitarios en su área de influencia. <!-- AVO.D24.F0019 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 6–7 -->
 
 > **Decreto supremo N°107 (2023-06-20), pág. 9:** 1\. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que "Sociedad Concesionaria Américo Vespucio Oriente II S.A." asumió la obligación de incorporar, en los Proyectos de Ingeniería de Detalle del contrato de concesión, las obras a que hacen referencia el N°2 y el N°3 del presente decreto supremo. Se deja constancia que la revisión y corrección de los Proyectos de Ingeniería de Detalle del contrato de concesión, con las modificaciones referidas en el párrafo precedente, fue desarrollada de conformidad con el procedimiento y plazos máximos establecidos en el artículo 1.9.1.2 de las Bases de Licitación. Asimismo, se deja constancia que los distintos proyectos de especialidades de los Proyectos de Ingeniería de Detalle del contrato de concesión, que fueron modificados de conformidad con lo señalado en el párrafo anterior del presente N°1, fueron aprobados por el Inspector Fiscal mediante los Oficios que se detallan en la Minuta adjunta al Oficio Ord. N°4952, de fecha 8 de marzo de 2023, del Inspector Fiscal. <!-- AVO.D24.F0029 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 9 · limpio -->
-
-> **Resolucion N°050 (2026-04-16), pág. 8:** 1\. MODIFÍCANSE, por razones de interés público y urgencia, las características de las obras y Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que Sociedad Concesionaria Américo Vespucio Oriente II S.A. deberá desarrollar el proyecto de ingeniería definitiva denominado "PID Complemento Impermeabilización Túneles AVO II", de acuerdo a los Términos de Referencia adjuntos al Oficio Ord. N°8064, de fecha 9 de abril de 2026, del Inspector Fiscal, los que se entienden forman parte integrante de la presente Resolución.
->
-> 1.1 El desarrollo del "PID Complemento Impermeabilización Túneles AVO II" materia del presente N°1, deberá cumplir con la normativa, estándares de calidad y requisitos exigidos en la presente Resolución, en los Términos de Referencia adjuntos al Oficio Ord. N°8064 del Inspector Fiscal, en las Bases de Licitación y demás instrumentos que forman parte del contrato de concesión, según corresponda. Asimismo, el "PID Complemento Impermeabilización Túneles AVO II" sólo se entenderá terminado, para todos los efectos legales y contractuales a que hubiere lugar, una vez que el Inspector Fiscal lo apruebe de conformidad a lo señalado en la presente Resolución. <!-- AVO.D25.F0025 · vigente · Resolucion N°050 (2026-04-16) · pág. 8 · limpio -->
-
-> **Publicacion diario oficial N°149 (2026-05-05), pág. 6:** 1.1 El desarrollo del "PID Complemento Impermeabilización Túneles AVO II" materia del presente N°1, deberá cumplir con la normativa, estándares de calidad y requisitos exigidos en el presente decreto supremo, en los Términos de Referencia adjuntos al oficio Ord. N°8064 del Inspector Fiscal, en las Bases de Licitación y demás instrumentos que forman parte del contrato de concesión, según corresponda. Asimismo, el "PID Complemento Impermeabilización Túneles AVO II" sólo se entenderá terminado, para todos los efectos legales y contractuales a que hubiere lugar, una vez que el Inspector Fiscal lo apruebe de conformidad a lo señalado en el presente decreto supremo. 1.2 La garantía de construcción vigente, cuyas boletas obran en poder del MOP, servirán para caucionar el fiel cumplimiento de todas y cada una de las obligaciones que asume la Sociedad Concesionaria en relación al desarrollo del "PID Complemento Impermeabilización Túneles AVO II" materia del presente N°1. <!-- AVO.D26.F0028 · vigente · Publicacion diario oficial N°149 (2026-05-05) · pág. 6 · limpio -->
 
 ###### 1.9.1.2.1 DE LOS PROYECTOS DE INGENIERÍA DE DETALLE DE MODIFICACIONES
 
@@ -4978,6 +4995,48 @@ La Sociedad Concesionaria deberá incorporar dentro del Proyecto de Ingeniería 
 - **[c20] Circular aclaratoria N°5 (2017-02-27) eliminó un párrafo.** Texto eliminado (Bases licitacion, pág. 128): «En el caso que el Inspector Fiscal realice observaciones sobre la información ingresada o modificada en el Sistema BIM, el Concesionario deberá reingresarla debidamente corregida e informar al Inspector Fiscal, a través del Libro de Obras o de Explotación de la Obra, según corresponda, para lo cual dispondrá de un plazo máximo de 10 (diez) días contados desde el reingreso de la información. El Inspector Fiscal se pronunciará respecto de dichas modificaciones dentro de los 10 (diez) días siguientes. Si en definitiva, esta modificación no fuere aprobada por el Inspector Fiscal, la Sociedad Concesionaria deberá ingresarla nuevamente para su revisión, en cuyo caso regirá el procedimiento antes señalado, hasta obtener su aprobación definitiva.»
 - **[c21] Circular aclaratoria N°5 (2017-02-27) eliminó un párrafo.** Texto eliminado (Bases licitacion, pág. 128): «El incumplimiento de los plazos o de las obligaciones establecidas en el presente artículo hará incurrir a la Sociedad Concesionaria en la multa que, en cada caso, se establezca de acuerdo a lo establecido en el artículo 1.8.11 de las presentes Bases de Licitación.»
   - *Instrucción de la circular:* «14\. Se elimina el artículo 1.9.1.2.3 “SISTEMA BIM”.» <!-- BL:1.9.1.2.3-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · pág. 12 -->
+
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 18–19:** Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.9.1.3.10 adicionado mediante Circular Aclaratoria N°5.
+>
+> 69\. Artículo 1.9.1.2.3, noveno párrafo. En el Artículo 1.9.1.2.3, noveno párrafo, referido a las modificaciones del Sistema BIM, se solicita modificar el plazo para que la Concesionaria las comunique al Inspector Fiscal el primer día hábil del mes siguiente en que ocurran, o bien, en el plazo de 15 días. Alternativamente, solicitamos que el plazo original de 3 días sólo sea aplicable durante el primer trimestre de la Etapa de Construcción, y luego sea sustituido por el primer día hábil del mes siguiente en que ocurran dichas modificaciones.
+>
+> Respuesta:
+>
+> Remítase a la rectificación N°15 de la Circular Aclaratoria N°5.
+>
+> 70\. Artículo 1.9.2.6. En el Artículo 1.9.2.6 se solicita aclarar qué se entiende por “dos oportunidades” ¿Se trata de la segunda vez que se presenta al Inspector Fiscal la misma declaración de avance para su aprobación? Respuesta:
+>
+> En el entendido que la consulta se refiere al último párrafo del artículo, remítase a lo establecido en los artículos 1.9.2.6 y 1.11.2.3 letra h) de las Bases de Licitación, en cuanto se señala expresamente que se trata del incumplimiento en dos oportunidades del logro de cualquiera de los porcentajes de avance de las obras.
+>
+> 71\. Artículo 1.9.2.6. En el Artículo 1.9.2.6, si durante la Etapa de Construcción se produjeran atrasos ocasionados por caso fortuito o fuerza mayor, solicitamos aclarar si la Concesionaria podrá presentar al Inspector Fiscal su justificación y solicitud de ampliación de plazo por escrito al DGOP para que éste analice las razones invocadas y resuelva aceptar o rechazar dicha solicitud dentro de determinado plazo, tal como se contempla en otras concesiones de obras públicas, incluida la "Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales".
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.9.2.11 de las Bases de Licitación.
+>
+> 72\. Artículo 1.10.5 y Artículo 2.4.3.2.3. En el Artículo 1.10.5 de las BALI, sobre la Conservación de las Obras en la Etapa de Explotación se incluye el agua de riego de las áreas verdes que se encuentren en el Área de Concesión. En el Artículo 2.4.3.2.3 se dan detalles sobre el mantenimiento del paisajismo y espacio público en relación a los árboles, malezas, especies vegetales, equipamiento o mobiliario, entre otros. Se solicita excluir de la conservación el riego de las áreas verdes y de cualquier mantenimiento de paisajismo y espacio público en superficie.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 2.4.2.3.2.3 de las Bases de Licitación.
+>
+> 73\. Artículo 1.10.5. En al Artículo 1.10.5. de las BALI, se cita que la Concesionaria será la única responsable de reemplazar elementos asociados a pasarelas dentro del Área de Concesión. En la Memoria Técnica, correspondiente al N°2 de los Antecedentes Referenciales entregados a los Licitantes o Grupos Licitantes (en adelante, indistintamente, la "Memoria"), Artículo 7.7.3, se visualiza una pasarela existente dentro del Área de Concesión en el entorno de la Avenida El Valle. Se solicita se exima a la Concesionaria de los reemplazos/mantenimiento de dicha pasarela.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en las Bases de Licitación. Con todo, remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en Ord. N°569 de 27 de abril de 2017, donde se detalla que la pasarela consultada no formará parte del Área de Concesión en la Etapa de Explotación.
+>
+> 74\. Artículo 1.11.2. En el Artículo 1.11.2, se solicita incluir una nueva sección en que se contemple como evento para la extinción anticipada del Contrato de Concesión, a criterio de la Concesionaria, la no obtención de la(s) RCA(s) del EIA del proyecto dentro de un plazo determinado desde la fecha del ingreso al SEIA, tal como se contemplaba para el proyecto "Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales" (AVO I).
+>
+> Respuesta:
+>
+> Remítase a las rectificaciones N°21 y N°23 de la Circular Aclaratoria N°5.
+>
+> 75\. En el Artículo 1.11.2.3 de las BALI, sobre la extinción de la Concesión por incumplimiento grave de las obligaciones impuestas a la Concesionaria, se solicita excluir de la posible extinción de la Concesión, y por lo tanto que no apliquen las infracciones, multas y sanciones, las obligaciones que ocasionalmente vengan derivadas de daños o perjuicios por interacciones con Metro S.A., ya que el alcance de dichas interacciones pueden incurrir en incumplimientos de las obligaciones contraídas por la Concesionaria con el MOP. <!-- BL:1.9.1.2.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 18–19 · limpio -->
 
 ##### 1.9.1.3 [artículo agregado]
 
@@ -5102,7 +5161,7 @@ El incumplimiento de los plazos señalados en este artículo para la entrega de 
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), págs. 128–129 corrigió el párrafo 1.** «o subsectores» → «—».
-  - *Instrucción de la circular:* «9\. En 1.9.2.1 “PROGRAMA DE INFORMACIÓN A LOS USUARIOS”, se rectifica el primer párrafo del artículo de la siguiente manera: “… el Plan de Desvíos de Tránsito previsto para los diferentes sectores o subsectores del proyecto que afecten directamente…” Debe decir: “… el Plan de Desvíos de Tránsito previsto para los diferentes sectores del proyecto que afecten directamente…”» <!-- BL:1.9.2.1-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 5 -->
+  - *Instrucción de la circular:* «9\. En 1.9.2.1 “PROGRAMA DE INFORMACIÓN A LOS USUARIOS”, se rectifica el primer párrafo del artículo de la siguiente manera: Donde dice: “… el Plan de Desvíos de Tránsito previsto para los diferentes sectores o subsectores del proyecto que afecten directamente…” Debe decir: “… el Plan de Desvíos de Tránsito previsto para los diferentes sectores del proyecto que afecten directamente…”» <!-- BL:1.9.2.1-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 5 -->
 
 ##### 1.9.2.2 PLAN DE AUTOCONTROL DE CALIDAD DE LAS OBRAS
 
@@ -5134,7 +5193,7 @@ El incumplimiento de cualquiera de los plazos o de cualquiera de las obligacione
 >
 > 5.9. Entrega de las oficinas en terreno a la Inspección Fiscal Se modifica la regulación establecida en el artículo 1.9.2.5 de las Bases de Licitación, en el sentido que la oficina definitiva junto a la instalación de faena principal del Concesionario, para todo el tiempo que dure la ejecución de las obras, deberá ser entregada por la Sociedad Concesionaria al Inspector Fiscal dentro del plazo máximo de 10 días hábiles, contado desde la fecha de publicación del presente decreto supremo en el Diario Oficial. En caso de incumplimiento del plazo antes señalado, se aplicará a la Sociedad Concesionaria la multa N°37 establecida en el artículo 1.8.11 de las Bases de Licitación.
 >
-> 6\. Establécese que, de conformidad con lo informado por el Inspector Fiscal en su Oficio Ord. N°4952, de fecha 8 de marzo de 2023, los valores definitivos que reconocerá el MOP por concepto de las modificaciones a las características de las determinarán de acuerdo a lo siguiente:
+> 6\. Establécese que, de conformidad con lo informado por el Inspector Fiscal en su Oficio Ord. N°4952, de fecha 8 de marzo de 2023, los valores definitivos que reconocerá el MOP por concepto de las modificaciones a las características de las obras y servicios del contrato de concesión materia del presente decreto supremo, se determinarán de acuerdo a lo siguiente:
 >
 > 6.1. Por concepto de la incorporación de las obras a que hace referencia el N°2 del presente decreto supremo, en el desarrollo de los Proyectos de Ingeniería de Detalle del contrato de concesión a que se refiere el N°1 del presente acto administrativo, se fija el monto total y definitivo, acordado a suma alzada, de UF 68.720 (sesenta y ocho mil setecientas veinte Unidades de Fomento), neto de IVA, de conformidad al detalle adjunto al Oficio Ord. N°4952, de fecha 8 de marzo de 2023, del Inspector Fiscal.
 >
@@ -5214,43 +5273,7 @@ El Concesionario podrá someter a la aprobación del Inspector Fiscal iniciar co
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°3 (2016-12-12), pág. 132 corrigió el párrafo 1.** «—» → «la infraestructura de Metro S.A., en otras estructuras colindantes y en»; «considerando como base, el» → «ajustarse al»; «Adjudicatario.» → «o Grupo Licitante Adjudicatario».
-  - *Instrucción de la circular:* «10\. En 1.9.2.4 “PROGRAMA DE EJECUCIÓN DE LAS OBRAS”, se rectifica el primer párrafo del artículo, donde dice: “...mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante Adjudicatario.” “...mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en la infraestructura de Metro S.A., en otras estructuras colindantes y en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y ajustarse al contenido del documento N°7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante o Grupo Licitante Adjudicatario.” B. BASES TÉCNICAS» <!-- BL:1.9.2.4-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 7–8 -->
-
-**Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 34–35:** mediante Circular Aclaratoria N°5, en cuanto la infraestructura bajo tuición de Metro S.A., no forma parte del contrato de concesión. Con todo, ténganse presente las rectificaciones N°2, 4, 11 y 16 de la Circular Aclaratoria N°3, rectificaciones N°3, N°7, N°11 y N°13 de la Circular Aclaratoria N°5 y lo establecido en los artículos 1.9.2.4 y 2.8, ambos modificados por Circular Aclaratoria N°3, y 2.2.2.2.6, modificado por Circular Aclaratoria N°5, todos de las Bases de Licitación.
->
-> En relación a la construcción del refuerzo, remítase al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°569 de 27 de abril de 2017, en especial al punto 3.3 de la Memoria Técnica.
->
-> 131\. De acuerdo al artículo 1.8.16 b) la Sociedad Concesionaria deberá tomar un seguro para la Etapa de Explotación de las obras e indica que el monto asegurado será equivalente al valor total de la obra concesionada. Se solicita confirmar que del monto asegurado no incluirá la inversión correspondiente a las obras que quedan excluidas de la obligación de mantención y conservación indicadas en el artículo 1.3, tales como corredor de transporte público, edificios públicos de rotonda Grecia, calles locales y aceras de la Av. Américo Vespucio/Av. Ossa, obras y equipamientos emplazados fuera del Área de Concesión durante la fase de explotación.
->
-> Respuesta:
->
-> Remítase a lo establecido en la letra b) del artículo 1.8.16 de las Bases de Licitación, en particular a su último párrafo que indica que el monto asegurado será equivalente al valor total de la obra concesionada, la cual incluye las obras nuevas y preexistentes; y al artículo 1.3 de las referidas Bases, modificado mediante rectificación N°2 de la Circular Aclaratoria N°5, en particular su último párrafo, en cuanto las obras y equipamientos allí indicados no formarán parte de la concesión durante la Etapa de Explotación.
->
-> 132\. Artículo 1.2.2.40 Por favor, confirmar si la definición de Hectómetro Fijo afecta tanto a las vías expresas como a los ramales de acceso. En caso de que no afecte a los ramales de acceso, se ruega que se especifique el sistema de comprobación de los distintos Niveles de Servicio en dichos ramales.
->
-> Respuesta:
->
-> Se confirma.
->
-> 133\. Artículo 1.3 1. Se exceptúan de la obligación del Concesionario la mantención y conservación, entre otros, de las obras y equipamientos de las “calles locales y aceras de Av. Américo Vespucio / Av. Ossa”, lo que no formará parte de la concesión durante la Etapa de Explotación. Por favor, confirmar si por “calles locales” se refieren a todas las vialidades en superficie, incluidas las de transporte privado, exceptuando el corredor de transporte público que ya se excluye de manera expresa del alcance de las actividades de conservación y mantención.
->
-> 2\. Se establece como límite Sur de la concesión el hito que genera la Calle Los Presidentes (DM 13.480), mientras que la definición de la concesión Américo Vespucio Sur, en su límite Oriente considera como límite la rotonda Grecia.
->
-> Conforme a lo anterior, se genera un área de traslape entre ambas concesiones del orden de mil (1.000) metros. En caso de resultar ser los mismos tuición de AVO 2, esto conllevaría una disminución en esa misma cifra de la longitud del trazado de la concesión Vespucio Sur y, en particular, de la extensión asociada a cobro de los pórticos 5.1 y 5.2 de esta última.
->
-> A partir de lo expuesto, por favor, confirmar si se han definido cambios en los valores a cobrar en los pórticos de Vespucio Sur señalados una vez que entre en operación AVO 2.
->
-> En este sentido, un cambio en dichas condiciones afectaría al estudio de demanda que se está realizando y podría generar problemas jurídicos con los usuarios, que podrían estar pagando dos veces por un mismo tramo de vía.
->
-> Respuesta:
->
-> Respecto al número 1., remítase a la rectificación N°2 de la Circular Aclaratoria N°5.
->
-> Tratándose del número 2., remítase a lo establecido en la tabla N°1 del artículo 1.3 de las Bases de Litación, en cuanto el término del proyecto Concesión Américo Vespucio Oriente, tramo Av. Príncipe de Gales- Los Presidentes, finaliza aproximadamente en el DM 13.480.
->
-> Con todo se hace presente que la regulación de tarifas en otras concesiones, no es materia de este proyecto. <!-- BL:1.9.2.4-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 34–35 · limpio -->
+  - *Instrucción de la circular:* «10\. En 1.9.2.4 “PROGRAMA DE EJECUCIÓN DE LAS OBRAS”, se rectifica el primer párrafo del artículo, donde dice: “...mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y considerando como base, el contenido del documento N°7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante Adjudicatario.” debe decir: “...mostrar secuencialmente una planificación general de las obras y de ejecución y control de todas las actividades, así como su estrategia para provocar el mínimo impacto en la infraestructura de Metro S.A., en otras estructuras colindantes y en las vías existentes, debiendo respetar las condiciones de borde establecidas para la programación de las obras que se señalan en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación y ajustarse al contenido del documento N°7, letra B del artículo 1.5.5 de las presentes Bases de Licitación, presentado por el Licitante o Grupo Licitante Adjudicatario.” B. BASES TÉCNICAS» <!-- BL:1.9.2.4-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 7–8 -->
 
 ##### 1.9.2.5 INSTALACIÓN DE FAENAS Y EQUIPAMIENTO DEL INSPECTOR FISCAL
 
@@ -5278,6 +5301,14 @@ El incumplimiento de las obligaciones en los plazos establecidos, hará incurrir
   - *Instrucción de la circular:* «16\. En 1.9.2.5 “INSTALACIÓN DE FAENAS Y EQUIPAMIENTO DEL INSPECTOR FISCAL”, se rectifica el artículo, reemplazando el primer párrafo por el siguiente:» <!-- BL:1.9.2.5-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · pág. 21 -->
 - **[c2] Circular aclaratoria N°7 (2017-04-26), pág. 4 reemplazó el párrafo 1.** Texto anterior (Circular aclaratoria N°5 (2017-02-27), pág. 21): «“El Concesionario será el único responsable, a su entrego cargo y costo, por el suministro, transporte, instalación, mantención y suficiencia de las instalaciones de faenas requeridas para el normal desarrollo de las obras, así como del pago de consumos básicos.”»
   - *Instrucción de la circular:* «7\. En 1.9.2.5 “INSTALACIÓN DE FAENAS Y EQUIPAMIENTO DEL INSPECTOR FISCAL”, previamente modificado por Circular Aclaratoria N°5, se rectifica el artículo, reemplazando el primer párrafo por el siguiente:» <!-- BL:1.9.2.5-ins2 · vigente · Circular aclaratoria N°7 (2017-04-26) · pág. 4 -->
+
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 45:** 185\. Artículo 1.9.2.5 Se solicita, por favor, fijar un límite máximo de los costos a cargo del Concesionario para los servicios de agua potable, calefacción, aire acondicionado, líneas telefónicas, teléfono y energía para las oficinas provisoria y definitiva descritas en este artículo.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.9.2.5 de las Bases de Licitación, modificado mediante Circulares Aclaratorias N°5 y 7. <!-- BL:1.9.2.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 45 -->
 
 ##### 1.9.2.6 INICIO DE CONSTRUCCIÓN DE LAS OBRAS Y DECLARACIONES DE AVANCE
 
@@ -5355,53 +5386,35 @@ Si producto de la revisión de las Declaraciones de Avance o de la cuantificaci�
 >
 > El incumplimiento de las obligaciones o plazos establecidos en el presente artículo hará incurrir a la Sociedad Concesionaria en la multa que, en cada caso, se establezca de conformidad con lo dispuesto en el artículo 1.8.11 de las presentes Bases de Licitación. <!-- AVO.D16.F0049 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 17–18 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 18–19:** Respuesta:
->
-> Remítase a lo establecido en el artículo 1.9.1.3.10 adicionado mediante Circular Aclaratoria N°5.
->
-> 69\. Artículo 1.9.1.2.3, noveno párrafo. En el Artículo 1.9.1.2.3, noveno párrafo, referido a las modificaciones del Sistema BIM, se solicita modificar el plazo para que la Concesionaria las comunique al Inspector Fiscal el primer día hábil del mes siguiente en que ocurran, o bien, en el plazo de 15 días. Alternativamente, solicitamos que el plazo original de 3 días sólo sea aplicable durante el primer trimestre de la Etapa de Construcción, y luego sea sustituido por el primer día hábil del mes siguiente en que ocurran dichas modificaciones.
->
-> Respuesta:
->
-> Remítase a la rectificación N°15 de la Circular Aclaratoria N°5.
->
-> 70\. Artículo 1.9.2.6. En el Artículo 1.9.2.6 se solicita aclarar qué se entiende por “dos oportunidades” ¿Se trata de la segunda vez que se presenta al Inspector Fiscal la misma declaración de avance para su aprobación? Respuesta:
->
-> En el entendido que la consulta se refiere al último párrafo del artículo, remítase a lo establecido en los artículos 1.9.2.6 y 1.11.2.3 letra h) de las Bases de Licitación, en cuanto se señala expresamente que se trata del incumplimiento en dos oportunidades del logro de cualquiera de los porcentajes de avance de las obras.
->
-> 71\. Artículo 1.9.2.6. En el Artículo 1.9.2.6, si durante la Etapa de Construcción se produjeran atrasos ocasionados por caso fortuito o fuerza mayor, solicitamos aclarar si la Concesionaria podrá presentar al Inspector Fiscal su justificación y solicitud de ampliación de plazo por escrito al DGOP para que éste analice las razones invocadas y resuelva aceptar o rechazar dicha solicitud dentro de determinado plazo, tal como se contempla en otras concesiones de obras públicas, incluida la "Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales".
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.9.2.11 de las Bases de Licitación.
->
-> 72\. Artículo 1.10.5 y Artículo 2.4.3.2.3. En el Artículo 1.10.5 de las BALI, sobre la Conservación de las Obras en la Etapa de Explotación se incluye el agua de riego de las áreas verdes que se encuentren en el Área de Concesión. En el Artículo 2.4.3.2.3 se dan detalles sobre el mantenimiento del paisajismo y espacio público en relación a los árboles, malezas, especies vegetales, equipamiento o mobiliario, entre otros. Se solicita excluir de la conservación el riego de las áreas verdes y de cualquier mantenimiento de paisajismo y espacio público en superficie.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 2.4.2.3.2.3 de las Bases de Licitación.
->
-> 73\. Artículo 1.10.5. En al Artículo 1.10.5. de las BALI, se cita que la Concesionaria será la única responsable de reemplazar elementos asociados a pasarelas dentro del Área de Concesión. En la Memoria Técnica, correspondiente al N°2 de los Antecedentes Referenciales entregados a los Licitantes o Grupos Licitantes (en adelante, indistintamente, la "Memoria"), Artículo 7.7.3, se visualiza una pasarela existente dentro del Área de Concesión en el entorno de la Avenida El Valle. Se solicita se exima a la Concesionaria de los reemplazos/mantenimiento de dicha pasarela.
->
-> Respuesta:
->
-> Se mantiene lo establecido en las Bases de Licitación. Con todo, remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en Ord. N°569 de 27 de abril de 2017, donde se detalla que la pasarela consultada no formará parte del Área de Concesión en la Etapa de Explotación.
->
-> 74\. Artículo 1.11.2. En el Artículo 1.11.2, se solicita incluir una nueva sección en que se contemple como evento para la extinción anticipada del Contrato de Concesión, a criterio de la Concesionaria, la no obtención de la(s) RCA(s) del EIA del proyecto dentro de un plazo determinado desde la fecha del ingreso al SEIA, tal como se contemplaba para el proyecto "Concesión Américo Vespucio Oriente, Tramo Av. El Salto - Príncipe de Gales" (AVO I).
->
-> Respuesta:
->
-> Remítase a las rectificaciones N°21 y N°23 de la Circular Aclaratoria N°5.
->
-> 75\. En el Artículo 1.11.2.3 de las BALI, sobre la extinción de la Concesión por incumplimiento grave de las obligaciones impuestas a la Concesionaria, se solicita excluir de la posible extinción de la Concesión, y por lo tanto que no apliquen las infracciones, multas y sanciones, las obligaciones que ocasionalmente vengan derivadas de daños o perjuicios por interacciones con Metro S.A., ya que el alcance de dichas interacciones pueden incurrir en incumplimientos de las obligaciones contraídas por la Concesionaria con el MOP. <!-- BL:1.9.2.6-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 18–19 · limpio -->
-
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 45–46:** 1\. En el artículo no se define el momento en que el Concesionario ha de presentar cada una de las Declaraciones de Avance al Inspector Fiscal para su aprobación, ya que no queda claro si tales declaraciones se deben presentar al cumplir el plazo máximo (por ejemplo 50 meses) o cuando se cumpla el porcentaje de avance de la obra (por ejemplo 15%). Por favor, definir el plazo para presentar dichas Declaraciones, de acuerdo a lo señalado precedentemente, ya que el incumplimiento en el plazo de entrega de las mismas supone incumplimiento grave de conformidad con el causal del artículo 1.11.2.3.i).
 >
 > Adicionalmente, es importante definir dicho plazo, para aclarar la diferencia entre los causales de incumplimiento de los artículos 1.11.2.3.b) y 1.11.2.3.i).
 >
-> Circulares Aclaratorias N°5 y N°7, en cuanto las Declaraciones de Avance deberán cumplir, al menos, con los porcentajes de avance requeridos y entregarse en los plazos máximos indicados en dicho artículo. Con todo y en caso de incumplimiento, remítase a las multas 38 y 39 de la Tabla N°4 del artículo 1.8.11 de las Bases de Licitación.
+> Remítase a lo establecido en el artículo 1.9.2.6, de las Bases de Licitación, modificado por Circulares Aclaratorias N°5 y N°7, en cuanto las Declaraciones de Avance deberán cumplir, al menos, con los porcentajes de avance requeridos y entregarse en los plazos máximos indicados en dicho artículo. Con todo y en caso de incumplimiento, remítase a las multas 38 y 39 de la Tabla N°4 del artículo 1.8.11 de las Bases de Licitación.
 >
-> 187\. Artículo 1.9.2.6 <!-- BL:1.9.2.6-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 45–46 · limpio -->
+> 187\. Artículo 1.9.2.6 <!-- BL:1.9.2.6-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 45–46 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 46–47:** ii. Regulación del derecho para el MOP y para el Concesionario de extinguir la Concesión en caso dichos procesos administrativos y/o judiciales devenguen en una indemnización que imposibilite la financiación del proyecto incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7, incluyendo los costes de ruptura de los instrumentos de cobertura de riesgos financieros. En relación con la primera Declaración de Avance (i.e., 15% a ejecutar en un plazo máximo de 50 meses), por favor ampliar el plazo de 50 meses o, alternativamente, rebajar el porcentaje del 15% exigido. El motivo de esta solicitud es que considerando un plazo de 12 meses para la redacción de los Proyectos de Ingeniería de Detalle, más otros 3 meses para su aprobación, más una estimación de 24 meses para la aprobación Medioambiental, en base a experiencias en proyectos similares, tan sólo quedarían 11 meses para ejecutar dicho 15% de obra.
+>
+> Respuesta:
+>
+> En cuanto al numeral i. no se confirma; tratándose del numeral ii., se mantiene lo establecido en el artículo 1.11.2 modificado por Circular Aclaratoria N°5; en cuanto a los plazos para las Declaraciones de Avance, remítase a lo dispuesto en el artículo 1.9.2.6 de las Bases de Licitación, modificado por las Circulares Aclaratorias N°5 y N°7. 188. Artículo 1.9.2.18 Se ruega, por favor, que se determine cuál será el plazo durante el que se deben guardar los registros de las sugerencias, consultas y reclamos, en caso de llamadas (Call Center).
+>
+> Remítase a lo establecido en el artículo 2.2.3.8.2 de las Bases de Licitación.
+>
+> Se indica que para obtener la autorización para la Puesta en Servicio Definitiva (PSD) el Concesionario habrá debido corregir con anterioridad las omisiones o defectos observados. En caso de fallas "graves", el DGOP podrá cesar la puesta en servicio de las obras autorizada y el cobro de las tarifas, sin perjuicio de otras sanciones. En caso de fallas "menos graves", el DGOP podrá extender la Puesta en Servicio Provisoria de las obras. La autorización señalará el plazo límite otorgado para subsanar o completar las obras e instalaciones. Por favor, confirmar los siguientes puntos: (i) ¿Cuál es el criterio para determinar que una falla es "grave" o "menos grave"?, (ii) ¿Quién lo determina?, y (iii)¿Pueden facilitar una relación de fallas o defectos "graves" y "menos graves" similar a la incluida en el artículo 1.8.11? Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.10.2 de las Bases de Licitación y a lo dispuesto en el artículo 56 del Reglamento de la Ley de Concesiones de Obras Públicas.
+>
+> 190\. Artículo 1.10.10 Se indica que la oficina y la bodega para el Inspector Fiscal deben estar dentro del Área de Concesión. Se solicita, por favor, que se elimine dicha restricción y se permita también ubicarlas fuera del Área de Concesión, si bien dicha ubicación deberá contar igualmente con el visto bueno del Inspector Fiscal.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.10.10 de las Bases de Licitación.
+>
+> 191\. Artículo 1.11.2 Se solicita, por favor, la inclusión de los siguientes causales de extinción de la concesión:
+>
+> ▪ Situación de incumplimiento grave por parte del MOP. ▪ Ocurrencia continuada de un Caso Fortuito o de Fuerza Mayor por un período superior a ciento ochenta (180) días. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso que no se obtengan las RCA respectivas dentro un determinado plazo, a contar desde el inicio de la concesión. ▪ El derecho de la Sociedad Concesionaria para poner término anticipado a la concesión, al ocurrir un determinado retraso por encima de un umbral en la entrega de terrenos por parte del MOP en relación a la expropiación de terrenos, conforme al artículo 1.8.8.3 de las Bases de Licitación. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso que, conforme al artículo 1.8.19 de las Bases de Licitación, durante la etapa de construcción se produzcan sobrecostos derivados de Cambio de Servicios Existentes superiores a UF 500.000 y tales no sean reembolsados y/o supongan un incremento sustancial en el plazo de construcción que imposibilite la financiación del proyecto. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso de que la Modificación de Canales, conforme al artículo 1.8.20.1 de las Bases de Licitación, suponga sobrecostes sustanciales y/o un incremento sustancial en el plazo de construcción que imposibiliten su financiación. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso de que la modificación o constitución de servidumbres, conforme al artículo 1.8.21 de las Bases de Licitación, suponga sobrecostes sustanciales y/o un incremento sustancial en el plazo de construcción que imposibiliten su financiación. ▪ El derecho del MOP y de la Sociedad Concesionaria, al efectuarse por el Estado de Chile cambios asociados a política de transporte urbano, conforme al artículo 1.8.22 de las Bases de Licitación, que tengan un impacto material en el régimen económico- financiero de la concesión (plazos y/o costes). ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión <!-- BL:1.9.2.6-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 46–47 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 49:** 3\. Se da el caso de que las medidas ambientales adicionales no sólo suponen incrementos de inversión, sino normalmente también incrementos en los plazos de ejecución del proyecto. Se solicita, por favor, confirmación de que tales incrementos de plazo serían reconocidos por el MOP dando lugar, por tanto, al correspondiente aumento de los plazos de construcción (tanto de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras como de los plazos máximos para cumplir con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dicha variaciones.
 >
@@ -5480,7 +5493,7 @@ El incumplimiento en el plazo máximo señalado, hará incurrir a la Sociedad Co
 >
 > Se deja constancia que la modificación que trata el presente N°5 no implica para la Sociedad Concesionaria mayores gastos, costos o perjuicios directos que deban ser indemnizados por el MOP, distintos de aquellos expresamente reconocidos en el N°7 de la presente Resolución, en relación con el desarrollo del proyecto de ingeniería definitiva denominado “PID Complemento Impermeabilización Túneles AVO II” y la ejecución, mantención, conservación, operación y explotación de las obras que se deriven del proyecto de ingeniería definitiva denominado “PID Complemento Impermeabilización Túneles AVO II”, por lo que éste no reconocerá monto alguno adicional por estos conceptos.
 >
-> 6\. MODIFICANSE, por razones de interés público y urgencia, las características de las obras y "Sociedad Concesionaria Américo Vespucio Oriente II S.A." podrá solicitar al Inspector Fiscal, en cualquier momento, la actualización del Plan de Monitoreo Estructural con la finalidad de ajustar los Umbrales de Deformación de las Estructuras de la empresa Metro S.A. señalados en el artículo 2.8 de las Bases de Licitación y en la Memoria Técnica del Antecedente Referencial N°2 incluido en el artículo 1.4.3 de las Bases de Licitación. La actualización deberá ser aprobada por el Inspector Fiscal, previa validación de la empresa Metro S.A., en la medida que no se genere afectación a la infraestructura ni a la operación normal de las líneas de Metro.
+> 6\. MODIFICANSE, por razones de interés público y urgencia, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes", en el sentido que "Sociedad Concesionaria Américo Vespucio Oriente II S.A." podrá solicitar al Inspector Fiscal, en cualquier momento, la actualización del Plan de Monitoreo Estructural con la finalidad de ajustar los Umbrales de Deformación de las Estructuras de la empresa Metro S.A. señalados en el artículo 2.8 de las Bases de Licitación y en la Memoria Técnica del Antecedente Referencial N°2 incluido en el artículo 1.4.3 de las Bases de Licitación. La actualización deberá ser aprobada por el Inspector Fiscal, previa validación de la empresa Metro S.A., en la medida que no se genere afectación a la infraestructura ni a la operación normal de las líneas de Metro.
 >
 > La solicitud de actualización del Plan de Monitoreo Estructural deberá ser suscrita por todos los miembros del equipo de diseño de túneles, de acuerdo al artículo 1.7.7.6 de las Bases de Licitación.
 >
@@ -5494,9 +5507,7 @@ El incumplimiento en el plazo máximo señalado, hará incurrir a la Sociedad Co
 >
 > 7.2 Por concepto de la ejecución de la obra "Complemento Impermeabilización Túneles AVO II" materia del N°3 de la presente Resolución, se fija el monto total y definitivo, acordado a suma alzada de UF 385.489 (trescientas ochenta y cinco mil cuatrocientas ochenta y nueve Unidades de Fomento), neto de IVA, incluyendo todos los costos y gastos directos necesarios para la total y correcta ejecución de las obras.
 >
-> 7.3 Por concepto de seguros de responsabilidad civil por daños a terceros y catástrofe que trata el numeral 3.3 de la presente Resolución, se fija el monto máximo de UF 6.895 (seis mil ochocientas noventa y cinco Unidades de Fomento), neto de IVA.
->
-> El valor definitivo que reconocerá el MOP por dicho concepto, con el tope máximo señalado en el párrafo precedente, de determinará según su valor proforma, es decir, <!-- AVO.D25.F0035 · vigente · Resolucion N°050 (2026-04-16) · págs. 13–14 · limpio -->
+> 7.3 Por concepto de seguros de responsabilidad civil por daños a terceros y catástrofe que trata el numeral 3.3 de la presente Resolución, se fija el monto máximo de UF 6.895 (seis mil ochocientas noventa y cinco Unidades de Fomento), neto de IVA. <!-- AVO.D25.F0035 · vigente · Resolucion N°050 (2026-04-16) · págs. 13–14 · limpio -->
 
 > **Publicacion diario oficial N°149 (2026-05-05), págs. 7–8:** II. Fase 2: El plazo se contará desde la fecha en que el Inspector Fiscal notifique a la Sociedad Concesionaria, mediante anotación en el Libro de Obras u Oficio, la aprobación de la Fase 1.
 >
@@ -5684,7 +5695,9 @@ El incumplimiento de cualquiera de los plazos o de cualquiera de las obligacione
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 90–92:** Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 90–92:** Asignar recursos para poder atender por teléfono o de manera escrita un servicio durante noches y festivos tendrá un impacto operativo importante. Se requiere disminuir exigencias horarias de disponibilidad durante la fase de construcción.
+>
+> Respuesta:
 >
 > Se mantiene lo establecido en el artículo 1.9.2.18 de las Bases de Licitación.
 >
@@ -5734,7 +5747,7 @@ El incumplimiento de cualquiera de los plazos o de cualquiera de las obligacione
 >
 > Bajo el principio de que en los pagos al Estado se debe pagar por la porción del año desde que se da la PSP, se solicita ajustar el último pago por la etapa de construcción a prorrata del tiempo efectivamente transcurrido en el último año de construcción.
 >
-> 379\. Artículo 1.12.2.1.2 Se establece en este Artículo que la Concesionaria podrá renunciar al mecanismo de Ingresos Mínimos Garantizados. ¿Existen formalidades especiales para esta renuncia? ¿Desde qué momento se entiende que opera la renuncia? <!-- BL:1.9.2.18-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 90–92 -->
+> Se mantiene lo establecido en el artículo 1.12.2.1.1 de las Bases de Licitación. <!-- BL:1.9.2.18-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 90–92 -->
 
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 15:** xiii) De conformidad con lo establecido en el artículo 1.9.2.18 de las Bases de Licitación, antes del inicio de la construcción de las obras y por todo el tiempo que dure la construcción de las mismas, la Sociedad Concesionaria deberá establecer un Sistema de Sugerencias, Consultas y Reclamos a través del sistema de respuesta por voz, internet o de manera escrita. El canal telefónico y el canal web así como el Libro de Sugerencias, Consultas y Reclamos deberán estar a disposición de los usuarios en cualquier instante que ellos lo soliciten, las 24 horas del día, todos los días del año. Su diseño será sometido a la revisión y aprobación del Inspector Fiscal. <!-- AVO.D21.F0037 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 15 -->
 
@@ -5979,25 +5992,57 @@ El Contrato de Concesión se extinguirá cuando se cumpla algunas de las siguien
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 46–47:** ii. Regulación del derecho para el MOP y para el Concesionario de extinguir la Concesión en caso dichos procesos administrativos y/o judiciales devenguen en una indemnización que imposibilite la financiación del proyecto incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7, incluyendo los costes de ruptura de los instrumentos de cobertura de riesgos financieros. En relación con la primera Declaración de Avance (i.e., 15% a ejecutar en un plazo máximo de 50 meses), por favor ampliar el plazo de 50 meses o, alternativamente, rebajar el porcentaje del 15% exigido. El motivo de esta solicitud es que considerando un plazo de 12 meses para la redacción de los Proyectos de Ingeniería de Detalle, más otros 3 meses para su aprobación, más una estimación de 24 meses para la aprobación Medioambiental, en base a experiencias en proyectos similares, tan sólo quedarían 11 meses para ejecutar dicho 15% de obra.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 44–45:** artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original, que pudieran motivar la imposibilidad de financiar el proyecto.
 >
 > Respuesta:
 >
-> En cuanto al numeral i. no se confirma; tratándose del numeral ii., se mantiene lo establecido en el artículo 1.11.2 modificado por Circular Aclaratoria N°5; en cuanto a los plazos para las Declaraciones de Avance, remítase a lo dispuesto en el artículo 1.9.2.6 de las Bases de Licitación, modificado por las Circulares Aclaratorias N°5 y N°7. 188. Artículo 1.9.2.18 Se ruega, por favor, que se determine cuál será el plazo durante el que se deben guardar los registros de las sugerencias, consultas y reclamos, en caso de llamadas (Call Center).
+> Se mantiene lo establecido en el artículo 1.11.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
 >
-> Se indica que para obtener la autorización para la Puesta en Servicio Definitiva (PSD) el Concesionario habrá debido corregir con anterioridad las omisiones o defectos observados. En caso de fallas "graves", el DGOP podrá cesar la puesta en servicio de las obras autorizada y el cobro de las tarifas, sin perjuicio de otras sanciones. En caso de fallas "menos graves", el DGOP podrá extender la Puesta en Servicio Provisoria de las obras. La autorización señalará el plazo límite otorgado para subsanar o completar las obras e instalaciones. Por favor, confirmar los siguientes puntos: (i) ¿Cuál es el criterio para determinar que una falla es "grave" o "menos grave"?, (ii) ¿Quién lo determina?, y (iii)¿Pueden facilitar una relación de fallas o defectos "graves" y "menos graves" similar a la incluida en el artículo 1.8.11? Respuesta:
->
-> Remítase a lo establecido en el artículo 1.10.2 de las Bases de Licitación y a lo dispuesto en el artículo 56 del Reglamento de la Ley de Concesiones de Obras Públicas.
->
-> 190\. Artículo 1.10.10 Se indica que la oficina y la bodega para el Inspector Fiscal deben estar dentro del Área de Concesión. Se solicita, por favor, que se elimine dicha restricción y se permita también ubicarlas fuera del Área de Concesión, si bien dicha ubicación deberá contar igualmente con el visto bueno del Inspector Fiscal.
+> 177\. Artículo 1.8.20.1 4. Por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros (tipos de interés, inflación, etc.) a los efectos del cálculo de la indemnización para el Concesionario prevista en 1.11.2.7.
 >
 > Respuesta:
 >
-> Se mantiene lo establecido en el artículo 1.10.10 de las Bases de Licitación.
+> Se mantiene lo establecido en el artículo 1.11.2.7 de las Bases de Licitación.
 >
-> 191\. Artículo 1.11.2 Se solicita, por favor, la inclusión de los siguientes causales de extinción de la concesión:
+> 178\. Artículo 1.8.21 1. Por favor, incluir los costos asociados a la modificación o constitución de servidumbres dentro del monto global relativo a Cambios de Servicios Existentes, regulado en el artículo 1.8.19.
 >
-> ▪ Situación de incumplimiento grave por parte del MOP. ▪ Ocurrencia continuada de un Caso Fortuito o de Fuerza Mayor por un período superior a ciento ochenta (180) días. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso que no se obtengan las RCA respectivas dentro un determinado plazo, a contar desde el inicio de la concesión. ▪ El derecho de la Sociedad Concesionaria para poner término anticipado a la concesión, al ocurrir un determinado retraso por encima de un umbral en la entrega de terrenos por parte del MOP en relación a la expropiación de terrenos, conforme al artículo 1.8.8.3 de las Bases de Licitación. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso que, conforme al artículo 1.8.19 de las Bases de Licitación, durante la etapa de construcción se produzcan sobrecostos derivados de Cambio de Servicios Existentes superiores a UF 500.000 y tales no sean reembolsados y/o supongan un incremento sustancial en el plazo de construcción que imposibilite la financiación del proyecto. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso de que la Modificación de Canales, conforme al artículo 1.8.20.1 de las Bases de Licitación, suponga sobrecostes sustanciales y/o un incremento sustancial en el plazo de construcción que imposibiliten su financiación. ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión en caso de que la modificación o constitución de servidumbres, conforme al artículo 1.8.21 de las Bases de Licitación, suponga sobrecostes sustanciales y/o un incremento sustancial en el plazo de construcción que imposibiliten su financiación. ▪ El derecho del MOP y de la Sociedad Concesionaria, al efectuarse por el Estado de Chile cambios asociados a política de transporte urbano, conforme al artículo 1.8.22 de las Bases de Licitación, que tengan un impacto material en el régimen económico- financiero de la concesión (plazos y/o costes). ▪ El derecho del MOP y del Concesionario para poner término anticipado a la concesión <!-- BL:1.11.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 46–47 -->
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.8.21 de las Bases de Licitación y con todo remítase al artículo 1.8.19.2 de las referidas Bases.
+>
+> 179\. Artículo 1.8.21 2. Se da el caso de que la modificación o constitución de servidumbres no sólo supone incrementos de inversión, sino normalmente también incrementos en los plazos de ejecución del proyecto. Se solicita, por favor, confirmación de que tales incrementos de plazo serían reconocidos por el MOP dando lugar, por tanto, al correspondiente aumento de los plazos de construcción (tanto de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras como del plazo máximo para cumplir con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones.
+>
+> Respuesta:
+>
+> No se confirma. Remítase a lo establecido en los artículos 16 de la Ley de Concesiones de Obras Públicas y 1.8.21 de las Bases de Licitación, en cuanto el Concesionario deberá constituir o restablecer servidumbres, a su entero cargo, costo y responsabilidad, en un plazo que no interfiera con el desarrollo normal de la ejecución de las obras.
+>
+> 180\. Artículo 1.8.21 3. Por favor, establecer el derecho para el MOP y para el Concesionario de extinguir la Concesión en caso de que la modificación o constitución de servidumbres suponga un incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original, que pudieran motivar la imposibilidad de financiar el proyecto.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.11.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
+>
+> 181\. Artículo 1.8.21 4. Por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros (tipos de interés, inflación, etc.) a los efectos del cálculo de la indemnización para el Concesionario prevista en 1.11.2.7.
+>
+> Se mantiene lo establecido en el artículo 1.11.2.7 de las Bases de Licitación.
+>
+> Se indica que el Estado de Chile tiene contemplado realizar modificaciones al Sistema de Transporte de la ciudad de Santiago durante el periodo de concesión, entre las que se menciona la ampliación de la red vial a través de mejoramientos y cambios de estándar de ejes, o modificación en las políticas de Tarificación Vial, etc. Dado que las citadas actuaciones escapan al control del Concesionario y su impacto a lo largo del plazo total de concesión es imposible de prever, en la medida en que estos cambios tengan un impacto material en el régimen económico-financiero de la concesión, se solicita, por favor, que se otorgue al Concesionario el derecho a (i) indemnización mediante la revisión del contrato de concesión que permita compensar adecuadamente al Concesionario o (ii) a extinguir la Concesión, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7, incluyendo los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros. Lo anterior se fundamenta en que no se puede renunciar a una indemnización de forma anticipada, cuando su alcance a la presente fecha es indeterminable.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en los artículos 1.8.22 y 1.11.2 modificado mediante Circular Aclaratoria N°5, ambos de las Bases de Licitación.
+>
+> 183\. Artículo 1.9.1.2.3 El Concesionario deberá implementar un sistema BIM y ponerlo a disposición del MOP dentro de los sesenta (60) días posteriores a la fecha de constitución de la Sociedad Concesionaria. Se solicita, por favor, ampliación de este plazo, ya que este sistema se debe desarrollar junto a la Ingeniería de Detalle y junto al SIC-NS y en otros contratos de Concesión del MOP este plazo ha sido ampliado.
+>
+> Respuesta:
+>
+> Remítase a las rectificaciones N°14, N°15 y N°43 de la Circular Aclaratoria N°5.
+>
+> 184\. Artículo 1.9.2.1 Se ruega, por favor, confirmación de que el Programa de Información a los Usuarios, tanto durante la Etapa de Construcción como durante la Etapa de Explotación, se pueda llevar a cabo solamente mediante página Web, sin requerirse otro canal adicional.
+>
+> Respuesta:
+>
+> No se confirma. Remítase a los artículos 1.8.10.2.1, 1.8.10.2.2, 1.9.2.1 y 1.9.2.18, todos de las Bases de Licitación. <!-- BL:1.11.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 44–45 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 49:** 2\. En relación a la extinción anticipada durante la etapa de construcción por sobrecostos derivados de medidas ambientales, las BALI sólo contemplan el derecho de extinción por parte del MOP, en caso de que se produzcan sobrecostos mayores a UF 700.000. Se solicita, por favor, establecer el derecho para el Concesionario de extinguir el contrato de concesión en caso de que las inversiones sean superiores a los UF 700.000, ya que se trataría de un cambio sustancial e imprevisible sobre el proyecto original, que podrían llegar a imposibilitar la financiación del Proyecto.
 >
@@ -6150,31 +6195,9 @@ q) Incumplimiento por tercera vez, por parte de la Sociedad Concesionaria, de la
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 48–49:** 3\. Se solicita, por favor, que se reduzcan los niveles de exigencia mencionados en los literales c) y e), teniendo en cuenta la onerosidad en este proyecto, con una Etapa de Explotación de hasta 38 años de duración.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 20–22:** Se mantiene lo establecido en el artículo 1.11.2.3 de las Bases de Licitación.
 >
-> Respuesta:
->
-> Respecto al N°1, se mantiene lo establecido en las letras b) y h) del artículo 1.11.2.3 de las Bases de Licitación. Tratándose del N°2, se mantiene lo establecido en el artículo 1.9.2.7 de las Bases de Licitación, modificado por Circulares Aclaratorias N°5 y N°7. En cuanto al N°3, se mantiene lo establecido en los artículos 1.11.2.3 letras c) y e) y 2.4.6.4, ambos de las Bases de Licitación.
->
-> Se solicita, por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros para el cálculo de la indemnización para el Concesionario, incluyendo los costos de prepagos anticipados, costos de quiebres, entre otros.
->
-> Se solicita, por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros para el cálculo de la indemnización para el Concesionario, incluyendo los costos de prepagos anticipados, costos de quiebres, entre otros.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.11.2.6 de las Bases de Licitación.
->
-> 195\. Artículo 1.11.2.7 <!-- BL:1.11.2.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 48–49 -->
-
-> **Circular aclaratoria N°8 (2017-05-15), pág. 48:** 1\. Se solicita, por favor, eliminar el causal de incumplimiento del artículo 1.11.2.3.h) que establece el incumplimiento por no cumplir en dos (2) ocasiones los porcentajes de obras exigidos en el artículo 1.9.2.6 de las BALI. Entendemos que la extinción por retraso en la ejecución de las obras queda suficientemente regulada en el causal 1.11.2.3.b). 2. Por favor, establecer un plazo para un posible retraso en la PSP, durante el cual el Concesionario no entre en Incumplimiento Grave (y por lo tanto no pierda la concesión, con el consiguiente perjuicio también para las Entidades Financiadoras). Durante este plazo, el Concesionario debería tener tiempo de resolver posibles deficiencias y las Entidades Financiadoras plazo para intervenir en la Concesión. <!-- AVO.D19.F0048 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 48 -->
-
-###### 1.11.2.3.1 PROCEDIMIENTO PREVIO A LA DECLARACIÓN DE EXTINCIÓN POR INCUMPLIMIENTO GRAVE
-
-Cuando el Concesionario incurra en alguna causal de extinción por incumplimiento grave, y siempre que no exista perjuicio para el interés público, el MOP podrá utilizar el siguiente procedimiento previo a la solicitud de declaración de extinción de la concesión: a) El MOP notificará a la Sociedad Concesionaria y a los acreedores que tengan constituida a su favor la prenda sin desplazamiento a que se refiere el artículo 1.7.8 de las presentes Bases de Licitación, sobre los incumplimientos graves del contrato y demás antecedentes relevantes. b) El Concesionario, en el plazo de 30 (treinta) días contados desde la notificación, deberá entregar al DGOP un informe que contenga las medidas para subsanar las faltas o evitar su ocurrencia en el futuro. El informe deberá contar con el visto bueno de los acreedores a que hace referencia la letra a). El informe deberá abordar entre otras, las siguientes materias: medidas de gestión, cambios en la administración de la sociedad y transferencia voluntaria del Contrato de Concesión. Además se deberá especificar un cronograma de implementación de las acciones propuestas. c) El DGOP, sobre la base del informe, fijará un plazo para implementar las medidas bajo la supervisión del Inspector Fiscal. <!-- BL:1.11.2.3.1-i1 · vigente · Bases licitacion · pág. 162 -->
-
-**Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 20–22:** 76\. Artículo 1.11.2.3.1, letra b). En el Artículo 1.11.2.3.1 letra b), entre las frases “medidas para subsanar las faltas” y “evitar su ocurrencia en el futuro.”, solicitamos sustituir la actual disyunción “o” por la conjunción “y”.
+> 76\. Artículo 1.11.2.3.1, letra b). En el Artículo 1.11.2.3.1 letra b), entre las frases “medidas para subsanar las faltas” y “evitar su ocurrencia en el futuro.”, solicitamos sustituir la actual disyunción “o” por la conjunción “y”.
 >
 > Respuesta:
 >
@@ -6194,7 +6217,11 @@ Cuando el Concesionario incurra en alguna causal de extinción por incumplimient
 >
 > 79\. En el Artículo 1.12.1, se solicita agregar una nueva sección 1.12.1.2 que incluya un mecanismo de compensación que cubra el 100% de las variaciones que se puedan dar, entre la presentación de ofertas y el cierre financiero del proyecto, en cuanto a tipos de interés y márgenes. Lo anterior, ya que la ausencia de este mecanismo transfiere un riesgo muy elevado a la Concesionaria, ya que suele existir un plazo muy amplio entre estas dos fechas debido a la necesidad de obtener los permisos medioambientales una vez adjudicada la Concesión, lo que usualmente es condición para el cierre del financiamiento del proyecto. En su defecto, solicitamos que el MOP incluya un mecanismo que permita a éste y la Concesionaria compartir ese riesgo.
 >
+> Se mantiene lo establecido en el artículo 1.12.1 de las Bases de Licitación.
+>
 > 80\. Artículo 1.12.7. En el artículo 1.12.7., se solicita agregar un nuevo artículo 1.12.7.2, que establezca un mecanismo que permita distribuir los riesgos derivados de la incertidumbre por variaciones en las condiciones financieras desde la presentación de la Oferta hasta la obtención de la RCA. Lo anterior, considerando que la Concesionaria no podrá obtener el cierre financiero de la Concesión hasta que obtenga la correspondiente RCA, período que podría llegar a ser muy amplio (años).
+>
+> Se mantiene lo establecido en el artículo 1.12.7 de las Bases de Licitación.
 >
 > 81\. Artículo 1.14.1 Conceptos Básicos. Se solicita aclarar indicando con una tabla las longitudes de los ramales y de las secciones a tomar en cuenta para el cálculo de las distancias a cobrar. Se considera oportuno detallar el cálculo para un caso concreto, por ejemplo si un usuario ingresa desde la entrada desde Tobalaba/Rosita Renard y sale por Salida hacia superficie de Américo Vespucio.
 >
@@ -6210,7 +6237,7 @@ Cuando el Concesionario incurra en alguna causal de extinción por incumplimient
 >
 > 83\. Artículo 1.14.3.1 Estructura Tarifaria Inicial. Se solicita aclarar la fecha final para aplicar la Estructura Tarifaria Inicial y confirmar si se trata del 31 de diciembre del año de Puesta en Servicio Provisoria de las obras o de otra fecha.
 >
-> Circular Aclaratoria N°1. Con todo téngase presente la rectificación N°14 de la Circular Aclaratoria N°1.
+> Remítase a lo establecido en el artículo 1.14.4 de las Bases de Licitación modificado por Circular Aclaratoria N°1. Con todo téngase presente la rectificación N°14 de la Circular Aclaratoria N°1.
 >
 > 84\. Artículo 1.14.3.1 Estructura Tarifaria Inicial. Tabla N°12: Estructura Tarifaria Inicial. Se solicita aclarar y revisar si existe algún error en la tabla que indica que durante el periodo punta de la mañana la TBP se aplica en el sentido Norte-Sur y durante el periodo punta de la tarde la TBP se aplica en el sentido Sur-Norte. Lo anterior, dado que se espera un flujo mayor de vehículos yendo hacia el centro por la mañana (sentido Sur-Norte) y saliendo del centro por la tarde (sentido Norte-Sur), se esperaba que las TBP fueran en los sentidos contrarios.
 >
@@ -6218,9 +6245,31 @@ Cuando el Concesionario incurra en alguna causal de extinción por incumplimient
 >
 > Remítase a la rectificación N°14 de la Circular Aclaratoria N°1.
 >
-> 85\. Artículo 1.14.3.2 Estructura tarifaria para los siguientes períodos temporales. Se solicita confirmar si se puede o no cobrar TBP en los días festivos para los siguientes períodos temporales. En el caso de que fuera posible se solicita aclarar y especificar las condiciones, de la misma forma que se especifican en las letras b) y c) para los días de tipo laboral, sábado y/o domingo.
+> 85\. Artículo 1.14.3.2 Estructura tarifaria para los siguientes períodos temporales. Se solicita confirmar si se puede o no cobrar TBP en los días festivos para los siguientes períodos temporales. En el caso de que fuera posible se solicita aclarar y especificar las condiciones, de la misma forma que se especifican en las letras b) y c) para los días de tipo laboral, sábado y/o domingo. <!-- BL:1.11.2.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 20–22 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 48–49:** 3\. Se solicita, por favor, que se reduzcan los niveles de exigencia mencionados en los literales c) y e), teniendo en cuenta la onerosidad en este proyecto, con una Etapa de Explotación de hasta 38 años de duración.
 >
-> Respuesta: <!-- BL:1.11.2.3.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 20–22 · limpio -->
+> Respuesta:
+>
+> Respecto al N°1, se mantiene lo establecido en las letras b) y h) del artículo 1.11.2.3 de las Bases de Licitación. Tratándose del N°2, se mantiene lo establecido en el artículo 1.9.2.7 de las Bases de Licitación, modificado por Circulares Aclaratorias N°5 y N°7. En cuanto al N°3, se mantiene lo establecido en los artículos 1.11.2.3 letras c) y e) y 2.4.6.4, ambos de las Bases de Licitación.
+>
+> Se solicita, por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros para el cálculo de la indemnización para el Concesionario, incluyendo los costos de prepagos anticipados, costos de quiebres, entre otros.
+>
+> Se mantiene lo establecido en el artículo 1.11.2.5 de las Bases de Licitación.
+>
+> Se solicita, por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros para el cálculo de la indemnización para el Concesionario, incluyendo los costos de prepagos anticipados, costos de quiebres, entre otros.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.11.2.6 de las Bases de Licitación.
+>
+> 195\. Artículo 1.11.2.7 <!-- BL:1.11.2.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 48–49 -->
+
+> **Circular aclaratoria N°8 (2017-05-15), pág. 48:** 1\. Se solicita, por favor, eliminar el causal de incumplimiento del artículo 1.11.2.3.h) que establece el incumplimiento por no cumplir en dos (2) ocasiones los porcentajes de obras exigidos en el artículo 1.9.2.6 de las BALI. Entendemos que la extinción por retraso en la ejecución de las obras queda suficientemente regulada en el causal 1.11.2.3.b). 2. Por favor, establecer un plazo para un posible retraso en la PSP, durante el cual el Concesionario no entre en Incumplimiento Grave (y por lo tanto no pierda la concesión, con el consiguiente perjuicio también para las Entidades Financiadoras). Durante este plazo, el Concesionario debería tener tiempo de resolver posibles deficiencias y las Entidades Financiadoras plazo para intervenir en la Concesión. <!-- AVO.D19.F0048 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 48 -->
+
+###### 1.11.2.3.1 PROCEDIMIENTO PREVIO A LA DECLARACIÓN DE EXTINCIÓN POR INCUMPLIMIENTO GRAVE
+
+Cuando el Concesionario incurra en alguna causal de extinción por incumplimiento grave, y siempre que no exista perjuicio para el interés público, el MOP podrá utilizar el siguiente procedimiento previo a la solicitud de declaración de extinción de la concesión: a) El MOP notificará a la Sociedad Concesionaria y a los acreedores que tengan constituida a su favor la prenda sin desplazamiento a que se refiere el artículo 1.7.8 de las presentes Bases de Licitación, sobre los incumplimientos graves del contrato y demás antecedentes relevantes. b) El Concesionario, en el plazo de 30 (treinta) días contados desde la notificación, deberá entregar al DGOP un informe que contenga las medidas para subsanar las faltas o evitar su ocurrencia en el futuro. El informe deberá contar con el visto bueno de los acreedores a que hace referencia la letra a). El informe deberá abordar entre otras, las siguientes materias: medidas de gestión, cambios en la administración de la sociedad y transferencia voluntaria del Contrato de Concesión. Además se deberá especificar un cronograma de implementación de las acciones propuestas. c) El DGOP, sobre la base del informe, fijará un plazo para implementar las medidas bajo la supervisión del Inspector Fiscal. <!-- BL:1.11.2.3.1-i1 · vigente · Bases licitacion · pág. 162 -->
 
 ###### 1.11.2.3.2 DE LA INTERVENCIÓN DE LA CONCESIÓN
 
@@ -6390,75 +6439,23 @@ La garantía de la Etapa de Construcción será devuelta a la Sociedad Concesion
 >
 > 176\. Artículo 1.8.20.1 3. Por favor, establecer el derecho para el MOP y para el Concesionario de extinguir la Concesión en caso de que la Modificación de Canales suponga un incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al <!-- BL:1.11.2.7-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 43 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 44–45:** artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original, que pudieran motivar la imposibilidad de financiar el proyecto.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.11.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
->
-> 177\. Artículo 1.8.20.1 4. Por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros (tipos de interés, inflación, etc.) a los efectos del cálculo de la indemnización para el Concesionario prevista en 1.11.2.7.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.11.2.7 de las Bases de Licitación.
->
-> 178\. Artículo 1.8.21 1. Por favor, incluir los costos asociados a la modificación o constitución de servidumbres dentro del monto global relativo a Cambios de Servicios Existentes, regulado en el artículo 1.8.19.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.8.21 de las Bases de Licitación y con todo remítase al artículo 1.8.19.2 de las referidas Bases.
->
-> 179\. Artículo 1.8.21 2. Se da el caso de que la modificación o constitución de servidumbres no sólo supone incrementos de inversión, sino normalmente también incrementos en los plazos de ejecución del proyecto. Se solicita, por favor, confirmación de que tales incrementos de plazo serían reconocidos por el MOP dando lugar, por tanto, al correspondiente aumento de los plazos de construcción (tanto de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras como del plazo máximo para cumplir con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones.
->
-> Respuesta:
->
-> No se confirma. Remítase a lo establecido en los artículos 16 de la Ley de Concesiones de Obras Públicas y 1.8.21 de las Bases de Licitación, en cuanto el Concesionario deberá constituir o restablecer servidumbres, a su entero cargo, costo y responsabilidad, en un plazo que no interfiera con el desarrollo normal de la ejecución de las obras.
->
-> 180\. Artículo 1.8.21 3. Por favor, establecer el derecho para el MOP y para el Concesionario de extinguir la Concesión en caso de que la modificación o constitución de servidumbres suponga un incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original, que pudieran motivar la imposibilidad de financiar el proyecto.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 1.11.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
->
-> 181\. Artículo 1.8.21 4. Por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros (tipos de interés, inflación, etc.) a los efectos del cálculo de la indemnización para el Concesionario prevista en 1.11.2.7.
->
-> Se indica que el Estado de Chile tiene contemplado realizar modificaciones al Sistema de Transporte de la ciudad de Santiago durante el periodo de concesión, entre las que se menciona la ampliación de la red vial a través de mejoramientos y cambios de estándar de ejes, o modificación en las políticas de Tarificación Vial, etc. Dado que las citadas actuaciones escapan al control del Concesionario y su impacto a lo largo del plazo total de concesión es imposible de prever, en la medida en que estos cambios tengan un impacto material en el régimen económico-financiero de la concesión, se solicita, por favor, que se otorgue al Concesionario el derecho a (i) indemnización mediante la revisión del contrato de concesión que permita compensar adecuadamente al Concesionario o (ii) a extinguir la Concesión, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7, incluyendo los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros. Lo anterior se fundamenta en que no se puede renunciar a una indemnización de forma anticipada, cuando su alcance a la presente fecha es indeterminable.
->
-> Respuesta:
->
-> Se mantiene lo establecido en los artículos 1.8.22 y 1.11.2 modificado mediante Circular Aclaratoria N°5, ambos de las Bases de Licitación.
->
-> 183\. Artículo 1.9.1.2.3 El Concesionario deberá implementar un sistema BIM y ponerlo a disposición del MOP dentro de los sesenta (60) días posteriores a la fecha de constitución de la Sociedad Concesionaria. Se solicita, por favor, ampliación de este plazo, ya que este sistema se debe desarrollar junto a la Ingeniería de Detalle y junto al SIC-NS y en otros contratos de Concesión del MOP este plazo ha sido ampliado.
->
-> Respuesta:
->
-> Remítase a las rectificaciones N°14, N°15 y N°43 de la Circular Aclaratoria N°5.
->
-> 184\. Artículo 1.9.2.1 Se ruega, por favor, confirmación de que el Programa de Información a los Usuarios, tanto durante la Etapa de Construcción como durante la Etapa de Explotación, se pueda llevar a cabo solamente mediante página Web, sin requerirse otro canal adicional.
->
-> Respuesta:
->
-> No se confirma. Remítase a los artículos 1.8.10.2.1, 1.8.10.2.2, 1.9.2.1 y 1.9.2.18, todos de las Bases de Licitación.
->
-> 185\. Artículo 1.9.2.5 Se solicita, por favor, fijar un límite máximo de los costos a cargo del Concesionario para los servicios de agua potable, calefacción, aire acondicionado, líneas telefónicas, teléfono y energía para las oficinas provisoria y definitiva descritas en este artículo. <!-- BL:1.11.2.7-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 44–45 -->
-
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 49–50:** 4\. Se solicita, por favor, establecer el derecho para el MOP y para el Concesionario de extinguir la Concesión en caso de que no se obtenga la RCA en un determinado plazo a contar desde el inicio de la concesión (e.g., 30 meses); o en el supuesto de que la aplicación de las medidas derivadas de la RCA supongan un incremento sustancial en el plazo de construcción, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7. Se ha de tener en cuenta que estos casos representan cambios materiales e imprevisibles sobre el proyecto original que podrían llegar a imposibilitar la financiación del Proyecto.
 >
-> Remítase a las rectificaciones N°21 y N°23 de la Circular Aclaratoria N°5. <!-- BL:1.11.2.7-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 49–50 -->
+> Remítase a las rectificaciones N°21 y N°23 de la Circular Aclaratoria N°5. <!-- BL:1.11.2.7-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 49–50 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 50:** 5\. Dado que no es posible obtener financiación en tanto no se haya obtenido la RCA, y teniendo en cuenta el dilatado período de tiempo que transcurrirá entre el inicio de la concesión y la obtención de la RCA, solicitamos que se contemple la posibilidad de introducir mecanismos de compensación a favor de las Partes (del MOP y del Concesionario), para el caso de que las condiciones financieras varíen sustancialmente en ese período de tiempo. Por favor, confirmar si sería posible someter al dictamen de un panel de expertos independientes la determinación de cuándo se ha producido una “variación sustancial de las condiciones financieras”, así como la manera de compensar tales variaciones. Adicionalmente, se solicita, por favor, contemplar la posibilidad de que tanto el MOP como el Concesionario puedan instar la extinción anticipada de la Concesión debido a dicha “variación sustancial de las condiciones financieras”, siendo de aplicación el pago de la indemnización conforme al artículo 1.11.2.7. Respuesta: Se mantiene lo establecido en el artículo 1.11.2.7 de las Bases de Licitación.
 >
-> 200\. Artículo 1.11.2.7 <!-- BL:1.11.2.7-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 50 -->
+> 200\. Artículo 1.11.2.7 <!-- BL:1.11.2.7-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 50 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 50–52:** 6\. Se solicita, por favor, incluir los costos de ruptura de los contratos de instrumentos de cobertura de riesgos financieros (tipos de interés, inflación, etc.) a los efectos del cálculo de la indemnización para el Concesionario prevista en 1.11.2.7. Respuesta: Se mantiene lo establecido en el artículo 1.11.2.7 de las Bases de Licitación.
 >
 > 201\. Artículo 1.14.2 El artículo otorga al MOP potestad para modificar unilateralmente los criterios de clasificación de vehículos sin que el Concesionario tenga derecho a ningún tipo de indemnización por este concepto. Se solicita, por favor, revisar esta disposición y fijar criterios de compensación razonables para los casos en que los cambios de clasificación afecten a los ingresos, originen inversiones adicionales y/o incrementen los costos de operación y mantenimiento.
 >
-> Respuesta: Se mantiene lo establecido en el artículo 1.14.2 de las Bases de Licitación, en cuanto y en la eventualidad que el MOP modifique sus criterios de clasificación de vehículos para efectos del cobro de tarifas, la Sociedad Concesionaria deberá acogerse a la nueva clasificación, manteniendo las restantes condiciones establecidas en las Bases de Licitación. 202. Artículo 1.14.2 (tabla 11)Por favor, valorar la posibilidad de prohibir la circulación por el túnel de motonetas y motos bajo cierta cilindrada teniendo en cuenta las características del proyecto y el riesgo de accidentes de gravedad. Respuesta:
+> Respuesta: Se mantiene lo establecido en el artículo 1.14.2 de las Bases de Licitación, en cuanto y en la eventualidad que el MOP modifique sus criterios de clasificación de vehículos para efectos del cobro de tarifas, la Sociedad Concesionaria deberá acogerse a la nueva clasificación, manteniendo las restantes condiciones establecidas en las Bases de Licitación. 202. Artículo 1.14.2 (tabla 11)Por favor, valorar la posibilidad de prohibir la circulación por el túnel de motonetas y motos bajo cierta cilindrada teniendo en cuenta las características del proyecto y el riesgo de accidentes de gravedad. Respuesta: Se mantiene lo establecido en la Tabla N°11 del artículo 1.14.2 de las Bases de Licitación.
 >
 > Por favor, determinar el criterio para el cobro de tarifas base punta para los ramales de acceso.
 >
-> de Licitación.
+> Remítase a lo establecido en el artículo 1.14.1 letra a) segunda viñeta y letra b) de las Bases de Licitación.
 >
 > 204\. Artículo 1.14.3.2 (letra b) La presente redacción establece la obligatoriedad de que las mediciones de velocidad se realicen sin que concurran “condiciones anormales”.
 >
@@ -6478,39 +6475,11 @@ La garantía de la Etapa de Construcción será devuelta a la Sociedad Concesion
 >
 > 207\. Artículo 1.14.10 2. Entendemos que en la letra d) del artículo 1.14.10.1 de las BALI se establece una facultad unilateral en favor del DGOP para rebajar el monto de las tarifas de cobro en las sub-áreas afectadas por la Catástrofe. Se solicita agregar a continuación el primer párrafo: “Lo anterior se realizará cuando el servicio sea interrumpido de forma parcial, por lo que la Sociedad Concesionaria se ve imposibilitada de forma parcial a cumplir lo dispuesto en el artículo 23 N°2 letra b) de la Ley de Concesiones.”
 >
+> Se mantiene lo establecido en la letra d) del artículo 1.14.10.1 de las Bases de Licitación.
+>
 > Se establece que en el cálculo del VPI se descontarán los ingresos que deje de percibir el Concesionario en el periodo comprendido entre la aprobación por parte del Inspector Fiscal del Informe Detallado o del Informe de Consideración Tarifaria y la dictación del Decreto Supremo correspondiente que establezca el monto de la tarifa a cobrar.
 >
-> Se solicita, por favor, que se descuenten, igualmente, los ingresos que el Concesionario deje de percibir en el periodo comprendido entre el momento en que el Inspector Fiscal, en base al Informe Inicial, proponga al DGOP el monto de la tarifa a aplicar hasta la Dictación del Decreto Supremo correspondiente que establezca el monto de la tarifa a cobrar.
->
-> Respuesta: <!-- BL:1.11.2.7-a5 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 50–52 · limpio -->
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 114–115:** Respuesta:
->
-> Remítase a lo indicado en los artículos 1.11.2.5, 1.11.2.6, 1.11.2.7 o 1.11.2.8, según corresponda, todos de las Bases de Licitación.
->
-> 475\. Artículo 1.12.4 Solicitamos revisión de los porcentajes usados para pagar el precio del servicio de construcción y de conservación, reparación y explotación en:
->
-> Pconstrucción = 37%- 35% x S Pexplotación = 100% - Pconstrucción De confirmar los valores, solicitamos explicar los criterios usados en la distribución de los porcentajes. Solicitamos revisión de los porcentajes usados para pagar el precio del servicio de construcción y de conservación, reparación y explotación en:
->
-> Pconstrucción = 37%- 35% x S Pexplotación = 100% - Pconstrucción De confirmar los valores, solicitamos explicar los criterios usados en la distribución de los porcentajes.
->
-> Respuesta:
->
-> Remítase a la rectificación N°26 de la Circular Aclaratoria N°5.
->
-> 476\. Artículo 1.12.7.2 Se estipula para la concesión un mecanismo de cobertura por parte del MOP de las medidas ambientales individualizadas en las RCA del EIA del proyecto, que deban implementarse durante la Etapa de Construcción, y que sean adicionales a las establecidas en las presentes Bases de Licitación y/o en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las presentes Bases de Licitación.
->
-> Se consulta que sucede con aquellas medidas que se estipule en la RCA(s) del proyecto para implementar -eventualmente- en la etapa de explotación: ¿se incorporan también en el mecanismo de distribución de riesgos por medidas ambientales señalado en el Artículo 1.12.7.2? Respuesta:
->
-> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto se establecen claramente, las condiciones y requisitos para que opere el mecanismo de distribución de riesgo por medidas ambientales durante la Etapa de Construcción.
->
-> Con relación a la cómo se interpreta la regulación para la activación de Tarifa Base Punta (TBP), el Artículo 1.14.3.3, letra a) se consulta:
->
-> a. ¿La condición de velocidad de los vehículos inferior a 60 km/h debe verificarse para todos y cada uno de los días martes, miércoles y jueves tanto en el bloque de 30 min sujeto a cambio de tarifa, como los 30 min antes y los 30 minutos después? b. ¿Qué pasa con la muestra de seis semanas seguidas si en alguno(s) de los días se verifica una condición anormal en el bloque de 30 min sujeto a cambio de tarifa, así como también para los 30 min antes y los 30 minutos después? En otras palabras, ¿Durante las seis semanas seguidas no debe haber ninguna condición anormal durante el bloque de 30 min sujeto a cambio de tarifa, así como tampoco para los 30 min antes y los 30 minutos después, a los efectos de tener una "muestra válida" de días? Respuesta:
->
-> De conformidad a lo establecido en el artículo 1.14.3.3 letra a) de las Bases de Licitación, y tratándose del día tipo laboral, se podrá subir las tarifas de un Bloque Tarifario afecto a TBFP a TBP, en la medida que la velocidad de operación del sub-área en estudio debe ser menor a 60 Km/hr, solo si se cumplen las condiciones independientes establecidas en la primera viñeta, esto es, la condición de velocidad deberá verificarse de manera independiente en: el Período Horario anterior al Bloque Tarifario, en cada uno de los Períodos Horarios que componen el Bloque Tarifario y en el Período Horario después de que éste finalice, y durante cada uno de los días martes, miércoles y jueves, durante seis semanas seguidas del Período Temporal en vigencia. La medición debe realizarse para días consecutivos de semanas consecutivas, sin condiciones anormales ni falta de datos existentes entre ellos.
->
-> 478\. Artículo 2.2.2.12 "Todas las propuestas deberán estar justificadas con cálculos basados en las condiciones de pavimentación (hormigón o asfalto), considerando los parámetros indicados en el Capítulo 6. del Manual de carreteras, especialmente la indicada en las tablas 6.702.2-A_ 6.702.2.B y 6.702.3.A. Para los diferentes entornos de la vía, no se deberá considerar ninguna discrepancia entre ellos, ciñéndose a los valores más elevados de las reglamentaciones utilizadas." <!-- BL:1.11.2.7-a6 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 114–115 -->
+> Se solicita, por favor, que se descuenten, igualmente, los ingresos que el Concesionario deje de percibir en el periodo comprendido entre el momento en que el Inspector Fiscal, en base al Informe Inicial, proponga al DGOP el monto de la tarifa a aplicar hasta la Dictación del Decreto Supremo correspondiente que establezca el monto de la tarifa a cobrar. <!-- BL:1.11.2.7-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 50–52 · limpio -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 143:** 7\) Prever el derecho para el Concesionario, de obtener la terminación anticipada de la concesión y la indemnización prevista al Art. 1.11.2.7, en caso en que no se obtenga la RCA en un determinado periodo de tiempo a partir del inicio de la concesión.
 >
@@ -6520,7 +6489,7 @@ La garantía de la Etapa de Construcción será devuelta a la Sociedad Concesion
 >
 > 583\. POLITICA DE TRANSPORTE URBANO (Rif. Art. 1.8.22.)
 >
-> Se solicita establecer que, en el caso en el cual las modificaciones al Sistema de Transporte Urbano durante el periodo de Concesión, conlleven un impacto material en el régimen económico-financiero de la concesión, se conceda al Concesionario el derecho a: <!-- BL:1.11.2.7-a7 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 143 -->
+> Se solicita establecer que, en el caso en el cual las modificaciones al Sistema de Transporte Urbano durante el periodo de Concesión, conlleven un impacto material en el régimen económico-financiero de la concesión, se conceda al Concesionario el derecho a: <!-- BL:1.11.2.7-a5 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 143 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 143–145:** ii. Terminar la concesión con aplicación de la indemnización conforme a cuanto establecido al Art. 1.11.2.7.
 >
@@ -6552,7 +6521,7 @@ La garantía de la Etapa de Construcción será devuelta a la Sociedad Concesion
 >
 > Respuesta:
 >
-> La totalidad de los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación, fueron puestos a disposición de los Licitantes y Grupos Licitantes, en los términos indicados en los ORD. N°1192 de 16 de agosto de 2016 y ORD. N°569 de 27 de abril de 2017. <!-- BL:1.11.2.7-a8 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 143–145 · limpio -->
+> La totalidad de los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación, fueron puestos a disposición de los Licitantes y Grupos Licitantes, en los términos indicados en los ORD. N°1192 de 16 de agosto de 2016 y ORD. N°569 de 27 de abril de 2017. <!-- BL:1.11.2.7-a6 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 143–145 · limpio -->
 
 > **Circular aclaratoria N°8 (2017-05-15), págs. 141–143:** 3\) Establecer un tiempo máximo de atraso en la entrega de terrenos, superada la cual el Concesionario tendrá derecho a obtener el receso del Contrato y la indemnización prevista al Art. 1.11.2.7. (incluyendo, entre otros, mayores gastos financieros, costes para la cobertura de riesgos financieros, etc.).
 >
@@ -6564,7 +6533,7 @@ La garantía de la Etapa de Construcción será devuelta a la Sociedad Concesion
 >
 > b. Compensación de costes directamente asociados a los mencionados aumento de plazos c. Prever el derecho, sea para el Concesionario, sea para el MOP, de obtener la terminación anticipada de la concesión y la indemnización prevista en el Art. 1.11.2.7, en caso en que los Cambios de Servicios Existentes, la Modificación de Canales y/o la Modificación o Constitución de Servidumbres, o la implementación de medidas ambiéntale Adicionales conlleven un aumento sustancial del periodo de Construcción.
 >
-> 6\) Prever el derecho también para el Concesionario, y no solamente para el MOP, de obtener la terminación anticipada de la concesión y la indemnización prevista al Art. 1.11.2. 7 para costos relativos a medidas ambientales adicionales superiores a UF 700.000. <!-- AVO.D19.F0149 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 141–143 -->
+> 6\) Prever el derecho también para el Concesionario, y no solamente para el MOP, de obtener la terminación anticipada de la concesión y la indemnización prevista al Art. 1.11.2. 7 para costos relativos a medidas ambientales adicionales superiores a UF 700.000. <!-- AVO.D19.F0150 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 141–143 -->
 
 #### 1.11.3 RECEPCIÓN DE LA CONCESIÓN EN EL CASO DE SU EXTINCIÓN POR CUMPLIMIENTO DEL PLAZO O DEL VPI
 
@@ -6589,7 +6558,7 @@ El incumplimiento de cualquiera de las obligaciones establecidas en el artículo
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 173 corrigió el párrafo 2.** «(doce)» → «(veinticuatro)».
-  - *Instrucción de la circular:* «12\. En 1.11.3 “RECEPCIÓN DE LA CONCESIÓN EN EL CASO DE SU EXTINCIÓN POR CUMPLIMIENTO DEL PLAZO O DEL VPI”, se rectifica el segundo párrafo del artículo de la siguiente manera: Donde dice: “Al menos, 24 (doce) meses…” “Al menos, 24 (veinticuatro) meses…”» <!-- BL:1.11.3-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 5 -->
+  - *Instrucción de la circular:* «12\. En 1.11.3 “RECEPCIÓN DE LA CONCESIÓN EN EL CASO DE SU EXTINCIÓN POR CUMPLIMIENTO DEL PLAZO O DEL VPI”, se rectifica el segundo párrafo del artículo de la siguiente manera: Donde dice: “Al menos, 24 (doce) meses…” Debe decir: “Al menos, 24 (veinticuatro) meses…”» <!-- BL:1.11.3-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 5 -->
 
 ### 1.12 CONDICIONES ECONÓMICAS DE LA CONCESIÓN
 
@@ -6697,7 +6666,7 @@ El incumplimiento de los pagos en los plazos señalados en este artículo, hará
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 92–94:** Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 92–94:** 379\. Artículo 1.12.2.1.2 Se establece en este Artículo que la Concesionaria podrá renunciar al mecanismo de Ingresos Mínimos Garantizados. ¿Existen formalidades especiales para esta renuncia? ¿Desde qué momento se entiende que opera la renuncia? Respuesta:
 >
 > De acuerdo a lo indicado en el artículo 1.12.2.1.2 de las Bases de Licitación, la Sociedad Concesionaria podrá solicitar la renuncia al mecanismo de Ingresos Mínimos Garantizados por el Estado señalado en el artículo 1.12.7.1 de las Bases de Licitación, mediante una carta certificada ingresada a la oficina de partes de la DGOP en el plazo comprendido entre el inicio de Etapa de Construcción definido en el artículo 1.9 de las Bases hasta 180 (ciento ochenta) días antes de la fecha de pago de la cuota correspondiente.
 >
@@ -6743,9 +6712,9 @@ El incumplimiento de los pagos en los plazos señalados en este artículo, hará
 >
 > Respuesta:
 >
-> El texto explica el mecanismo de distribución de riesgos por medidas ambientales, indicando que se sólo se aplicarán sobre las medidas adicionales a las establecidas en las presentes Bases de Licitación. ¿Es correcto entender que este pago se realizará únicamente sobre las medidas adicionales a las indicadas en las BALI? Respuesta:
+> Se mantiene lo establecido en el artículo 1.12.7.1 de las Bases de Licitación.
 >
-> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases. <!-- BL:1.12.2.1.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 92–94 -->
+> El texto explica el mecanismo de distribución de riesgos por medidas ambientales, indicando que se sólo se aplicarán sobre las medidas adicionales a las establecidas en las presentes Bases de Licitación. ¿Es correcto entender que este pago se realizará únicamente sobre las medidas adicionales a las indicadas en las BALI? <!-- BL:1.12.2.1.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 92–94 -->
 
 ###### 1.12.2.1.3 PAGO POR REEMBOLSO A EMPRESA DE TRANSPORTE DE PASAJEROS METRO S.A.
 
@@ -6842,10 +6811,6 @@ Si durante la Etapa de Explotación al Concesionario le correspondiere realizar 
 >
 > En el caso que el costo de las expropiaciones de los terrenos necesarios para ejecutar todas las obras que hayan estado contenidas en el Antecedente Referencial N°2 señalado en el artículo 1.4.3 de las Bases de Licitación, resulte superior a UF 1.655.000 (un millón seiscientas cincuenta y cinco mil Unidades de Fomento), este exceso será de entero cargo del MOP. <!-- AVO.D22.F0029 · vigente · Decreto adjudicacion N°126 (2017-11-15) · pág. 16 -->
 
-> **Resolucion N°050 (2026-04-16), pág. 5:** 11º Que, en el contexto de las modificaciones señaladas en los considerandos precedentes, mediante Oficio Ord. (E) N°008, de fecha 9 de marzo de 2026, el Jefe de la División de Estudios y Análisis Financiero de la Dirección General de Concesiones de Obras Públicas envió al Jefe de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia, para su revisión y pronunciamiento, el Informe de Pre Inversión con los antecedentes necesarios para que dicho organismo evaluara la admisibilidad y pertinencia de las obras denominadas "Complemento Impermeabilización Túneles AVO II".
->
-> 12º Que, mediante Oficio Ord. SES N°606/2026, de fecha 7 de abril de 2026, el Jefe de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia envió el análisis y pronunciamiento de la evaluación social de las obras detalladas en el Oficio señalado en el considerando precedente. En dicho análisis se concluye que el proyecto cumple con la rentabilidad mínima exigida en el largo plazo por el Sistema Nacional de Inversiones. <!-- AVO.D25.F0015 · vigente · Resolucion N°050 (2026-04-16) · pág. 5 · limpio -->
-
 ##### 1.12.3.1 NUEVAS INVERSIONES EXIGIDAS POR EL ESTADO
 
 En virtud de lo dispuesto en el artículo 19 de la Ley de Concesiones con relación a los artículos 69 y 103 de su Reglamento, el MOP podrá modificar las características de las obras y servicios contratados a objeto de incrementar los Niveles de Servicio y Estándares Técnicos establecidos en las presentes Bases de Licitación, o por otras razones de interés público debidamente fundadas y como consecuencia de ello, deberá compensar económicamente al Concesionario cuando corresponda, por los costos adicionales en que éste incurriere por tal concepto. Las compensaciones que se acordaren en favor del Concesionario se regirán íntegramente por lo dispuesto en los incisos sexto y séptimo del artículo 19 de la Ley de Concesiones. <!-- BL:1.12.3.1-i1 · vigente · Bases licitacion · pág. 177 -->
@@ -6874,17 +6839,15 @@ Para la determinación de las obras, su valoración y ejecución, se utilizarán
 >
 > Lo anterior, toda vez que dichas obras permitirán mejorar los estándares técnicos del proyecto y mitigar los impactos que las obras del contrato de concesión generan en su zona de influencia, logrando de este modo una inserción adecuada del contrato de concesión de acuerdo con las necesidades y requerimientos comunitarios en su área de influencia. <!-- AVO.D24.F0006 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 2–6 -->
 
-> **Decreto supremo N°107 (2023-06-20), págs. 7–8:** 17° Que, en virtud de lo anteriormente expuesto, y de acuerdo al mérito del trabajo de coordinación que se ha venido realizando sobre esta materia entre el MOP y la Sociedad Concesionaria, mediante Oficio Ord. N°4952, de fecha 8 de marzo de 2023, el Inspector Fiscal informó formalmente a "Sociedad Concesionaria Américo Vespucio Oriente II S.A." que, de conformidad con lo dispuesto en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, el Ministerio de Obras Públicas modificará las características de las obras y servicios del contrato de concesión, en los términos, plazos, condiciones y valorizaciones indicados en el documento "Modelo de Decreto Supremo que se dictará al efecto" adjunto al citado Oficio, con el objeto de establecer, en lo principal, que:
+> **Decreto supremo N°107 (2023-06-20), págs. 7–9:** 17° Que, en virtud de lo anteriormente expuesto, y de acuerdo al mérito del trabajo de coordinación que se ha venido realizando sobre esta materia entre el MOP y la Sociedad Concesionaria, mediante Oficio Ord. N°4952, de fecha 8 de marzo de 2023, el Inspector Fiscal informó formalmente a "Sociedad Concesionaria Américo Vespucio Oriente II S.A." que, de conformidad con lo dispuesto en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, el Ministerio de Obras Públicas modificará las características de las obras y servicios del contrato de concesión, en los términos, plazos, condiciones y valorizaciones indicados en el documento "Modelo de Decreto Supremo que se dictará al efecto" adjunto al citado Oficio, con el objeto de establecer, en lo principal, que:
 >
-> a) La Sociedad Concesionaria asumió la obligación de incorporar las obras referidas en las letras b) y d) siguientes en los Proyectos de Ingeniería de Detalle del contrato de concesión. b) La Sociedad Concesionaria deberá ejecutar las obras adicionales individualizadas en los numerales i. a vi. siguientes: <!-- AVO.D24.F0022 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 7–8 · limpio -->
+> a) La Sociedad Concesionaria asumió la obligación de incorporar las obras referidas en las letras b) y d) siguientes en los Proyectos de Ingeniería de Detalle del contrato de concesión. b) La Sociedad Concesionaria deberá ejecutar las obras adicionales individualizadas en los numerales i. a vi. siguientes:
+>
+> 21° Que a objeto de dar cumplimiento a lo establecido en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que modifica, por razones de interés público, las características de las obras y servicios del contrato de concesión, en los términos indicados en el considerando 17° del presente acto administrativo. <!-- AVO.D24.F0022 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 7–9 · limpio -->
 
 > **Resolucion N°050 (2026-04-16), pág. 3:** 1º Que el artículo 19° de la Ley de Concesiones de Obras Públicas establece que el Ministerio de Obras Públicas, en adelante el "MOP", podrá modificar las características de las obras y servicios contratados, a objeto de incrementar los niveles de servicio y estándares técnicos establecidos en las Bases de Licitación, o por otras razones de interés público debidamente fundadas, debiendo, como consecuencia, compensar económicamente al concesionario cuando corresponda, por los costos adicionales en que éste incurriere por tal concepto. Por su parte, el artículo 69° del Reglamento de la Ley de Concesiones de Obras Públicas establece que el Ministerio de Obras Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público, las características de las obras y servicios contratados, agregando en su N°4 que el Director General de Concesiones de Obras Públicas, con el visto bueno del Ministro de Obras Públicas y del Ministro de Hacienda, por razones de urgencia, podrá exigir la modificación de las obras y servicios desde el momento que lo estime conveniente, aunque esté pendiente la determinación sobre la indemnización. <!-- AVO.D25.F0005 · vigente · Resolucion N°050 (2026-04-16) · pág. 3 · limpio -->
 
-> **Publicacion diario oficial N°149 (2026-05-05), págs. 2–6:** 1° Que el artículo 19° de la Ley de Concesiones de Obras Públicas establece que el Ministerio de Obras Públicas, en adelante el "MOP", podrá modificar las características de las obras y servicios contratados, a objeto de incrementar los niveles de servicio y estándares técnicos establecidos en las Bases de Licitación, o por otras razones de interés público debidamente fundadas.
->
-> 2° Que el artículo 69° del reglamento de la Ley de Concesiones de Obras Públicas establece que el Ministerio de Obras Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público, las características de las obras y servicios contratados, agregando en su N°4 que el Director General de Concesiones de Obras Públicas, con el visto bueno del Ministro de Obras Públicas y del Ministro de Hacienda, por razones de urgencia, podrá exigir la modificación de las obras y servicios desde el momento que lo estime conveniente, aunque esté pendiente la determinación sobre la indemnización.
->
-> 1\. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que Sociedad Concesionaria Américo Vespucio Oriente II S.A. deberá desarrollar el proyecto de ingeniería definitiva denominado "PID Complemento Impermeabilización Túneles AVO II", de acuerdo a los Términos de Referencia adjuntos al oficio Ord. N°8064, de fecha 9 de abril de 2026, del Inspector Fiscal, los que se entienden forman parte integrante del presente decreto supremo. <!-- AVO.D26.F0004 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 2–6 · limpio -->
+> **Publicacion diario oficial N°149 (2026-05-05), pág. 6:** 1\. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que Sociedad Concesionaria Américo Vespucio Oriente II S.A. deberá desarrollar el proyecto de ingeniería definitiva denominado "PID Complemento Impermeabilización Túneles AVO II", de acuerdo a los Términos de Referencia adjuntos al oficio Ord. N°8064, de fecha 9 de abril de 2026, del Inspector Fiscal, los que se entienden forman parte integrante del presente decreto supremo. <!-- AVO.D26.F0027 · vigente · Publicacion diario oficial N°149 (2026-05-05) · pág. 6 · limpio -->
 
 ##### 1.12.3.2 NUEVAS INVERSIONES CONVENIDAS ENTRE EL ESTADO Y LA SOCIEDAD CONCESIONARIA
 
@@ -6905,10 +6868,6 @@ Para la valorización de las nuevas inversiones que corresponda pagar al Concesi
 El porcentaje máximo de inversiones que el MOP podrá convenir con la Sociedad Concesionaria será del 75% del Presupuesto Oficial Estimado de la Obra señalado en el artículo 1.4.2 de las presentes Bases de Licitación, conforme a lo establecido en el artículo 20 de la Ley de Concesiones. En todo caso, el monto máximo de estas nuevas inversiones en la Etapa de Construcción, no podrá exceder el 25% de dicho Presupuesto Oficial Estimado de la Obra señalado en el artículo 1.4.2 de las presentes Bases de Licitación. Al respecto, no se podrán convenir nuevas inversiones entre el MOP y la Sociedad Concesionaria cuando se haya cumplido cualquiera de las siguientes condiciones: ▪ Hubieren transcurrido más de 432 (cuatrocientos treinta y dos) meses desde la publicación en el Diario Oficial del Decreto Supremo de Adjudicación, o bien, ▪ Cuando se haya cumplido que el valor del VPIm supere el 90% del monto del ITC, valorizado según lo indicado en el artículo 1.7.6.1 de las presentes Bases de Licitación. <!-- BL:1.12.3.2-i8 · vigente · Bases licitacion · pág. 179 -->
 
 En caso que la modificación de obras y servicios no sea autorizada en forma previa a su ejecución mediante el acto administrativo señalado en este artículo, la Sociedad Concesionaria no tendrá derecho a indemnización ni compensación alguna, por cualquier costo, daño y/o perjuicio que emane o se derive de dicha modificación. <!-- BL:1.12.3.2-i9 · vigente · Bases licitacion · pág. 179 -->
-
-**Otros actos sobre este artículo**
-
-> **Resolucion N°050 (2026-04-16), pág. 7:** 16º Que mediante Carta IF – AVO II – CONST – 26 – 4994, de fecha 10 de abril de 2026, la Sociedad Concesionaria manifestó expresamente su acuerdo con la modificación a las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su Oficio Ord. N°8064, de fecha 9 de abril de 2026, en las condiciones y términos informados en el "Modelo de Resolución que se dictará al efecto" que se adjuntó al citado Oficio, y ratificó que no existen perjuicios adicionales directos, distintos de las valorizaciones que expresamente se indican en el referido Modelo de Resolución, que deban ser indemnizados por el MOP, y que, por tanto, en el convenio que al efecto suscribirán las partes, que establezca las modalidades de compensación por concepto de las valorizaciones indicadas en el "Modelo de Resolución que se dictará al efecto" antes señalado, la Sociedad Concesionaria renunciará expresamente a cualquier derecho o acción directa que pudiera haberle correspondido en relación exclusiva con las modificaciones informadas por el Inspector Fiscal en su Oficio Ord. N°8064. <!-- AVO.D25.F0020 · vigente · Resolucion N°050 (2026-04-16) · pág. 7 · limpio -->
 
 ##### 1.12.3.3 NORMAS PARA LA EJECUCIÓN DE LAS OBRAS
 
@@ -6940,18 +6899,6 @@ Para la determinación de común acuerdo de los parámetros señalados en el pá
 
 • Para el caso de la tasa a aplicar para efectos de los pagos del Fisco, esta corresponderá a la tasa interna de retorno promedio, ofrecida por el Banco Central de Chile o Tesorería General de la República para sus instrumentos reajustables en moneda nacional de plazo igual al relevante, de los 3 (tres) meses anteriores a la fecha de recepción de ofertas de la licitación descrita en el artículo 1.12.3.3.2 de las presentes Bases de Licitación o la fecha de la publicación en el Diario Oficial del Decreto Supremo respectivo, lo que suceda último, más un 3,5% (tres coma cinco por ciento). La tasa se expresará en términos anuales considerando una anualidad de 365 (trescientos sesenta y cinco) días. En caso de existir instrumentos reajustables en moneda nacional de plazo igual al relevante para ambos emisores, primarán los emitidos por el Banco Central de Chile y en caso de no encontrar un plazo igual al relevante, se realizará una interpolación lineal considerando el plazo y la tasa de interés, del instrumento más cercano superiormente y del más cercano inferiormente. <!-- BL:1.12.3.3.3-i4 · vigente · Bases licitacion · pág. 181 -->
 
-**Otros actos sobre este artículo**
-
-> **Resolucion N°050 (2026-04-16), págs. 16–17:** 13\. ESTABLÉCESE que el Ministerio de Obras Públicas deberá dictar un Decreto Supremo que contenga las modificaciones a las características de las obras y servicios materia de la presente Resolución, dentro del plazo de 30 días contado desde la fecha de la total tramitación de la presente Resolución. En dicho Decreto Supremo se deberá consignar que el plazo máximo que dispondrán las partes para suscribir un convenio que establezca las modalidades de compensación que correspondan, será de 9 meses contado desde la fecha de la publicación en el Diario Oficial de dicho Decreto Supremo. Las controversias que se susciten entre el Concesionario y el Ministerio de Obras Públicas acerca de las modalidades de dicha compensación se resolverán en conformidad a lo señalado en el artículo 36° y 36º Bis de la Ley de Concesiones de Obras Públicas.
->
-> 14\. DENTRO DEL PLAZO de 10 días hábiles contados desde la total tramitación de la presente Resolución, tres transcripciones de ésta serán suscritas ante notario por “Sociedad Concesionaria Américo Vespucio Oriente II S.A.” en señal de aceptación de su contenido, debiendo protocolizar ante el mismo uno de los ejemplares. Dentro de los cinco días hábiles siguientes, dos de las transcripciones debidamente suscritas deberán entregarse, una en la Oficina de Partes de la Dirección General de Concesiones de Obras Públicas y otra en la Fiscalía del Ministerio de Obras Públicas, ambas con una copia autorizada de la protocolización efectuada. Para acreditar la personería de quien suscriba las transcripciones en representación de la Sociedad Concesionaria, deberá adjuntar copia autorizada de la escritura pública en que conste dicho poder, con una vigencia no superior a tres meses.
->
-> 15\. COMUNÍQUESE la presente Resolución a "Sociedad Concesionaria Américo Vespucio Oriente II S.A.", a la División de Construcción de la Dirección General de Concesiones, al Inspector Fiscal y demás servicios que corresponda.
->
-> ANÓTESE Y COMUNÍQUESE JUAN EDUARDO CHACKIEL TORRES - Director General de Concesiones de Obras Públicas (S) REPUBLICA DE CHILE MINISTRO MINISTERIO DE HACIENDA Vº Bº Ministro de Hacienda Vº Bº Ministro de Obras Públicas Martín Arrau García-Huidobro Ministro de Obras Públicas DIRECCION DE PRESUPUESTOS DIRECTOR MINISTERIO DE HACIENDA MINISTERIO DE HACIENDA REPUBLICA DE CHILE MINISTERIO DE HACIENDA M.O.P. VISADO FISCAL MOP LEGAL VISADO FISCALIA DIRECCION DE PRESUPUESTOS DEPTO DE FINANZAS Y EMP. PUB. MINISTERIO DE HACIENDA DIRECCION DE PRESUPUESTOS SECTOR PASIVOS CONTINGENTES Y CONCESIONES MINISTERIO DE HACIENDA Vº Bº JURIDICO <!-- AVO.D25.F0037 · vigente · Resolucion N°050 (2026-04-16) · págs. 16–17 · limpio -->
-
-> **Publicacion diario oficial N°149 (2026-05-05), pág. 2:** 3° Que el inciso tercero del artículo 18 de la ley 21.796, Ley de Presupuestos del Sector Público correspondiente al año 2026, establece que las modificaciones que se incorporen a los contratos de concesión y los convenios en que se pacten las compensaciones derivadas de dichas modificaciones, se realizarán mediante decreto supremo fundado del Ministerio de Obras Públicas, dictado bajo la fórmula "Por orden del Presidente de la República", debiendo llevar, además, la firma del Ministro de Hacienda. <!-- AVO.D26.F0006 · vigente · Publicacion diario oficial N°149 (2026-05-05) · pág. 2 -->
-
 #### 1.12.4 ASPECTOS TRIBUTARIOS
 
 *Modificado por Circular aclaratoria N°5 (2017-02-27).*
@@ -6981,6 +6928,34 @@ En los aspectos relativos a la declaración y pago del Impuesto a la Renta, el C
 
 **Otros actos sobre este artículo**
 
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 114–115:** Respuesta:
+>
+> Remítase a lo indicado en los artículos 1.11.2.5, 1.11.2.6, 1.11.2.7 o 1.11.2.8, según corresponda, todos de las Bases de Licitación.
+>
+> 475\. Artículo 1.12.4 Solicitamos revisión de los porcentajes usados para pagar el precio del servicio de construcción y de conservación, reparación y explotación en:
+>
+> Pconstrucción = 37%- 35% x S Pexplotación = 100% - Pconstrucción De confirmar los valores, solicitamos explicar los criterios usados en la distribución de los porcentajes. Solicitamos revisión de los porcentajes usados para pagar el precio del servicio de construcción y de conservación, reparación y explotación en:
+>
+> Pconstrucción = 37%- 35% x S Pexplotación = 100% - Pconstrucción De confirmar los valores, solicitamos explicar los criterios usados en la distribución de los porcentajes.
+>
+> Respuesta:
+>
+> Remítase a la rectificación N°26 de la Circular Aclaratoria N°5.
+>
+> 476\. Artículo 1.12.7.2 Se estipula para la concesión un mecanismo de cobertura por parte del MOP de las medidas ambientales individualizadas en las RCA del EIA del proyecto, que deban implementarse durante la Etapa de Construcción, y que sean adicionales a las establecidas en las presentes Bases de Licitación y/o en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las presentes Bases de Licitación.
+>
+> Se consulta que sucede con aquellas medidas que se estipule en la RCA(s) del proyecto para implementar -eventualmente- en la etapa de explotación: ¿se incorporan también en el mecanismo de distribución de riesgos por medidas ambientales señalado en el Artículo 1.12.7.2? Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto se establecen claramente, las condiciones y requisitos para que opere el mecanismo de distribución de riesgo por medidas ambientales durante la Etapa de Construcción.
+>
+> Con relación a la cómo se interpreta la regulación para la activación de Tarifa Base Punta (TBP), el Artículo 1.14.3.3, letra a) se consulta:
+>
+> a. ¿La condición de velocidad de los vehículos inferior a 60 km/h debe verificarse para todos y cada uno de los días martes, miércoles y jueves tanto en el bloque de 30 min sujeto a cambio de tarifa, como los 30 min antes y los 30 minutos después? b. ¿Qué pasa con la muestra de seis semanas seguidas si en alguno(s) de los días se verifica una condición anormal en el bloque de 30 min sujeto a cambio de tarifa, así como también para los 30 min antes y los 30 minutos después? En otras palabras, ¿Durante las seis semanas seguidas no debe haber ninguna condición anormal durante el bloque de 30 min sujeto a cambio de tarifa, así como tampoco para los 30 min antes y los 30 minutos después, a los efectos de tener una "muestra válida" de días? Respuesta:
+>
+> De conformidad a lo establecido en el artículo 1.14.3.3 letra a) de las Bases de Licitación, y tratándose del día tipo laboral, se podrá subir las tarifas de un Bloque Tarifario afecto a TBFP a TBP, en la medida que la velocidad de operación del sub-área en estudio debe ser menor a 60 Km/hr, solo si se cumplen las condiciones independientes establecidas en la primera viñeta, esto es, la condición de velocidad deberá verificarse de manera independiente en: el Período Horario anterior al Bloque Tarifario, en cada uno de los Períodos Horarios que componen el Bloque Tarifario y en el Período Horario después de que éste finalice, y durante cada uno de los días martes, miércoles y jueves, durante seis semanas seguidas del Período Temporal en vigencia. La medición debe realizarse para días consecutivos de semanas consecutivas, sin condiciones anormales ni falta de datos existentes entre ellos.
+>
+> 478\. Artículo 2.2.2.12 "Todas las propuestas deberán estar justificadas con cálculos basados en las condiciones de pavimentación (hormigón o asfalto), considerando los parámetros indicados en el Capítulo 6. del Manual de carreteras, especialmente la indicada en las tablas 6.702.2-A_ 6.702.2.B y 6.702.3.A. Para los diferentes entornos de la vía, no se deberá considerar ninguna discrepancia entre ellos, ciñéndose a los valores más elevados de las reglamentaciones utilizadas." <!-- BL:1.12.4-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 114–115 -->
+
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 10:** 19\. Conforme a lo señalado en el artículo 1.12.4 de las Bases de Licitación, para efectos de lo dispuesto en el DL N°825 de 1974 y sus modificaciones posteriores, y en especial el artículo N°16, letras c) y h), en el Contrato de Concesión, se imputará un porcentaje “P_construcción” de los ingresos totales de explotación para pagar el precio del servicio de construcción y un porcentaje “P_explotación” de los ingresos totales de explotación para pagar el precio del servicio de conservación, reparación y explotación. Lo anterior de acuerdo a lo siguiente:
 >
 > P_construcción = 27,4% P_explotación = 100% - P_construcción En los aspectos relativos a la declaración y pago del Impuesto a la Renta, el Concesionario se deberá regir por lo dispuesto en el D.L. N°824 de 1974 y sus modificaciones, especialmente por las introducidas por la Ley N°19.460 y las demás normas que correspondan. <!-- AVO.D21.F0023 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 10 · limpio -->
@@ -6989,7 +6964,7 @@ En los aspectos relativos a la declaración y pago del Impuesto a la Renta, el C
 >
 > Pconstrucción = 27,4% Pexplotación = 100% - Pconstrucción En los aspectos relativos a la declaración y pago del Impuesto a la Renta, el Concesionario se deberá regir por lo dispuesto en el D.L. N°824 de 1974 y sus modificaciones, especialmente por las introducidas por la Ley N°19.460 y las demás normas que correspondan. <!-- AVO.D22.F0024 · vigente · Decreto adjudicacion N°126 (2017-11-15) · pág. 13 · limpio -->
 
-> **Resolucion N°050 (2026-04-16), págs. 15–16:** según los desembolsos que efectivamente realice la Sociedad Concesionaria por concepto de los seguros indicados en el párrafo precedente, los que deberán ser acreditados por la Sociedad Concesionaria al Inspector Fiscal mediante las boletas o facturas correspondientes, los respectivos comprobantes de pago y demás documentos de respaldo que permitan acreditar los desembolsos realizados por dicho concepto.
+> **Resolucion N°050 (2026-04-16), págs. 14–16:** El valor definitivo que reconocerá el MOP por dicho concepto, con el tope máximo señalado en el párrafo precedente, de determinará según su valor proforma, es decir, según los desembolsos que efectivamente realice la Sociedad Concesionaria por concepto de los seguros indicados en el párrafo precedente, los que deberán ser acreditados por la Sociedad Concesionaria al Inspector Fiscal mediante las boletas o facturas correspondientes, los respectivos comprobantes de pago y demás documentos de respaldo que permitan acreditar los desembolsos realizados por dicho concepto.
 >
 > 7.4 Por concepto de la garantía adicional durante la construcción de las obras que deberá contratar la Sociedad Concesionaria de acuerdo a lo dispuesto en el numeral 3.4 de la presente Resolución, se fija el monto máximo total de UF 578 (quinientas setenta y ocho Unidades de Fomento), neto de IVA.
 >
@@ -7007,7 +6982,7 @@ En los aspectos relativos a la declaración y pago del Impuesto a la Renta, el C
 >
 > 11\. DÉJASE CONSTANCIA que la modificación que trata la presente Resolución, no modifica ninguno de los demás plazos, condiciones económicas ni obligaciones del contrato de concesión.
 >
-> 12\. ESTABLÉCESE que las modalidades de compensación a la Sociedad Concesionaria por concepto de: (i) las modificaciones a las características de las obras y servicios del contrato de concesión dispuestas en la presente Resolución; y (ii) las modificaciones dispuestas en el Decreto Supremo MOP N°107, de fecha 20 de junio de 2023; conforme a las valorizaciones establecidas en el N°7 del presente acto administrativo y en el N°6 del Decreto Supremo MOP N°107 de 2023, serán materia de un convenio que al efecto suscribirán las partes del contrato de concesión en el plazo indicado en el N°13 siguiente. En consecuencia, se modifica el plazo dispuesto en el N°11 del Decreto Supremo MOP N°107 de 2023 para suscribir el convenio que allí se indica. <!-- AVO.D25.F0036 · vigente · Resolucion N°050 (2026-04-16) · págs. 15–16 · limpio -->
+> 12\. ESTABLÉCESE que las modalidades de compensación a la Sociedad Concesionaria por concepto de: (i) las modificaciones a las características de las obras y servicios del contrato de concesión dispuestas en la presente Resolución; y (ii) las modificaciones dispuestas en el Decreto Supremo MOP N°107, de fecha 20 de junio de 2023; conforme a las valorizaciones establecidas en el N°7 del presente acto administrativo y en el N°6 del Decreto Supremo MOP N°107 de 2023, serán materia de un convenio que al efecto suscribirán las partes del contrato de concesión en el plazo indicado en el N°13 siguiente. En consecuencia, se modifica el plazo dispuesto en el N°11 del Decreto Supremo MOP N°107 de 2023 para suscribir el convenio que allí se indica. <!-- AVO.D25.F0036 · vigente · Resolucion N°050 (2026-04-16) · págs. 14–16 · limpio -->
 
 #### 1.12.5 INTERESES QUE DEVENGARÁN LOS PAGOS QUE TENGAN QUE REALIZAR EL ESTADO O EL CONCESIONARIO
 
@@ -7267,67 +7242,43 @@ En caso que la Sociedad Concesionaria no se pronuncie en el plazo de 60 (sesenta
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 30–32:** quinto párrafo.
->
-> 119\. En el apartado 4.3.2 Seguridad vial y re-ruteos, de la Memoria Técnica, se define el diseño vial para la superficie, generándose re ruteos por la eliminación de los virajes a izquierda en la vialidad superficial. Se solicita conocer si dada la doctrina que viene manteniendo él SEA de responsabilizar al titular del proyecto de las emisiones atmosféricas generadas por los vehículos que circulan por el área afectada por la concesión y como resultado del Estudio de emisiones atmosféricas a realizar en el trámite ambiental surgiese la obligación de compensar durante la etapa de operación derivado de mayores emisiones como consecuencia de una mayor distancia de recorrido por el re ruteo, ¿estaría cubierta esta medida por el mecanismo de distribución de riesgos ambientales establecidas en las bases de licitación, artículo 1.12.7.2? Respuesta:
->
-> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
->
-> 120\. En apartado 10.1 Principio de Funcionamiento del sistema de ventilación en condiciones normales de la Memoria Técnica, se establece que no debería haber más de 2 puntos de extracción de gases a la superficie. Se solicita aclarar lo siguiente:
->
-> a. ¿Esta limitación es condición de borde para el diseño de la ventilación?. ¿Se limita sólo las extracciones?, ¿Qué sucede con las captaciones para impulsar aire al interior del túnel? b. ¿Qué sucede si como resultado del Proyecto de Ingeniería de Detalle es necesario disponer de más extracciones y/o impulsiones de aire para dar cumplimiento a los parámetros exigidos en artículo 2.2.2.13 de las Bases de Licitación? c. Dado que se están limitando el número de extracciones a superficie para renovación del aire del interior del túnel, ¿qué sucede si como resultado del proceso de tramitación ambiental, el estudio de emisiones establece que se superan los límites de concentración permitidos en la zona de ubicación de los piques al estar extrayendo todo el aire viciado del túnel por 2 únicos puntos? ¿Estarían cubiertas las medidas por el mecanismo de distribución de riesgos ambientales aquellos costes generados por mitigar, reparar o compensar las emisiones en etapa de explotación? Respuesta:
->
-> Respecto a las letras a y b, remítase a los artículos 1.4.1, 1.4.3, 1.5, 2.2.2.2.4 y 2.2.2.13 de las Bases de Licitación y al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
->
-> Con respecto a la letra c) remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
->
-> 121\. Según el artículo 7.1.1.3 del Plan Regulador Metropolitano de Santiago, la Secretaría Regional Ministerial de Vivienda y Urbanismo debe sancionar las intersecciones y enlaces viales, definiendo como intersecciones a los cruces, empalmes o encuentros (convergentes o divergentes) en un mismo plano de dos o más vías y definiendo como enlace a los cruces y sus correspondientes ramales de conexión en diferentes planos de dos o más vías. Por ello se solicita:
->
-> a. Se informe del estado de tramitación para la aprobación ante el antedicho organismo de los anteproyectos de los cruces y enlaces existentes en el presente proyecto b. En caso de corresponder al adjudicatario dicha tramitación, ¿qué sucede ante un eventual rechazo por parte del organismo sancionador? Respuesta:
->
-> Con respecto a las letras a y b, remítase a lo establecido en el artículo 2.7.4 de las Bases de Licitación.
->
-> 122\. De acuerdo al artículo 1.9.2.13 Planos de Área de Concesión, es el documento “Definición Área de Concesión para la Etapa de Explotación Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes” que forma parte del Antecedente Referencial n° 2 el que determina el Área de Concesión. La redacción del párrafo genera ciertas dudas sobre el alcance del área de concesión. Se ruega aclarar y/o reformular lo siguiente: <!-- BL:1.12.7.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 30–32 -->
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 37–39:** 4\. Incluir en la fórmula que determina el cálculo del VPI (artículo 1.7.6.1) los pagos del Concesionario por Cambios de Servicios Existentes por un importe superior a UF 500.000, de la misma manera en que dicha fórmula recoge los pagos medioambientales del Concesionario por los importes entre UF 200.000 y UF 700.000, conforme al artículo 1.12.7.2.
->
-> tratándose del artículo 1.12.7.2 téngase presente la rectificación N°13 de la Circular Aclaratoria N°1.
->
-> 149\. Artículo 1.8.1 Por favor, solicitamos que se modifique quienes deben ser los tomadores de la Garantía de Construcción, de Explotación y resto de garantías, en el sentido de permitir que el tomador de las mismas sea una persona distinta a Licitante o la Sociedad Concesionaria.
->
-> Respuesta:
->
-> Se mantiene lo establecido en las Bases de Licitación. Con todo remítase a lo establecido en el artículo 33 del Reglamento de la Ley de Concesiones de Obras Públicas 150. Artículo 1.8.7 1. En el segundo párrafo de la página 56, se contempla la exclusión de las obligaciones del Concesionario el mantenimiento de la infraestructura bajo la tuición de Metro S.A. Por favor, determinar mediante un inventario, cuáles son los elementos de esa infraestructura a los que se hace referencia.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación. Con todo, téngase en consideración el Antecedente Informativo puesto a disposición por el MOP a los Licitantes y Grupos Licitantes, en los términos indicados en el ORD. N°1523 de fecha 26 de octubre de 2016.
->
-> 151\. Artículo 1.8.7 2. En el mismo párrafo, también se menciona la exclusión de las obligaciones del Concesionario del costo de la iluminación de las aceras. Por favor, confirmar si esto significa que también se excluyen de las obligaciones del Concesionario los costos de mantenimiento y los costos del consumo de energía eléctrica.
->
-> Respuesta:
->
-> Remítase a la rectificación N°7 de la Circular Aclaratoria N°5.
->
-> 152\. Artículo 1.8.7 3. Por último, se indica que “la Sociedad Concesionaria recibirá la infraestructura preexistente en el estado en que se encuentre en el momento de su entrega y será de su entera responsabilidad, cargo y costo, realizar las obras de mantenimiento de la infraestructura exigidas en los documentos que conforman el Contrato de Concesión. Se excluye de esta obligación, la infraestructura bajo la tuición de Metro S.A., así como el costo de iluminación de las aceras”. Desde el punto de vista de las pólizas de seguro, es complicado que las aseguradoras no excluyan de las coberturas los defectos preexistentes. Por favor, se solicita que se elimine o se modifique este requerimiento en el sentido de que los defectos preexistentes deban ser asumidos por el MOP y no por el Concesionario, dada la imposibilidad para este último de evitar cualquier deterioro de la infraestructura preexistente desde el momento de presentación de la oferta hasta el momento en que recibirá la infraestructura preexistente por parte del MOP (60 días desde la constitución de la Sociedad Concesionaria).
->
-> Respuesta:
->
-> respecto de la cobertura del Seguro de Catástrofe durante la Etapa de Construcción, se mantiene lo dispuesto en el artículo 1.8.16 letra a), modificado por Circular Aclaratoria Según este artículo, las expropiaciones serán las de los terrenos necesarios para realizar las obras, considerando las áreas que sean definidas en los Antecedentes de Expropiaciones elaborados por la Sociedad Concesionaria y aprobados por el Inspector Fiscal. Por favor confirmar si a la hora de la realización del Proyecto se podrán elegir las parcelas que más convenga expropiar para la realización de las obras, independientemente de las áreas marcadas para los piques de excavación en el documento Memoria Técnica, entregado durante la licitación.
->
-> Respuesta:
->
-> En relación a los terrenos a expropiar, remítase a lo establecido en el artículo 1.8.8 de las Bases de Licitación, en cuanto deberán ser expropiados los terrenos necesarios para la ejecución de las obras; con respecto a la expropiación de los terrenos necesarios para efectuar los piques señalados en el Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°569 de fecha 27 de abril de 2017, remítase a lo establecido en las rectificaciones N°6 de la Circular Aclaratoria N°3; N°9 de la Circular Aclaratoria N°5 y N°5 de la Circular Aclaratoria N°7. <!-- BL:1.12.7.2-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 37–39 · limpio -->
-
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 49:** 1\. Se solicita, por favor, que, en el caso de que los sobrecostos derivados de medidas ambientales adicionales superen las UF 200.000 y sean inferiores o iguales a UF 700.000, éstos sean reembolsados dentro de los 120 días contados desde la fecha en que el Inspector Fiscal apruebe la correcta ejecución de la medida ambiental correspondiente.
 >
 > Respuesta:
 >
 > Se mantiene lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, modificado por Circular Aclaratoria N°1.
 >
-> 196\. Artículo 1.11.2.7 <!-- BL:1.12.7.2-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 49 -->
+> 196\. Artículo 1.11.2.7 <!-- BL:1.12.7.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 49 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 94–95:** 390\. Artículo 1.12.7.2 Se solicita un listado de las medidas de mitigación ambiental establecidas en las BALI, para incorporarlas al valor de la inversión.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 70–71:** Considerando que la Memoria Técnica forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, las medidas ambientales establecidas en dicho documento, no han de ser consideradas para efecto de la Distribución de Riesgos tratada en el artículo 1.12.7.2 de las mismas Bases.
+>
+> Con todo, tener en consideración el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes, en los términos señalados en el ORD. N°0569, de fecha 27 de Abril de 2017. 271. Artículo 1.12.7.2 En caso de encontrar pasivos ambientales en alguna zona dentro del área expropiada que sea necesario gestionar, ¿el coste asociado a la retirada a botadero autorizado para este tipo de materiales se incluirá dentro de las medidas asociadas al punto 1.12.7.2 DISTRIBUCIÓN DE RIESGOS POR MEDIDAS AMBIENTALES DURANTE LA ETAPA DE CONSTRUCCIÓN? Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
+>
+> 272\. En relación a los acueductos ubicados en ambos costados del canal San Carlos, denominados Paralelo y Laguna Negra, y considerando su posible afección por el trazado especialmente por el ramal de Salida Tobalaba, se consulta si se proporcionará información asociada a cotas de clave, dimensiones, materialidad, pendiente y ubicación en planta de los referidos acueductos a fin de estudiar posibles interferencias con el Proyecto. Favor aclarar.
+>
+> Respuesta:
+>
+> Remítase a la información disponible en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación, puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en los ordinarios N°1192 de fecha 16 de agosto de 2016 y N°569 de fecha 27 de abril de 2017.
+>
+> Con todo, remítase a lo establecido en el artículo 1.5 de las Bases de Licitación, en especial su primer párrafo el sentido que será responsabilidad de los Licitantes y Grupos Licitantes recabar toda la información complementaria necesaria de forma de lograr una completa y acabada apreciación de las características de las obras, sus dificultades, normativas aplicables, permisos exigidos y costos asociados.
+>
+> 273\. En relación a la interferencia con colector de aguas servidas de D=800 mm por el emplazamiento de la escotilla de salida en el sector de Simón Bolívar, se consulta si se proporcionará información asociada a la profundidad de las cámaras y pendiente del colector. Favor aclarar si existe un catastro de este servicio y se aportarán más antecedentes para el Estudio de la Licitación.
+>
+> Remítase a lo establecido en los artículos 1.5, 1.5.5 letra A) Documento N°2, 1.8.19 y siguientes, todos de las Bases de Licitación. Con todo, remitirse a la información disponible en el Antecedente Referencial N°1 que ha sido puesto por el MOP a disposición de los Licitante y Grupos Licitantes en los términos señalados en el ORD.N°1312 de fecha 16 de agosto de 2016.
+>
+> 274\. ¿Existen pozos profundos para extracción de agua potable en la zona de afección y/o dentro de la Faja Fiscal? Favor aclarar Respuesta:
+>
+> Remítase a lo establecido en los artículos 1.5, 1.5.5 letra A) Documento N°2, 1.8.19 y siguientes, todos de las Bases de Licitación. Con todo, remitirse a la información disponible en el Antecedente Referencial N°1 que ha sido puesto por el MOP a disposición de los Licitante y Grupos Licitantes en los términos señalados en el ORD.N°1312 de fecha 16 de agosto de 2016.
+>
+> 275\. Debido a la posible interferencia y afección por la ejecución de túneles mineros sobre las calzadas expresas de la Autopista Vespucio Sur, se consulta por la ubicación y distribución de los elementos asociados al colector unitario D=700 mm que cruza la autopista y calles de servicio de oriente a poniente (colector representado en los antecedentes de servicios húmedos ubicado al Sur de la Av. El Valle). Favor aclarar si existe un catastro de este servicio y se aportarán más antecedentes para el Estudio de la Licitación. <!-- BL:1.12.7.2-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 70–71 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 94–95:** Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
+>
+> 390\. Artículo 1.12.7.2 Se solicita un listado de las medidas de mitigación ambiental establecidas en las BALI, para incorporarlas al valor de la inversión.
 >
 > Respuesta:
 >
@@ -7347,7 +7298,7 @@ En caso que la Sociedad Concesionaria no se pronuncie en el plazo de 60 (sesenta
 >
 > 393\. Artículo 1.14.8 Para los usuarios pocos frecuentes se implementará un concepto de pase diario cuyos elementos de cálculo están descritos en el artículo presente. Sin embargo, un usuario poco frecuente, que pasa por varias concesiones, tendrá que subscribir múltiples pases para cubrir su viaje en la región metropolitana, y corre el riesgo de olvidar ciertos pases. Para agencias de arriendo de vehículos, esto también representa un inconveniente para sus clientes. Favor detallar si se tienen previstas opciones de implementación de pases diarios para la región metropolitana, ya que esto impactará los recursos y el modelo financiero de la concesión.
 >
-> la opción de implementar pases diarios para la Región Metropolitana, no se encuentra considerada en las Bases de Licitación, por lo que no es de responsabilidad del Concesionario.
+> Remítase a lo establecido en el artículo 1.14.8 de las Bases de Licitación. En relación con la opción de implementar pases diarios para la Región Metropolitana, no se encuentra considerada en las Bases de Licitación, por lo que no es de responsabilidad del Concesionario.
 >
 > 394\. Artículo 1.14.2 Aclarar riesgo de cambio clasificación vehicular.
 >
@@ -7359,15 +7310,13 @@ En caso que la Sociedad Concesionaria no se pronuncie en el plazo de 60 (sesenta
 >
 > Respuesta:
 >
-> Para el valor de t=1, la fórmula incluye la multiplicación por (1+IPCₒ) 396. Artículo 1.14.10.1 ¿La tarifa establecida es una imposición? Respuesta:
->
-> Remítase a lo establecido en el artículo 1.14.10.1 de las Bases de Licitación, en particular su cuarto párrafo, en relación con lo establecido en la letra d) del artículo 1.11.2.3 de las citadas Bases.
->
-> 397\. Artículo 1.15.1.2 Por lo expuesto en la cuarta viñeta del apartado a) de la Artículo 1.15.1.2, referente a que el Concesionario le pueda cobrar al usuario una comisión de procesamiento por el envío de la factura por correspondencia, entendemos que la facturación electrónica es legalmente suficiente por sí sola, sin que se precise el envío por correspondencia (salvo que el usuario la solicite como se explica en las BALI). Sin embargo: <!-- BL:1.12.7.2-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 94–95 · limpio -->
+> Para el valor de t=1, la fórmula incluye la multiplicación por (1+IPCₒ) <!-- BL:1.12.7.2-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 94–95 · limpio -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 119–121:** (b) Si fuera necesario, como consecuencia de la RCA incrementar la medición o tipología de medidas sí contempladas en el EIA ¿estaría sometido el sobrecoste derivado en este mecanismo de cobertura de riesgos? (c) En el caso particular de encontrar suelos contaminados durante el desarrollo del Proyecto ¿estaría este sobrecosto incluido en este mecanismo? Respuesta:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 119–120:** 493\. Artículo 1.12.7.2 En este artículo se define el mecanismo de cobertura de la que son objeto las medidas ambientales individualizadas en la Resolución de Calificación Ambiental ("RCA") del Estudio de Impacto Ambiental ("EIA") del Proyecto adicionales a las establecidas en las BALI y/o Antecedentes Referenciales. Se observa que las BALI y/o Antecedentes Referenciales definen de forma genérica la mayoría de medidas ambientales a considerar en cualquier proyecto de infraestructuras, por lo que se solicita aclarar cuáles son las medidas que podrían ser objeto de este mecanismo de cobertura, considerando en la aclaración lo siguiente:
 >
-> distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
+> (a) ¿Se refiere este artículo a las medidas de la RCA adicionales a las definidas en el EIA? (b) Si fuera necesario, como consecuencia de la RCA incrementar la medición o tipología de medidas sí contempladas en el EIA ¿estaría sometido el sobrecoste derivado en este mecanismo de cobertura de riesgos? (c) En el caso particular de encontrar suelos contaminados durante el desarrollo del Proyecto ¿estaría este sobrecosto incluido en este mecanismo? Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
 >
 > 494\. Artículo 1.12.7.2 Respecto de este artículo se solicita aclarar si es posible aprobar la faja fiscal sin contar con la RCA de la Concesión. Si fuera así, en el caso de que para cumplimiento de lo exigido en la RCA sea necesario salirse de la faja fiscal, se solicita aclarar:
 >
@@ -7391,17 +7340,9 @@ En caso que la Sociedad Concesionaria no se pronuncie en el plazo de 60 (sesenta
 >
 > 497\. Favor entregar los estudios geológicos, entre los documentos entregados, solo está indicando que cuando se realizaron las calicatas no se encontró agua, sin embargo, tenemos entendido que la profundidad máxima de ellas fue de 20 metros, no obstante los túneles que tenemos que construir están en el nivel de 30 a 45 metros de bajo de la tierra. Por tal motivo, solicitamos que MOP pueda entregar más información sobre esto.
 >
-> Respuesta:
->
-> Remítase a lo indicado en el Antecedente Referencial N°1: Antecedentes Ingeniería Básica señalado en el artículo 1.4.3 de las Bases de Licitación, puesto a disposición de los Licitantes y Grupos Licitantes en los términos del ORD. N°1192 de 16 de agosto de 2016.
->
-> 498\. Favor definir los sitios para echar los materiales de excavación y los costos para la expropiación de estos sitios, no ha indicado los sitios para eso, no hay forma definir la distancia de transporte. También solicita indicar el tiempo que se demora para sacar esos permisos.
->
-> Respuesta:
->
-> Remítase a lo dispuesto en el artículo 1.5 de las Bases de Licitación. Con todo, tener en consideración el Antecedente Informativo entregado mediante ORD. N°1523 de 26 de octubre de 2016, en especial el Anexo N°2 del Estudio Referencial de Impacto Ambiental, Concesión Américo Vespucio Oriente, tramo Av. Príncipe de Gales – Los Presidentes. <!-- BL:1.12.7.2-a5 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 119–121 · limpio -->
+> Respuesta: <!-- BL:1.12.7.2-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 119–120 · limpio -->
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 143:** 4\) Establecer que, en el caso en que los costos adicionales consiguientes de la implementación de las Mediadas Ambientales resultaran mayores de UF200.000, estos saràn reembolsados por el MOP al Concesionario adentro de los 30 días de la fecha en que el inspector fiscal apruebe la conecta ejecución de las medidas ambientales correspondientes. <!-- AVO.D19.F0156 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 143 -->
+> **Circular aclaratoria N°8 (2017-05-15), pág. 143:** 4\) Establecer que, en el caso en que los costos adicionales consiguientes de la implementación de las Mediadas Ambientales resultaran mayores de UF200.000, estos saràn reembolsados por el MOP al Concesionario adentro de los 30 días de la fecha en que el inspector fiscal apruebe la conecta ejecución de las medidas ambientales correspondientes. <!-- AVO.D19.F0157 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 143 -->
 
 ### 1.13 SISTEMA DE COBRO DE TARIFAS
 
@@ -7506,7 +7447,9 @@ h) Bloque Tarifario Se entenderá por Bloque Tarifario a cada una de las filas q
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 22–23:** Remítase a lo dispuesto en el artículo 1.14.1 de las Bases de Licitación, modificado mediante rectificación N°28 de la Circular Aclaratoria N°5.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 22–23:** Respuesta:
+>
+> Remítase a lo dispuesto en el artículo 1.14.1 de las Bases de Licitación, modificado mediante rectificación N°28 de la Circular Aclaratoria N°5.
 >
 > 86 Artículo 1.14.3.3 Modificación de la estructura tarifaria dentro del período temporal en vigencia. Se solicita confirmar si se puede o no cobrar TBP en los días festivos dentro del período temporal en vigencia. En el caso de que fuera posible se solicita aclarar y especificar las condiciones de la misma forma que se especifican en la letra a) para los días de tipo laboral, sábado y/o domingo.
 >
@@ -7742,6 +7685,40 @@ b) A excepción de los Bloques Tarifarios de la Estructura Tarifaria Inicial la 
 
 • Para los días sábado y/o domingo, la velocidad de operación del sub- área en estudio debe ser mayor a 75 km/hr. Esta condición deberá verificarse de manera independiente en: el Período Horario anterior al Bloque Tarifario, en cada uno de los Períodos Horarios que componen el Bloque Tarifario y en el Período Horario después de que éste finalice. De igual modo, la condición anterior debe verificarse durante cada uno de los días sábado o domingo según corresponda, durante cuatro semanas seguidas del Período Temporal en vigencia. La medición debe realizarse para días consecutivos de semanas consecutivas, sin condiciones anormales ni falta de datos existentes entre ellos. Cumplida cada una estas exigencias individuales, en relación a la velocidad de operación, el Concesionario procederá a informar a los usuarios durante los 15 días previos a la aplicación de las nuevas Tarifas que regirán para el Bloque Tarifario a modificar. Cumplida la obligación de informar y, una vez vencido dicho plazo, esto es, al inicio del siguiente bloque de tres meses calendario, deberán aplicarse las nuevas Tarifas. <!-- BL:1.14.3.3-i4 · vigente · Bases licitacion · pág. 194 -->
 
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 33–34:** Remítase a lo establecido en la rectificación N°16 de la Circular Aclaratoria N°7.
+>
+> 129\. Respecto al artículo 1.14.3.3, es correcta la interpretación que no podrán activarse tarifas puntas (TBP) para en un Bloque Tarifario defino que esté por debajo del umbral definido, si esta condición no se verifica también para el bloque horario anterior y posterior a dicho Bloque Tarifario.
+>
+> Respuesta:
+>
+> Es correcta la interpretación.
+>
+> 130\. Confirmar que la Sociedad Concesionaria queda eximida de cualquier responsabilidad por falla o afección a Metro por las obras de refuerzo en el proyecto Línea 3 de Metro en el sector de Plaza Egaña, la cual será proyectada y ejecutada por Metro S.A. y que tiene como objetivo aminorar los efectos por la construcción de las obras incluidas en el Proyecto Referencial del presente contrato de concesión. Confirmar, al mismo tiempo, que dichas obras se ejecutarán con anterioridad al inicio de las obras del proyecto en concesión.
+>
+> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5, en cuanto la infraestructura bajo tuición de Metro S.A., no forma parte del contrato de concesión. Con todo, ténganse presente las rectificaciones N°2, 4, 11 y 16 de la Circular Aclaratoria N°3, rectificaciones N°3, N°7, N°11 y N°13 de la Circular Aclaratoria N°5 y lo establecido en los artículos 1.9.2.4 y 2.8, ambos modificados por Circular Aclaratoria N°3, y 2.2.2.2.6, modificado por Circular Aclaratoria N°5, todos de las Bases de Licitación.
+>
+> En relación a la construcción del refuerzo, remítase al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD. N°569 de 27 de abril de 2017, en especial al punto 3.3 de la Memoria Técnica.
+>
+> 131\. De acuerdo al artículo 1.8.16 b) la Sociedad Concesionaria deberá tomar un seguro para la Etapa de Explotación de las obras e indica que el monto asegurado será equivalente al valor total de la obra concesionada. Se solicita confirmar que del monto asegurado no incluirá la inversión correspondiente a las obras que quedan excluidas de la obligación de mantención y conservación indicadas en el artículo 1.3, tales como corredor de transporte público, edificios públicos de rotonda Grecia, calles locales y aceras de la Av. Américo Vespucio/Av. Ossa, obras y equipamientos emplazados fuera del Área de Concesión durante la fase de explotación.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en la letra b) del artículo 1.8.16 de las Bases de Licitación, en particular a su último párrafo que indica que el monto asegurado será equivalente al valor total de la obra concesionada, la cual incluye las obras nuevas y preexistentes; y al artículo 1.3 de las referidas Bases, modificado mediante rectificación N°2 de la Circular Aclaratoria N°5, en particular su último párrafo, en cuanto las obras y equipamientos allí indicados no formarán parte de la concesión durante la Etapa de Explotación.
+>
+> 132\. Artículo 1.2.2.40 Por favor, confirmar si la definición de Hectómetro Fijo afecta tanto a las vías expresas como a los ramales de acceso. En caso de que no afecte a los ramales de acceso, se ruega que se especifique el sistema de comprobación de los distintos Niveles de Servicio en dichos ramales.
+>
+> Respuesta:
+>
+> Se confirma.
+>
+> 133\. Artículo 1.3 1. Se exceptúan de la obligación del Concesionario la mantención y conservación, entre otros, de las obras y equipamientos de las “calles locales y aceras de Av. Américo Vespucio / Av. Ossa”, lo que no formará parte de la concesión durante la Etapa de Explotación. Por favor, confirmar si por “calles locales” se refieren a todas las vialidades en superficie, incluidas las de transporte privado, exceptuando el corredor de transporte público que ya se excluye de manera expresa del alcance de las actividades de conservación y mantención.
+>
+> 2\. Se establece como límite Sur de la concesión el hito que genera la Calle Los Presidentes (DM 13.480), mientras que la definición de la concesión Américo Vespucio Sur, en su límite Oriente considera como límite la rotonda Grecia.
+>
+> Conforme a lo anterior, se genera un área de traslape entre ambas concesiones del orden de mil (1.000) metros. En caso de resultar ser los mismos tuición de AVO 2, esto conllevaría una disminución en esa misma cifra de la longitud del trazado de la concesión Vespucio Sur y, en particular, de la extensión asociada a cobro de los pórticos 5.1 y 5.2 de esta <!-- BL:1.14.3.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 33–34 · limpio -->
+
 #### 1.14.4 TARIFA BASE MÁXIMA, TARIFA MÁXIMA POR TIPO DE VEHÍCULO Y FÓRMULA DE REAJUSTE TARIFARIO
 
 *Modificado por Circular aclaratoria N°1 (2016-09-15).*
@@ -7961,6 +7938,22 @@ En caso que la Sociedad Concesionaria cobre tarifas superiores a las establecida
 
 Con todo, el Concesionario podrá contratar libremente las pólizas de seguro que desee para cubrir el lucro cesante sufrido con motivo de la reducción tarifaria. El Concesionario no podrá cobrar al MOP, indemnizaciones de perjuicios por este concepto. <!-- BL:1.14.10.1-i22 · vigente · Bases licitacion · pág. 202 -->
 
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 95:** 396\. Artículo 1.14.10.1 ¿La tarifa establecida es una imposición? Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.14.10.1 de las Bases de Licitación, en particular su cuarto párrafo, en relación con lo establecido en la letra d) del artículo 1.11.2.3 de las citadas Bases.
+>
+> 397\. Artículo 1.15.1.2 Por lo expuesto en la cuarta viñeta del apartado a) de la Artículo 1.15.1.2, referente a que el Concesionario le pueda cobrar al usuario una comisión de procesamiento por el envío de la factura por correspondencia, entendemos que la facturación electrónica es legalmente suficiente por sí sola, sin que se precise el envío por correspondencia (salvo que el usuario la solicite como se explica en las BALI). Sin embargo:
+>
+> \- En la segunda viñeta del apartado b) de la Artículo 1.15.1.2, referente a la acumulación mensual de cobros por concepto de tarifa, se señala que se enviarán por correspondencia al usuario atendiendo al convenio que haya suscrito con alguna Sociedad Concesionaria del Sistema de Telepeaje Interoperable.
+>
+> \- En el apartado i) de la Artículo 1.15.1.2, se indica que la entrega o envío mensual de la cuenta de cobro de tarifas, no podrá significar un costo para el usuario (...).
+>
+> Al respecto:
+>
+> (a) Se pide por favor aclarar las siguientes discrepancias aparentes: <!-- BL:1.14.10.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 95 -->
+
 ###### 1.14.10.1.1 MEDIDAS PREVENTIVAS
 
 La Sociedad Concesionaria deberá implementar a la brevedad medidas preventivas y de seguridad que permitan a los usuarios transitar con seguridad. Con todo, dentro de un plazo de 3 (tres) días, después de ocurrida la Catástrofe deberá iniciar los trabajos y obras provisorias conducentes a restablecer la conectividad y transitabilidad de la ruta. El incumplimiento de esta obligación o del plazo señalado, hará incurrir a la Sociedad Concesionaria en la multa que en cada caso se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. <!-- BL:1.14.10.1.1-i1 · vigente · Bases licitacion · pág. 202 -->
@@ -8009,7 +8002,9 @@ Con todo, el Concesionario podrá contratar libremente las pólizas de seguro qu
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 52:** Se mantiene lo establecido en el artículo 1.14.10.1.6 de las Bases de Licitación.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 52:** Respuesta:
+>
+> Se mantiene lo establecido en el artículo 1.14.10.1.6 de las Bases de Licitación.
 >
 > 209\. Artículo 1.14.10.2 Se solicita, por favor, que a efectos del cálculo del VPI para el periodo transitorio con tarifas reducidas, se tengan en cuenta las tarifas reducidas pues serán las que efectivamente se apliquen en dicho periodo.
 >
@@ -8143,14 +8138,6 @@ El incumplimiento de lo dispuesto o cualquier acción desarrollada por el Conces
 >
 > Tratándose de los proyectos de ingeniería de detalle, remítase a lo establecido en el artículo 1.9.1.2 de las Bases de Licitación, en especial su undécimo párrafo. <!-- BL:1.15.1.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 52–53 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 95:** \- En la segunda viñeta del apartado b) de la Artículo 1.15.1.2, referente a la acumulación mensual de cobros por concepto de tarifa, se señala que se enviarán por correspondencia al usuario atendiendo al convenio que haya suscrito con alguna Sociedad Concesionaria del Sistema de Telepeaje Interoperable.
->
-> \- En el apartado i) de la Artículo 1.15.1.2, se indica que la entrega o envío mensual de la cuenta de cobro de tarifas, no podrá significar un costo para el usuario (...).
->
-> Al respecto:
->
-> (a) Se pide por favor aclarar las siguientes discrepancias aparentes: <!-- BL:1.15.1.2-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 95 -->
-
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 96–97:** 3.¿Se podrá efectuar un cargo al usuario que lo solicite o es a entero costo de la Sociedad Cocesionaria? Respuesta:
 >
 > De acuerdo a lo indicado en el artículo 1.15.1.2 de las Bases de Licitación, los recibos o comprobantes de pago deben ser enviados a todos usuarios y sin cargo. Lo anterior se hará por correspondencia, pudiendo considerarse un medio alternativo, solo a requerimiento del usuario.
@@ -8205,7 +8192,7 @@ El incumplimiento de lo dispuesto o cualquier acción desarrollada por el Conces
 >
 > 406\. Artículo 2.2.2.2.6 Se indica que, con el objeto que los proyectos de ingeniería de detalle a desarrollar no generen inconvenientes a la operación del Metro, el Concesionario, previo a presentarlos al Inspector Fiscal, deberá obtener aprobación por escrito del Metro de Santiago.
 >
-> ¿Quién es la contraparte en Metro con quien el Concesionario deberá interactuar? ¿Tiene Metro plazos para otorgar su aprobación? ¿Qué ocurre en caso que demora en la aprobación por parte de Metro genere atrasos no contemplado? <!-- BL:1.15.1.2-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 96–97 -->
+> ¿Quién es la contraparte en Metro con quien el Concesionario deberá interactuar? ¿Tiene Metro plazos para otorgar su aprobación? ¿Qué ocurre en caso que demora en la aprobación por parte de Metro genere atrasos no contemplado? <!-- BL:1.15.1.2-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 96–97 -->
 
 > **Circular aclaratoria N°8 (2017-05-15), págs. 95–96:** 2\. En cuanto a la posibilidad de facturación electrónica sin envío de correspondencia, o que esto sea solo posible con los usuarios registrados en la propia Concesionaria “nativa”, pero no con los usuarios que transiten por la Concesionaria “nativa” estando registrados en otra Concesionaria “no nativa”.
 >
@@ -8263,7 +8250,7 @@ Por otra parte, primará lo dispuesto en las presentes Bases de Licitación ante
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 213 corrigió el párrafo 2.** «K,» → «Km,».
-  - *Instrucción de la circular:* «16\. En 2.1 “INTRODUCCIÓN”, se rectifica el segundo párrafo del artículo de la siguiente “El proyecto, con una longitud aproximada de 5,2 K, contempla...” “El proyecto, con una longitud aproximada de 5,2 Km, contempla...”» <!-- BL:2.1-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · págs. 6–7 -->
+  - *Instrucción de la circular:* «16\. En 2.1 “INTRODUCCIÓN”, se rectifica el segundo párrafo del artículo de la siguiente Donde dice: “El proyecto, con una longitud aproximada de 5,2 K, contempla...” Debe decir: “El proyecto, con una longitud aproximada de 5,2 Km, contempla...”» <!-- BL:2.1-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · págs. 6–7 -->
 - **[c2] Circular aclaratoria N°5 (2017-02-27), págs. 28–29 reemplazó el párrafo 9.** Texto anterior (Bases licitacion, pág. 214): «Sector Descripción Longitud Aproximada (m) Principales Obras 1 Inicio del Proyecto – Las Crisálidas 309,5 • Estructuras de Transición (Trinchera – Túnel Minero). • Solución vial y urbana en superficie. 2 Las Crisálidas – Juan Nepomuceno Vargas 4.652 • Estructuras: – Dos (2) Túneles Unidireccionales de 3 y 4 pistas, para calzadas expresas. – Ramales de conectividad superficial. – Piques de construcción. – Escotillas de conexión a la superficie. – Estructuras de Ventilación. – Estructuras relacionadas con Metro. – Estructuras relacionadas con la Solución Superficial. • Nuevas obras de urbanismo y paisajismo donde destacan las siguientes: – Hito Urbano Príncipe de»
   - *Instrucción de la circular:* «29\. En 2.1 “INTRODUCCIÓN”, modificado previamente por Circular Aclaratoria N°1, se rectifica el artículo reemplazando la Tabla N°17 Configuración del Proyecto Base a Licitar, por la siguiente:» <!-- BL:2.1-ins2 · vigente · Circular aclaratoria N°5 (2017-02-27) · pág. 28 -->
 
@@ -8343,7 +8330,47 @@ Además, el MOP podrá, durante el desarrollo de los Proyectos de Ingeniería de
 >
 > 217\. Artículo 2.2.2.2.6 Se indica que con el objeto que los proyectos de ingeniería de detalle a desarrollar no generen inconvenientes a la operación del metro, el Concesionario, previo a presentarlos al Inspector Fiscal, deberá obtener aprobación por escrito del Metro de Santiago. En este sentido, por favor confirmar los siguientes puntos: <!-- BL:2.2.1-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 54 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 162–163:** 632\. (b) Indicar que requerimientos técnicos solicitarán dicho organismos.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 148–149:** 599\. Artículo 2.2.1 El texto dice que se debe considerar el Instructivo de Pesaje Móvil en Rutas Concesionadas. Se solicita confirmar si es necesario instalar un área de pesaje y en caso positivo se solicita indicar la ubicación que se requiere.
+>
+> Respuesta:
+>
+> Remítase a lo indicado en el segundo párrafo del artículo 1.8.12 de las Bases de Licitación, conforme al cual la instalación de equipos de pesajes móviles es facultativa. 600. Artículo 2.2.1 El texto dice que" ... ante el interés del Concesionario por innovar, éste deberá someter a la consideración del Inspector Fiscal". En el caso que el Concesionario presente una innovación, se solicita indicar los criterios de aceptación o rechazo de la propuesta. Se entiende que para cualquier rechazo por parte del Inspector Fiscal debe haber una justificación técnica que lo sustente.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 2.2.1 de las Bases de Licitación.
+>
+> 601\. Artículo 2.2.2.2.5 El texto describe de forma general la estructura de transición entre AVO1 y AVO2 que constituye parte de este proyecto.
+>
+> Se consulta confirmar que la ingeniería definitiva de la transición es responsabilidad del Concesionario. Por tanto el Concesionario es responsable de la metodología a utilizar siempre que se cumplan los requerimientos técnicos del Proyecto.
+>
+> Respuesta:
+>
+> Se confirma que la Sociedad Concesionaria es responsable de desarrollar la Ingeniería de Detalle de la Estructura de Transición, teniendo presente lo indicado en los artículos 2.2.2.2.3 y 2.2.2.2.5, y lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos del ORD. N°569 de 27 de abril de 2017.
+>
+> 602\. Artículo 2.2.2.2.5 Se solicita confirmar que el diseño y la metodología de la estructura de transición del sector 1 es responsabilidad del Concesionario, considerando que en todo caso debe cumplirse con los estándares técnicos indicados en las Bases y el diseño geométrico de acuerdo a lo establecido en el Art. 2.2.2.3 de las Bases Respuesta:
+>
+> Se confirma que la Sociedad Concesionaria es responsable de desarrollar la Ingeniería de Detalle de la Estructura de Transición, teniendo presente lo indicado en los artículos 2.2.2.2.3 y 2.2.2.2.5, y lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos del ORD. N°569 de 27 de abril de 2017.
+>
+> El texto dice que se debe obtener previamente la aprobación de Metro. Se solicita indicar el procedimiento para la aprobación de Metro: persona de contacto, plazo de respuesta, plazo para formular observaciones o comentarios a la respuesta.
+>
+> No debe quedar tan abierto cuando el riesgo del plazo es responsabilidad del Concesionario.
+>
+> Respuesta:
+>
+> Remítase a la rectificación N°13 y N°32 de la Circular Aclaratoria N°5.
+>
+> 604\. Artículo 2.2.2.11 a) El texto dice que se deberán proyectar parques y áreas verdes continuos. El proyecto entregado en Ant. Referencial N°2 no lo considera, ni existe la posibilidad física por falta de espacio. Se solicita confirmar que no es posible y que se deberá dar cumplimiento a lo indicado en al Ant. Referencial N°2.
+>
+> Respuesta:
+>
+> De conformidad a lo dispuesto en el artículo 2.2.2.11 de las Bases de Licitación, la Sociedad Concesionaria deberá desarrollar proyectos de paisajismo y espacio público, en las distintas zonas que se señalan, todo de acuerdo a lo indicado en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos indicados en el ORD N°569 de 27 de abril de 2017.
+>
+> 605\. Artículo 2.3.1.7 El texto dice que se debe delimitar el área de concesión mediante cierras perimetrales. Se solicita confirmar que no se requiere en este proyecto por su carácter urbano. <!-- BL:2.2.1-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 148–149 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 162–163:** Remítase a lo establecido en los artículos 1.7.7.1, 1.9.1.2 modificado por Circular Aclaratoria N°5, en particular su séptimo párrafo, y 2.2.1 de las Bases de Licitación.
+>
+> 632\. (b) Indicar que requerimientos técnicos solicitarán dicho organismos.
 >
 > Respuesta:
 >
@@ -8387,7 +8414,7 @@ Además, el MOP podrá, durante el desarrollo de los Proyectos de Ingeniería de
 >
 > Remítase a lo establecido en el artículo 1.5 de las Bases de Licitación, en el entendido que será de responsabilidad, cargo y costo de los Licitantes y Grupos Licitantes visitar e inspeccionar los terrenos en los cuales se ejecutará el proyecto, debiendo realizar todas las evaluaciones y estimaciones que sean necesarias para presentar su Oferta sobre la base de un examen cuidadoso de sus características.
 >
-> 640\. Artículo 1.9.1.1 Se señala que los cambios a los Antecedentes Referenciales que tengan por causa u objeto adecuarse a la normativa vigente o a las normas de diseño, son ajustes técnicos de cargo de la concesionaria. En este contexto, entendemos que la normativa a aplicar a los <!-- BL:2.2.1-a3 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 162–163 · limpio -->
+> 640\. Artículo 1.9.1.1 Se señala que los cambios a los Antecedentes Referenciales que tengan por causa u objeto adecuarse a la normativa vigente o a las normas de diseño, son ajustes técnicos de cargo de la concesionaria. En este contexto, entendemos que la normativa a aplicar a los <!-- BL:2.2.1-a4 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 162–163 · limpio -->
 
 > **Circular aclaratoria N°8 (2017-05-15), pág. 53:** 215\. Artículo 2.2.1 1. Se solicita, por favor, que en el caso de que se produzca algún cambio en la normativa de aplicación entre el momento de presentación de la oferta y el momento de la aprobación de los Proyectos, el Concesionario tenga la posibilidad de evaluar su impacto y, en la medida que estos cambios tengan un impacto material en el régimen económico-financiero de la concesión, se solicita: <!-- AVO.D19.F0060 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 53 -->
 
@@ -8553,13 +8580,7 @@ En los túneles, cuando se genere una zona de empalme con un ramal de salida o i
 
 **Otros actos sobre este artículo**
 
-> **Circular aclaratoria N°8 (2017-05-15), pág. 108:** i. Si el ramal corresponde a un ingreso al túnel el perfil mide 7,15 m (calzada 5,5 m + 2 bermas de 0,5 = 6,5 m, +pasillo 0,65 m). ii. Si el ramal es de salida del túnel el perfil mide 8,65 m (calzada en 2 pistas de 3,5 m + 2 bermas de 0,5 m = 8,0 m, + 0,65 m de pasillo peatonal).
->
-> c. En antecedentes correspondientes al proyecto de AVO 1, en revisión O aprobado por el MOP, se aprecia una situación mixta: <!-- AVO.D19.F0121 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 108 -->
-
 > **Resolucion N°050 (2026-04-16), pág. 4:** 5º Que de acuerdo al proyecto de ingeniería definitiva aprobado por el Inspector Fiscal mediante el Oficio Ord. N°4357 SCAVOII 1581, de fecha 4 de mayo de 2022, específicamente en la “Memoria Técnica Túnel Ramal Salida Tobalaba Conexión Norte”, código AVOII-STd-STN- SO-ME-T8.3-v0, se indica que la impermeabilización de los túneles se realizará aplicando las siguientes soluciones; 1) Membrana impermeabilizante, la que se ubica entre el sostenimiento y el revestimiento, una vez terminado el primero, con la aplicación de una lámina PVC de 1,5 mm con geotextil de 150 g/m2 de espesor. Cabe destacar que esta solución se contempló únicamente para su aplicación entre los Dm 480 y 700 del Ramal Salida Tobalaba, Conexión Norte, y solo eventualmente, en caso de detectarse infiltraciones mayores, también podría implementarse en el Ramal Salida Tobalaba, Conexión Oriente, lo cual se justifica por la presencia del canal San Carlos y los acueductos de Aguas Andinas en el sector, y; 2) Impermeabilizante del tipo hidrofílico cristalino en polvo, que consiste en un aditivo que utiliza una combinación de compuestos activos que reaccionan con la humedad y los subproductos generados durante el proceso de hidratación del cemento en la mezcla de hormigón, cuya interacción forma compuestos insolubles que se depositan en el sistema capilar y en los vacíos de aire de la matriz del hormigón, el cual se incluye en los hormigones proyectados o moldeados en las capas de revestimiento, aplicándose solo en sectores con flujo permanente detectado una vez instalado el sostenimiento. Para ambas soluciones, es necesario que el sostenimiento esté completamente terminado, y su instalación debe realizarse antes o durante la ejecución del revestimiento. <!-- AVO.D25.F0009 · vigente · Resolucion N°050 (2026-04-16) · pág. 4 · limpio -->
-
-> **Publicacion diario oficial N°149 (2026-05-05), pág. 3:** 7° Que de acuerdo al proyecto de ingeniería definitiva aprobado por el Inspector Fiscal mediante el oficio Ord. N°4357 SCAVOII 1581, de fecha 4 de mayo de 2022, específicamente en la “Memoria Técnica Túnel Ramal Salida Tobalaba Conexión Norte”, código AVOII-STd-STN-SO-ME-T8.3-v0, se indica que la impermeabilización de los túneles se realizará aplicando las siguientes soluciones; 1) Membrana impermeabilizante, la que se ubica entre el sostenimiento y el revestimiento, una vez terminado el primero, con la aplicación de una lámina PVC de 1,5 mm con geotextil de 150 g/m2 de espesor. Cabe destacar que esta solución se contempló únicamente para su aplicación entre los Dm 480 y 700 del Ramal Salida Tobalaba, Conexión Norte, y solo eventualmente, en caso de detectarse infiltraciones mayores, también podría implementarse en el Ramal Salida Tobalaba, Conexión Oriente, lo cual se justifica por la presencia del canal San Carlos y los acueductos de Aguas Andinas en el sector, y; 2) Impermeabilizante del tipo hidrofílico cristalino en polvo, que consiste en un aditivo que utiliza una combinación de compuestos activos que reaccionan con la humedad y los subproductos generados durante el proceso de hidratación del cemento en la mezcla de hormigón, cuya interacción forma compuestos insolubles que se depositan en el sistema capilar y en los vacíos de aire de la matriz del hormigón, el cual se incluye en los hormigones proyectados o moldeados en las capas de revestimiento, aplicándose solo en sectores con flujo permanente detectado una vez instalado el sostenimiento. Para ambas soluciones, es necesario que el sostenimiento esté completamente terminado, y su instalación debe realizarse antes o durante la ejecución del revestimiento. <!-- AVO.D26.F0010 · vigente · Publicacion diario oficial N°149 (2026-05-05) · pág. 3 · limpio -->
 
 ###### 2.2.2.2.2 PIQUES
 
@@ -8613,7 +8634,7 @@ En los túneles, cuando se genere una zona de empalme con un ramal de salida o i
 >
 > Tener en consideración el antecedente informativo puesto a disposición de los Licitantes y Grupos Licitantes a través del ORD. N°1523 de 26 de octubre de 2016.
 >
-> 266\. En el caso de encontrar pasivos ambientales en alguna zona dentro del área expropiada que sea necesario gestionar, el coste asociado a estos trabajos ¿se incluirá dentro del punto 1.12.7.2 DISTRIBUCIÓN DE RIESGOS POR MEDIDAS AMBIENTALES DURANTE LA ETAPA DE CONSTRUCCIÓN? distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
+> 266\. En el caso de encontrar pasivos ambientales en alguna zona dentro del área expropiada que sea necesario gestionar, el coste asociado a estos trabajos ¿se incluirá dentro del punto 1.12.7.2 DISTRIBUCIÓN DE RIESGOS POR MEDIDAS AMBIENTALES DURANTE LA ETAPA DE CONSTRUCCIÓN? Remítase a lo establecido en el artículo 1.12.7.2 de las Bases de Licitación, en cuanto la distribución de riesgos por medidas ambientales durante la Etapa de Construcción, lo será solo respecto de aquellas medidas ambientales individualizadas en la RCA del EIA del Proyecto, que deban implementarse en la citada Etapa, y que sean adicionales a las medidas establecidas en las Bases de Licitación y en los Antecedentes Referenciales indicados en el artículo 1.4.3 de las referidas Bases.
 >
 > 267\. En las Bases de Licitación se limita a horario diurno los trabajos en túneles mediante tronadura y/o voladuras y de demolición de pavimentos. Para el resto de trabajos se fija preferencia de trabajos en horario diurno. En caso necesario, y contando con la aprobación de las Municipalidades afectadas, ¿cabría la posibilidad de utilizar medidas de insonorización acústica en los piques de ataque de los túneles con objeto de poder trabajar de noche? ¿Se consideraría dentro de la DISTRIBUCIÓN DE RIESGOS POR MEDIDAS AMBIENTALES DURANTE LA ETAPA DE CONSTRUCCIÓN? Respuesta:
 >
@@ -8961,6 +8982,8 @@ Cualquiera sea la solución adoptada, el gálibo de operación vertical libre se
 >
 > 411\. Artículo 2.2.2.19 La Sociedad Concesionaria deberá proyectar un sistema de comunicaciones al interior de los túneles y trincheras que permita la comunicación entre el Centro de Control y el personal autorizado que efectúe labores al interior de los túneles y las trincheras. Además, debe permitir el uso de esa red de comunicación por los Servicios de Emergencia. ¿Debe ser este sistema de comunicaciones propio de la concesión y de uso exclusivo de la Sociedad Concesionaria, las brigadas de rescate y Servicios de Emergencias o se aceptará el empleo de red de telefonía pública/comercial para cumplir este requisito? Respuesta:
 >
+> Remítase a lo establecido en el artículo 2.2.2.19 de las Bases de Licitación, en cuanto el Concesionario debe proyectar un sistema de comunicaciones al interior de túneles y trincheras, debiendo disponer de un número adecuado de dispositivos para comunicación.
+>
 > Solicitamos por favor se confirme la necesidad de construcción y habilitación de un Centro de Control ex profeso para el presente Contrato de Concesión y en un lugar físico exclusivo para este Contrato de Concesión.
 >
 > Se confirma. Remítase a lo establecido en el artículo 2.3.1.17 de las Bases de Licitación.
@@ -8979,11 +9002,9 @@ Cualquiera sea la solución adoptada, el gálibo de operación vertical libre se
 >
 > 416\. Artículo 2.2.3.6.3 Se solicita aclaración acerca de cómo es posible, mediante la tecnología de Cobro de Peaje Electrónico, detectar y distinguir entre un vehículo circula con TAG o Transponder no homologado y un vehículo circula sin TAG o Transponder.
 >
-> distinguir entre un vehículo que circula sin TAG o Transponder y un vehículo que circula con TAG o Transponder no homologado, sino que la Tecnología de Cobro de Peaje de Cobro Electrónico, como mínimo, debe ser capaz de detectar los vehículos que se encuentren en dichas situaciones.
+> Se mantiene lo establecido en el artículo 2.2.3.6.3 de las Bases de Licitación. Con todo se hace presente que dicho artículo, no dispone la obligación para el Concesionario para distinguir entre un vehículo que circula sin TAG o Transponder y un vehículo que circula con TAG o Transponder no homologado, sino que la Tecnología de Cobro de Peaje de Cobro Electrónico, como mínimo, debe ser capaz de detectar los vehículos que se encuentren en dichas situaciones.
 >
-> 417\. Artículo 2.2.3.6.6 Según lo expresado en la letra c) Subsistema de Infracciones en la Artículo 2.2.3.6.6 (Subsistemas del Nivel del Punto de Cobro): “El subsistema deberá contemplar, a lo menos, el control de las cámaras y de las fuentes de luz para las diferentes pistas que cubren el Punto de Cobro, para la detección, captura y posterior lectura de la placa patente delantera y trasera a través de mecanismos de reconocimiento óptico de caracteres (OCR). También se deberá especificar la forma de protección para los equipos contra condiciones ambientales adversas” Entendemos que la captura de placa patente trasera es obligatoria. ¿Es correcta esta interpretación? Respuesta:
->
-> Es correcta la interpretación, en cuanto el artículo 2.2.3.6.6 de las Bases de Licitación expresamente lo dispone. <!-- BL:2.2.2.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 97–100 -->
+> 417\. Artículo 2.2.3.6.6 Según lo expresado en la letra c) Subsistema de Infracciones en la Artículo 2.2.3.6.6 (Subsistemas del Nivel del Punto de Cobro): “El subsistema deberá contemplar, a lo menos, el control de las cámaras y de las fuentes de luz para las diferentes pistas que cubren el Punto de Cobro, para la detección, captura y posterior lectura de la placa patente delantera y trasera a través de mecanismos de reconocimiento óptico de caracteres (OCR). También se deberá especificar la forma de protección para los equipos contra condiciones ambientales adversas” Entendemos que la captura de placa patente trasera es obligatoria. ¿Es correcta esta interpretación? Respuesta: <!-- BL:2.2.2.3-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 97–100 -->
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 108–110:** i. Existen ramales de ingreso y salida que poseen una sección tipo de 6,35 m consistente en calzada en 3,5 m + berma interna de 0,6 m + berma externa de 1,5 m = 5,6 m, + pasillo peatonal de 0,75 m. ii. Existe salida del túnel en DM 8.100 que posee una sección de 7,5 m, que consiste en 2 pistas de 3,25 m + 2 bermas de 0,50 = 7,5 m, no posee pasillo peatonal.
 >
@@ -9159,7 +9180,7 @@ Tanto para el control durante la construcción como para la recepción de pavime
 >
 > Respuesta:
 >
-> párrafo modificado por Circular Aclaratoria N°5, en cuanto las obras y equipamientos que allí se indican, no formarán parte de la concesión durante la Etapa de Explotación. <!-- BL:2.2.2.4-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 55 · limpio -->
+> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, en especial su último párrafo modificado por Circular Aclaratoria N°5, en cuanto las obras y equipamientos que allí se indican, no formarán parte de la concesión durante la Etapa de Explotación. <!-- BL:2.2.2.4-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 55 · limpio -->
 
 ##### 2.2.2.5 SISTEMA DE EVACUACIÓN DE EMERGENCIA
 
@@ -9168,6 +9189,22 @@ El sistema de evacuación de emergencia a proyectar tanto para los túneles que 
 Para los túneles principales las rasantes son muy similares, por lo que la evacuación se deberá proyectar conectando ambos túneles principales con una galería de evacuación peatonal cada 250 m, y con una galería de conexión para vehículos de emergencia cada 1.500 m como máximo. Se deberá considerar que estas galerías se presurizan en forma automática desde el túnel opuesto al del siniestro, de modo de impedir el ingreso de aire caliente o humo en el momento de la apertura de las puertas de acceso a las galerías. <!-- BL:2.2.2.5-i2 · vigente · Bases licitacion · pág. 238 -->
 
 En los túneles de las rampas, se deberá proyectar un pasillo de escape para los peatones bajo la calzada, con accesos cada 200 m. Estas galerías se conectan a la superficie mediante escapes ubicados cada 400 m uno de otro, salvo que en el Antecedente Referencial N°2 se señale algo distinto. <!-- BL:2.2.2.5-i3 · vigente · Bases licitacion · pág. 238 · limpio -->
+
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 157:** Remítase a lo establecido en el artículo 1.12.2.1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en el sentido que uno de los conceptos por los cuales debe efectuarse un pago a Metro S.A., se encuentra la Corrección Geométricas de Vías durante la Etapa de Construcción. Además, remítase a lo establecido en el artículo 2.8 de las Bases de Licitación conforme al cual se considera un sistema de registro de monitoreo en línea (on line), a través de plataformas web, que permitan el acceso en forma remota y permanente, tanto por parte del Inspector Fiscal, como de Metro S.A., y al Antecedente Referencial N°2, puesto por el MOP en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017, en especial al punto 8 de la Memoria Técnica.
+>
+> 619\. Apartado 2.2.2.5 Sistema de evacuación de emergencia En el apartado 2.2.2.5 se dice textualmente:
+>
+> "En los túneles de las rampas, se deberá proyectar un pasillo de escape para los peatones bajo la calzada, con accesos cada 200 m. Estas galerías se conectan a la superficie mediante escapes ubicados cada 400 m uno de otro, salvo que en el Antecedente Referencial N°2 se señale algo distinto" En el la Memoria técnica del Antecedente referencial n°2, en el punto 8 Sistema de evacuación de Emergencia, pág 83, se dice textualmente:
+>
+> "En los túneles de las rampas, se ha diseñado una galería de refugio para los peatones bajo la calzada, con accesos cada 200m. Estas galerías se conectan a la superficie mediante 2 escapes ubicados en los tercios de la extensión del ramal, y donde la distancia entre ellos debe ser a lo más de 400 m. El emplazamiento definitivo de estas conexiones a la superficie quedará sujeto a las disponibilidades que se pueda lograr en la superficie de la faja pública del sector propuesto."
+>
+> Esto supone un total de 2salidas x 5 ramales = 10 Salidas de evacuación de emergencia El emplazamiento de las salidas de evacuación no está contemplado en la documentación referencial.N°2 "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente" Se pide aclarar:
+>
+> Si se confirma la necesidad de disponer las salidas de evacuación de emergencia aunque no estén contempladas en el diseño de superficie de la Información Referencial Si la colocación de las salidas de evacuación de los ramales en zona no prevista en la documentación referencial se considerará que crea una mayor afectación a superficie, algo no permitido según el apartado 1.4.4 de las Bases de Licitación Respuesta:
+>
+> De acuerdo a lo indicado en el artículo 2.2.2.5 y a lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017, sí se debe disponer de las mencionadas salidas de evacuación. <!-- BL:2.2.2.5-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 157 · limpio -->
 
 ##### 2.2.2.6 DRENAJE Y SANEAMIENTO
 
@@ -9230,7 +9267,7 @@ El proyecto de Señalización, Demarcación y Seguridad Vial se presentará medi
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 239 corrigió el párrafo 3.** «de» → «—».
-  - *Instrucción de la circular:* «20\. En 2.2.2.7 “PROYECTO DE SEÑALIZACIÓN, DEMARCACIÓN Y SEGURIDAD VIAL”, se rectifica el tercer párrafo del artículo de la siguiente manera: Donde dice: “...deberá colocar barreras de contención de a lo largo del trazado donde la normativa...” “...deberá colocar barreras de contención a lo largo del trazado donde la normativa...”» <!-- BL:2.2.2.7-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 7 -->
+  - *Instrucción de la circular:* «20\. En 2.2.2.7 “PROYECTO DE SEÑALIZACIÓN, DEMARCACIÓN Y SEGURIDAD VIAL”, se rectifica el tercer párrafo del artículo de la siguiente manera: Donde dice: “...deberá colocar barreras de contención de a lo largo del trazado donde la normativa...” Debe decir: “...deberá colocar barreras de contención a lo largo del trazado donde la normativa...”» <!-- BL:2.2.2.7-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 7 -->
 
 ##### 2.2.2.8 DESVÍOS DE TRÁNSITO
 
@@ -9269,9 +9306,7 @@ El cambio y reposición de los servicios afectados deberá cumplir con las norma
 
 **Otros actos sobre este artículo**
 
-> **Decreto supremo N°107 (2023-06-20), págs. 11–12:** 3\. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que el ducto de ventilación de las obras subterráneas a ser ejecutado en el sector del "Hito Urbano sector Plaza Egaña", deberá ser emplazado aproximadamente 50 metros hacia el sur de su ubicación original, específicamente en la esquina suroriente de calle Ernesto Hevia con Av. Américo Vespucio, conforme a los Proyectos de Ingeniería de Detalle del contrato de concesión con las modificaciones a que se refiere el N°1 del presente decreto supremo, aprobados por el Inspector Fiscal. Se deja constancia que la ejecución de las obras materia del presente N°3 deberá cumplir con todas las condiciones, obligaciones, plazos y requisitos establecidos en las Bases de Licitación para su ejecución.
->
-> cambios de servicios y canales que se requieran para la ejecución de las obras del ducto de ventilación a que se refiere el presente N°3, los que se regirán de acuerdo con lo establecido en los artículos 1.8.19, 1.8.20, 2.2.2.9 y 2.2.2.10 de las Bases de Licitación. Los montos que pague la Sociedad Concesionaria a los concesionarios, propietarios de los servicios, asociación de canalistas o contratistas, según sea el caso, por concepto de los cambios de servicios y canales que se requieran para la ejecución de las obras del ducto de ventilación a que se refiere el presente N°3, recibirán el tratamiento establecido en el artículo <!-- AVO.D24.F0031 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 11–12 · limpio -->
+> **Decreto supremo N°107 (2023-06-20), págs. 11–12:** 3\. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que el ducto de ventilación de las obras subterráneas a ser ejecutado en el sector del "Hito Urbano sector Plaza Egaña", deberá ser emplazado aproximadamente 50 metros hacia el sur de su ubicación original, específicamente en la esquina suroriente de calle Ernesto Hevia con Av. Américo Vespucio, conforme a los Proyectos de Ingeniería de Detalle del contrato de concesión con las modificaciones a que se refiere el N°1 del presente decreto supremo, aprobados por el Inspector Fiscal. Se deja constancia que la ejecución de las obras materia del presente N°3 deberá cumplir con todas las condiciones, obligaciones, plazos y requisitos establecidos en las Bases de Licitación para su ejecución. La Sociedad Concesionaria deberá proyectar, tramitar, gestionar y ejecutar los cambios de servicios y canales que se requieran para la ejecución de las obras del ducto de ventilación a que se refiere el presente N°3, los que se regirán de acuerdo con lo establecido en los artículos 1.8.19, 1.8.20, 2.2.2.9 y 2.2.2.10 de las Bases de Licitación. Los montos que pague la Sociedad Concesionaria a los concesionarios, propietarios de los servicios, asociación de canalistas o contratistas, según sea el caso, por concepto de los cambios de servicios y canales que se requieran para la ejecución de las obras del ducto de ventilación a que se refiere el presente N°3, recibirán el tratamiento establecido en el artículo <!-- AVO.D24.F0031 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 11–12 · limpio -->
 
 ##### 2.2.2.10 MODIFICACIÓN DE CANALES
 
@@ -9305,7 +9340,45 @@ El proyecto de iluminación deberá contar con, al menos, los siguientes compone
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 154–155:** En relación al tratamiento del borde de las Escotillas, remítase a lo establecido en el artículo 2.2.2.11 de las Bases de Licitación. Con respecto al tratamiento del terreno consultado, éste será determinado en el proyecto de ingeniería de detalle, en base a las Oferta Técnica del licitante o Grupo Licitante, debiendo cumplir y mantener, como mínimo, los estándares, criterios y requisitos técnicos obligatorios establecidos por el MOP en los Antecedentes Referenciales. En relación a la "Estructura de conexión peatonal Metro-Corredor de Transporte Público, en sector Egaña", remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017. Con respecto a las obras en superficie a materializar como parte del proyecto, remítase a lo indicado en las Bases de Licitación y en los Antecedentes Referenciales N°1 y N°2, puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°1192 de 16 de agosto de 2016 y ORD. N°569 de 27 de abril de 2017, respectivamente.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 152–153:** Por favor, se pide aclarar la necesidad de realizar este último tipo de pavimentación en Plaza Egaña.
+>
+> Respuesta:
+>
+> Remítase a lo indicado en el artículo 2.2.2.11, en particular a su letra d).
+>
+> 611\. Apartado 2.2.2.11.- Paisajismo y espacio público. Tratamiento de escotillas para entradas y salidas. Documento Bases de Licitación.
+>
+> En primer lugar en lo relativo a "Tratamiento de escotillas para entradas y salidas", este apartado (pag. 236) dice textualmente:
+>
+> "Todos los muros de las escotillas llevarán en su borde externo un franja de tierra de, al menos, 0.50 m en toda su extensión, plantada con hiedra pata de gallo y guiadas hacia el interior de los muros laterales de la trinchera de manera de cubrirlos".
+>
+> No contemplándose en el mismo lo apuntado en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes. Documento que forma parte del Proyecto Referencial N°2" (Mario Pérez de Arce y Asociados Arquitectos Limitada), relativo a la disposición de pérgolas metálicas entre otros lugares a disponer también en las Escotillas de acceso a autopista.
+>
+> Por favor, se pide aclarar la necesidad de implementar en las escotillas estas pérgolas, además de lo dispuesto en el Documento Bases de Licitación.
+>
+> En segundo lugar en lo relativo a "Hitos urbanos. Hito Urbano Sector Príncipe de Gales", este apartado (pag. 235) dice textualmente:
+>
+> "El diseño de este Hito Urbano deberá considerar la generación de nuevos parques, áreas verdes y espacios públicos, aprovechando los terrenos que se contempla expropiar para la materialización del ramal de entrada desde Toba/aba/Rosita Renard sentido N-S, y el espacio que se generará al cubrir el Canal San Carlos, tanto hacia el oriente como al poniente de Av. América Vespucio/Av. Ossa, de acuerdo a Jo señalado en el Antecedente Referencial N°2".
+>
+> En el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), perteneciente al Antecedente Referencial N°2, página 14, apunta que en el ensanche de la acera AV. Tobalaba, se propone que el saldo del predio al norte de la manzana límite (PG-1), se construya con algún equipamiento complementario a este gran espacio público (café u otro), completando así la silueta de la manzana mutilada.
+>
+> Se pide aclarar, si la construcción de esta edificación queda incluida en el alcance del proyecto de Concesión América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes o si por el contrario, será objeto de una concesión independiente.
+>
+> En tercer lugar en lo relativo a "Hitos Urbanos. Hito Urbano Sector Plaza Egaña", este apartado (pag. 235) dice textualmente:
+>
+> "Además se deberá considerar una mejora en la integración con Metro de Santiago, a través de nuevas conexiones desde y hacia los paraderos incorporados en el nuevo corredor de transporte público."
+>
+> Se pide aclarar, si estas nuevas conexiones incluyen además de la "Estructura de conexión peatonal Metro-Corredor de Transporte Público, en sector Egaña", (recogida en el apartado 7.6.- Estructuras relacionadas con Metro, del documento Memoria Técnica, perteneciente al Proyecto Referencial N°2), la "vía peatonal subterránea que conecta los paraderos del Transantiago con las aceras oriente y poniente de AVO".
+>
+> En cuarto lugar en lo relativo a "Hitos Urbanos. Hito Urbano Sector Rotonda Grecia", este apartado (pag. 235) dice textualmente:
+>
+> "El diseño de este Hito Urbano deberá considerar la demolición del viaducto Grecia del lado poniente, permitiendo la incorporación de nuevos parques, áreas verdes y equipamientos, la recuperación espacial del sector y la materialización de dos edificios comunitarios bajo el viaducto oriente que permanece, de acuerdo a las exigencias del Antecedente Referencial N°2" 2.4.5 Se pide aclarar, si aparte del rebaje de nivel del terreno en la glorieta hasta el nivel de la mezzanina (para el que será necesario realizar muros de contención de la glorieta), y la construcción de los edificios comunitarios, ¿es objeto del Proyecto de Concesión América Vespucio Oriente, los siguientes elementos?:
+>
+> • La construcción de la pasarela que comunica los dos edificios comunitarios sobre el actual acceso, • La prolongación de la actual cubierta del acceso situado entre los dos viaductos hasta el edificio comunitario que quedará bajo el actual viaducto poniente a demoler, y • La apertura de accesos peatonales directos desde la glorieta hasta la actual mezzanina, para lo que será necesario habilitar huecos (romper el actual muro pantalla de la estación a nivel mezzanina) de importantes dimensiones. • Todas las actuaciones en el interior de la estación de Metro Grecia recogidas en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), perteneciente al Antecedente Referencial N°2. • Modificación del paso inferior de conexión con la estación Grecia desde los accesos de superficie localizados en la Avda. Grecia, en el margen oriental, de acuerdo a lo recogido en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), perteneciente al Antecedente Referencial N°2. <!-- BL:2.2.2.11-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 152–153 · limpio -->
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 153–155:** Por último aclarar si es objeto de la Concesión América Vespucio Oriente el paso inferior de conexión entre la remodelación del interior de la mencionada glorieta con el Parque longitudinal de Los Presidentes.
+>
+> En relación al tratamiento del borde de las Escotillas, remítase a lo establecido en el artículo 2.2.2.11 de las Bases de Licitación. Con respecto al tratamiento del terreno consultado, éste será determinado en el proyecto de ingeniería de detalle, en base a las Oferta Técnica del licitante o Grupo Licitante, debiendo cumplir y mantener, como mínimo, los estándares, criterios y requisitos técnicos obligatorios establecidos por el MOP en los Antecedentes Referenciales. En relación a la "Estructura de conexión peatonal Metro-Corredor de Transporte Público, en sector Egaña", remítase al Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017. Con respecto a las obras en superficie a materializar como parte del proyecto, remítase a lo indicado en las Bases de Licitación y en los Antecedentes Referenciales N°1 y N°2, puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°1192 de 16 de agosto de 2016 y ORD. N°569 de 27 de abril de 2017, respectivamente.
 >
 > 612\. Apartado 2.2.2.21.- Centro de Control. Documento Bases de Licitación.
 >
@@ -9335,7 +9408,7 @@ El proyecto de iluminación deberá contar con, al menos, los siguientes compone
 >
 > Se pide aclarar la necesidad de incluir en la valoración de la Concesión América Vespucio Oriente las chimeneas de ventilación así como su integración ambiental recogidas según lo recogido en el documento Memoria Técnica perteneciente al Antecedente Referencia N°2, ya que en el apartado 2.2.2.13 del documento "Bases de Licitación" no lo especifica.
 >
-> Respuesta: La Sociedad Concesionaria deberá incluir en su valoración todas las obras y equipamientos exigidos en el artículo 2.2.2.13 de las Bases de Licitación y que formen parte de su Oferta Técnica, así como todas otras obras y equipamientos que permitirán brindar una alta calidad en la prestación de los servicios, en particular el Servicio de Gestión ante Incendios, en los términos indicados en el artículo 2.4.3.3 de las Bases de Licitación. <!-- BL:2.2.2.11-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 154–155 · limpio -->
+> Respuesta: La Sociedad Concesionaria deberá incluir en su valoración todas las obras y equipamientos exigidos en el artículo 2.2.2.13 de las Bases de Licitación y que formen parte de su Oferta Técnica, así como todas otras obras y equipamientos que permitirán brindar una alta calidad en la prestación de los servicios, en particular el Servicio de Gestión ante Incendios, en los términos indicados en el artículo 2.4.3.3 de las Bases de Licitación. <!-- BL:2.2.2.11-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 153–155 · limpio -->
 
 > **Decreto supremo N°107 (2023-06-20), págs. 5–6:** 11° Que, por otra parte, entre las obras a ejecutar por la Sociedad Concesionaria se encuentran los denominados "Hitos Urbanos" a que se refiere la letra b) del artículo 2.2.2.11 de las Bases de Licitación, que consisten en la proyección, rehabilitación y reconversión de 3 puntos notables desde una perspectiva urbanística en el sector de Av. Ossa / Av. Américo Vespucio. En particular, el denominado "Hito Urbano sector Plaza Egaña" considera la generación de un circuito de parques y áreas verdes entre las esquinas nor-poniente, sur-poniente y sur-oriente de la intersección de calles Av. Ossa / Av. Américo Vespucio con Av. Larraín. El proyecto referencial del contrato de concesión considera en dicho sector, además, el emplazamiento de un ducto de ventilación de las obras subterráneas, de 15 metros de altura. Por otro lado, la Clínica Alemana, que tiene proyectada la construcción de un recinto de salud que deslindaría con el ducto de ventilación referido en el párrafo anterior, solicitó al Ministerio de Obras Públicas considerar otras alternativas para el emplazamiento de dicho ducto, basado en la incompatibilidad del emplazamiento de éste con el funcionamiento de un establecimiento de salud y sus servicios de apoyo. Una vez estudiados los antecedentes, y atendida la incompatibilidad entre el funcionamiento del ducto de ventilación referido en los párrafos precedentes y el funcionamiento de un establecimiento de salud y sus servicios de apoyo, el MOP ha estimado de interés público disponer que el emplazamiento del ducto de ventilación de las obras subterráneas a ser ejecutado en el sector del "Hito Urbano sector Plaza Egaña" sea a unos 50 metros hacia el sur de su ubicación original, lo que implica el desarrollo por parte de la Sociedad Concesionaria de nuevos proyectos de ingeniería de detalle, tanto para dicho ducto como para las correspondientes obras de paisajismo a ser ejecutadas en el nuevo punto de ubicación del ducto. Al ser una solicitud de Clínica Alemana, dicha institución se comprometió a asumir y pagar directamente los costos del desarrollo del respectivo proyecto de ingeniería para la referida modificación, así como también los costos adicionales que se generen por concepto de cambios de servicios producto de la misma, lo cual quedó reflejado en el Protocolo de Acuerdo suscrito, con fecha 27 de agosto de 2020, entre la Dirección General de Concesiones de Obras Públicas, la I. Municipalidad de La Reina y Clínica Alemana SpA. <!-- AVO.D24.F0016 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 5–6 -->
 
@@ -9381,7 +9454,7 @@ En este proyecto se entregará, como mínimo, lo siguiente: • Informe con ante
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 115–117:** Dado que no es posible justificar con condiciones reales, dado que los parámetros finales del pavimento y demás superficies son en la realidad desconocidos, lo que se hace para efectos del cálculo es utilizar valores típicos y a posterior validar el modelo con mediciones en terreno. Se solicita una aclaración de este requerimiento.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 115–116:** Dado que no es posible justificar con condiciones reales, dado que los parámetros finales del pavimento y demás superficies son en la realidad desconocidos, lo que se hace para efectos del cálculo es utilizar valores típicos y a posterior validar el modelo con mediciones en terreno. Se solicita una aclaración de este requerimiento.
 >
 > Respuesta:
 >
@@ -9389,7 +9462,7 @@ En este proyecto se entregará, como mínimo, lo siguiente: • Informe con ante
 >
 > 479\. Artículo 2.2.2.13 La tabla 19, Valores Máximos Permitidos de Contaminante, para el Contaminante Opacidad se define el valor instantáneo máximo de opacidad de Sx10-3 m-1 que equivaldría según la misma tabla a 500 ug/m3. En el párrafo siguiente, con título "Ventilación Sanitaria ante incidentes que impliquen la detención de Vehículos al interior del Túnel o trincheras" se hace referencia a "...y una opacidad máxima de 5x10-3m-1 (900 f.19/m3 PM10) en todo punto al interior del túnel y trincheras en caso de existir una detención del tráfico vehicular al interior del túnel o trincheras." Se pide esclarecer cuál es el criterio que prevalece.
 >
-> Circular Aclaratoria N°5, en particular su segundo párrafo; por su parte la Tabla N°19 del citado artículo establece los valores máximo permitidos de contaminante para una Ventilación Sanitaria en condiciones de Operación Normal, mientras que la opacidad máxima de 5x10-3m-1 (900 f.19/m3 PM1O), corresponde a la Ventilación Sanitaria ante incidentes que impliquen la detención de Vehículos al interior de Túneles o trincheras.
+> Remítase a lo establecido en el artículo 2.2.2.13 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en particular su segundo párrafo; por su parte la Tabla N°19 del citado artículo establece los valores máximo permitidos de contaminante para una Ventilación Sanitaria en condiciones de Operación Normal, mientras que la opacidad máxima de 5x10-3m-1 (900 f.19/m3 PM1O), corresponde a la Ventilación Sanitaria ante incidentes que impliquen la detención de Vehículos al interior de Túneles o trincheras.
 >
 > 480\. Artículo 2.2.2.13 Para el título "Ventilación para extracción de humo en caso de Incendio al interior del túnel y trincheras" se pide entre otros considerar como parámetro adicional lo siguiente: "El número de ventiladores y/o extractores instalados debe ser mayor al número calculado en el diseño para mantener los niveles de extracción en caso de falla de alguno de estos equipos y además para permitir las labores de mantenimiento de los mismos."
 >
@@ -9413,9 +9486,7 @@ En este proyecto se entregará, como mínimo, lo siguiente: • Informe con ante
 >
 > Remítase a lo establecido en el artículo 2.2.2.23 de las Bases de Licitación, en cuanto se señala que la ubicación del Área de Atención de Emergencias deberá ser propuesta por la Sociedad Concesionaria y deberá ser sometida a la aprobación del Inspector Fiscal.
 >
-> 483\. En el artículo 2.2.3.8.1 INTRODUCCIÓN dice: "Las funcionalidades de la página Web deberán ser modificables completamente por instrucción del MOP mientras dure el contrato de concesión.".
->
-> Al respecto dada la amplitud de la afirmación: ¿Es posible conocer el alcance de dichas funcionalidades y plazos para aviso e implementación de las modificaciones? <!-- BL:2.2.2.12-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 115–117 -->
+> 483\. En el artículo 2.2.3.8.1 INTRODUCCIÓN dice: "Las funcionalidades de la página Web deberán ser modificables completamente por instrucción del MOP mientras dure el contrato de concesión.". <!-- BL:2.2.2.12-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 115–116 -->
 
 ##### 2.2.2.13 SISTEMAS DE VENTILACIÓN
 
@@ -9515,7 +9586,7 @@ Ventilación para extracción de humo en caso de Incendio al interior túneles y
 >
 > a. En la Tabla N°19 se detecta una incongruencia en los Valores Máximos Permitidos del Monóxido de Carbono (CO) para el tiempo de Observación de 15 minutos respecto a otras Bases de Licitación como por ejemplo la Concesión América Vespucio Oriente, Tramo Av. El Salto- Príncipe de Gales, donde el valor es de 90 ppm en lugar de los 70 ppm señalados en la Tabla, si bien los 103 mg/m3 se mantienen. Se pide confirmar el valor correcto.
 >
-> b. Se indica que los valores máximos indicados en la Tabla N°19 no deben sobrepasarse "en todo punto al interior de éstos (túneles o trincheras)". Sin embargo, esta puntualización sólo se expresa en el "Parámetro" de la Tabla N°19 para la Opacidad, donde dice "contenido en cualquier punto del túnel", mientras que para el Monóxido de Carbono (CO) y el Dióxido de Nitrógeno (N02) se expresa "contenido promedio en todo el túnel". A lo anterior se une que en la Tabla N°28 del Artículo 2.4.3.1.3 se solicita que "paro cada intervalo de tiempo se determinará el valor máximo de las mediciones, en cada estación de monitoreo. Estos valores máximos serón promediados en el mismo intervalo de tiempo paro la verificación de la exigencia". Si se entiende que han de ser iguales los Valores Máximos Permitidos de Contaminantes (Tabla N°19) y los valores de las Exigencias de la Tabla N°28, también ha de serlo el modo de medición de los valores de concentración contaminantes. Se pide aclarar el modo de medición, es decir: <!-- AVO.D19.F0135 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 128–129 · limpio -->
+> b. Se indica que los valores máximos indicados en la Tabla N°19 no deben sobrepasarse "en todo punto al interior de éstos (túneles o trincheras)". Sin embargo, esta puntualización sólo se expresa en el "Parámetro" de la Tabla N°19 para la Opacidad, donde dice "contenido en cualquier punto del túnel", mientras que para el Monóxido de Carbono (CO) y el Dióxido de Nitrógeno (N02) se expresa "contenido promedio en todo el túnel". A lo anterior se une que en la Tabla N°28 del Artículo 2.4.3.1.3 se solicita que "paro cada intervalo de tiempo se determinará el valor máximo de las mediciones, en cada estación de monitoreo. Estos valores máximos serón promediados en el mismo intervalo de tiempo paro la verificación de la exigencia". Si se entiende que han de ser iguales los Valores Máximos Permitidos de Contaminantes (Tabla N°19) y los valores de las Exigencias de la Tabla N°28, también ha de serlo el modo de medición de los valores de concentración contaminantes. Se pide aclarar el modo de medición, es decir: <!-- AVO.D19.F0136 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 128–129 · limpio -->
 
 > **Circular aclaratoria N°8 (2017-05-15), pág. 129:** 2\. Artículo 2.2.2.13, evento de "Ventilación Sanitaria ante incidentes que impliquen la detención de Vehículos al interior de túneles o trincheras":
 >
@@ -9523,7 +9594,7 @@ Ventilación para extracción de humo en caso de Incendio al interior túneles y
 >
 > b. Se indica que "dicho sistema debe tomar en cuenta el número de vehículos presentes en el túnel o trinchera respectiva, en conjunto con el cierre de los accesos en cuanto suceda dicho incidente". Se pide explicar el significado de esta frase, ya que no se entiende que el sistema de ventilación actúe por número de vehículos y no por la concentración de contaminantes (si bien está relacionado) y también que se especifique cuál es el "incidente" para cerrar los accesos a los túneles, si es el número de vehículos o la concentración de contaminantes.
 >
-> c. Se señala que el Monóxido de Carbono (CO) no debe exceder 171 mg/m3, es decir, se aumenta el umbral respecto al evento de "Ventilación Sanitaria en condiciones de Operación Normal". Para la Opacidad se mantiene el umbral como en el evento de "Ventilación Sanitaria en condiciones de Operación Normal". No se comenta nada respecto al Dióxido de Nitrógeno. Se solicita aclarar si para determinar el nivel de cumplimiento expresado en el Artículo 2.4.3.1.3 cuando se produzca un evento de "Ventilación Sanitaria ante incidentes que impliquen la detención de Vehículos al interior de túneles o trincheras", se debería variar la Tabla N°28 en la siguiente manera para aplicar correctamente al evento: <!-- AVO.D19.F0137 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 129 -->
+> c. Se señala que el Monóxido de Carbono (CO) no debe exceder 171 mg/m3, es decir, se aumenta el umbral respecto al evento de "Ventilación Sanitaria en condiciones de Operación Normal". Para la Opacidad se mantiene el umbral como en el evento de "Ventilación Sanitaria en condiciones de Operación Normal". No se comenta nada respecto al Dióxido de Nitrógeno. Se solicita aclarar si para determinar el nivel de cumplimiento expresado en el Artículo 2.4.3.1.3 cuando se produzca un evento de "Ventilación Sanitaria ante incidentes que impliquen la detención de Vehículos al interior de túneles o trincheras", se debería variar la Tabla N°28 en la siguiente manera para aplicar correctamente al evento: <!-- AVO.D19.F0138 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 129 -->
 
 ##### 2.2.2.14 SISTEMA DE SUMINISTRO ELÉCTRICO
 
@@ -9601,6 +9672,8 @@ La información del estado de operación del Sistema de Telefonía Móvil debe s
 >
 > 228\. Artículo 2.2.2.21 1. Solicitamos, por favor, se confirme la necesidad de construcción y habilitación de un Centro de Control ex profeso para el presente Contrato de Concesión y en un lugar físico exclusivo para este Contrato de Concesión.
 >
+> Remítase a lo establecido en el artículo 2.3.1.17 de las Bases de Licitación.
+>
 > 2\. Referido al apartado d), solicitamos por favor mayor información (o requisitos mínimos) para el almacenamiento de las imágenes y la calidad de las mismas, es decir: • Resolución. • Frecuencia / frames. • Tipo de almacenamiento.
 >
 > Respuesta:
@@ -9609,9 +9682,7 @@ La información del estado de operación del Sistema de Telefonía Móvil debe s
 >
 > 230\. Artículo 2.2.2.23 1. De acuerdo a lo dispuesto en el primer párrafo del Artículo 2.2.2.23 de las Bases de Licitación, “la Sociedad Concesionaria deberá diseñar, al menos, un Área de Atención de Emergencias para el proyecto, debiendo considerar un diseño contemporáneo con criterios de accesibilidad universal, acorde con el entorno y de acuerdo a lo señalado en el artículo 1.9.1.2.2 de las presentes Bases de Licitación. La superficie mínima total útil de esta(s) área(s) debe ser de 1.500 m2”. En caso de que el Concesionario disponga de más de un Área de Atención de Emergencias, se solicita, por favor, aclaración sobre si la superficie mínima total útil indicada de 1.500 m2 deberá ser el resultado de sumar la superficie útil de cada una de esas Áreas de Atención de Emergencias o, si por el contrario, cada una de ellas deberá tener, como mínimo, una superficie útil de 1.500 m2.
 >
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 2.2.2.23 de las Bases de Licitación, en cuanto se establece que: “La superficie mínima total útil de esta(s) área(s) debe ser de 1.500 m2”. <!-- BL:2.2.2.16-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 57–58 -->
+> Respuesta: <!-- BL:2.2.2.16-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 57–58 -->
 
 ##### 2.2.2.17 SISTEMA DE SEÑALIZACIÓN VARIABLE
 
@@ -9742,7 +9813,9 @@ La conectividad entre el Área de Atención de Emergencia y las calzadas expresa
 
 **Otros actos sobre este artículo**
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 58–59:** 231\. Artículo 2.2.2.23 2. En los párrafos 3º y 6º de la Artículo 2.2.2.23 se indica lo siguiente: “La ubicación del Área de Atención de Emergencias deberá ser propuesta por la Sociedad Concesionaria y deberá ser sometida a la aprobación del Inspector Fiscal, así como la señalización que indique la existencia y ubicación de ésta.
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 58–59:** Remítase a lo establecido en el artículo 2.2.2.23 de las Bases de Licitación, en cuanto se establece que: “La superficie mínima total útil de esta(s) área(s) debe ser de 1.500 m2”.
+>
+> 231\. Artículo 2.2.2.23 2. En los párrafos 3º y 6º de la Artículo 2.2.2.23 se indica lo siguiente: “La ubicación del Área de Atención de Emergencias deberá ser propuesta por la Sociedad Concesionaria y deberá ser sometida a la aprobación del Inspector Fiscal, así como la señalización que indique la existencia y ubicación de ésta.
 >
 > La conectividad entre el Área de Atención de Emergencia y las calzadas expresas se deberá definir dependiendo básicamente de los lugares definidos para su instalación, por lo tanto esta conectividad podrá ser directa a las calzadas expresas o a través de la vialidad local.” Se solicita, por favor, aclaración respecto de si el Concesionario deberá proponer la ubicación del/de las Área/s de Atención de Emergencias en cualquier lugar que estime adecuado o, por el contrario, sólo podrá disponerla/s en localización/es definida/s en los Antecedentes Referenciales.
 >
@@ -9793,7 +9866,7 @@ Adicionalmente, el Concesionario deberá realizar un estudio y análisis de la d
 >
 > Según la tecnología de Cobro de Peaje Electrónico actualmente disponible, no es posible distinguir entre un vehículo que circula sin TAG o Transponder y un vehículo que circula con TAG o Transponder no homologado. Se solicita, por favor, que se modifique la exigencia de la distinción entre en estas dos situaciones, agrupándolas en una sola.
 >
-> hace presente que dicho artículo, no dispone la obligación para el Concesionario para distinguir entre un vehículo que circula sin TAG o Transponder y un vehículo que circula con TAG o Transponder no homologado, sino que la Tecnología de Cobro de Peaje de Cobro Electrónico, como mínimo, debe ser capaz de detectar los vehículos que se encuentren en dichas situaciones.
+> Se mantiene lo establecido en el artículo 2.2.3.6.3 de las Bases de Licitación. Con todo se hace presente que dicho artículo, no dispone la obligación para el Concesionario para distinguir entre un vehículo que circula sin TAG o Transponder y un vehículo que circula con TAG o Transponder no homologado, sino que la Tecnología de Cobro de Peaje de Cobro Electrónico, como mínimo, debe ser capaz de detectar los vehículos que se encuentren en dichas situaciones.
 >
 > 236 En el artículo 2.2.3.6.3 se indica que "El Punto de Cobro deberá contener todos los Subsistemas de Detección y Clasificación Vehicular, de Infracciones y de Identificación Automática de Vehículos necesarios para el buen cumplimiento de los requerimientos. El software deberá disponer de protecciones que impidan la adulteración de la información, así como la pérdida de información por fallas de algunos de sus componentes, a la vez que la información debe ser almacenada por un período mínimo de un mes, a pesar de haber sido transmitida al Nivel Central". Asimismo, en el artículo 2.2.3.7.1, se dice "...Estas transacciones serán creadas por los controladores de los Puntos de Cobro y enviadas al Centro de Operaciones a través de los servidores de Puntos de Cobro. Para una mayor seguridad las transacciones deberán ser mantenidas tanto en los controladores de Punto de Cobro como en el sistema de almacenamiento del Centro de Operaciones. Esta duplicidad deberá ser mantenida por un mes. El Centro de Operaciones deberá contar adicionalmente con estaciones de trabajo para las labores de auditoría y operación del propio Sistema de Cobro de Peaje bajo una arquitectura cliente/servidor".
 >
@@ -9861,6 +9934,42 @@ Adicionalmente, el Concesionario deberá disponer de canales de venta de Pases D
 Independientemente del canal de venta, la Sociedad Concesionaria tendrá la obligación de informar a los usuarios que dicho Pase Diario es de exclusivo uso para la concesión indicada, no siendo utilizable para otras rutas donde se utilice la Tecnología de Cobro de Peaje Electrónico, salvo que se acuerde algo distinto entre el MOP y las concesionarias implicadas. <!-- BL:2.2.3.3.2-i6 · vigente · Bases licitacion · pág. 266 -->
 
 El incumplimiento de cualquiera de las obligaciones establecidas en el presente artículo, hará incurrir a la Sociedad Concesionaria en la multa que en cada caso se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. <!-- BL:2.2.3.3.2-i7 · vigente · Bases licitacion · pág. 266 -->
+
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 25–27:** Respuesta:
+>
+> Remítase a lo establecido en el artículo 2.2.3.3.2 de las Bases de Licitación, en el sentido que la Sociedad Concesionaria deberá presentar para la aprobación del Inspector Fiscal, un Proyecto de Ingeniería de Detalle de la Caseta de Ventas.
+>
+> 95\. En el Artículo 2.4.3.2.2. de las BALI, sobre Conservación del Sistema de Drenaje y Saneamiento, se cita que la Concesionaria será la única responsable de mantener todos los elementos y dispositivos que forman parte del sistema de drenaje y saneamiento del Área de Concesión. Se solicita a Ud. confirme, e incluya en dicho Artículo, que se excluyen de esta obligación los elementos y dispositivos de drenaje y saneamiento en Superficie del Área de Concesión, entendiéndose que éstos forman parte de las calles locales y aceras de Av. Américo Vespucio/Av. Ossa.
+>
+> Respuesta:
+>
+> No se confirma. Remítase al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión. Con todo, téngase presente lo establecido en el artículo 1.3 de las Bases de Licitación, rectificado por Circular Aclaratoria N°5, en especial su noveno párrafo, última viñeta.
+>
+> 96\. Artículo 2.4.3.2.3 y Artículo 2.2.2.11. En el Artículo 2.4.3.2.3. de las BALI, sobre Conservación de obras de Paisajismo y Espacio Público, se indica que la Concesionaria deberá mantener todas las áreas verdes, jardines y espacios públicos definidos en los proyectos de paisajismo y espacio público de acuerdo a lo indicado en el Artículo 2.2.2.11. Por lo tanto, dentro de este mantenimiento, según el Artículo 2.2.2.11., se encontrarían: las aceras peatonales, bandejones centrales y áreas verdes, pavimento especial paradero de buses, mobiliario urbano, provisión equipamiento urbano, o pistas para ciclistas, entre otros. Se solicita excluir de la Concesión el mantenimiento de todos estos elementos en superficie, entendiéndose que éstos deberían estar incluidos en el “Corredor de Transporte Público” y las “Calles locales y aceras de Av. Américo Vespucio/Av.Ossa” y que según el Artículo 1.3. no forman parte de la obligación de mantención y conservación en la Etapa de Explotación.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado mediante rectificación N°2 de la Circular Aclaratoria N°5 y al artículo 2.4.3.2.3 de dichas Bases.
+>
+> 97\. Artículo 2.4.9.1 Medición Continua de Flujo Vehicular. Punto a). Se solicita especificar qué se entiende por intervalo entre entradas y/o salidas consecutivas y aportar un listado de estos intervalos. En concreto, se solicita aclarar si se incluyen también como entradas y salidas los puntos de conexión del proyecto desde o hacia otra concesión y si se incluyen como entradas y salidas los puntos de inicio y de final de cada ramal, por lo cual se necesitaría un punto de conteo de tránsito en cada uno de los cinco ramales.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 2.4.9.1 letra a) de las Bases de Licitación, en cuanto se establece que deben ser entradas y/o salidas consecutivas tales como entrada-entrada, entrada-salida, salida-entrada y salida-salida. Con todo, a modo meramente informativo se puede considerar como intervalo la entrada desde la Escotilla de entrada ubicada en Tobalaba/Rosita Renard hasta la salida por la Escotilla ubicada en Estrella Solitaria para conectarse con las vías locales.
+>
+> 98\. Artículo 2.4.9.1 Medición Continua de Flujo Vehicular. Punto b). Se solicita aclarar la definición de sección y confirmar si se trata o no de lo mismo que lo viene descrito en el punto a) como intervalo entre entradas y/o salidas consecutivas.
+>
+> Se confirma. Remítase a lo establecido en la letra b) del artículo 2.4.9.1 de las Bases de Licitación, en especial su cuarto párrafo en cuanto a la definición de sección de la vía.
+>
+> 99\. En el Artículo 2.7.1.9 de las BALI, relativo al patrimonio cultural y arqueológico, se solicita aclarar en forma expresa que los hallazgos arqueológicos serán considerados caso fortuito, y que darán derecho a la suspensión de los plazos relevantes, como el plazo para obtener la Puesta en Servicio Provisoria y el plazo máximo de la Concesión.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 2.7.1.9 de las Bases de Licitación.
+>
+> 100\. Legislación Aplicable. Se solicita confirmar cuál será la aplicación y alcance que tendrá sobre el Contrato de Concesión el proyecto de ley que crea una sociedad anónima del Estado denominado "Fondo de Infraestructura S.A." (actualmente en primer trámite constitucional). <!-- BL:2.2.3.3.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 25–27 · limpio -->
 
 ###### 2.2.3.3.3 RESPECTO DEL SISTEMA DE COBRO DE PEAJE EN SU CONJUNTO
 
@@ -10101,7 +10210,9 @@ El siguiente, es un procedimiento genérico para capturar imágenes en una pista
 >
 > 240\. Artículo 2.2.3.12.5 Se ruega, por favor, aclarar los requisitos exigidos a la red de comunicaciones. Por favor, confirmar: <!-- BL:2.2.3.6.6-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 60–61 -->
 
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 100:** 418\. Artículo 2.2.3.6.6 Por lo expuesto en la viñeta “captura de imágenes de infracciones” de la letra c), Subsistema de Infracciones, en la Artículo 2.2.3.6.6 (Subsistemas del Nivel del Punto de Cobro), en los siguientes dos párrafos:
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 100:** Es correcta la interpretación, en cuanto el artículo 2.2.3.6.6 de las Bases de Licitación expresamente lo dispone.
+>
+> 418\. Artículo 2.2.3.6.6 Por lo expuesto en la viñeta “captura de imágenes de infracciones” de la letra c), Subsistema de Infracciones, en la Artículo 2.2.3.6.6 (Subsistemas del Nivel del Punto de Cobro), en los siguientes dos párrafos:
 >
 > • “El registro o captura de la imagen del posible infractor deberá ser activado por el Subsistema de Detección y Clasificación Vehicular. La o las imágenes capturadas se almacenarán temporalmente hasta que el vehículo complete (o no) la transacción, momento en que el sistema toma la decisión de descartar la o las imágenes, o almacenarlas para una posible penalización”; y • “El Servidor del Punto de Cobro estructura la transacción, determinando si el vehículo cometió o no una posible infracción. En caso de posible infracción, se almacena la imagen y los datos de la transacción” Solicitamos por favor se aclare la posibilidad de: <!-- BL:2.2.3.6.6-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 100 -->
 
@@ -10131,7 +10242,7 @@ Será responsabilidad del Concesionario dimensionar la plataforma, software y de
 >
 > 419\. Artículo 2.2.3.7.1 Las transacciones han de ser mantenidas tanto en los controladores del Punto de Cobro como en el sistema de almacenamiento del Centro de Operaciones. Conforme a lo estipulado en la Artículo 2.2.3.8.5.b, entendemos que en el Centro de Operaciones habrán de mantenerse durante al menos 6 años. ¿Es posible aclarar el tiempo en que han de mantenerse en los Puntos de Cobro? Respuesta:
 >
-> Circular Aclaratoria N°5.
+> Remítase a lo establecido en el artículo 2.2.3.6.6 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
 >
 > Se agradecerá una mayor claridad o extensión en los requisitos exigidos a la red de comunicaciones: i)¿Se debe redundar el hardware: switches, routers,...? ii)¿Se debe redundar cable empleando diferentes hastiales de túnel? iii)Si no se cumple ii), ¿se debe usar cable tendido en otro ducto diferente al ducto que contiene el cable principal? Respuesta: Remítase a lo establecido en el artículo 2.2.3.12.5 de las Bases de Licitación que establece: "La red deberá contar, a lo menos, con un camino alternativo, donde el recorrido de las comunicaciones viaja por el mismo camino físico, pero utilizando distintos elementos físicos, tales como, cable, ducto o fibra".
 >
@@ -10268,6 +10379,40 @@ Las funcionalidades de la página Web deberán ser modificables completamente po
 
 Las campañas o planes de promoción definidas por el MOP deberán ser informadas por todos los canales de atención disponibles de acuerdo a las condiciones acordadas con el MOP. <!-- BL:2.2.3.8.1-i6 · vigente · Bases licitacion · pág. 289 -->
 
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 117–118:** Al respecto dada la amplitud de la afirmación: ¿Es posible conocer el alcance de dichas funcionalidades y plazos para aviso e implementación de las modificaciones? Remítase a lo establecido en el artículo 2.2.3.8.1 de las Bases de Licitación.
+>
+> 484\. Artículo 2.2.3.12 "El sistema de comunicaciones debe asegurar un nivel de confiabilidad y seguridad para el Sistema de Cobro de Peaje, que lo proteja ante agentes externos. Se entenderá por agente externo a cualquier elemento, circunstancia o perturbación que pueda afectar las operaciones normales del Sistema de Comunicaciones."
+>
+> Los sistemas de comunicaciones poseen un modelo de interconexionado separados por capas, cada capa posee diferentes tipos de agentes externos que pueden afectar su funcionamiento.
+>
+> ¿A qué agentes externos se refiere y cuál será el impacto de este sobre cada capa de interconexionado? Por ejemplo: En la capa física se puede tomar un incendio como agente externo, esto implica que los medios de transporte de la información deberán poseer las cualidades para soportar o repeler estas condiciones de trabajo? Respuesta:
+>
+> Remítase a lo establecido en el artículo 2.2.3.12 de las Bases de Licitación, en cuanto se establece qué se entenderá por agente externo.
+>
+> 485\. Artículo 2.2.3.12.2 "La red deberá ser de alta velocidad. El recorrido de las comunicaciones deberá viajar por el mismo camino físico interconectando los nodos, considerados para concentrar los servicios de datos de los Puntos de Cobro y del sistema de citofonía de emergencia."
+>
+> El punto "Topología" es contradictorio con el punto 2.2.3.12.5 REDUNDANCIA DE RED, como se describe anteriormente la red deberá poseer una topología de bus, pero en el punto "Redundancia de Red" describe un anillo lógico, que define posteriormente que la comunicaciones viajaran por distintos elementos físicos, convirtiendo el bus de datos en un anillo físico con más de un camino de convergencia. Para poder tener claridad en estos punto es necesario determinar que topología física y lógica es requerida, ya que esto es fundamental para cumplir con los requerimientos descritos en el punto 2.2.3.12.5 REDUNDANCIA DE RED.
+>
+> Solicitamos revisar y esclarecer lo antes indicado.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en los artículos 2.2.3.12.2 y 2.2.3.12.5 de las Bases de Licitación, en cuanto no exigen una topología específica, sino requerimientos básicos, con el objetivo de que los oferentes diseñen y presenten la mejor solución de acuerdo a su esquema de operación.
+>
+> 486\. Artículo 2.4.3.2.1 En el penúltimo párrafo se señala que el Plazo de Restauración de la estructura dañada por cualquier evento será de 15 días, y para el caso de los puentes o estructuras la Sociedad Concesionaria podrá solicitar justificadamente por una sola vez al Inspector Fiscal, durante la vigencia del plazo de restauración, un aumento de dicho plazo por un máximo de 90 (noventa) días. El Inspector Fiscal resolverá dicha solicitud sobre la base de los antecedentes disponibles.
+>
+> Consideramos pertinente señalar que frente a eventos catastróficos, como por ejemplo el Terremoto que aconteció el 27 de febrero de 2010, un plazo máximo de 90 días es insuficiente para realizar la reparación de las estructuras dañadas, debido a la existencia de una gran demanda de materiales y servicios en toda la región, sin que haya como contrapartida la suficiente oferta ni capacidad por parte de las empresas contratistas, de servicios y proveedores de materiales, maquinarias e insumas, de forma tal de dar cumplimiento en plazo y forma a dicho eventual requerimiento en el corto y mediano plazo. Se solicita modificar de forma tal que sea algo factible de dar cumplimiento por parte de la Sociedad Concesionaria.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 2.4.3.2.1 de las Bases de Licitación.
+>
+> 487\. Artículo 2.4.6.1 El Ministerio efectuó las consultas si las sociedades de Auditoría pueden efectuar el trabajo descrito en este Artículo dado que no es materia que se puede encuadrar en temas de auditorías.
+>
+> En el supuesto que no se pueda conseguir esta certificación ¿Cuál sería la alternativa? Favor aclarar. <!-- BL:2.2.3.8.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 117–118 -->
+
 ###### 2.2.3.8.2 CONFIGURACIÓN
 
 El Sistema de Atención a Clientes deberá tener la capacidad de gestionar las cuentas de pago electrónico u otro tipo, como los Usuarios Poco Frecuentes. Deberá considerar medios de pago que utilicen las últimas tecnologías disponibles, automatizando al máximo sus funciones, sin eliminar la opción de medio de pago presencial del cliente. Adicionalmente, este centro manejará toda la emisión de documentos para pago de clientes, como así también, todo lo relacionado a inhabilitaciones, morosos e infractores. <!-- BL:2.2.3.8.2-i1 · vigente · Bases licitacion · pág. 289 -->
@@ -10367,7 +10512,7 @@ El Nivel de Gestión o Sistema de Atención a Clientes podrá ser auditado compl
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 292 corrigió el párrafo 8.** «se» → «—».
 - **[c2] Circular aclaratoria N°1 (2016-09-15), pág. 293 corrigió el párrafo 14.** El texto anterior está en la instrucción de la circular.
-  - *Instrucción de la circular:* «24\. En 2.2.3.8.4 “FUNCIONALIDADES DEL SISTEMA DE ATENCIÓN A CLIENTES”, se rectifica el artículo de la siguiente manera: • En el tercer párrafo de la letra d) Cuentas de clientes, donde dice: “El mantenimiento de cuentas se deberá considerar, a lo menos,...” Debe decir: “El mantenimiento de cuentas deberá considerar, a lo menos,...” • En el primer párrafo de la letra g) Procesamiento de transacciones, donde dice: “Se deberá considerar que el Sistema de Atención a Clientes tendrá que verificar automáticamente la validez de todos los pares las transacciones provenientes...” “Se deberá considerar que el Sistema de Atención a Clientes tendrá que verificar automáticamente la validez de todos los pares de las transacciones provenientes...”» <!-- BL:2.2.3.8.4-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 8 -->
+  - *Instrucción de la circular:* «24\. En 2.2.3.8.4 “FUNCIONALIDADES DEL SISTEMA DE ATENCIÓN A CLIENTES”, se rectifica el artículo de la siguiente manera: • En el tercer párrafo de la letra d) Cuentas de clientes, donde dice: “El mantenimiento de cuentas se deberá considerar, a lo menos,...” Debe decir: “El mantenimiento de cuentas deberá considerar, a lo menos,...” • En el primer párrafo de la letra g) Procesamiento de transacciones, donde dice: “Se deberá considerar que el Sistema de Atención a Clientes tendrá que verificar automáticamente la validez de todos los pares las transacciones provenientes...” Debe decir: “Se deberá considerar que el Sistema de Atención a Clientes tendrá que verificar automáticamente la validez de todos los pares de las transacciones provenientes...”» <!-- BL:2.2.3.8.4-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 8 -->
 
 ###### 2.2.3.8.5 RECAUDACIÓN
 
@@ -10424,7 +10569,7 @@ El incumplimiento de las obligaciones establecidas en el presente artículo, har
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 299 corrigió el párrafo 3.** «de» → «—».
-  - *Instrucción de la circular:* «25\. En 2.2.3.10 “AUDITORÍA DE SISTEMAS POR PARTE DEL MOP”, se rectifica el cuarto párrafo del artículo de la siguiente manera: “…Sistema Electrónico de Cobro y Sistema de de Atención a Clientes, y su actualización…” Debe decir: “…Sistema Electrónico de Cobro y Sistema de Atención a Clientes, y su actualización…”» <!-- BL:2.2.3.10-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 9 -->
+  - *Instrucción de la circular:* «25\. En 2.2.3.10 “AUDITORÍA DE SISTEMAS POR PARTE DEL MOP”, se rectifica el cuarto párrafo del artículo de la siguiente manera: Donde dice: “…Sistema Electrónico de Cobro y Sistema de de Atención a Clientes, y su actualización…” Debe decir: “…Sistema Electrónico de Cobro y Sistema de Atención a Clientes, y su actualización…”» <!-- BL:2.2.3.10-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 9 -->
 
 ##### 2.2.3.11 REQUERIMIENTO DE SEGURIDAD EN EL MANEJO DE CLAVES
 
@@ -10435,42 +10580,6 @@ Las condiciones y manejo de las claves de seguridad en todos los niveles del Sis
 El sistema de comunicaciones es el encargado de transportar toda la información entre los Niveles de Punto de Cobro, Nivel Central y Nivel de Gestión. Las labores del sistema de comunicación podrán abarcar también las necesidades de vigilancia, así como del sistema de citofonía y megafonía de emergencia señalado en el artículo 2.2.2.15 y del servicio de Gestión de Tráfico señalado en el artículo 2.4.4 de las presentes Bases de Licitación. El sistema de comunicaciones debe asegurar un nivel de confiabilidad y seguridad para el Sistema de Cobro de Peaje, que lo proteja ante agentes externos. Se entenderá por agente externo a cualquier elemento, circunstancia o perturbación que pueda afectar las operaciones normales del Sistema de Comunicaciones. <!-- BL:2.2.3.12-i1 · vigente · Bases licitacion · pág. 300 -->
 
 **Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 117–118:** 484\. Artículo 2.2.3.12 "El sistema de comunicaciones debe asegurar un nivel de confiabilidad y seguridad para el Sistema de Cobro de Peaje, que lo proteja ante agentes externos. Se entenderá por agente externo a cualquier elemento, circunstancia o perturbación que pueda afectar las operaciones normales del Sistema de Comunicaciones."
->
-> Los sistemas de comunicaciones poseen un modelo de interconexionado separados por capas, cada capa posee diferentes tipos de agentes externos que pueden afectar su funcionamiento.
->
-> ¿A qué agentes externos se refiere y cuál será el impacto de este sobre cada capa de interconexionado? Por ejemplo: En la capa física se puede tomar un incendio como agente externo, esto implica que los medios de transporte de la información deberán poseer las cualidades para soportar o repeler estas condiciones de trabajo? Respuesta:
->
-> Remítase a lo establecido en el artículo 2.2.3.12 de las Bases de Licitación, en cuanto se establece qué se entenderá por agente externo.
->
-> 485\. Artículo 2.2.3.12.2 "La red deberá ser de alta velocidad. El recorrido de las comunicaciones deberá viajar por el mismo camino físico interconectando los nodos, considerados para concentrar los servicios de datos de los Puntos de Cobro y del sistema de citofonía de emergencia."
->
-> El punto "Topología" es contradictorio con el punto 2.2.3.12.5 REDUNDANCIA DE RED, como se describe anteriormente la red deberá poseer una topología de bus, pero en el punto "Redundancia de Red" describe un anillo lógico, que define posteriormente que la comunicaciones viajaran por distintos elementos físicos, convirtiendo el bus de datos en un anillo físico con más de un camino de convergencia. Para poder tener claridad en estos punto es necesario determinar que topología física y lógica es requerida, ya que esto es fundamental para cumplir con los requerimientos descritos en el punto 2.2.3.12.5 REDUNDANCIA DE RED.
->
-> Solicitamos revisar y esclarecer lo antes indicado.
->
-> Respuesta:
->
-> Remítase a lo establecido en los artículos 2.2.3.12.2 y 2.2.3.12.5 de las Bases de Licitación, en cuanto no exigen una topología específica, sino requerimientos básicos, con el objetivo de que los oferentes diseñen y presenten la mejor solución de acuerdo a su esquema de operación.
->
-> 486\. Artículo 2.4.3.2.1 En el penúltimo párrafo se señala que el Plazo de Restauración de la estructura dañada por cualquier evento será de 15 días, y para el caso de los puentes o estructuras la Sociedad Concesionaria podrá solicitar justificadamente por una sola vez al Inspector Fiscal, durante la vigencia del plazo de restauración, un aumento de dicho plazo por un máximo de 90 (noventa) días. El Inspector Fiscal resolverá dicha solicitud sobre la base de los antecedentes disponibles.
->
-> Consideramos pertinente señalar que frente a eventos catastróficos, como por ejemplo el Terremoto que aconteció el 27 de febrero de 2010, un plazo máximo de 90 días es insuficiente para realizar la reparación de las estructuras dañadas, debido a la existencia de una gran demanda de materiales y servicios en toda la región, sin que haya como contrapartida la suficiente oferta ni capacidad por parte de las empresas contratistas, de servicios y proveedores de materiales, maquinarias e insumas, de forma tal de dar cumplimiento en plazo y forma a dicho eventual requerimiento en el corto y mediano plazo. Se solicita modificar de forma tal que sea algo factible de dar cumplimiento por parte de la Sociedad Concesionaria.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 2.4.3.2.1 de las Bases de Licitación.
->
-> 487\. Artículo 2.4.6.1 El Ministerio efectuó las consultas si las sociedades de Auditoría pueden efectuar el trabajo descrito en este Artículo dado que no es materia que se puede encuadrar en temas de auditorías.
->
-> En el supuesto que no se pueda conseguir esta certificación ¿Cuál sería la alternativa? Favor aclarar.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 2.4.6.1 de las Bases de Licitación.
->
-> 488\. Artículo 2.6.2 En la tabla 69 se señala que la concesionaria debe asegurarse que las compañías de seguros sean avisadas Solicitamos aclarar cómo se hará esto dado a que son antecedentes que maneja la autoridad policial que si lo estima conveniente no los entrega a la concesionaria. En la misma tabla se entregan responsabilidades a la concesionaria que no cuenta con atribuciones legales, dado a que la normativa que rige la emergencia en Chile solo considera a Ambulancia, Bomberos y Carabineros, es mas en caso de sustancias peligrosas considera a la ONEMI. Por lo cual se debe aclarar el verdadero rol de las unidades de emergencia que en la práctica se supeditan al ABC. <!-- BL:2.2.3.12-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 117–118 -->
 
 > **Circular aclaratoria N°8 (2017-05-15), pág. 61:** i) ¿Se debe redundar el hardware: switches, routers,…? <!-- AVO.D19.F0077 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 61 -->
 
@@ -10489,7 +10598,7 @@ El Sistema de Comunicaciones deberá tener una confiabilidad superior al 99,5% y
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°5 (2017-02-27), pág. 300 corrigió el párrafo 1.** «(World» → «(Wide».
-  - *Instrucción de la circular:* «41\. En 2.2.3.12.1 “REQUERIMIENTOS”, se rectifica el primer párrafo del artículo, donde dice: “…instalar una red WAN (World Area Network), utilizando protocolos de comunicación…” “...instalar una red WAN (Wide Area Network), utilizando protocolos de comunicación...”» <!-- BL:2.2.3.12.1-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 31–32 -->
+  - *Instrucción de la circular:* «41\. En 2.2.3.12.1 “REQUERIMIENTOS”, se rectifica el primer párrafo del artículo, donde dice: “…instalar una red WAN (World Area Network), utilizando protocolos de comunicación…” debe decir: “...instalar una red WAN (Wide Area Network), utilizando protocolos de comunicación...”» <!-- BL:2.2.3.12.1-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 31–32 -->
 
 ###### 2.2.3.12.2 TOPOLOGÍA
 
@@ -10860,6 +10969,40 @@ La Sociedad Concesionaria deberá construir, en pavimento de hormigón, el corre
 >
 > En el entendido que el nivel de interacción/detección de incidencias en superficie corresponde al Sistema de Detección Automática de Incidentes (DAI), remítase al artículo 2.4.4.1 de las Bases de Licitación, modificado por la Circular Aclaratoria N°5. <!-- BL:2.3.1.4-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 101–103 · limpio -->
 
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 150–152:** Se pide aclarar en primer lugar si es objeto del proyecto a ejecutar por el Concesionario el edificio de bomberos bajo el viaducto y el cuarto para equipos de mantenimiento del parque de Los Presidentes también bajo el viaducto o si sólo es objeto tal y como marca el documento Bases de Licitación los dos edificios comunitarios sobre la actual estación del Metro Grecia.
+>
+> En segundo lugar, se pide aclarar si es objeto del proyecto a ejecutar por el Concesionario el desarme de la pasarela peatonal que actualmente comunica los dos lados de la Avenida de El Valle, ya que en los planos del Referencial N°2 recogen que es necesaria su demolición Con respecto las consultas relacionadas con el edificio de bomberos bajo el viaducto y el cuarto para equipos de mantenimiento del parque de Los Presidentes, remítase a lo indicado en el documento denominado Consideraciones respecto del "Estudio Diseño Urbano y Territorial, Américo Vespucio Oriente, tramo Príncipe de Gales - Los Presidentes", contenido en el Estudio Diseño Urbano Territorial, el cual forma parte del Antecedente Referencial N°2, puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en la forma indicada en el ORD. N°569 de 27 de abril de 2017.
+>
+> En relación a la Pasarela consultada, sí se debe considerar su desarme o demolición como parte de las obras del proyecto, conforme a lo indicado en el Antecedente Referencial N°2, puestos a disposición de los Licitantes y Grupos Licitantes, en la forma indicada en el Ord. N°569 de 27 de abril de 2017.
+>
+> 609\. Apartado 2.2.2.2.3. Diseño Geométrico Documento Bases de Licitación En este apartado en lo relativo a superficie (pag 224) dice textualmente: "Asimismo se deberá proyectar un corredor de transporte público en gran parte del trazado del Proyecto, que incorpora bahías, paraderos y equipamientos, en los sectores y de acuerdo a las especificaciones indicadas en el Antecedente Referencial N°2".
+>
+> Se pide aclarar si esto quiere decir que son objeto del proyecto a ejecutar por el Concesionario además de los propios paraderos; las marquesinas y habitáculos para baños así como las instalaciones eléctricas, mecánicas, abastecimiento y saneamiento necesarias para su correcto funcionamiento.
+>
+> En segundo lugar, en lo relativo al ancho de pistas de las vías para el transporte privado (pag 224) dice textualmente:
+>
+> "Ancho de pistas: 3,5 m".
+>
+> En el documento "Memoria Técnica (Septiembre 2016), pag 14", perteneciente al Proyecto Referencial N°2, se apunta que el ancho de las pistas de las vías para el transporte privado será de 3,25 m.
+>
+> En segundo lugar, en lo relativo al ancho de pistas de las vías para el transporte privado (pag 224) dice textualmente:
+>
+> "Ancho de pistas: 3,5 m".
+>
+> En el documento "Memoria Técnica (Septiembre 2016), pag 14", perteneciente al Proyecto Referencial N°2, se apunta que el ancho de las pistas de las vías para el transporte privado será de 3,25 m.
+>
+> Se pide, aclaración relativa al ancho de las pistas de las vías de transporte privado.
+>
+> Respuesta:
+>
+> En lo relativo al corredor de transporte público, remítase a lo establecido en los artículos 1.4.3, 2.2.2.3 y 2.3.1.4 de las Bases de Licitación, en cuanto la Sociedad Concesionaria deberá proyectar y construir un corredor de transporte público en gran parte del trazado del Proyecto, que incorpora bahías, paraderos y equipamientos, en los sectores y de acuerdo a las especificaciones indicadas en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación. La materialización de las obras del corredor deberán considerar todo lo necesario para su adecuado funcionamiento, incluyendo paraderos, señalización, demarcación, semaforización, drenaje y saneamiento, seguridad vial, equipamiento, entre otras.
+>
+> En relación al ancho de las pistas para el trasporte privado, remítase a la rectificación N°12 de la Circular Aclaratoria N°3.
+>
+> 610\. Apartado 2.2.2.4.- Diseño de pavimentos. Documento Bases de Licitación. En este apartado en lo relativo a superficie (pag 226) dice textualmente:
+>
+> "En lo que se refiere a calzadas en superficie y empalmes con calzadas existentes, puede ser considerada la utilización de pavimentos flexibles" No contemplándose en ningún punto lo indicado en los planos del Proyecto Referencial N°2 y en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales- Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), sobre el pavimento adoquinado en el Hito Urbano de Plaza Egaña. <!-- BL:2.3.1.4-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 150–152 · limpio -->
+
 ##### 2.3.1.5 OBRAS DE SEMAFORIZACIÓN
 
 El Concesionario deberá ejecutar a su entero cargo, costo y responsabilidad la totalidad de las obras de semaforización que resulten del Estudio de Semaforización aprobado por el Inspector Fiscal, indicado en el artículo 2.2.2.25 de las presentes Bases de Licitación Será de entero cargo y costo del Concesionario reponer todas las espiras existentes correspondientes a estaciones de conteos de la UOCT, demolidas por las obras de construcción. Durante la Etapa de Construcción, dentro de los primeros 8 (ocho) días de cada mes calendario, la Sociedad Concesionaria deberá entregar al Inspector Fiscal un informe mensual que de cuenta de la operación de los semáforos. Una copia de este informe deberá estar disponible para cada una de las Municipalidades que lo requiera. <!-- BL:2.3.1.5-i1 · vigente · Bases licitacion · pág. 312 -->
@@ -10877,6 +11020,40 @@ Sin perjuicio del plazo para la delimitación de la faja fiscal y de las áreas 
 Se exceptuarán de esta obligación aquellas obras emplazadas de manera subterránea y ramales de acceso, debiendo ser tratados estos últimos según se indica en el Antecedente Referencial N°2 señalado en el artículo 1.4.3 de las presentes Bases de Licitación. <!-- BL:2.3.1.7-i3 · vigente · Bases licitacion · pág. 313 · limpio -->
 
 El incumplimiento de cualquiera de las obligaciones establecidas en el presente artículo, hará incurrir a la Sociedad Concesionaria en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. <!-- BL:2.3.1.7-i4 · vigente · Bases licitacion · pág. 313 -->
+
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 149–150:** Respuesta:
+>
+> No se confirma. Remítase a lo establecido en el artículo 2.3.1.7 de las Bases de Licitación.
+>
+> 606\. Artículo 2.4.4.1 Solicitamos que se aumenten los tiempos de obstrucción de los factores de indisponibilidad FIA; FIM y FIB. Teniendo en cuenta el nivel de tráfico durante la fase operacional y la configuración física del túnel, que no dispone de carril de emergencia, consideramos que es imposible respetar el indicador [VIA], porcentaje mensual de disponibilidad de la vía. No es posible respetar los tiempos máximos de indisponibilidad de la vía que permitirían cumplir las exigencias de las componentes VIAk y VIAtot. Por ejemplo, siendo optimistas y considerando únicamente un número razonable de accidentes materiales y corporales, de acuerdo con el nivel de tráfico, y excluyendo al mismo tiempo cualquier otro evento que también implicaría el cierre de una vía (averías de vehículos, presencia anormal de objetos, averías de equipos, etc.), el valor de VIAk y VIAtot estaría por debajo de 95 y 97 respectivamente durante todo el año. De esta forma el valor de ISP se situaría por debajo de 0,84, provocando que el NSC anual caiga por debajo de 0,98. Por último, el CDO alcanzaría un valor de 20.000-25.000 UF anual, activando así dos posibles cláusulas de terminación del contrato, saldo FDO negativo durante dos años consecutivos y saldo FDO negativo en seis ocasiones a lo largo de la concesión.
+>
+> Respuesta:
+>
+> Remítase a lo indicado en el artículo 2.4.4.1, modificado mediante rectificaciones N°49 de la Circular Aclaratoria N°5 y N°16 de la Circular Aclaratoria N°7.
+>
+> 607\. Artículo 2.7.1.9 El texto dice que se requiere un arqueólogo en obra durante la nexcavación. Se solicita explicar si la presencia es necesaria en cada uno de los frentes, o vale un arqueólogo para toda la obra. Igualmente aclarar si la presencia en obra debe ser del l00% o puede estar disponible para un eventual llamado.
+>
+> De acuerdo a lo indicado en el artículo 2.7.1.9, durante las actividades de excavación, se deberá contar con la presencia de un arqueólogo, o anterior debe cumplirse siempre que hayan actividades de Excavación. Las Bases de Licitación establecen la presencia de al menos un arqueólogo para el proyecto.
+>
+> Sin perjuicio de lo anterior, considerando que el componente Patrimonio Cultural y Arqueológico regulado en el artículo 2.7.1.9 de las Bases de Licitación, y que las medidas que allí se indican corresponden a las mínimas necesarias que la Sociedad Concesionaria debe aplicar durante la Etapa de Construcción, de conformidad a lo establecido en el artículo 2.7.1 de las citadas Bases, remítase a lo establecido en el artículo 1.8.10.2.1, en particular su primer párrafo.
+>
+> Con todo, Siendo el Consejo de Monumentos Nacionales uno de los órganos de la Administración del Estado con competencia ambiental, remítase a lo establecido en los artículos 1.7.7.1 y 1.8.10.1 de las Bases de Licitación, así como en el Estudio de Impacto Ambiental del Proyecto, y su respectiva Resolución de Calificación Ambiental favorable, así como eventuales Declaraciones de Impacto Ambiental y/o Estudios de Impacto Ambiental la materia consultada.
+>
+> 608\. El apartado 2.2.2.- "Criterios de diseño para los proyectos", del documento "Bases de Licitación", menciona literalmente lo siguiente:
+>
+> "Dentro de los Estándares Técnicos a considerar en los distintos diseños a desarrollar, deberá tenerse presente las exigencias impuestas en los Antecedentes Referenciales, en la Oferta Técnica del Licitante Adjudicatario, en las presentes Bases de Licitación y en el EIA del Proyecto y en los eventuales EIA(s) y/o DIA(s), según corresponda, y sus Adendas, desarrolladas por la Sociedad Concesionaria, así como en las respectivas Resoluciones de Calificación Ambiental".
+>
+> "Ante cualquier discrepancia entre lo establecido en las Bases de Licitación y /os Antecedentes Referenciales, primará lo indicado en las presentes Bases de Licitación y en la(s) Resolución(es) de Calificación Ambiental del proyecto y/o sus actividades, según corresponda".
+>
+> Apartado 2.2.2.2.7.- Estructuras relacionadas con la solución superficial. Documento Bases de Licitación.
+>
+> En este apartado (pag. 220) dice textualmente:
+>
+> "Los citados proyectos de Ingeniería de Detalle, deberán incluir lo siguiente:"
+>
+> • Losas sobre el Canal San Carlos • Edificaciones del Proyecto. Entre ellas se incluirán los edificios de la Sociedad Concesionaria, /as edificaciones incluidas en el Área de Atención de Emergencias y los Edificios Comunitarios bajo el viaducto Grecia. • Estructura semienterrada de empalme desde viaducto Grecia hacia la calzada local poniente de Av. América Vespucio. • Desarme de viaducto Grecia Poniente. <!-- BL:2.3.1.7-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 149–150 · limpio -->
 
 ###### 2.3.1.7.1 CIERROS PERIMETRALES O CERCOS DE DESLINDES
 
@@ -11026,48 +11203,6 @@ Aquellos bienes calificados como recuperables, según lo indicado en el artícul
 La administración de los bienes fiscales a que se refiere el presente artículo, será de responsabilidad del MOP. <!-- BL:2.3.2-i6 · vigente · Bases licitacion · pág. 320 -->
 
 El incumplimiento de cualquiera de las obligaciones establecidas en el presente artículo, hará incurrir a la Sociedad Concesionaria en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. <!-- BL:2.3.2-i7 · vigente · Bases licitacion · pág. 320 -->
-
-**Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 75–77:** 295\. ¿Se encuentra aprobada por la municipalidad de Peñalolén la solución prevista respecto al Viaducto Oriente de Rotonda Grecia? Respuesta:
->
-> Tener presente los antecedentes contenidos en el DVD N°8, entregado a título informativo a través de ORD. N°1523 de 26 de Octubre de 2016, los cuales en el capítulo 12 del Estudio Referencial de Impacto Ambiental, Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”, da cuenta de las actividades de Participación de la Comunidad y Acciones Previas, además de incluir en sus anexos, las Listas de Asistencias Mesas Técnicas.
->
-> 296\. Respecto a los Bienes Fiscales, se ruega aclarar qué bienes existentes son susceptibles de ser declarados como recuperables.
->
-> Respecto a los lugares para construir los Depósitos de Bienes Fiscales indicados en el punto 2.3.2 de las Bases se ruega aclarar si estos lugares se deben disponer en terrenos expropiados y qué obras se deben realizar para el acopio y protección de los bienes fiscales.
->
-> Respuesta:
->
-> De conformidad a lo indicado en el artículo 2.3.2, la obligación de la Sociedad Concesionario es poner a disposición del MOP los depósitos y al término de la construcción, trasladar a las bodegas del MOP los bienes que se encuentren en tales depósitos Respecto a las obras para el acopio y protección, remítase a lo establecido en el segundo párrafo de dicho artículo, en cuanto las características de tales depósitos serán las necesarias para permitir un adecuado acopio y protección de los bienes.
->
-> 298\. Se solicita indicar la Bodega del MOP a trasladar los bienes fiscales recuperables.
->
-> Respuesta:
->
-> La bodega del MOP que se encuentre disponible, será autorizada en su momento por el Inspector Fiscal.
->
-> 299\. Artículo 2.3.1.23 Respecto al punto 2.3.1.23 de las Bases, se solicita confirma r que las luminarias a revisar, rehabilitar o reemplazar, en caso de ser afectadas por las obras, son las que se encuentran dentro del Área de Concesión Respuesta:
->
-> Remítase a lo establecido en el artículo 1.8.7 de las Bases de Licitación modificado por Circular Aclaratoria N°5, en particular su cuarto párrafo y su numeral ii) “Plan de Mantenimiento de la Infraestructura Preexistente”, así como la definición N°16 del artículo 1.2.2 de las citadas Bases.
->
-> 300\. Art. 2.4.3.1.2 COMPONENTE 2: SISTEMA DE ILUMINACIÓN, Apartado a) (ES2) se especifica que al menos el 99,9 % de las exigencias para la funcionalidad de la iluminación en túneles y trincheras se cumplan, en cada zona especificada en al Sistema BIM, durante el mes "m" … Se entiende que estas zonas vendrán definidas en el Proyecto de Ingeniería Definitiva para cada uno de los tramos reflejados en la tabla 24 de las BALI. Esta tramificación será la que se recoja en el Sistema BIM. Se solicita información sobre los tramos y/o zonas que se utilizarán para determinar el coeficiente "E_{i,z,j}", y "n" en el análisis de este indicador. ¿se podría considerar los tramos o zonas, por hectómetros en trincheras de acceso y por hectómetros de túnel?.
->
-> 301\. Art. 2.4.3.1.3 COMPONENTE 3: SISTEMA DE VENTILACIÓN, Apartado a) (ES4) se especifica que al menos el 99,7 % de las exigencias para la funcionalidad del sistema de ventilación se cumpla, en los túneles y trincheras, durante el mes m … No está clara la tramificación, y coeficiente "n", que habrá que disponer para la medida y cálculo de este indicador, no está claro si será por túneles, trincheras, si es por hectómetros, etc. Se solicita información sobre los tramos y/o zonas que se utilizarán para determinar el coeficiente "E_{i,z,j}", y "n" en el análisis de este indicador. ¿Se podría considerar, la tramificación por zona de influencia de cada grupo de Ventiladores, tanto en trincheras de acceso como en los túneles?.
->
-> Respuesta:
->
-> Remítase a lo establecido en el Método de Constatación MC_4 indicado en el artículo 2.4.3.1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°7, en cuanto el registro de lecturas de las distintas variables consideradas, del Sistema de Medición de Concentraciones de Gases y Opacidad o su símil según se defina en el Proyecto de Ingeniería de Detalle respectivo aprobado por el Inspector Fiscal, mediciones que se efectuarán durante intervalos de 5 minutos, de conformidad a lo señalado en la Tabla N°28 de dicho artículo.
->
-> 302\. Art. 2.4.3.1.4 COMPONENTE 4: ELEMENTOS DE SEGURIDAD, Apartado e) (ES7) especifica que al menos el 99,9 % de las exigencias de integridad y funcionalidad del sistema de contención se cumple en todos los hectómetros fijos especificados en el Sistema BIM, durante … ¿Los hectómetros fijos que se refiere el artículo, son hectómetros fijos del tramo, o son hectómetros de barrera instalada?.
->
-> Respuesta:
->
-> Remítase a la definición N°40 del artículo 1.2.2 de las Bases de Licitación, modificada por Circular Aclaratoria N°5.
->
-> 303\. Art. 2.4.5.3 SERVICIO DE ATENCION AL CIUDADANO, Apartado h) (ES9) el indicados 19, que marca el porcentaje de disponibilidad del canal telefónico, en el mes. Si se considera el n° de días como unidad NDCT que determina el valor del indicador DCT, sin fracción o decimales, el fallo del sistema en un día del mes daría un valor del indicador del 96,6 % (&lt;98%) que arrojaría un nivel de incumplimiento del 0%, según Tabla n2 55. Con ello los tramos previstos en la Tabla N°55 (DCT: 2:99,5; 98,0 DCT&lt; 99,5; DCT &lt;98,8) no tendría aplicación. Se solicita información sobre la unidad de medida del indicador NDCT y los decimales que a utilizar. Para el análisis del indicador ¿Se podría medir en horas (NDCT y n)?. Por ejemplo: un fallo de 6 horas del canal telefónico, en un mes, sería NDCT=29,50, lo que sería un valor del indicador de 98,33, y según la tabla N°55 (98,0 DCT &lt; 99,5) arrojaría un nivel de cumplimiento de 98,33 %.
->
-> Respuesta: <!-- BL:2.3.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 75–77 · limpio -->
 
 #### 2.3.3 OBRAS PARA SERVICIOS ESPECIALES OBLIGATORIOS
 
@@ -11526,7 +11661,7 @@ El incumplimiento de cualquiera de los plazos o de las obligaciones establecidas
 
 > **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 167–169:** 6\) ¿El metro tiene actualmente un sistema de monitoreo de deformaciones? Por favor, indicar tipos de instrumento, tecnología y modo de transmisión de datos.
 >
-> Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
+> Remítase a lo establecido en la Memoria Técnica que forma parte del Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017.
 >
 > 653.
 >
@@ -11564,9 +11699,7 @@ El incumplimiento de cualquiera de los plazos o de las obligaciones establecidas
 >
 > 657\. 4. Emitir a la brevedad una primera ronda de respuestas a las consultas que ha recibido a la fecha, la Coordinación de Concesiones.
 >
-> Respuesta:
->
-> Las Consultas y Aclaraciones Sobre las Bases de Licitación, así como las respuestas a las consultas formuladas por los Licitantes y Grupos Licitantes, se rigen por lo indicado en el artículo 1.4.5 de las Bases de Licitación. Con todo, estese a lo establecido en la presente circular aclaratoria. <!-- BL:2.4.3.1.1-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 167–169 · limpio -->
+> Respuesta: <!-- BL:2.4.3.1.1-a2 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 167–169 · limpio -->
 
 ###### 2.4.3.1.2 COMPONENTE 2: SISTEMA DE ILUMINACIÓN
 
@@ -11980,42 +12113,6 @@ Cuando se detecte el incumplimiento de cualquiera de las exigencias establecidas
 
 En el caso de incumplimiento por parte de la Sociedad Concesionaria de cualquiera de las exigencias establecidas para la conservación del Sistema de Drenaje y Saneamiento, una vez vencidos los plazos para subsanar los incumplimientos, hará incurrir a ésta en la multa que se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. <!-- BL:2.4.3.2.2-i8 · vigente · Bases licitacion · pág. 368 -->
 
-**Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 25–27:** Respuesta:
->
-> que la Sociedad Concesionaria deberá presentar para la aprobación del Inspector Fiscal, un Proyecto de Ingeniería de Detalle de la Caseta de Ventas.
->
-> 95\. En el Artículo 2.4.3.2.2. de las BALI, sobre Conservación del Sistema de Drenaje y Saneamiento, se cita que la Concesionaria será la única responsable de mantener todos los elementos y dispositivos que forman parte del sistema de drenaje y saneamiento del Área de Concesión. Se solicita a Ud. confirme, e incluya en dicho Artículo, que se excluyen de esta obligación los elementos y dispositivos de drenaje y saneamiento en Superficie del Área de Concesión, entendiéndose que éstos forman parte de las calles locales y aceras de Av. Américo Vespucio/Av. Ossa.
->
-> Respuesta:
->
-> No se confirma. Remítase al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión. Con todo, téngase presente lo establecido en el artículo 1.3 de las Bases de Licitación, rectificado por Circular Aclaratoria N°5, en especial su noveno párrafo, última viñeta.
->
-> 96\. Artículo 2.4.3.2.3 y Artículo 2.2.2.11. En el Artículo 2.4.3.2.3. de las BALI, sobre Conservación de obras de Paisajismo y Espacio Público, se indica que la Concesionaria deberá mantener todas las áreas verdes, jardines y espacios públicos definidos en los proyectos de paisajismo y espacio público de acuerdo a lo indicado en el Artículo 2.2.2.11. Por lo tanto, dentro de este mantenimiento, según el Artículo 2.2.2.11., se encontrarían: las aceras peatonales, bandejones centrales y áreas verdes, pavimento especial paradero de buses, mobiliario urbano, provisión equipamiento urbano, o pistas para ciclistas, entre otros. Se solicita excluir de la Concesión el mantenimiento de todos estos elementos en superficie, entendiéndose que éstos deberían estar incluidos en el “Corredor de Transporte Público” y las “Calles locales y aceras de Av. Américo Vespucio/Av.Ossa” y que según el Artículo 1.3. no forman parte de la obligación de mantención y conservación en la Etapa de Explotación.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado mediante rectificación N°2 de la Circular Aclaratoria N°5 y al artículo 2.4.3.2.3 de dichas Bases.
->
-> 97\. Artículo 2.4.9.1 Medición Continua de Flujo Vehicular. Punto a). Se solicita especificar qué se entiende por intervalo entre entradas y/o salidas consecutivas y aportar un listado de estos intervalos. En concreto, se solicita aclarar si se incluyen también como entradas y salidas los puntos de conexión del proyecto desde o hacia otra concesión y si se incluyen como entradas y salidas los puntos de inicio y de final de cada ramal, por lo cual se necesitaría un punto de conteo de tránsito en cada uno de los cinco ramales.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 2.4.9.1 letra a) de las Bases de Licitación, en cuanto se establece que deben ser entradas y/o salidas consecutivas tales como entrada-entrada, entrada-salida, salida-entrada y salida-salida. Con todo, a modo meramente informativo se puede considerar como intervalo la entrada desde la Escotilla de entrada ubicada en Tobalaba/Rosita Renard hasta la salida por la Escotilla ubicada en Estrella Solitaria para conectarse con las vías locales.
->
-> 98\. Artículo 2.4.9.1 Medición Continua de Flujo Vehicular. Punto b). Se solicita aclarar la definición de sección y confirmar si se trata o no de lo mismo que lo viene descrito en el punto a) como intervalo entre entradas y/o salidas consecutivas.
->
-> Se confirma. Remítase a lo establecido en la letra b) del artículo 2.4.9.1 de las Bases de Licitación, en especial su cuarto párrafo en cuanto a la definición de sección de la vía.
->
-> 99\. En el Artículo 2.7.1.9 de las BALI, relativo al patrimonio cultural y arqueológico, se solicita aclarar en forma expresa que los hallazgos arqueológicos serán considerados caso fortuito, y que darán derecho a la suspensión de los plazos relevantes, como el plazo para obtener la Puesta en Servicio Provisoria y el plazo máximo de la Concesión.
->
-> Respuesta:
->
-> Se mantiene lo establecido en el artículo 2.7.1.9 de las Bases de Licitación.
->
-> 100\. Legislación Aplicable. Se solicita confirmar cuál será la aplicación y alcance que tendrá sobre el Contrato de Concesión el proyecto de ley que crea una sociedad anónima del Estado denominado "Fondo de Infraestructura S.A." (actualmente en primer trámite constitucional). <!-- BL:2.4.3.2.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 25–27 · limpio -->
-
 ###### 2.4.3.2.3 CONSERVACIÓN DE OBRAS DE PAISAJISMO Y ESPACIO PÚBLICO
 
 La Sociedad Concesionaria deberá mantener todas las áreas verdes, jardines y espacios públicos definidos en los proyectos de paisajismo y espacio público de acuerdo a lo indicado en el artículo 2.2.2.11 de las presentes Bases de Licitación y aprobados por el Inspector Fiscal, que formen parte del Área de Concesión, establecida según lo indicado en el artículo 1.9.2.13 de las presentes Bases de Licitación. <!-- BL:2.4.3.2.3-i1 · vigente · Bases licitacion · pág. 368 -->
@@ -12102,7 +12199,7 @@ En el caso de incumplimiento por parte de la Sociedad Concesionaria de cualquier
 **Cambios en este artículo**
 
 - **[c1] Circular aclaratoria N°5 (2017-02-27), pág. 373 corrigió el párrafo 5.** «1.9.1.2.3» → «1.9.1.3».
-  - *Instrucción de la circular:* «48\. En 2.4.3.2.6 “CONSERVACIÓN OBRAS ANEXAS”, se rectifica la primera viñeta del primer párrafo del número 2. Sistema de Megafonía de Emergencia del artículo, donde dice: “…en la posición definida en el Sistema BIM indicado en el artículo 1.9.1.2.3 de las presentes Bases de Licitación,…” “...en la posición definida en el Sistema BIM indicado en el artículo 1.9.1.3 de las presentes Bases de Licitación,...”» <!-- BL:2.4.3.2.6-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 33–34 -->
+  - *Instrucción de la circular:* «48\. En 2.4.3.2.6 “CONSERVACIÓN OBRAS ANEXAS”, se rectifica la primera viñeta del primer párrafo del número 2. Sistema de Megafonía de Emergencia del artículo, donde dice: “…en la posición definida en el Sistema BIM indicado en el artículo 1.9.1.2.3 de las presentes Bases de Licitación,…” debe decir: “...en la posición definida en el Sistema BIM indicado en el artículo 1.9.1.3 de las presentes Bases de Licitación,...”» <!-- BL:2.4.3.2.6-ins1 · vigente · Circular aclaratoria N°5 (2017-02-27) · págs. 33–34 -->
 
 ##### 2.4.3.3 SERVICIO DE GESTIÓN ANTE INCENDIOS
 
@@ -12271,38 +12368,6 @@ Si existe discrepancia, incertidumbre o ausencia de la información necesaria pa
 - **[c3] Circular aclaratoria N°7 (2017-04-26), pág. 382 agregó el párrafo 13.** El texto anterior está en la instrucción de la circular.
   - *Instrucción de la circular:* «16\. En 2.4.4.1 “COMPONENTE 1: DISPONIBILIDAD DE LA VÍA”, previamente modificado por Circular Aclaratoria N°5, se rectifica el artículo de la siguiente manera: • En el tercer párrafo se agrega a continuación de la letra i) la siguiente letra j): • En Indicador 1 [I1] donde dice: “El DGOP, previa solicitud fundada de la Sociedad Concesionaria y previo informe del Inspector Fiscal, tendrá la facultad de cambiar, dentro de los rangos predefinidos, el factor de indisponibilidad alta descrito en la Tabla N°40 precedente, para algún…” debe decir: “El DGOP, previa solicitud fundada de la Sociedad Concesionaria y previo informe del Inspector Fiscal, tendrá la facultad de cambiar, dentro de los rangos predefinidos, los factores de indisponibilidad alta y media descritos en las tablas N°40 y N°41 precedentes, para algún…”» <!-- BL:2.4.4.1-ins2 · vigente · Circular aclaratoria N°7 (2017-04-26) · pág. 8 -->
 
-**Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 149–151:** Respuesta:
->
-> Remítase a lo indicado en el artículo 2.4.4.1, modificado mediante rectificaciones N°49 de la Circular Aclaratoria N°5 y N°16 de la Circular Aclaratoria N°7.
->
-> 607\. Artículo 2.7.1.9 El texto dice que se requiere un arqueólogo en obra durante la nexcavación. Se solicita explicar si la presencia es necesaria en cada uno de los frentes, o vale un arqueólogo para toda la obra. Igualmente aclarar si la presencia en obra debe ser del l00% o puede estar disponible para un eventual llamado.
->
-> De acuerdo a lo indicado en el artículo 2.7.1.9, durante las actividades de excavación, se deberá contar con la presencia de un arqueólogo, o anterior debe cumplirse siempre que hayan actividades de Excavación. Las Bases de Licitación establecen la presencia de al menos un arqueólogo para el proyecto.
->
-> Sin perjuicio de lo anterior, considerando que el componente Patrimonio Cultural y Arqueológico regulado en el artículo 2.7.1.9 de las Bases de Licitación, y que las medidas que allí se indican corresponden a las mínimas necesarias que la Sociedad Concesionaria debe aplicar durante la Etapa de Construcción, de conformidad a lo establecido en el artículo 2.7.1 de las citadas Bases, remítase a lo establecido en el artículo 1.8.10.2.1, en particular su primer párrafo.
->
-> Con todo, Siendo el Consejo de Monumentos Nacionales uno de los órganos de la Administración del Estado con competencia ambiental, remítase a lo establecido en los artículos 1.7.7.1 y 1.8.10.1 de las Bases de Licitación, así como en el Estudio de Impacto Ambiental del Proyecto, y su respectiva Resolución de Calificación Ambiental favorable, así como eventuales Declaraciones de Impacto Ambiental y/o Estudios de Impacto Ambiental la materia consultada.
->
-> 608\. El apartado 2.2.2.- "Criterios de diseño para los proyectos", del documento "Bases de Licitación", menciona literalmente lo siguiente:
->
-> "Dentro de los Estándares Técnicos a considerar en los distintos diseños a desarrollar, deberá tenerse presente las exigencias impuestas en los Antecedentes Referenciales, en la Oferta Técnica del Licitante Adjudicatario, en las presentes Bases de Licitación y en el EIA del Proyecto y en los eventuales EIA(s) y/o DIA(s), según corresponda, y sus Adendas, desarrolladas por la Sociedad Concesionaria, así como en las respectivas Resoluciones de Calificación Ambiental".
->
-> "Ante cualquier discrepancia entre lo establecido en las Bases de Licitación y /os Antecedentes Referenciales, primará lo indicado en las presentes Bases de Licitación y en la(s) Resolución(es) de Calificación Ambiental del proyecto y/o sus actividades, según corresponda".
->
-> Apartado 2.2.2.2.7.- Estructuras relacionadas con la solución superficial. Documento Bases de Licitación.
->
-> En este apartado (pag. 220) dice textualmente:
->
-> "Los citados proyectos de Ingeniería de Detalle, deberán incluir lo siguiente:"
->
-> • Losas sobre el Canal San Carlos • Edificaciones del Proyecto. Entre ellas se incluirán los edificios de la Sociedad Concesionaria, /as edificaciones incluidas en el Área de Atención de Emergencias y los Edificios Comunitarios bajo el viaducto Grecia. • Estructura semienterrada de empalme desde viaducto Grecia hacia la calzada local poniente de Av. América Vespucio. • Desarme de viaducto Grecia Poniente.
->
-> Se pide aclarar en primer lugar si es objeto del proyecto a ejecutar por el Concesionario el edificio de bomberos bajo el viaducto y el cuarto para equipos de mantenimiento del parque de Los Presidentes también bajo el viaducto o si sólo es objeto tal y como marca el documento Bases de Licitación los dos edificios comunitarios sobre la actual estación del Metro Grecia.
->
-> En segundo lugar, se pide aclarar si es objeto del proyecto a ejecutar por el Concesionario el desarme de la pasarela peatonal que actualmente comunica los dos lados de la Avenida de El Valle, ya que en los planos del Referencial N°2 recogen que es necesaria su demolición Con respecto las consultas relacionadas con el edificio de bomberos bajo el viaducto y el cuarto para equipos de mantenimiento del parque de Los Presidentes, remítase a lo indicado en el documento denominado Consideraciones respecto del "Estudio Diseño Urbano y Territorial, Américo Vespucio Oriente, tramo Príncipe de Gales - Los Presidentes", contenido en el Estudio Diseño Urbano Territorial, el cual forma parte del Antecedente Referencial N°2, puestos por el MOP a disposición de los Licitantes y Grupos Licitantes en la forma indicada en el ORD. N°569 de 27 de abril de 2017. <!-- BL:2.4.4.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 149–151 · limpio -->
-
 ##### 2.4.4.2 COMPONENTE 2: SEÑALIZACIÓN VARIABLE
 
 La señalización variable como elemento de apoyo a la operación de la vía, resulta efectiva en términos de gestión del tráfico en la medida que existan criterios claros y precisos respecto del contenido y la oportunidad en que el mensaje debe ser desplegado. <!-- BL:2.4.4.2-i1 · vigente · Bases licitacion · pág. 383 -->
@@ -12397,6 +12462,8 @@ Si existe discrepancia, incertidumbre o ausencia de la información necesaria pa
 >
 > El Concesionario deberá entregar cada año un informe de auditoría que se pronuncie acerca de la exactitud y precisión con que informó al MOP sobre sus niveles de servicio mensuales durante el año calendario anterior, para lo que deberá contratar, a su entero cargo, costo y responsabilidad, a una empresa auditora de reconocido prestigio que cumpla lo que se exige en la Cláusula. Se solicita que se establezca un mecanismo que limite el costo que será de cargo de la Concesionaria, como se ha establecido en otros contratos de Concesión del MOP.
 >
+> Se mantiene lo establecido en el artículo 2.4.6.1 de las Bases de Licitación.
+>
 > Se solicita que se reduzcan los niveles de exigencia de los indicadores del Nivel de Servicio, en línea con lo que se ha propuesto en otros contratos recientes Respuesta:
 >
 > Se mantiene lo establecido en el artículo 2.4.6.1 de las Bases de Licitación.
@@ -12431,9 +12498,7 @@ Si existe discrepancia, incertidumbre o ausencia de la información necesaria pa
 >
 > Respuesta:
 >
-> Remítase a lo establecido en el artículo 1.4.2 y Anexo N°3 “Precios Unitarios Oficiales”, de las Bases de Licitación.
->
-> 441\. Se solicita aclarar la cantidad de escapes a superficie que se requieren y su funcionalidad (rampa, escaleras, etc...), ya que en el texto actual de las BALI no ha quedado claro. <!-- BL:2.4.4.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 103–105 · limpio -->
+> Remítase a lo establecido en el artículo 1.4.2 y Anexo N°3 “Precios Unitarios Oficiales”, de las Bases de Licitación. <!-- BL:2.4.4.3-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 103–105 · limpio -->
 
 ##### 2.4.4.4 PLAN DE GESTIÓN DE TRÁFICO
 
@@ -12458,30 +12523,6 @@ Para dar cabal cumplimiento a esta obligación durante la Etapa de Explotación,
 La cuantía del Nivel de Servicio efectivamente provisto por el Concesionario en cada mes se determinará por el nivel de cumplimiento de los estándares de servicio, calculados por el Concesionario según las reglas de cálculo establecidas en los siguientes artículos 2.4.5.2, 2.4.5.3 y 2.4.5.4, informados oportunamente por éste al MOP y no objetados por el Inspector Fiscal. Dichos resultados determinarán el Nivel de Servicio prestado. <!-- BL:2.4.5-i4 · vigente · Bases licitacion · pág. 389 -->
 
 **Otros actos sobre este artículo**
-
-> **Circular aclaratoria N°8 (2017-05-15), págs. 152–153:** Por favor, se pide aclarar la necesidad de implementar en las escotillas estas pérgolas, además de lo dispuesto en el Documento Bases de Licitación.
->
-> En segundo lugar en lo relativo a "Hitos urbanos. Hito Urbano Sector Príncipe de Gales", este apartado (pag. 235) dice textualmente:
->
-> "El diseño de este Hito Urbano deberá considerar la generación de nuevos parques, áreas verdes y espacios públicos, aprovechando los terrenos que se contempla expropiar para la materialización del ramal de entrada desde Toba/aba/Rosita Renard sentido N-S, y el espacio que se generará al cubrir el Canal San Carlos, tanto hacia el oriente como al poniente de Av. América Vespucio/Av. Ossa, de acuerdo a Jo señalado en el Antecedente Referencial N°2".
->
-> En el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), perteneciente al Antecedente Referencial N°2, página 14, apunta que en el ensanche de la acera AV. Tobalaba, se propone que el saldo del predio al norte de la manzana límite (PG-1), se construya con algún equipamiento complementario a este gran espacio público (café u otro), completando así la silueta de la manzana mutilada.
->
-> Se pide aclarar, si la construcción de esta edificación queda incluida en el alcance del proyecto de Concesión América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes o si por el contrario, será objeto de una concesión independiente.
->
-> En tercer lugar en lo relativo a "Hitos Urbanos. Hito Urbano Sector Plaza Egaña", este apartado (pag. 235) dice textualmente:
->
-> "Además se deberá considerar una mejora en la integración con Metro de Santiago, a través de nuevas conexiones desde y hacia los paraderos incorporados en el nuevo corredor de transporte público."
->
-> Se pide aclarar, si estas nuevas conexiones incluyen además de la "Estructura de conexión peatonal Metro-Corredor de Transporte Público, en sector Egaña", (recogida en el apartado 7.6.- Estructuras relacionadas con Metro, del documento Memoria Técnica, perteneciente al Proyecto Referencial N°2), la "vía peatonal subterránea que conecta los paraderos del Transantiago con las aceras oriente y poniente de AVO".
->
-> En cuarto lugar en lo relativo a "Hitos Urbanos. Hito Urbano Sector Rotonda Grecia", este apartado (pag. 235) dice textualmente:
->
-> "El diseño de este Hito Urbano deberá considerar la demolición del viaducto Grecia del lado poniente, permitiendo la incorporación de nuevos parques, áreas verdes y equipamientos, la recuperación espacial del sector y la materialización de dos edificios comunitarios bajo el viaducto oriente que permanece, de acuerdo a las exigencias del Antecedente Referencial N°2" 2.4.5 Se pide aclarar, si aparte del rebaje de nivel del terreno en la glorieta hasta el nivel de la mezzanina (para el que será necesario realizar muros de contención de la glorieta), y la construcción de los edificios comunitarios, ¿es objeto del Proyecto de Concesión América Vespucio Oriente, los siguientes elementos?:
->
-> • La construcción de la pasarela que comunica los dos edificios comunitarios sobre el actual acceso, • La prolongación de la actual cubierta del acceso situado entre los dos viaductos hasta el edificio comunitario que quedará bajo el actual viaducto poniente a demoler, y • La apertura de accesos peatonales directos desde la glorieta hasta la actual mezzanina, para lo que será necesario habilitar huecos (romper el actual muro pantalla de la estación a nivel mezzanina) de importantes dimensiones. • Todas las actuaciones en el interior de la estación de Metro Grecia recogidas en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), perteneciente al Antecedente Referencial N°2. • Modificación del paso inferior de conexión con la estación Grecia desde los accesos de superficie localizados en la Avda. Grecia, en el margen oriental, de acuerdo a lo recogido en el documento "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente. Tramo Príncipe de Gales - Los Presidentes" (Mario Pérez de Arce y Asociados Arquitectos Limitada), perteneciente al Antecedente Referencial N°2.
->
-> Por último aclarar si es objeto de la Concesión América Vespucio Oriente el paso inferior de conexión entre la remodelación del interior de la mencionada glorieta con el Parque longitudinal de Los Presidentes. <!-- AVO.D19.F0167 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 152–153 · limpio -->
 
 > **Decreto adjudicacion N°126 (2017-11-15), pág. 27:** 21\. De acuerdo a lo establecido en el artículo 2.4.2, se regulan por Niveles de Servicio los Servicios Básicos y los Servicios Especiales Obligatorios, de acuerdo a lo establecido en 2.4.3, 2.4.4 y 2.4.5, todos artículos de las Bases de Licitación.
 >
@@ -12583,135 +12624,123 @@ a) Estándar de servicio [ES2]: que, al menos, el 90,0% de las llamadas diarias 
 
 Indicador 2 [I2]: porcentaje diario de atención telefónica [AT]. <!-- BL:2.4.5.3-i14 · vigente · Bases licitacion · pág. 393 -->
 
-El indicador será calculado por la siguiente ecuación: <!-- BL:2.4.5.3-i15 · vigente · Bases licitacion · pág. 393 -->
+El indicador será calculado por la siguiente ecuación: ATi = LLA / n2 *100 donde: LLA: Es la suma de todas las llamadas atendidas, que fueron registradas en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. n2: Es la suma de todas las llamadas que fueron registradas en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. Si el número de llamadas registrada en el día “i” es 0 (cero), automáticamente el nivel de cumplimiento del estándar de servicio para ese día será 100%. <!-- BL:2.4.5.3-i15 · vigente · Bases licitacion · pág. 393 · limpio -->
 
-**[c1]** \$AT_i = \frac{LLA}{n_2}*100\$ (1) <!-- BL:2.4.5.3-i16 · vigente · Circular aclaratoria N°1 (2016-09-15) ·  · limpio -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador AT” [V AT] y será expresado con un decimal. A partir del valor de este indicador, durante el día “i”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i16 · vigente · Bases licitacion · págs. 393–394 -->
 
-donde: LLA: Es la suma de todas las llamadas atendidas, que fueron registradas en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. n2: Es la suma de todas las llamadas que fueron registradas en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. Si el número de llamadas registrada en el día “i” es 0 (cero), automáticamente el nivel de cumplimiento del estándar de servicio para ese día será 100%. <!-- BL:2.4.5.3-i17 · vigente · Bases licitacion · pág. 393 · limpio -->
+Si el valor del indicador calculado es igual o superior al 90,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 87,0% y a su vez inferior al 90,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. De igual manera si el valor calculado es igual o superior al 85,0% y a su vez inferior al 87,0% el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento de 50%. En todo caso si el valor del indicador es inferior al 85,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°48 se detallan los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i17 · vigente · Bases licitacion · pág. 394 · limpio -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador AT” [V AT] y será expresado con un decimal. A partir del valor de este indicador, durante el día “i”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i18 · vigente · Bases licitacion · págs. 393–394 -->
+Tabla N°48: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V AT] (%) Nivel de cumplimiento del estándar de servicio [CEi] AT ≥ 90,0 100% 87,0 ≤ AT &lt; 90,0 AT 85,0 ≤ AT &lt; 87,0 50% AT &lt; 85,0 0% Para el cálculo del Nivel de Prestación de los Servicios Especiales Obligatorios, el nivel de cumplimiento diario del estándar de servicio se debe convertir a una unidad de medida mensual, la cual se denominará “nivel de cumplimiento mensual del estándar de servicio” y se utilizará la siguiente nomenclatura [CE2]. Para realizar esta conversión se aplicará la siguiente ecuación: CE2 = ∑ i=1 d CEi / d donde: i: Es el sub índice que representa el contador de días transcurridos en el mes “m”. <!-- BL:2.4.5.3-i18 · vigente · Bases licitacion · pág. 394 · limpio -->
 
-Si el valor del indicador calculado es igual o superior al 90,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 87,0% y a su vez inferior al 90,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. De igual manera si el valor calculado es igual o superior al 85,0% y a su vez inferior al 87,0% el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento de 50%. En todo caso si el valor del indicador es inferior al 85,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°48 se detallan los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i19 · vigente · Bases licitacion · pág. 394 · limpio -->
+**[c4]** NDCT: Es el total de horas del mes que se cumplió con la disponibilidad definida para el canal telefónico n9: Es el total de horas del mes “j <!-- BL:2.4.5.3-i19 · vigente · Circular aclaratoria N°5 (2017-02-27) ·  · limpio -->
 
-Tabla N°48: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V AT] (%) Nivel de cumplimiento del estándar de servicio [CEi] AT ≥ 90,0 100% 87,0 ≤ AT &lt; 90,0 AT 85,0 ≤ AT &lt; 87,0 50% AT &lt; 85,0 0% Para el cálculo del Nivel de Prestación de los Servicios Especiales Obligatorios, el nivel de cumplimiento diario del estándar de servicio se debe convertir a una unidad de medida mensual, la cual se denominará “nivel de cumplimiento mensual del estándar de servicio” y se utilizará la siguiente nomenclatura [CE2]. Para realizar esta conversión se aplicará la siguiente ecuación: <!-- BL:2.4.5.3-i20 · vigente · Bases licitacion · pág. 394 · limpio -->
+Método de Constatación [MC2]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de llamadas recibidas en la infraestructura de telecomunicaciones del Concesionario. <!-- BL:2.4.5.3-i20 · vigente · Bases licitacion · pág. 394 · limpio -->
 
-**[c2]** \$CE_2 = \sum_{i=1}^{d} \frac{CE_i}{d}\$ (2) <!-- BL:2.4.5.3-i21 · vigente · Circular aclaratoria N°1 (2016-09-15) ·  -->
+b) Estándar de servicio [ES3]: que al menos el 90,0% de las llamadas diarias sean atendidas oportunamente, es decir, con un tiempo de espera menor o igual a 20 segundos por un agente con capacidad de respuesta. <!-- BL:2.4.5.3-i21 · vigente · Bases licitacion · pág. 395 -->
 
-donde: i: Es el sub índice que representa el contador de días transcurridos en el mes “m”. <!-- BL:2.4.5.3-i22 · vigente · Bases licitacion · pág. 394 · limpio -->
+El tiempo de espera comienza una vez que la llamada es registrada por la infraestructura de telecomunicaciones hasta que el agente responde. Se entiende por agente con capacidad de respuesta a la atención proporcionada por un ejecutivo de atención telefónica o por un IVR que contenga opciones de auto-atención. <!-- BL:2.4.5.3-i22 · vigente · Bases licitacion · pág. 395 -->
 
-**[c6]** NDCT: Es el total de horas del mes que se cumplió con la disponibilidad definida para el canal telefónico n9: Es el total de horas del mes “j <!-- BL:2.4.5.3-i23 · vigente · Circular aclaratoria N°5 (2017-02-27) ·  · limpio -->
+Indicador 3 [I3]: porcentaje diario de atención telefónica oportuna [ATO]. <!-- BL:2.4.5.3-i23 · vigente · Bases licitacion · pág. 395 -->
 
-Método de Constatación [MC2]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de llamadas recibidas en la infraestructura de telecomunicaciones del Concesionario. <!-- BL:2.4.5.3-i24 · vigente · Bases licitacion · pág. 394 · limpio -->
+El indicador será calculado por la siguiente ecuación: ATOi = LLAO / n3 *100 donde: LLAO: Es la suma de todas las llamadas atendidas oportunamente en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. n3: Es la suma de todas las llamadas atendidas y registradas en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. Si el número de llamadas atendidas y registradas en el día “i” es 0 (cero), automáticamente el nivel de cumplimiento del estándar de servicio para ese día será 100%. <!-- BL:2.4.5.3-i24 · vigente · Bases licitacion · pág. 395 · limpio -->
 
-b) Estándar de servicio [ES3]: que al menos el 90,0% de las llamadas diarias sean atendidas oportunamente, es decir, con un tiempo de espera menor o igual a 20 segundos por un agente con capacidad de respuesta. <!-- BL:2.4.5.3-i25 · vigente · Bases licitacion · pág. 395 -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador ATO” [V ATO] y será expresado con un decimal. A partir del valor de este indicador, durante el día “i”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i25 · vigente · Bases licitacion · pág. 395 -->
 
-El tiempo de espera comienza una vez que la llamada es registrada por la infraestructura de telecomunicaciones hasta que el agente responde. Se entiende por agente con capacidad de respuesta a la atención proporcionada por un ejecutivo de atención telefónica o por un IVR que contenga opciones de auto-atención. <!-- BL:2.4.5.3-i26 · vigente · Bases licitacion · pág. 395 -->
+Si el valor del indicador calculado es igual o superior al 90,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 85,0% y a su vez inferior al 90,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 85,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°49 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i26 · vigente · Bases licitacion · pág. 395 · limpio -->
 
-Indicador 3 [I3]: porcentaje diario de atención telefónica oportuna [ATO]. <!-- BL:2.4.5.3-i27 · vigente · Bases licitacion · pág. 395 -->
+Tabla N°49: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V ATO] (%) Nivel de cumplimiento del estándar de servicio [CEi] ATO ≥ 90,0 100% 85,0 ≤ ATO &lt; 90,0 ATO ATO &lt; 85,0 0% Para el cálculo del Nivel de Prestación de los Servicios Especiales Obligatorios, el nivel de cumplimiento diario del estándar de servicio se debe convertir a una unidad de medida mensual, la cual se denominará "nivel de cumplimiento mensual del estándar de servicio" y se utilizará la siguiente nomenclatura [CE3]. Para realizar esta conversión se aplicará la siguiente ecuación: <!-- BL:2.4.5.3-i27 · vigente · Bases licitacion · págs. 395–396 · limpio -->
 
-El indicador será calculado por la siguiente ecuación: <!-- BL:2.4.5.3-i28 · vigente · Bases licitacion · pág. 395 -->
+**[c1]** **[c2]** \$\$CE_3 = \sum_{i=1}^{d} \frac{CE_i}{d}\$ (4) (2)\$ <!-- BL:2.4.5.3-i28 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 396 -->
 
-**[c3]** \$ATO_i = \frac{LLAO}{n_3}*100\$ (3) <!-- BL:2.4.5.3-i29 · vigente · Circular aclaratoria N°1 (2016-09-15) ·  -->
+donde: i: Es el sub índice que representa el contador de días transcurridos en el mes "m". d: Es el número total de días del mes "m". <!-- BL:2.4.5.3-i29 · vigente · Bases licitacion · pág. 396 · limpio -->
 
-donde: LLAO: Es la suma de todas las llamadas atendidas oportunamente en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. n3: Es la suma de todas las llamadas atendidas y registradas en la infraestructura de telecomunicaciones del Concesionario, durante el día “i”. Si el número de llamadas atendidas y registradas en el día “i” es 0 (cero), automáticamente el nivel de cumplimiento del estándar de servicio para ese día será 100%. <!-- BL:2.4.5.3-i30 · vigente · Bases licitacion · pág. 395 · limpio -->
+Método de Constatación [MC3]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro horario de cada llamada atendida en la infraestructura de telecomunicaciones del Concesionario. <!-- BL:2.4.5.3-i30 · vigente · Bases licitacion · pág. 396 · limpio -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador ATO” [V ATO] y será expresado con un decimal. A partir del valor de este indicador, durante el día “i”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i31 · vigente · Bases licitacion · pág. 395 -->
+c) Estándar de servicio [ES4]: que al menos el 98,0% de los usuarios que retiraron o solicitaron un ticket de atención en la plataforma de atención presencial sean atendidos oportunamente, es decir, con un tiempo de espera menor o igual a 10 minutos. El tiempo es contado desde el momento que el usuario obtiene el ticket de atención hasta que efectivamente es atendido por un ejecutivo, registrando éste último el cierre del lapso del tiempo. <!-- BL:2.4.5.3-i31 · vigente · Bases licitacion · pág. 396 -->
 
-Si el valor del indicador calculado es igual o superior al 90,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 85,0% y a su vez inferior al 90,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 85,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°49 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i32 · vigente · Bases licitacion · pág. 395 · limpio -->
+Indicador 4 [I4]: porcentaje mensual de atención presencial oportuna [APO]. <!-- BL:2.4.5.3-i32 · vigente · Bases licitacion · pág. 396 -->
 
-Tabla N°49: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V ATO] (%) Nivel de cumplimiento del estándar de servicio [CEi] ATO ≥ 90,0 100% 85,0 ≤ ATO &lt; 90,0 ATO ATO &lt; 85,0 0% Para el cálculo del Nivel de Prestación de los Servicios Especiales Obligatorios, el nivel de cumplimiento diario del estándar de servicio se debe convertir a una unidad de medida mensual, la cual se denominará "nivel de cumplimiento mensual del estándar de servicio" y se utilizará la siguiente nomenclatura [CE3]. Para realizar esta conversión se aplicará la siguiente ecuación: <!-- BL:2.4.5.3-i33 · vigente · Bases licitacion · págs. 395–396 · limpio -->
+El indicador será calculado por la siguiente ecuación: <!-- BL:2.4.5.3-i33 · vigente · Bases licitacion · pág. 396 -->
 
-**[c4]** \$CE_3 = \sum_{i=1}^{d} \frac{CE_i}{d}\$ (4) <!-- BL:2.4.5.3-i34 · vigente · Circular aclaratoria N°1 (2016-09-15) ·  -->
+**[c3]** \$\$APO = \frac{UAO}{n_4}*100\$ (5)\$ <!-- BL:2.4.5.3-i34 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 396 -->
 
-donde: i: Es el sub índice que representa el contador de días transcurridos en el mes "m". d: Es el número total de días del mes "m". <!-- BL:2.4.5.3-i35 · vigente · Bases licitacion · pág. 396 · limpio -->
+donde: UAO: Es el número de los usuarios que fueron atendidos oportunamente durante el mes "j". n4: Es el número de los usuarios que retiraron o solicitaron un ticket de atención durante el mes "j". Si el número de usuarios que retiraron o solicitaron un ticket de atención en la plataforma de atención presencial durante el mes "j" es 0 (cero), automáticamente nivel de cumplimiento del estándar de servicio para este mes será 100%. <!-- BL:2.4.5.3-i35 · vigente · Bases licitacion · pág. 396 · limpio -->
 
-Método de Constatación [MC3]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro horario de cada llamada atendida en la infraestructura de telecomunicaciones del Concesionario. <!-- BL:2.4.5.3-i36 · vigente · Bases licitacion · pág. 396 · limpio -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará "valor del indicador APO" [V APO] y será expresado con un decimal. A partir del valor de este indicador, durante el mes "m", se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i36 · vigente · Bases licitacion · pág. 396 -->
 
-c) Estándar de servicio [ES4]: que al menos el 98,0% de los usuarios que retiraron o solicitaron un ticket de atención en la plataforma de atención presencial sean atendidos oportunamente, es decir, con un tiempo de espera menor o igual a 10 minutos. El tiempo es contado desde el momento que el usuario obtiene el ticket de atención hasta que efectivamente es atendido por un ejecutivo, registrando éste último el cierre del lapso del tiempo. <!-- BL:2.4.5.3-i37 · vigente · Bases licitacion · pág. 396 -->
+Si el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. De igual manera si el valor calculado es igual o superior al 90,0% y a su vez inferior al 95,0% el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento de 50%. En todo caso si el valor del indicador es inferior al 90,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En Tabla N°50 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i37 · vigente · Bases licitacion · pág. 397 · limpio -->
 
-Indicador 4 [I4]: porcentaje mensual de atención presencial oportuna [APO]. <!-- BL:2.4.5.3-i38 · vigente · Bases licitacion · pág. 396 -->
+Tabla N°50: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V APO] (%) Nivel de cumplimiento del estándar de servicio [CE4] APO ≥ 98,0 100% 95,0 ≤ APO &lt; 98,0 APO 90,0 ≤ APO &lt; 95,0 50% APO &lt; 90,0 0% Método de Constatación [MC4]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro horario de atención de ticket. <!-- BL:2.4.5.3-i38 · vigente · Bases licitacion · pág. 397 · limpio -->
 
-El indicador será calculado por la siguiente ecuación: <!-- BL:2.4.5.3-i39 · vigente · Bases licitacion · pág. 396 -->
+d) Estándar de servicio [ES5]: que al menos el 99,0% de las respuestas a los reclamos efectuados por los usuarios a través de los canales de comunicación con el Concesionario (web, presencial y telefónico), sean respondidas oportunamente, es decir, en un plazo máximo de cinco (5) días hábiles. <!-- BL:2.4.5.3-i39 · vigente · Bases licitacion · pág. 397 -->
 
-**[c5]** \$\$APO = \frac{UAO}{n_4}*100\$ (5)\$ <!-- BL:2.4.5.3-i40 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 396 -->
+El plazo es contado desde el día hábil siguiente al ingreso del reclamo en cualquiera de los canales de comunicación del Concesionario, hasta el día en que el Concesionario envía una respuesta por escrito a la dirección registrada en el reclamo. Si los reclamos no registran dirección no serán contabilizados en el cálculo. <!-- BL:2.4.5.3-i40 · vigente · Bases licitacion · pág. 397 -->
 
-donde: UAO: Es el número de los usuarios que fueron atendidos oportunamente durante el mes "j". n4: Es el número de los usuarios que retiraron o solicitaron un ticket de atención durante el mes "j". Si el número de usuarios que retiraron o solicitaron un ticket de atención en la plataforma de atención presencial durante el mes "j" es 0 (cero), automáticamente nivel de cumplimiento del estándar de servicio para este mes será 100%. <!-- BL:2.4.5.3-i41 · vigente · Bases licitacion · pág. 396 · limpio -->
+Indicador 5 [I5]: porcentaje mensual de respuestas emitidas oportunamente [REO]. <!-- BL:2.4.5.3-i41 · vigente · Bases licitacion · pág. 397 -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará "valor del indicador APO" [V APO] y será expresado con un decimal. A partir del valor de este indicador, durante el mes "m", se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i42 · vigente · Bases licitacion · pág. 396 -->
+El indicador será calculado por la siguiente ecuación: <!-- BL:2.4.5.3-i42 · vigente · Bases licitacion · pág. 397 -->
 
-Si el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. De igual manera si el valor calculado es igual o superior al 90,0% y a su vez inferior al 95,0% el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento de 50%. En todo caso si el valor del indicador es inferior al 90,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En Tabla N°50 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i43 · vigente · Bases licitacion · pág. 397 · limpio -->
+REO = NREO / n5 x100 donde: NREO: Es el número de respuestas emitidas oportunamente durante el mes n5: Es el número de reclamos efectuados por los usuarios a través de los canales de comunicación con el Concesionario durante el mes “j”. Si el número de reclamos durante el mes “j” es 0 (cero), automáticamente el nivel de cumplimiento del estándar de servicio para ese mes será 100%. <!-- BL:2.4.5.3-i43 · vigente · Bases licitacion · págs. 397–398 · limpio -->
 
-Tabla N°50: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V APO] (%) Nivel de cumplimiento del estándar de servicio [CE4] APO ≥ 98,0 100% 95,0 ≤ APO &lt; 98,0 APO 90,0 ≤ APO &lt; 95,0 50% APO &lt; 90,0 0% Método de Constatación [MC4]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro horario de atención de ticket. <!-- BL:2.4.5.3-i44 · vigente · Bases licitacion · pág. 397 · limpio -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador REO” [V REO] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i44 · vigente · Bases licitacion · pág. 398 -->
 
-d) Estándar de servicio [ES5]: que al menos el 99,0% de las respuestas a los reclamos efectuados por los usuarios a través de los canales de comunicación con el Concesionario (web, presencial y telefónico), sean respondidas oportunamente, es decir, en un plazo máximo de cinco (5) días hábiles. <!-- BL:2.4.5.3-i45 · vigente · Bases licitacion · pág. 397 -->
+Si el valor del indicador calculado es igual o superior al 99,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del indicador es inferior al 99,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°51 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i45 · vigente · Bases licitacion · pág. 398 · limpio -->
 
-El plazo es contado desde el día hábil siguiente al ingreso del reclamo en cualquiera de los canales de comunicación del Concesionario, hasta el día en que el Concesionario envía una respuesta por escrito a la dirección registrada en el reclamo. Si los reclamos no registran dirección no serán contabilizados en el cálculo. <!-- BL:2.4.5.3-i46 · vigente · Bases licitacion · pág. 397 -->
+Tabla N°51: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V REO] (%) Nivel de cumplimiento del estándar de servicio [CE5] REO ≥ 99,0 100% REO &lt; 99,0 0% Método de Constatación [MC5]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de fecha de ingreso y respuesta de reclamos. <!-- BL:2.4.5.3-i46 · vigente · Bases licitacion · pág. 398 · limpio -->
 
-Indicador 5 [I5]: porcentaje mensual de respuestas emitidas oportunamente [REO]. <!-- BL:2.4.5.3-i47 · vigente · Bases licitacion · pág. 397 -->
+e) Estándar de servicio [ES6]: que al menos el 98,0% de las respuestas a las consultas realizadas sean coherentes entre todos los canales disponibles. <!-- BL:2.4.5.3-i47 · vigente · Bases licitacion · pág. 398 -->
 
-El indicador será calculado por la siguiente ecuación: <!-- BL:2.4.5.3-i48 · vigente · Bases licitacion · pág. 397 -->
+Para medir el valor de este indicador, el Concesionario conducirá a su entero cargo, costo y responsabilidad, anualmente un “estudio de coherencia de respuesta” destinado a medir la coherencia mensual de la información entregada a los usuarios a través de los diferentes canales de comunicación que dispone el concesionario. Este estudio considerará anualmente un total de 432 consultas efectivas distribuidas de manera uniforme por canal de comunicación y mes. Las variables a medir serán previamente aprobadas por el Inspector Fiscal. <!-- BL:2.4.5.3-i48 · vigente · Bases licitacion · pág. 398 -->
 
-REO = NREO / n5 x100 donde: NREO: Es el número de respuestas emitidas oportunamente durante el mes n5: Es el número de reclamos efectuados por los usuarios a través de los canales de comunicación con el Concesionario durante el mes “j”. Si el número de reclamos durante el mes “j” es 0 (cero), automáticamente el nivel de cumplimiento del estándar de servicio para ese mes será 100%. <!-- BL:2.4.5.3-i49 · vigente · Bases licitacion · págs. 397–398 · limpio -->
+Para estos efectos, el Concesionario someterá anualmente a la aprobación del Inspector Fiscal los términos de referencia del “estudio de coherencia de respuesta” a ejecutar y las empresas especialistas que serán convocadas mediante una licitación abierta para la prestación de este servicio. El primer “estudio de coherencia de respuesta” deberá comenzar junto con la Puesta en Servicio Provisoria de las obras. En caso que el Concesionario no ejecute este estudio, en las oportunidades establecidas, se asumirá que este estándar de servicio se encuentra en incumplimiento hasta que el Concesionario restablezca la ejecución del antedicho “estudio de coherencia de respuesta”. <!-- BL:2.4.5.3-i49 · vigente · Bases licitacion · págs. 398–399 -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador REO” [V REO] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i50 · vigente · Bases licitacion · pág. 398 -->
+Indicador 6 [I6]: porcentaje mensual de coherencia de la información entregada [CIE]. <!-- BL:2.4.5.3-i50 · vigente · Bases licitacion · pág. 399 -->
 
-Si el valor del indicador calculado es igual o superior al 99,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del indicador es inferior al 99,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°51 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i51 · vigente · Bases licitacion · pág. 398 · limpio -->
+El indicador será calculado por la siguiente ecuación: CIE = NRC / n6 x100 donde: NRC: Es el número de respuestas coherentes entre los distintos canales de comunicación disponible por el Concesionario, durante el mes “j”. n6: Es el número total de consultas consideras en el estudio, durante el mes “j”. <!-- BL:2.4.5.3-i51 · vigente · Bases licitacion · pág. 399 · limpio -->
 
-Tabla N°51: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V REO] (%) Nivel de cumplimiento del estándar de servicio [CE5] REO ≥ 99,0 100% REO &lt; 99,0 0% Método de Constatación [MC5]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de fecha de ingreso y respuesta de reclamos. <!-- BL:2.4.5.3-i52 · vigente · Bases licitacion · pág. 398 · limpio -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador CIE” [V CIE] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i52 · vigente · Bases licitacion · pág. 399 -->
 
-e) Estándar de servicio [ES6]: que al menos el 98,0% de las respuestas a las consultas realizadas sean coherentes entre todos los canales disponibles. <!-- BL:2.4.5.3-i53 · vigente · Bases licitacion · pág. 398 -->
+Si el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 95,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°52 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i53 · vigente · Bases licitacion · pág. 399 · limpio -->
 
-Para medir el valor de este indicador, el Concesionario conducirá a su entero cargo, costo y responsabilidad, anualmente un “estudio de coherencia de respuesta” destinado a medir la coherencia mensual de la información entregada a los usuarios a través de los diferentes canales de comunicación que dispone el concesionario. Este estudio considerará anualmente un total de 432 consultas efectivas distribuidas de manera uniforme por canal de comunicación y mes. Las variables a medir serán previamente aprobadas por el Inspector Fiscal. <!-- BL:2.4.5.3-i54 · vigente · Bases licitacion · pág. 398 -->
+Tabla N°52: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V CIE] (%) Nivel de cumplimiento del estándar de servicio [CIE6] CIE ≥ 98,0 100% 95,0 ≤ CIE &lt; 98,0 CIE CIE &lt; 95,0 0% Método de Constatación [MC6]: corresponde a los resultados mensuales obtenidos del estudio de coherencia de respuesta descrito en los párrafos precedentes. <!-- BL:2.4.5.3-i54 · vigente · Bases licitacion · págs. 399–400 · limpio -->
 
-Para estos efectos, el Concesionario someterá anualmente a la aprobación del Inspector Fiscal los términos de referencia del “estudio de coherencia de respuesta” a ejecutar y las empresas especialistas que serán convocadas mediante una licitación abierta para la prestación de este servicio. El primer “estudio de coherencia de respuesta” deberá comenzar junto con la Puesta en Servicio Provisoria de las obras. En caso que el Concesionario no ejecute este estudio, en las oportunidades establecidas, se asumirá que este estándar de servicio se encuentra en incumplimiento hasta que el Concesionario restablezca la ejecución del antedicho “estudio de coherencia de respuesta”. <!-- BL:2.4.5.3-i55 · vigente · Bases licitacion · págs. 398–399 -->
+**[c5]** h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de las horas del mes <!-- BL:2.4.5.3-i55 · vigente · Circular aclaratoria N°7 (2017-04-26) ·  -->
 
-Indicador 6 [I6]: porcentaje mensual de coherencia de la información entregada [CIE]. <!-- BL:2.4.5.3-i56 · vigente · Bases licitacion · pág. 399 -->
+Indicador 7 [I7]: porcentaje mensual de disponibilidad de la página web [DPW]. <!-- BL:2.4.5.3-i56 · vigente · Bases licitacion · pág. 400 -->
 
-El indicador será calculado por la siguiente ecuación: CIE = NRC / n6 x100 donde: NRC: Es el número de respuestas coherentes entre los distintos canales de comunicación disponible por el Concesionario, durante el mes “j”. n6: Es el número total de consultas consideras en el estudio, durante el mes “j”. <!-- BL:2.4.5.3-i57 · vigente · Bases licitacion · pág. 399 · limpio -->
+El indicador será calculado por la siguiente ecuación: DPW = MDPW / n7 *100 donde: MDPW: Es la suma de los minutos en que la página web se encuentra disponible, durante el mes “j”. n7: Es el total de minutos del mes “j”. <!-- BL:2.4.5.3-i57 · vigente · Bases licitacion · pág. 400 · limpio -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador CIE” [V CIE] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i58 · vigente · Bases licitacion · pág. 399 -->
+Para determinar el valor de este indicador el Concesionario contratará a su entero cargo, costo y responsabilidad, un servicio de monitoreo. Este servicio deberá ser contratado mediante licitación abierta usando términos de referencia que deben ser aprobados por el Inspector Fiscal. El servicio de monitoreo deberá ser contratado por un periodo inicial de 2 años con renovaciones automáticas por periodos anuales sujeto a que el Concesionario y el Inspector Fiscal no manifiesten opinión en contrario con una anticipación mayor a 6 meses de la fecha de término o renovación aplicables. El servicio de monitoreo deberá comenzar junto con la Puesta de Servicio Provisoria de las obras. En caso que el concesionario no contrate el servicio de monitoreo, en las oportunidades establecidas, se asumirá que este estándar de servicio se encuentra en incumplimiento hasta que el concesionario restablezca el antedicho sistema de monitoreo. <!-- BL:2.4.5.3-i58 · vigente · Bases licitacion · pág. 400 -->
 
-Si el valor del indicador calculado es igual o superior al 98,0%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 95,0% y a su vez inferior al 98,0%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 95,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°52 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i59 · vigente · Bases licitacion · pág. 399 · limpio -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DPW” [V DPW] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i59 · vigente · Bases licitacion · pág. 400 -->
 
-Tabla N°52: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V CIE] (%) Nivel de cumplimiento del estándar de servicio [CIE6] CIE ≥ 98,0 100% 95,0 ≤ CIE &lt; 98,0 CIE CIE &lt; 95,0 0% Método de Constatación [MC6]: corresponde a los resultados mensuales obtenidos del estudio de coherencia de respuesta descrito en los párrafos precedentes. <!-- BL:2.4.5.3-i60 · vigente · Bases licitacion · págs. 399–400 · limpio -->
+Si el valor del indicador calculado es igual o superior al 99,5%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 98,0% y a su vez inferior al 99,5%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 98,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°53 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i60 · vigente · Bases licitacion · pág. 400 · limpio -->
 
-f) Estándar de servicio [ES7]: que la página web se encuentre disponible, a lo menos, en un 99,5% de los minutos del mes. <!-- BL:2.4.5.3-i61 · vigente · Bases licitacion · pág. 400 -->
+Tabla N°53: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V DPW] (%) Nivel de cumplimiento del estándar de servicio [CE7] DPW ≥ 99,5 100% 98,0 ≤ DPW &lt; 99,5 DPW DPW &lt; 98,0 0% Método de Constatación [MC7]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará los informes de Hosting del servicio de monitoreo. <!-- BL:2.4.5.3-i61 · vigente · Bases licitacion · pág. 401 · limpio -->
 
-Indicador 7 [I7]: porcentaje mensual de disponibilidad de la página web [DPW]. <!-- BL:2.4.5.3-i62 · vigente · Bases licitacion · pág. 400 -->
+g) Estándar de servicio [ES8]: que durante todos los días del mes, se cumpla con los horarios de atención acordado en todas las oficinas que forman parte del contrato de concesión. <!-- BL:2.4.5.3-i62 · vigente · Bases licitacion · pág. 401 -->
 
-El indicador será calculado por la siguiente ecuación: DPW = MDPW / n7 *100 donde: MDPW: Es la suma de los minutos en que la página web se encuentra disponible, durante el mes “j”. n7: Es el total de minutos del mes “j”. <!-- BL:2.4.5.3-i63 · vigente · Bases licitacion · pág. 400 · limpio -->
+Indicador 8 [I8]: porcentaje mensual de disponibilidad de las oficinas de atención [DOA]. <!-- BL:2.4.5.3-i63 · vigente · Bases licitacion · pág. 401 -->
 
-Para determinar el valor de este indicador el Concesionario contratará a su entero cargo, costo y responsabilidad, un servicio de monitoreo. Este servicio deberá ser contratado mediante licitación abierta usando términos de referencia que deben ser aprobados por el Inspector Fiscal. El servicio de monitoreo deberá ser contratado por un periodo inicial de 2 años con renovaciones automáticas por periodos anuales sujeto a que el Concesionario y el Inspector Fiscal no manifiesten opinión en contrario con una anticipación mayor a 6 meses de la fecha de término o renovación aplicables. El servicio de monitoreo deberá comenzar junto con la Puesta de Servicio Provisoria de las obras. En caso que el concesionario no contrate el servicio de monitoreo, en las oportunidades establecidas, se asumirá que este estándar de servicio se encuentra en incumplimiento hasta que el concesionario restablezca el antedicho sistema de monitoreo. <!-- BL:2.4.5.3-i64 · vigente · Bases licitacion · pág. 400 -->
+El indicador será calculado por la siguiente ecuación: DOA = 1/m ∑_{p=1}^{m} DHA_p / n_p *100 donde: DHA_p: Es el total de días durante el mes “j” que la oficina “p” cumplió con el horario de atención de acuerdo al contrato de concesión. n_p: Es el total de días durante el mes “j” que debe funcionar la oficina “p” de acuerdo al contrato de concesión. m: Es el número de oficinas de atención que forman parte del contrato de concesión. <!-- BL:2.4.5.3-i64 · vigente · Bases licitacion · pág. 401 · limpio -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DPW” [V DPW] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i65 · vigente · Bases licitacion · pág. 400 -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DOA” [V DOA] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i65 · vigente · Bases licitacion · pág. 401 -->
 
-Si el valor del indicador calculado es igual o superior al 99,5%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 98,0% y a su vez inferior al 99,5%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 98,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°53 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i66 · vigente · Bases licitacion · pág. 400 · limpio -->
+Si el valor del indicador calculado es igual al 100%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del indicador es inferior al 100% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%, no existiendo holgura para su cumplimiento. En la Tabla N°54 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i66 · vigente · Bases licitacion · pág. 401 · limpio -->
 
-Tabla N°53: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V DPW] (%) Nivel de cumplimiento del estándar de servicio [CE7] DPW ≥ 99,5 100% 98,0 ≤ DPW &lt; 99,5 DPW DPW &lt; 98,0 0% Método de Constatación [MC7]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará los informes de Hosting del servicio de monitoreo. <!-- BL:2.4.5.3-i67 · vigente · Bases licitacion · pág. 401 · limpio -->
+Tabla N°54: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V DOA] (%) Nivel de cumplimiento del estándar de servicio [CE8] DOA = 100 100% DOA &lt; 100 0% Método de Constatación [MC8]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de apertura y cierre de los sistemas de atención de público de cada una de las oficinas. <!-- BL:2.4.5.3-i67 · vigente · Bases licitacion · pág. 402 · limpio -->
 
-g) Estándar de servicio [ES8]: que durante todos los días del mes, se cumpla con los horarios de atención acordado en todas las oficinas que forman parte del contrato de concesión. <!-- BL:2.4.5.3-i68 · vigente · Bases licitacion · pág. 401 -->
+h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de los días del mes. <!-- BL:2.4.5.3-i68 · vigente · Bases licitacion · pág. 402 -->
 
-Indicador 8 [I8]: porcentaje mensual de disponibilidad de las oficinas de atención [DOA]. <!-- BL:2.4.5.3-i69 · vigente · Bases licitacion · pág. 401 -->
+Indicador 9 [I9]: porcentaje mensual de disponibilidad del canal telefónico [DCT]. <!-- BL:2.4.5.3-i69 · vigente · Bases licitacion · pág. 402 -->
 
-El indicador será calculado por la siguiente ecuación: DOA = 1/m ∑_{p=1}^{m} DHA_p / n_p *100 donde: DHA_p: Es el total de días durante el mes “j” que la oficina “p” cumplió con el horario de atención de acuerdo al contrato de concesión. n_p: Es el total de días durante el mes “j” que debe funcionar la oficina “p” de acuerdo al contrato de concesión. m: Es el número de oficinas de atención que forman parte del contrato de concesión. <!-- BL:2.4.5.3-i70 · vigente · Bases licitacion · pág. 401 · limpio -->
+El indicador será calculado por la siguiente ecuación: DCT = NDCT / n9 *100 donde: NDCT: Es el total de días que se cumplió con la disponibilidad definida para el canal telefónico n9: Es el total de días del mes “j” <!-- BL:2.4.5.3-i70 · vigente · Bases licitacion · pág. 402 · limpio -->
 
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DOA” [V DOA] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i71 · vigente · Bases licitacion · pág. 401 -->
+El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DCT” [V DCT] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i71 · vigente · Bases licitacion · pág. 402 -->
 
-Si el valor del indicador calculado es igual al 100%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. En todo caso si el valor del indicador es inferior al 100% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%, no existiendo holgura para su cumplimiento. En la Tabla N°54 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i72 · vigente · Bases licitacion · pág. 401 · limpio -->
+Si el valor del indicador calculado es igual o superior al 99,5%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 98,0% y a su vez inferior al 99,5%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 98,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°55 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i72 · vigente · Bases licitacion · pág. 402 · limpio -->
 
-Tabla N°54: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V DOA] (%) Nivel de cumplimiento del estándar de servicio [CE8] DOA = 100 100% DOA &lt; 100 0% Método de Constatación [MC8]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro de apertura y cierre de los sistemas de atención de público de cada una de las oficinas. <!-- BL:2.4.5.3-i73 · vigente · Bases licitacion · pág. 402 · limpio -->
-
-**[c7]** h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de las horas del mes <!-- BL:2.4.5.3-i74 · vigente · Circular aclaratoria N°7 (2017-04-26) · pág. 402 -->
-
-Indicador 9 [I9]: porcentaje mensual de disponibilidad del canal telefónico [DCT]. <!-- BL:2.4.5.3-i75 · vigente · Bases licitacion · pág. 402 -->
-
-El indicador será calculado por la siguiente ecuación: DCT = NDCT / n9 *100 donde: NDCT: Es el total de días que se cumplió con la disponibilidad definida para el canal telefónico n9: Es el total de días del mes “j” <!-- BL:2.4.5.3-i76 · vigente · Bases licitacion · pág. 402 · limpio -->
-
-El resultado que se obtiene al aplicar la ecuación descrita anteriormente se denominará “valor del indicador DCT” [V DCT] y será expresado con un decimal. A partir del valor de este indicador, durante el mes “m”, se determinará el nivel de cumplimiento del estándar de servicio. <!-- BL:2.4.5.3-i77 · vigente · Bases licitacion · pág. 402 -->
-
-Si el valor del indicador calculado es igual o superior al 99,5%, entonces, el estándar de servicio alcanza un nivel de cumplimiento de 100%. Asimismo, si el valor calculado es igual o superior a 98,0% y a su vez inferior al 99,5%, entonces, el estándar de servicio se encuentra dentro de la holgura permitida y alcanza un nivel de cumplimiento igual al valor calculado. En todo caso si el valor del indicador es inferior al 98,0% el estándar de servicio se encuentra en un nivel de incumplimiento tomando el valor de 0%. En la Tabla N°55 se detalla los valores que puede alcanzar el estándar de servicio. <!-- BL:2.4.5.3-i78 · vigente · Bases licitacion · pág. 402 · limpio -->
-
-Tabla N°55: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V DCT] (%) Nivel de cumplimiento del estándar de servicio [CE9] DCT ≥ 99,5 100% 98,0 ≤ DCT &lt; 99,5 DCT DCT &lt; 98,0 0% Método de Constatación [MC9]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro del software de gestión telefónica de la empresa prestadora del servicio. <!-- BL:2.4.5.3-i79 · vigente · Bases licitacion · pág. 403 · limpio -->
+Tabla N°55: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador [V DCT] (%) Nivel de cumplimiento del estándar de servicio [CE9] DCT ≥ 99,5 100% 98,0 ≤ DCT &lt; 99,5 DCT DCT &lt; 98,0 0% Método de Constatación [MC9]: corresponde a los registros efectuados en la Bitácora que está definida como parte del SIC-NS según lo señalado en el Anexo N°4 de las presentes Bases de Licitación. Para este caso se utilizará el registro del software de gestión telefónica de la empresa prestadora del servicio. <!-- BL:2.4.5.3-i73 · vigente · Bases licitacion · pág. 403 · limpio -->
 
 *Tabla N° 48: Nivel de Cumplimiento del Estándar de Servicio — tabla transcrita con visión (Bases licitacion, pág. 394)* <!-- TABLA:AVO.D11.p0394.1 · tabla -->
 
@@ -12765,15 +12794,13 @@ Tabla N°55: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador
 
 **Cambios en este artículo**
 
-- **[c1] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 16.** «ATi» → «\$AT_i»; «LLA / n2 *100» → «\frac{LLA}{n_2}*100\$ (1)».
-- **[c2] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 21.** El texto anterior está en la instrucción de la circular.
-- **[c3] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 29.** El texto anterior está en la instrucción de la circular.
-- **[c4] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 34.** El texto anterior está en la instrucción de la circular.
-- **[c5] Circular aclaratoria N°1 (2016-09-15), pág. 396 corrigió el párrafo 40.** El texto anterior está en la instrucción de la circular.
-  - *Instrucción de la circular:* «29\. En 2.4.5.3 “SERVICIO DE ATENCIÓN DE USUARIOS”, se rectifica el artículo de la siguiente manera: “\$AT\_i = \frac{LLA}{n\_2}\*100\$” “\$AT\_i = \frac{LLA}{n\_2}\*100\$ (1)” • En letra a), donde dice: “\$CE\_2 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$” Debe decir: “\$CE\_2 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$ (2)” • En letra b), donde dice: “\$ATO\_i = \frac{LLAO}{n\_3}\*1\$” Debe decir: “\$ATO\_i = \frac{LLAO}{n\_3}\*100\$ (3)” • En letra b), donde dice: “\$CE\_3 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$” Debe decir: “\$CE\_3 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$ (4)” • En letra c), donde dice: “\$APO = \frac{UAO}{n\_4}\*100\$” “\$APO = \frac{UAO}{n\_4}\*100\$ (5)” “\$REO = \frac{NREO}{n\_5}x100\$” “\$REO = \frac{NREO}{n\_5}x100\$ (6)” • En letra e), donde dice: “\$CIE = \frac{NRC}{n\_6}x100\$” Debe decir: “\$CIE = \frac{NRC}{n\_6}x100\$ (7)” • En letra f), donde dice: “\$DPW = \frac{MDPW}{n\_7}\*100\$” Debe decir: “\$DPW = \frac{MDPW}{n\_7}\*100\$ (8)” • En letra g), donde dice: “\$DOA = 1/m \sum\_{p=1}^{m} \frac{DHA\_p}{n\_p}\*100\$” Debe decir: “\$DOA = 1/m \sum\_{p=1}^{m} \frac{DHA\_p}{n\_p}\*100\$ (9)” • En letra h), donde dice: “\$DCT = \frac{NDCT}{n\_9}\*1\$” Debe decir: “\$DCT = \frac{NDCT}{n\_9}\*100\$ (10)”» <!-- BL:2.4.5.3-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · págs. 9–11 -->
-- **[c6] Circular aclaratoria N°5 (2017-02-27) corrigió el párrafo 23.** Texto anterior (Bases licitacion, pág. 394): «d: Es el número total de días del mes “m”.»
+- **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 396 corrigió el párrafo 28.** «\frac{CE_i}{d}\$\$» → «\frac{CE_i}{d}\$ (4) (2)\$».
+- **[c2] Circular aclaratoria N°1 (2016-09-15), pág. 396 corrigió el párrafo 28.** «\$\$APO» → «\$\$CE_2»; «\frac{UAO}{n_4}*100\$\$» → «\sum_{i=1}^{d} \frac{CE_i}{d}\$ (2)\$».
+- **[c3] Circular aclaratoria N°1 (2016-09-15), pág. 396 corrigió el párrafo 34.** El texto anterior está en la instrucción de la circular.
+  - *Instrucción de la circular:* «29\. En 2.4.5.3 “SERVICIO DE ATENCIÓN DE USUARIOS”, se rectifica el artículo de la siguiente manera: “\$AT\_i = \frac{LLA}{n\_2}\*100\$” Debe decir: “\$AT\_i = \frac{LLA}{n\_2}\*100\$ (1)” • En letra a), donde dice: “\$CE\_2 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$” Debe decir: “\$CE\_2 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$ (2)” • En letra b), donde dice: “\$ATO\_i = \frac{LLAO}{n\_3}\*1\$” Debe decir: “\$ATO\_i = \frac{LLAO}{n\_3}\*100\$ (3)” • En letra b), donde dice: “\$CE\_3 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$” Debe decir: “\$CE\_3 = \sum\_{i=1}^{d} \frac{CE\_i}{d}\$ (4)” • En letra c), donde dice: “\$APO = \frac{UAO}{n\_4}\*100\$” Debe decir: “\$APO = \frac{UAO}{n\_4}\*100\$ (5)” “\$REO = \frac{NREO}{n\_5}x100\$” Debe decir: “\$REO = \frac{NREO}{n\_5}x100\$ (6)” • En letra e), donde dice: “\$CIE = \frac{NRC}{n\_6}x100\$” Debe decir: “\$CIE = \frac{NRC}{n\_6}x100\$ (7)” • En letra f), donde dice: “\$DPW = \frac{MDPW}{n\_7}\*100\$” Debe decir: “\$DPW = \frac{MDPW}{n\_7}\*100\$ (8)” • En letra g), donde dice: “\$DOA = 1/m \sum\_{p=1}^{m} \frac{DHA\_p}{n\_p}\*100\$” Debe decir: “\$DOA = 1/m \sum\_{p=1}^{m} \frac{DHA\_p}{n\_p}\*100\$ (9)” • En letra h), donde dice: “\$DCT = \frac{NDCT}{n\_9}\*1\$” Debe decir: “\$DCT = \frac{NDCT}{n\_9}\*100\$ (10)”» <!-- BL:2.4.5.3-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · págs. 9–11 -->
+- **[c4] Circular aclaratoria N°5 (2017-02-27) corrigió el párrafo 19.** Texto anterior (Bases licitacion, pág. 394): «d: Es el número total de días del mes “m”.»
   - *Instrucción de la circular:* «51\. En 2.4.5.3 “SERVICIO DE ATENCIÓN DE USUARIOS”, modificado previamente por Circular Aclaratoria N°1 y N°2, se rectifica la letra h) Estándar de servicio [ES9] del artículo, donde dice: “NDCT: Es el total de días que se cumplió con la disponibilidad definida para el canal telefónico n9: Es el total de días del mes “j”” debe decir: “NDCT: Es el total de horas del mes que se cumplió con la disponibilidad definida para el canal telefónico n9: Es el total de horas del mes “j””» <!-- BL:2.4.5.3-ins2 · vigente · Circular aclaratoria N°5 (2017-02-27) · pág. 34 -->
-- **[c7] Circular aclaratoria N°7 (2017-04-26), pág. 402 corrigió el párrafo 74.** «los días» → «las horas»; «mes.» → «mes».
+- **[c5] Circular aclaratoria N°7 (2017-04-26) corrigió el párrafo 55.** Texto anterior (Bases licitacion, pág. 400): «f) Estándar de servicio [ES7]: que la página web se encuentre disponible, a lo menos, en un 99,5% de los minutos del mes.»
   - *Instrucción de la circular:* «18\. En 2.4.5.3 “SERVICIO DE ATENCIÓN DE USUARIOS”, previamente modificado por Circulares Aclaratorias N°1, N°2 y N°5, se rectifica la letra h) Estándar de servicio [ES9] del artículo, donde dice: “h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de los días del mes.” debe decir: “h) Estándar de servicio [ES9]: que el canal telefónico se encuentre disponible, a lo menos, en un 99,5% de las horas del mes.”» <!-- BL:2.4.5.3-ins3 · vigente · Circular aclaratoria N°7 (2017-04-26) · pág. 9 -->
 
 ##### 2.4.5.4 SERVICIO DE GESTIÓN DE COBRO Y FACTURACIÓN
@@ -12851,7 +12878,7 @@ Tabla N°58: Nivel de Cumplimiento del Estándar de Servicio Valor del indicador
 - **[c1] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 6.** «FE = NFE / n10 *100» → «\$FE=\frac{NFE}{n_{i0}}*100\$ (1)».
 - **[c2] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 15.** El texto anterior está en la instrucción de la circular.
 - **[c3] Circular aclaratoria N°1 (2016-09-15), págs. 405–406 corrigió el párrafo 25.** El texto anterior está en la instrucción de la circular.
-  - *Instrucción de la circular:* «30\. En 2.4.5.4 “SERVICIO DE GESTIÓN DE COBRO Y FACTURACIÓN”, se rectifica el artículo de la siguiente manera: “\$FE=\frac{NFE}{n\_{i0}}\*100\$” “\$FE=\frac{NFE}{n\_{i0}}\*100\$ (1)” • En letra b), donde dice: “\$FDOF=\frac{NFDOF}{n\_{i1}}\*100\$” Debe decir: “\$FDOF=\frac{NFDOF}{n\_{i1}}\*100\$ (2)” • En letra c), donde dice: “\$FDOE=\frac{NFDOE}{n\_{i2}}\*100\$” Debe decir: “\$FDOE=\frac{NFDOE}{n\_{i2}}\*100\$ (3)”» <!-- BL:2.4.5.4-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · págs. 11–12 -->
+  - *Instrucción de la circular:* «30\. En 2.4.5.4 “SERVICIO DE GESTIÓN DE COBRO Y FACTURACIÓN”, se rectifica el artículo de la siguiente manera: “\$FE=\frac{NFE}{n\_{i0}}\*100\$” Debe decir: “\$FE=\frac{NFE}{n\_{i0}}\*100\$ (1)” • En letra b), donde dice: “\$FDOF=\frac{NFDOF}{n\_{i1}}\*100\$” Debe decir: “\$FDOF=\frac{NFDOF}{n\_{i1}}\*100\$ (2)” • En letra c), donde dice: “\$FDOE=\frac{NFDOE}{n\_{i2}}\*100\$” Debe decir: “\$FDOE=\frac{NFDOE}{n\_{i2}}\*100\$ (3)”» <!-- BL:2.4.5.4-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · págs. 11–12 -->
 
 **Otros actos sobre este artículo**
 
@@ -12894,6 +12921,46 @@ Sin perjuicio de lo anterior, el Concesionario deberá entregar dentro del prime
 Para cumplir con la obligación a que se refiere el párrafo precedente, el Concesionario deberá contratar, a su entero cargo, costo y responsabilidad, a una empresa auditora de reconocido prestigio, que haya auditado, durante los dos años anteriores a la fecha del informe de auditoría, los estados financieros de, a lo menos, tres sociedades anónimas abiertas cuyas acciones tengan una presencia bursátil superior al 50%. Esta obligación regirá por toda la vigencia de la Concesión y cualquier cambio respecto de la empresa que efectúe dichas funciones de auditoría deberá ser aprobado previamente por el MOP. Sin perjuicio de lo anterior, la misma empresa auditora no podrá ejercer tal función por más de tres años consecutivos. <!-- BL:2.4.6.1-i3 · vigente · Bases licitacion · pág. 407 -->
 
 El incumplimiento de cualquiera de las obligaciones y plazos establecidos en el presente artículo, hará incurrir a la Sociedad Concesionaria en la multa que en cada caso se establezca según el artículo 1.8.11 de las presentes Bases de Licitación. <!-- BL:2.4.6.1-i4 · vigente · Bases licitacion · pág. 407 -->
+
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 118–119:** Respuesta:
+>
+> Remítase a lo establecido en el artículo 2.4.6.1 de las Bases de Licitación.
+>
+> 488\. Artículo 2.6.2 En la tabla 69 se señala que la concesionaria debe asegurarse que las compañías de seguros sean avisadas Solicitamos aclarar cómo se hará esto dado a que son antecedentes que maneja la autoridad policial que si lo estima conveniente no los entrega a la concesionaria. En la misma tabla se entregan responsabilidades a la concesionaria que no cuenta con atribuciones legales, dado a que la normativa que rige la emergencia en Chile solo considera a Ambulancia, Bomberos y Carabineros, es mas en caso de sustancias peligrosas considera a la ONEMI. Por lo cual se debe aclarar el verdadero rol de las unidades de emergencia que en la práctica se supeditan al ABC.
+>
+> Respuesta:
+>
+> Se mantiene lo establecido en el artículo 2.6.2 de las Bases de Licitación; con todo se hace presente y de conformidad a lo indicado en tercer párrafo de dicho artículo, que en la Tabla N°69, se establecen las contingencias y acciones mínimas a ser consideradas en el Plan de Medidas de Control de Accidentes durante la Etapa de Explotación. Sin perjuicio de lo anterior, remítase a lo establecido en el artículo 1.8.15 de las Bases de Licitación.
+>
+> 489\. Artículo 2.2.2.2.6 En este artículo de las BALI se indica que la Sociedad Concesionaria deberá desarrollar los proyectos de ingeniería de detalle de las "Estructuras de conexión con la Línea 4 del Metro en las zonas indicadas en el Antecedente Referencial N°2 señalado en el artículo 1.4.3 de las presentes Bases de Licitación". Se solicita aclarar y confirmar que la única estructura a considerar es la de conexión peatonal Metro-Corredor de transporte público en Sector Plaza Egaña.
+>
+> Respuesta:
+>
+> Se confirma. Remítase a lo indicado en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes, en los términos indicados en el ORD. N°569 de 27 de abril de 2017, en particular el documento Memoria.
+>
+> 490\. Artículo 1.3 En este artículo se indica que la Sociedad Concesionaria tiene la obligación de conservar y mantener durante todo el periodo de la concesión y de acuerdo a los Estándares Técnicos y Niveles de Servicios exigidos para el proyecto las obras nuevas y preexistentes en la faja fiscal. No obstante se exceptúan ciertos alcances entre los que figuran:
+>
+> (a) "Calles locales y aceras de Américo Vespucio 1 Av. Ossa." Al respecto, solicitamos aclarar y especificar mediante planos aclaratorios las calles que denominan "locales", aclarando si corresponden a las calles aledañas o a la propias avenidas Américo Vespucio /Av. Ossa.
+>
+> (b) "Corredor de Transporte Público. Se solicita se especifiquen qué elementos se incluyen dentro de este corredor, y por lo tanto, aclarar si la Sociedad Concesionaria no tendrá la obligación de conservar y mantener: 1 pista por sentido, pistas para ciclistas, paradores, cruces peatonales, señalización, demarcación, semaforización, drenaje, equipamiento, seguridad vial y saneamiento.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
+>
+> 491\. Artículo 1.3 (c) Obras nuevas en relación a Metro S.A. Al respecto, se solicita aclarar quién será el encargado de conservar y mantener las obras nuevas a ejecutar en relación a Metro S.A.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en especial su último párrafo.
+>
+> 492\. Artículo 1.3 (d) Paisajismo y Espacio Público. Al respecto, se solicita aclarar quién será el encargado de conservar y mantener todas las áreas verdes, jardines y espacios públicos (excluyendo edificios públicos Rotonda Grecia, como se indica en artículo 1.3.) que formen parte del Área de Concesión.
+>
+> Respuesta:
+>
+> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación y al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión. <!-- BL:2.4.6.1-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 118–119 -->
 
 ##### 2.4.6.2 DEL CÁLCULO DEL NIVEL DE SERVICIO DE LA CONCESIÓN
 
@@ -13043,7 +13110,7 @@ Se definen las siguientes variables: • NPSF = Nivel de Prestación del Servici
 
 A partir de los valores mensuales obtenidos para el Nivel de Servicio de la Concesión se determinará el Índice del Servicio Prestado (ISP) el cual será calculado trimestralmente de acuerdo a la siguiente ecuación: <!-- BL:2.4.6.5-i1 · vigente · Bases licitacion · pág. 414 -->
 
-**[c1]** \$ISP_t=\frac{1}{3}\sum_{j=1}^{3}NSC_j\$ (6) <!-- BL:2.4.6.5-i2 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 12 -->
+**[c1]** \$ISP_t=\frac{1}{3}\sum_{j=1}^{3}NSC_j\$ (6) <!-- BL:2.4.6.5-i2 · vigente · Circular aclaratoria N°1 (2016-09-15) ·  -->
 
 donde: ISP_t: Es el índice de servicio prestado en el trimestre “t” que corresponde a un número real comprendido entre cero (0) y uno (1), ambas cotas incluidas y redondeado al tercer decimal NSC_j: Es el Nivel de Servicio de la Concesión del mes “j” j: Es el sub índice que representa el mes del trimestre “t” <!-- BL:2.4.6.5-i3 · vigente · Bases licitacion · pág. 414 · limpio -->
 
@@ -13090,8 +13157,8 @@ Si el saldo del Fondo al Desempeño Operacional es menor que cero (0) durante do
 
 **Cambios en este artículo**
 
-- **[c1] Circular aclaratoria N°1 (2016-09-15), pág. 12 reemplazó el párrafo 2.** Texto anterior (Bases licitacion, pág. 414): «ISP_t = 1/3 ∑_{j=1}^{3} NSC_j (6)»
-  - *Instrucción de la circular:* «31\. En 2.4.6.5 “ÍNDICE DEL SERVICIO PRESTADO Y DESEMPEÑO OPERACIONAL”, se rectifica el artículo de la siguiente manera: Donde dice: \$ISP_t=\frac{1}{3}\sum_{j=1}^{3}NSC_j\$ (6)» <!-- BL:2.4.6.5-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 12 -->
+- **[c1] Circular aclaratoria N°1 (2016-09-15) corrigió el párrafo 2.** «ISP_t = 1/3 ∑_{j=1}^{3} NSC_j» → «\$ISP_t=\frac{1}{3}\sum_{j=1}^{3}NSC_j\$».
+  - *Instrucción de la circular:* «31\. En 2.4.6.5 “ÍNDICE DEL SERVICIO PRESTADO Y DESEMPEÑO OPERACIONAL”, se rectifica el artículo de la siguiente manera: Donde dice: \$ISP\_t=\frac{1}{3}\sum\_{j=1}^{3}NSC\_j\$ (6) Debe decir: \$ISP\_t=\frac{1}{3}\sum\_{j=1}^{3}NSC\_j\$ (6)» <!-- BL:2.4.6.5-ins1 · vigente · Circular aclaratoria N°1 (2016-09-15) · pág. 12 -->
 
 #### 2.4.7 ADMINISTRACIÓN
 
@@ -13411,44 +13478,6 @@ Eventos naturales • Dar aviso inmediato al Inspector Fiscal. • Si hay person
 | Corte de Puentes y Estructuras Afines | • Aislar el lugar del accidente (cortes de tránsito, desvíos, señalización, etc., coordinados con Carabineros). • Dar aviso inmediato al Inspector Fiscal de lo ocurrido y las medidas a implementar. • Asegurarse que Carabineros, Bomberos y/o el Servicio Médico de Urgencia que corresponda, haya(n) sido informado(s) del accidente. • Asegurarse que los accidentados hayan sido rescatados y trasladados a centros de atención médica. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa. |
 | Eventos naturales | • Dar aviso inmediato al Inspector Fiscal. • Si hay personas heridas, se procederá a darles atención de urgencia y enviarlas de inmediato al hospital, clínica o consultorio más cercano. • Se prohibirá el paso a personas no involucradas en las labores de salvamento al área afectada. • Si producto del evento ocurre un incendio o derrames, se procederá a aplicar los planes de contingencia detallados específicamente para estos riesgos. • Las oficinas deberán contar con un equipo de generación eléctrica y teléfono satelital o similar, debidamente instalados y operativos que permitan mantener el funcionamiento normal de las instalaciones del Inspector Fiscal en caso de suceder desastres naturales o similares. • Dar aviso a la gerencia del Concesionario y a los encargados de comunicaciones, quienes darán la información oficial a la prensa. |
 
-**Otros actos sobre este artículo**
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 118–119:** Respuesta:
->
-> Se mantiene lo establecido en el artículo 2.6.2 de las Bases de Licitación; con todo se hace presente y de conformidad a lo indicado en tercer párrafo de dicho artículo, que en la Tabla N°69, se establecen las contingencias y acciones mínimas a ser consideradas en el Plan de Medidas de Control de Accidentes durante la Etapa de Explotación. Sin perjuicio de lo anterior, remítase a lo establecido en el artículo 1.8.15 de las Bases de Licitación.
->
-> 489\. Artículo 2.2.2.2.6 En este artículo de las BALI se indica que la Sociedad Concesionaria deberá desarrollar los proyectos de ingeniería de detalle de las "Estructuras de conexión con la Línea 4 del Metro en las zonas indicadas en el Antecedente Referencial N°2 señalado en el artículo 1.4.3 de las presentes Bases de Licitación". Se solicita aclarar y confirmar que la única estructura a considerar es la de conexión peatonal Metro-Corredor de transporte público en Sector Plaza Egaña.
->
-> Respuesta:
->
-> Se confirma. Remítase a lo indicado en el Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes, en los términos indicados en el ORD. N°569 de 27 de abril de 2017, en particular el documento Memoria.
->
-> 490\. Artículo 1.3 En este artículo se indica que la Sociedad Concesionaria tiene la obligación de conservar y mantener durante todo el periodo de la concesión y de acuerdo a los Estándares Técnicos y Niveles de Servicios exigidos para el proyecto las obras nuevas y preexistentes en la faja fiscal. No obstante se exceptúan ciertos alcances entre los que figuran:
->
-> (a) "Calles locales y aceras de Américo Vespucio 1 Av. Ossa." Al respecto, solicitamos aclarar y especificar mediante planos aclaratorios las calles que denominan "locales", aclarando si corresponden a las calles aledañas o a la propias avenidas Américo Vespucio /Av. Ossa.
->
-> (b) "Corredor de Transporte Público. Se solicita se especifiquen qué elementos se incluyen dentro de este corredor, y por lo tanto, aclarar si la Sociedad Concesionaria no tendrá la obligación de conservar y mantener: 1 pista por sentido, pistas para ciclistas, paradores, cruces peatonales, señalización, demarcación, semaforización, drenaje, equipamiento, seguridad vial y saneamiento.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5.
->
-> 491\. Artículo 1.3 (c) Obras nuevas en relación a Metro S.A. Al respecto, se solicita aclarar quién será el encargado de conservar y mantener las obras nuevas a ejecutar en relación a Metro S.A.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado por Circular Aclaratoria N°5, en especial su último párrafo.
->
-> 492\. Artículo 1.3 (d) Paisajismo y Espacio Público. Al respecto, se solicita aclarar quién será el encargado de conservar y mantener todas las áreas verdes, jardines y espacios públicos (excluyendo edificios públicos Rotonda Grecia, como se indica en artículo 1.3.) que formen parte del Área de Concesión.
->
-> Respuesta:
->
-> Remítase a lo establecido en el artículo 1.3 de las Bases de Licitación y al Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión.
->
-> 493\. Artículo 1.12.7.2 En este artículo se define el mecanismo de cobertura de la que son objeto las medidas ambientales individualizadas en la Resolución de Calificación Ambiental ("RCA") del Estudio de Impacto Ambiental ("EIA") del Proyecto adicionales a las establecidas en las BALI y/o Antecedentes Referenciales. Se observa que las BALI y/o Antecedentes Referenciales definen de forma genérica la mayoría de medidas ambientales a considerar en cualquier proyecto de infraestructuras, por lo que se solicita aclarar cuáles son las medidas que podrían ser objeto de este mecanismo de cobertura, considerando en la aclaración lo siguiente:
->
-> (a) ¿Se refiere este artículo a las medidas de la RCA adicionales a las definidas en el EIA? <!-- BL:2.6.2-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 118–119 -->
-
 ### 2.7 DE LA SUSTENTABILIDAD DEL PROYECTO
 
 Durante las Etapas de Construcción y Explotación del proyecto, el Concesionario deberá asumir la responsabilidad de protección del medio ambiente como una variable más de su gestión, implementando las medidas necesarias que aseguren un exitoso manejo ambiental y territorial del proyecto. La Sociedad Concesionaria será solidariamente responsable con los subcontratistas para la aplicación y cumplimiento de la normativa ambiental vigente, y en especial de la Ley N°19.300, y del Reglamento del Sistema de Evaluación de Impacto Ambiental, y sus modificaciones. <!-- BL:2.7-i1 · vigente · Bases licitacion · pág. 436 · limpio -->
@@ -13645,6 +13674,8 @@ Será obligación de la Sociedad Concesionaria asegurar el cumplimiento de la Le
 >
 > 525\. Artículo 2.2.2.13 Sistemas de ventilación y Artículo 2.4.3.1.3 Componente 3: Sistema de Ventilación <!-- BL:2.7.1.9-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 127–128 · limpio -->
 
+> **Circular aclaratoria N°8 (2017-05-15), págs. 64–65:** 1\. Se da el caso de que los hallazgos arqueológicos adicionales no sólo suponen incrementos de inversión derivados de las necesarias medidas de mitigación, sino también incrementos en los plazos de ejecución del proyecto. Se solicita que tales incrementos de inversión y de plazo sean reconocidos por el MOP, dando lugar a los correspondientes incrementos en los plazos de ejecución del proyecto (porcentajes mínimos de las Declaraciones de Avance de Obras y plazo máximo para la Puesta en Servicio Provisoria de las obras) y del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones. <!-- AVO.D19.F0083 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 64–65 -->
+
 ##### 2.7.1.10 PAISAJE
 
 i) Medidas de compensación El Concesionario deberá desarrollar las obras de paisajismo indicadas en el artículo 2.2.2.11 de las presentes Bases de Licitación, debiendo mantener durante la Etapa de Construcción las áreas paisajísticas a su entero cargo, costo y responsabilidad. <!-- BL:2.7.1.10-i1 · vigente · Bases licitacion · pág. 444 -->
@@ -13836,6 +13867,44 @@ Los PGSEE deberán incluir una descripción del equipo profesional que tendrá c
 
 La Sociedad Concesionaria será responsable del cumplimiento de la normativa urbana territorial vigente. En el caso que, de conformidad a dicha normativa, sea necesario requerir la aprobación de los nudos o enlaces del proyecto, por aplicación de lo dispuesto en el artículo 7.1.1.3 de la Ordenanza del Plan Regulador Metropolitano de Santiago, la Sociedad Concesionaria efectuará todos los trámites necesarios para su aprobación, a su entero cargo, costo y responsabilidad. <!-- BL:2.7.4-i1 · vigente · Bases licitacion · pág. 455 -->
 
+**Otros actos sobre este artículo**
+
+> **Aclaración · Circular aclaratoria N°8 (2017-05-15), págs. 32–33:** b. En caso de corresponder al adjudicatario dicha tramitación, ¿qué sucede ante un eventual rechazo por parte del organismo sancionador? Respuesta:
+>
+> Con respecto a las letras a y b, remítase a lo establecido en el artículo 2.7.4 de las Bases de Licitación.
+>
+> 122\. De acuerdo al artículo 1.9.2.13 Planos de Área de Concesión, es el documento “Definición Área de Concesión para la Etapa de Explotación Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes” que forma parte del Antecedente Referencial n° 2 el que determina el Área de Concesión. La redacción del párrafo genera ciertas dudas sobre el alcance del área de concesión. Se ruega aclarar y/o reformular lo siguiente:
+>
+> a) ¿Forma parte de la franja central del eje Américo Vespucio y por tanto del Área de Concesión el Corredor de Transporte Público? b) ¿Forman parte los paraderos del Área de Concesión? c) ¿Forma la infraestructura correspondiente a Metro parte del Área de Concesión? Respuesta:
+>
+> Respecto a las letras a) y b), éstas no forman parte del Área de Concesión de conformidad a lo establecido en el artículo 1.3 de las Bases de Licitación, modificado mediante Circular Aclaratoria N°5 y a el Antecedente Referencial N°2 puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de 27 de abril de 2017, en especial a Definición Área de Concesión.
+>
+> Respecto a la letra c), la infraestructura correspondiente a Metro no forma parte del Área de Concesión.
+>
+> 123\. De acuerdo al artículo 1.7.3, la Sociedad Concesionaria deberá pagar \$11.500.000.000 del capital al momento de constitución de la sociedad concesionaria y en un plazo de 12 meses contados a partir de dicha constitución, deberá para el remanente. Considerando el largo proceso de ingeniería y evaluación ambiental del proyecto, se solicita que el momento del pago del capital remanente quede vinculado a la fecha de obtención de la RCA del proyecto.
+>
+> Respuesta:
+>
+> Remítase a la Rectificación N°4 de la Circular Aclaratoria N°5.
+>
+> 124\. Se solicita indicar si los ingresos mensuales recaudados IMi según se define en la fórmula de VPI, artículo 1.7.6.1, corresponden a ingresos devengados o percibidos. Eso considerando que la autopista al tener sistema de cobro free flow, los usuarios en su mayoría serán de postpago, por lo que el integro de los pejes y el devengo ocurren en momentos diferentes.
+>
+> Respuesta:
+>
+> De conformidad a lo indicado en la definición de IMi del artículo 1.7.6.1 de las Bases de Licitación, remítase a lo establecido en la letra e) del artículo 1.8.6.2 de las referidas Bases, conforme al cual cada ingreso debidamente desglosado debe convertirse en UF al día en que efectivamente lo percibió.
+>
+> 125\. Respecto al artículo 1.8.7 letra ii) Plan de Mantenimiento de la Infraestructura Preexistente, ¿Cuál será el nivel de exigencia con respecto al estándar de la avenida Ossa? Remítase a lo establecido en la letra ii) del artículo 1.8.7 de las Bases de Licitación, en cuanto el referido Plan de Mantenimiento debe asegurar las condiciones de operatividad y transitabilidad tanto vehicular como peatonal. Con todo téngase presente lo indicado en la definición N°16 del artículo 1.2.2 de las referidas Bases 126. En el artículo 1.8.7.1 Infraestructura común con otras vías concesionadas, se establece una obligación de permitir la construcción de nuevos accesos y conexiones con la obra concesionada por parte del MOP. Se solicita que se confirme que esta obligación solo existirá en el caso de que estos trabajos no generen coste alguno o pérdida de beneficio para la sociedad concesionaria.
+>
+> Respuesta:
+>
+> No se confirma.
+>
+> 127\. Respecto a las salidas/entradas contempladas, ¿se ha realizado algún análisis de capacidad de estas vías? Respuesta:
+>
+> Remítase a los Antecedentes Referenciales indicados en el artículo 1.4.3 de las Bases de Licitación y a lo dispuesto en el artículo 1.5 de las Bases de Licitación.
+>
+> 128\. Respecto al artículo 2.4.4.1 sobre la disponibilidad de la vía, se consulta ¿cómo afectará el cumplimiento de dicho indicador en caso de alteraciones del orden público? Respuesta: <!-- BL:2.7.4-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 32–33 -->
+
 ### 2.8 PLAN DE MONITOREO ESTRUCTURAL DURANTE LA ETAPA DE CONSTRUCCIÓN
 
 *Modificado por Circular aclaratoria N°3 (2016-12-12).*
@@ -13863,7 +13932,7 @@ El incumplimiento de los plazos o cualquiera de las obligaciones establecidas en
 - **[c5] Circular aclaratoria N°3 (2016-12-12), pág. 10 reemplazó el párrafo 4.** El texto anterior está en la instrucción de la circular.
 - **[c6] Circular aclaratoria N°3 (2016-12-12), pág. 10 reemplazó el párrafo 5.** El texto anterior está en la instrucción de la circular.
 - **[c7] Circular aclaratoria N°3 (2016-12-12), pág. 10 reemplazó el párrafo 6.** El texto anterior está en la instrucción de la circular.
-  - *Instrucción de la circular:* «16\. En 2.8 “PLAN DE MONITOREO ESTRUCTURAL DURANTE LA ETAPA DE CONSTRUCCIÓN”, se rectifica el artículo de la siguiente manera: • Se reemplaza el primer párrafo por el siguiente: • En el segundo párrafo donde dice: “…Monitoreo Estructural deberá considerar lo indicado en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Base de Licitación e…” “...Monitoreo Estructural deberá considerar lo establecido en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación e...” • En el segundo párrafo se reemplaza la segunda viñeta por la siguiente: “• Monitoreo de las vías de las Líneas 3 y 4 del Metro de Santiago, para lo cual, el Concesionario deberá formular una estrategia y procedimiento que sea acorde con los umbrales de deformación longitudinal relativa de la vía, establecidos en 1 mm por metro como máximo, así como el resto de los parámetros de Umbrales de Deformación de las Estructuras de Metro establecidos en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.” • En el segundo párrafo se adicionan como nuevas cuarta, quinta y sexta viñetas las siguientes: “• Los procedimientos de traspaso y análisis de la información, los protocolos de comunicación entre la Sociedad Concesionaria, el Inspector Fiscal y Metro S.A. y la instrumentación a utilizar. • Un sistema de registro de monitoreo en línea (on line), a través de plataformas web, que permitan el acceso en forma remota y permanente, tanto por parte del Inspector Fiscal, como de Metro S.A. • Planes de Contingencia en caso de ocurrir excedencia en las deformaciones registradas, que establezcan los ajustes a la ejecución de los túneles y trincheras, en materias de secuencias y/o métodos constructivos, teniendo en consideración las distintas medidas de seguridad y mitigación, señaladas en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.” • Se reemplaza el tercer párrafo por el siguiente: • Se adicionan como nuevos cuarto y quinto párrafos, los siguientes:» <!-- BL:2.8-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 9–10 -->
+  - *Instrucción de la circular:* «16\. En 2.8 “PLAN DE MONITOREO ESTRUCTURAL DURANTE LA ETAPA DE CONSTRUCCIÓN”, se rectifica el artículo de la siguiente manera: • Se reemplaza el primer párrafo por el siguiente: • En el segundo párrafo donde dice: “…Monitoreo Estructural deberá considerar lo indicado en el Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Base de Licitación e…” debe decir: “...Monitoreo Estructural deberá considerar lo establecido en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación e...” • En el segundo párrafo se reemplaza la segunda viñeta por la siguiente: “• Monitoreo de las vías de las Líneas 3 y 4 del Metro de Santiago, para lo cual, el Concesionario deberá formular una estrategia y procedimiento que sea acorde con los umbrales de deformación longitudinal relativa de la vía, establecidos en 1 mm por metro como máximo, así como el resto de los parámetros de Umbrales de Deformación de las Estructuras de Metro establecidos en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.” • En el segundo párrafo se adicionan como nuevas cuarta, quinta y sexta viñetas las siguientes: “• Los procedimientos de traspaso y análisis de la información, los protocolos de comunicación entre la Sociedad Concesionaria, el Inspector Fiscal y Metro S.A. y la instrumentación a utilizar. • Un sistema de registro de monitoreo en línea (on line), a través de plataformas web, que permitan el acceso en forma remota y permanente, tanto por parte del Inspector Fiscal, como de Metro S.A. • Planes de Contingencia en caso de ocurrir excedencia en las deformaciones registradas, que establezcan los ajustes a la ejecución de los túneles y trincheras, en materias de secuencias y/o métodos constructivos, teniendo en consideración las distintas medidas de seguridad y mitigación, señaladas en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las presentes Bases de Licitación.” • Se reemplaza el tercer párrafo por el siguiente: • Se adicionan como nuevos cuarto y quinto párrafos, los siguientes:» <!-- BL:2.8-ins1 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 9–10 -->
 
 **Otros actos sobre este artículo**
 
@@ -13883,21 +13952,7 @@ El incumplimiento de los plazos o cualquiera de las obligaciones establecidas en
 >
 > a. Velar por la correcta aplicación de los diseños de ingeniería en terreno. b. Supervisar la implementación del Plan de Monitoreo Estructural, indicado en el artículo 2.8 de las presentes Bases de Licitación. c. Verificar las características que se presenten de los suelos, según los avances en cada frente de trabajo. d. Planificar y validar los ajustes a la ejecución de los túneles y trincheras, en materias de secuencias o métodos constructivos, en función de las particularidades que se presenten en la obra y/o en los Planes de Contingencia considerados en el Plan de Monitoreo Estructural indicado en el artículo 2.8 de las presentes Bases de Licitación.
 >
-> El Equipo a cargo de la Supervisión de la Construcción de los Túneles, deberá desarrollar labores permanentes en terreno para velar por la correcta ejecución de las obras." <!-- AVO.D14.F0009 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 4–5 -->
-
-> **Aclaración · Circular aclaratoria N°8 (2017-05-15), pág. 157:** por Circular Aclaratoria N°5, en el sentido que uno de los conceptos por los cuales debe efectuarse un pago a Metro S.A., se encuentra la Corrección Geométricas de Vías durante la Etapa de Construcción. Además, remítase a lo establecido en el artículo 2.8 de las Bases de Licitación conforme al cual se considera un sistema de registro de monitoreo en línea (on line), a través de plataformas web, que permitan el acceso en forma remota y permanente, tanto por parte del Inspector Fiscal, como de Metro S.A., y al Antecedente Referencial N°2, puesto por el MOP en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017, en especial al punto 8 de la Memoria Técnica.
->
-> 619\. Apartado 2.2.2.5 Sistema de evacuación de emergencia En el apartado 2.2.2.5 se dice textualmente:
->
-> "En los túneles de las rampas, se deberá proyectar un pasillo de escape para los peatones bajo la calzada, con accesos cada 200 m. Estas galerías se conectan a la superficie mediante escapes ubicados cada 400 m uno de otro, salvo que en el Antecedente Referencial N°2 se señale algo distinto" En el la Memoria técnica del Antecedente referencial n°2, en el punto 8 Sistema de evacuación de Emergencia, pág 83, se dice textualmente:
->
-> "En los túneles de las rampas, se ha diseñado una galería de refugio para los peatones bajo la calzada, con accesos cada 200m. Estas galerías se conectan a la superficie mediante 2 escapes ubicados en los tercios de la extensión del ramal, y donde la distancia entre ellos debe ser a lo más de 400 m. El emplazamiento definitivo de estas conexiones a la superficie quedará sujeto a las disponibilidades que se pueda lograr en la superficie de la faja pública del sector propuesto."
->
-> Esto supone un total de 2salidas x 5 ramales = 10 Salidas de evacuación de emergencia El emplazamiento de las salidas de evacuación no está contemplado en la documentación referencial.N°2 "Estudio de Anteproyecto de Diseño Urbano y Territorial América Vespucio Oriente" Se pide aclarar:
->
-> Si se confirma la necesidad de disponer las salidas de evacuación de emergencia aunque no estén contempladas en el diseño de superficie de la Información Referencial Si la colocación de las salidas de evacuación de los ramales en zona no prevista en la documentación referencial se considerará que crea una mayor afectación a superficie, algo no permitido según el apartado 1.4.4 de las Bases de Licitación Respuesta:
->
-> De acuerdo a lo indicado en el artículo 2.2.2.5 y a lo indicado en la Memoria Técnica que forma parte del Antecedente Referencial N°2, puesto por el MOP a disposición de los Licitantes y Grupos Licitantes en los términos señalados en el ORD. N°569 de fecha 27 de abril de 2017, sí se debe disponer de las mencionadas salidas de evacuación. <!-- BL:2.8-a1 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 157 · limpio -->
+> El Equipo a cargo de la Supervisión de la Construcción de los Túneles, deberá desarrollar labores permanentes en terreno para velar por la correcta ejecución de las obras." <!-- AVO.D14.F0010 · vigente · Circular aclaratoria N°3 (2016-12-12) · págs. 4–5 -->
 
 > **Circular aclaratoria N°8 (2017-05-15), pág. 167:** 1\) Se requiere saber los requerimientos de instrumentación por parte del proyecto para el Metro a fin de comprobar las restricciones de deformación.
 >
@@ -13907,7 +13962,7 @@ El incumplimiento de los plazos o cualquiera de las obligaciones establecidas en
 >
 > 4\) Se solicita indicar las especificaciones de instrumentación requerida para la construcción.
 >
-> 5\) Se requiere mantener un sistema de instrumentación y monitoreo relacionado con Metro en la etapa de explotación, en caso que esta respuesta sea afirmativa, indicar por cuanto tiempo. <!-- AVO.D19.F0178 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 167 -->
+> 5\) Se requiere mantener un sistema de instrumentación y monitoreo relacionado con Metro en la etapa de explotación, en caso que esta respuesta sea afirmativa, indicar por cuanto tiempo. <!-- AVO.D19.F0180 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 167 -->
 
 > **Decreto adjudicacion N°126 (2017-11-15), págs. 30–31:** 25\. Conforme a lo señalado en el artículo 2.8 de las Bases de Licitación, el Concesionario deberá presentar al Inspector Fiscal para su aprobación y posterior implementación, a lo menos, 90 (noventa) días antes de iniciar la construcción de las obras, un Plan de Monitoreo Estructural para las obras en Etapa de Construcción. Dicho plan deberá establecer las actividades de control permanente de tensiones y deformaciones asociadas a los trabajos de ejecución de los túneles y trincheras, incluidos los ramales de conexión a superficie y conexión con otras concesiones, resguardando el cumplimiento de los Umbrales de Deformación de las Estructuras de Metro señalados en el artículo 2.8 antes citado y en la Memoria Técnica del Antecedente Referencial N°2 indicado en el artículo 1.4.3 de las Bases de Licitación.
 >
@@ -14584,7 +14639,7 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 >
 > 2\. En 5.1. "Documentos que se deben acompañar a la solicitud de inscripción", previamente modificado por la Circular Aclaratoria N°1, se rectifica el artículo de la siguiente forma: <!-- AVO.D05.F0002 · vigente · Precalificacion N°4 (2011-08-31) · págs. 1–2 · limpio -->
 
-> **Precalificacion N°4 (2011-08-31), págs. 2–5:** i. En la letra a) del Documento N°5 "Antecedentes Económicos y Financieros", donde dice:
+> **Precalificacion N°4 (2011-08-31), págs. 2–3:** i. En la letra a) del Documento N°5 "Antecedentes Económicos y Financieros", donde dice:
 >
 > "...los estados financieros, debidamente auditados, de sus socios directos. En todo caso, siempre las empresas de reciente formación (menos de tres años) deberán entregar además de sus estados financieros, los de sus socios directos."
 >
@@ -14594,7 +14649,11 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 >
 > ii. En la letra b) del Documento N°5 "Antecedentes Económicos y Financieros" donde dice:
 >
-> II.- COMUNÍQUESE a los interesados, a la Oficina de Partes de la DGOP y a los demás Servicios correspondientes.
+> "...que acrediten el patrimonio exigido a través de sus socios directos y los grupos interesados debe decir:
+>
+> “...que acrediten el patrimonio exigido a través de uno o más de sus socios y los grupos interesados, <!-- AVO.D05.F0008 · vigente · Precalificacion N°4 (2011-08-31) · págs. 2–3 · limpio -->
+
+> **Precalificacion N°4 (2011-08-31), págs. 3–5:** II.- COMUNÍQUESE a los interesados, a la Oficina de Partes de la DGOP y a los demás Servicios correspondientes.
 >
 > ANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE JORGE ALE YARAD Ingeniero Civil Industrial Director General de Obras Públicas Susana Cáceres Araya Abogado Depto. Fiscalización de Contratos DGOP Luis Varela Zabala Ing. Civil Depto. Fiscalización de Contratos - Constructora Nacional S.A. - Skanska Vespucio Oriente Limitada - Sociedad Anónima De Obras Y Servicios Copasa - Ferrovial Agroman S.A. - Skanska Infrastructure Development (Chile) S.A. - Consorcio 2B (Empresa Constructora Belfi S.A.y Besalco Concesiones S.A.). - Grupo Licitante Autopista Do Pacifico Impregilo-Tecsa-Fe Grande (Autopista Do Pacifico - Impregilo - Tecsa - Fe Grande). - Acciona Concesiones Vespucio Oriente (Acciona Infraestructuras S.A. Agencia Chile y Acciona Concesiones Chile S.A.). - Vespucio Oriente Express (Iridium Concesiones De Infraestructuras S.A., Concesiones Viarias Chile S.A., Hochtief PPP Solutions Chile Ltda. y Hochtief AG Agencia En Chile). - Archivo.
 >
@@ -14606,7 +14665,7 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 >
 > \|  |
 >
-> Cristian Melero Abaroa Coordinador de Concesiones de Obras Públicas (S) UNIDAD JURIDICA Mauricio Márquez González Jefe [ilegible] Desarrollo y Licitacion de Proyectos (S) Coordinacion de Concesiones <!-- AVO.D05.F0008 · vigente · Precalificacion N°4 (2011-08-31) · págs. 2–5 · limpio -->
+> Cristian Melero Abaroa Coordinador de Concesiones de Obras Públicas (S) UNIDAD JURIDICA Mauricio Márquez González Jefe [ilegible] Desarrollo y Licitacion de Proyectos (S) Coordinacion de Concesiones <!-- AVO.D05.F0010 · vigente · Precalificacion N°4 (2011-08-31) · págs. 3–5 · limpio -->
 
 > **Precalificacion N°5 (2011-10-26), págs. 1–4:** REPÚBLICA DE CHILE 331 REF.: Aprueba Circular Aclaratoria N°5 de las Bases de Precalificación del Registro Especial Internacional "Proyectos de Concesiones de Américo Vespucio Oriente".
 >
@@ -15171,7 +15230,9 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 >
 > “...los estados financieros, debidamente auditados, de sus socios directos. En todo caso, siempre las empresas de reciente formación (menos de tres años) deberán entregar además de sus estados financieros, los de sus socios directos.”
 >
-> establecido en el artículo 4.2 de las presentes Bases de Precalificación. En todo caso, siempre las empresas de reciente formación (menos de tres años) deberán entregar sus estados financieros.”
+> debe decir:
+>
+> “...los estados financieros, debidamente auditados, de uno o más de sus socios, de acuerdo a lo establecido en el artículo 4.2 de las presentes Bases de Precalificación. En todo caso, siempre las empresas de reciente formación (menos de tres años) deberán entregar sus estados financieros.”
 >
 > ii. En la letra b) del Documento N°5 “Antecedentes Económicos y Financieros” donde dice:
 >
@@ -15189,11 +15250,15 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 
 ### Obras, proyectos de ingeniería, construcción, obras nuevas o adicionales
 
+> **Circular aclaratoria N°8 (2017-05-15), pág. 165:** En lo relativo a los ramales de acceso/egreso:
+>
+> 01\) En páginas 223 - 224 de las BALI se muestra tabla con los Dm de inicio de los ramales, los ramales cercanos a Blest Gana y Los Orientales no coinciden con lo mostrado en Planos de Proyecto. Por favor, aclarar cuál es la última versión.
+>
+> 02\) Se solicita los trazados espaciales de los ramales. <!-- AVO.D19.F0176 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 165 -->
+
 > **Publicacion diario oficial N°42.024 (2017-11-15), pág. 11:** v) Ejecutar, reparar, conservar y explotar las obras descritas en los documentos que forman parte del Contrato de Concesión, en la forma, modo y plazos indicados en dichos documentos. <!-- AVO.D21.F0029 · vigente · Publicacion diario oficial N°42.024 (2017-11-15) · pág. 11 -->
 
-> **Decreto supremo N°107 (2023-06-20), págs. 1–3:** Decreto 107 MODIFICA, POR RAZONES DE INTERÉS PÚBLICO, LAS CARACTERÍSTICAS DE LAS OBRAS Y SERVICIOS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "CONCESIÓN AMÉRICO VESPUCIO ORIENTE, TRAMO AV. PRÍNCIPE DE GALES - LOS PRESIDENTES" MINISTERIO DE OBRAS PÚBLICAS Publicación: 29-SEP-2023 Promulgación: 20-JUN-2023 Versión: Única De: 29-SEP-2023 Url Corta: https://bcn.cl/3m6e5 MODIFICA, POR RAZONES DE INTERÉS PÚBLICO, LAS CARACTERÍSTICAS DE LAS OBRAS Y SERVICIOS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "CONCESIÓN AMÉRICO VESPUCIO ORIENTE, TRAMO AV. PRÍNCIPE DE GALES - LOS PRESIDENTES" Núm. 107.- Santiago, 20 de junio de 2023.
->
-> 6° Que durante el desarrollo de los proyectos de ingeniería de detalle del contrato de concesión, surgió, por una parte, la necesidad de compatibilizar las obras de AVO II con las obras del proyecto de AVO I, debido a los cambios implementados en las obras a ser finalmente ejecutadas como parte del proyecto de AVO I en la vialidad local en superficie, y por otra parte, la necesidad de abordar diversos requerimientos de entidades y organismos públicos, de manera de lograr que el proyecto de AVO II se inserte de una mejor forma en un sector de la ciudad altamente transitado. Para ello, el MOP ha estimado de interés público implementar las modificaciones que se describen en los considerandos 7° a 15° siguientes, toda vez que ellas permitirán mejorar los estándares técnicos del proyecto, además de lograr una inserción adecuada del contrato de concesión de acuerdo con las necesidades y requerimientos comunitarios en su área de influencia. <!-- AVO.D24.F0002 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 1–3 · limpio -->
+> **Decreto supremo N°107 (2023-06-20), pág. 1:** Decreto 107 MODIFICA, POR RAZONES DE INTERÉS PÚBLICO, LAS CARACTERÍSTICAS DE LAS OBRAS Y SERVICIOS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "CONCESIÓN AMÉRICO VESPUCIO ORIENTE, TRAMO AV. PRÍNCIPE DE GALES - LOS PRESIDENTES" MINISTERIO DE OBRAS PÚBLICAS Publicación: 29-SEP-2023 Promulgación: 20-JUN-2023 Versión: Única De: 29-SEP-2023 Url Corta: https://bcn.cl/3m6e5 MODIFICA, POR RAZONES DE INTERÉS PÚBLICO, LAS CARACTERÍSTICAS DE LAS OBRAS Y SERVICIOS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "CONCESIÓN AMÉRICO VESPUCIO ORIENTE, TRAMO AV. PRÍNCIPE DE GALES - LOS PRESIDENTES" Núm. 107.- Santiago, 20 de junio de 2023. <!-- AVO.D24.F0002 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 1 · limpio -->
 
 > **Decreto supremo N°107 (2023-06-20), págs. 3–4:** 7° Que el proyecto referencial del contrato de concesión AVO II dispuso en el eje Tobalaba, sector oriente, una conectividad de las obras subterráneas con la superficie (ramal de salida Tobalaba Oriente), cuyo objetivo sería conectar adecuadamente los flujos vehiculares de salida de las vías expresas, desde el sur, con los diferentes movimientos que requiriese su destino, ya fuere hacia el oriente o hacia cualquier otra dirección, utilizando un retorno a conectarse con la prolongación de la calle Sánchez Fontecilla que sería construida por la concesión AVO I. No obstante, durante la tramitación del Estudio de Impacto Ambiental de AVO I, se determinó la prescindencia de la expropiación que dicha concesión debía realizar al terreno donde se ubican instalaciones deportivas y educativas del Colegio Terranova (Lote 35), esencial para construir la prolongación de la calle Sánchez Fontecilla, resultando, entonces, en el consecuente desistimiento de construir dicha prolongación. El hecho de que no se ejecute la prolongación de la calle Sánchez Fontecilla señalada en el párrafo anterior por parte de AVO I, implicará que el ramal de salida Tobalaba Oriente de AVO II no resulte suficiente para solucionar los flujos y movimientos vehiculares previstos en dicho contrato de concesión para el sector, dado que los tiempos de viaje asociados a movimientos que no fueren hacia el oriente por Av. Tobalaba se verán afectados negativamente, debiendo los usuarios adoptar rutas por calles interiores y con mayores recorridos. Atendido lo señalado en los párrafos precedentes, con el fin de recuperar el estándar técnico asociado a los movimientos de los flujos vehiculares que utilicen el ramal de salida Tobalaba Oriente, el Inspector Fiscal comunicó a la Sociedad Concesionaria, mediante anotación en el Libro de Obras, folios N°000023 a N°000026, de fecha 30 de julio de 2019, la decisión del MOP de modificar los antecedentes referenciales del contrato de concesión, en el sentido de incorporar un nuevo ramal de salida (en adelante denominado Salida Tobalaba Conexión Norte), que permite recuperar los movimientos vehiculares, tanto hacia el norte como hacia el sur y el poniente, con la inclusión de un retorno en Av. Ossa, en las proximidades de Av. Bilbao, y además mantener el ramal de salida Tobalaba Oriente con los ajustes geométricos necesarios (en adelante denominado Salida Tobalaba Conexión Oriente).
 >
@@ -15207,21 +15272,29 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 >
 > Para efectos de lo anterior, y atendido el trabajo de coordinación realizado previamente por las partes, mediante el citado Oficio Ord. N°4952 el Inspector Fiscal adjuntó los respectivos presupuestos, y solicitó a la Sociedad Concesionaria ratificar expresamente su acuerdo con las modificaciones a las características de las obras y servicios del contrato de concesión informadas en su Oficio Ord. N°4952, en los términos, plazos, condiciones y valorizaciones que se señalan en el citado Oficio y en el "Modelo de Decreto Supremo que se dictará al efecto" adjunto a aquel. <!-- AVO.D24.F0023 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 8 · limpio -->
 
-> **Resolucion N°050 (2026-04-16), págs. 4–7:** 7º Que, atendida la nueva regulación implementada a través del Manual de Recomendaciones de Estándares Generales Básicos para Proyectos de Túneles Viales, y dada la necesidad de reducir los riesgos de infiltración de humedad en las obras viales subterráneas, el MOP ha estimado de interés público y urgencia disponer, a la brevedad: i) el desarrollo del proyecto de ingeniería definitiva denominado “PID Complemento Impermeabilización Túneles AVO II”; y ii) la ejecución, mantención, conservación, operación y explotación por todo el plazo de la concesión, de las obras que deriven del proyecto de ingeniería denominado “PID Complemento Impermeabilización Túneles AVO II”, las que en adelante se denominarán “Complemento Impermeabilización Túneles AVO II”.
+> **Resolucion N°050 (2026-04-16), págs. 4–5:** 7º Que, atendida la nueva regulación implementada a través del Manual de Recomendaciones de Estándares Generales Básicos para Proyectos de Túneles Viales, y dada la necesidad de reducir los riesgos de infiltración de humedad en las obras viales subterráneas, el MOP ha estimado de interés público y urgencia disponer, a la brevedad: i) el desarrollo del proyecto de ingeniería definitiva denominado “PID Complemento Impermeabilización Túneles AVO II”; y ii) la ejecución, mantención, conservación, operación y explotación por todo el plazo de la concesión, de las obras que deriven del proyecto de ingeniería denominado “PID Complemento Impermeabilización Túneles AVO II”, las que en adelante se denominarán “Complemento Impermeabilización Túneles AVO II”.
 >
-> Las razones de interés público y urgencia que fundan la modificación antes señalada dicen relación con la necesidad de mejorar el estándar técnico del proyecto aprobado, incorporando un sistema que asegure la estanqueidad total frente a infiltraciones, lo cual haría prácticamente improbable la presencia de goteras sobre las pistas de los túneles expresos y ramales, aumentando la seguridad de los usuarios al eliminar el escurrimiento y evitar pavimentos húmedos o resbaladizos. Asimismo, la urgencia de incorporar esta modificación radica en la necesidad de implementarla en el momento constructivo adecuado, evitando afectar la continuidad de las obras, ya que la impermeabilización del túnel debe realizarse entre las capas de sostenimiento y revestimiento, en un periodo idealmente no mayor de dos años desde colocada la primera capa, la cual se inició durante el mes de febrero de 2024.
->
-> 17º Que mediante Oficio Ord. N°8071, de fecha 10 de abril de 2026, el Inspector Fiscal informó al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, su opinión favorable respecto a la modificación informada en su Oficio Ord. N°8064, de fecha 9 de abril de 2026, en los términos, plazos, condiciones y valorizaciones allí señalados, los cuales fueron ratificados por la Sociedad Concesionaria mediante su Carta IF – AVO II – CONST – 26 – 4994, de fecha 10 de abril de 2026, y recomendó, en consecuencia, disponer su implementación en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento, atendidas las razones de interés público y urgencia expuestas en el citado Oficio Ord. N°8071, de fecha 10 de abril de 2026. <!-- AVO.D25.F0011 · vigente · Resolucion N°050 (2026-04-16) · págs. 4–7 · limpio -->
+> Las razones de interés público y urgencia que fundan la modificación antes señalada dicen relación con la necesidad de mejorar el estándar técnico del proyecto aprobado, incorporando un sistema que asegure la estanqueidad total frente a infiltraciones, lo cual haría prácticamente improbable la presencia de goteras sobre las pistas de los túneles expresos y ramales, aumentando la seguridad de los usuarios al eliminar el escurrimiento y evitar pavimentos húmedos o resbaladizos. Asimismo, la urgencia de incorporar esta modificación radica en la necesidad de implementarla en el momento constructivo adecuado, evitando afectar la continuidad de las obras, ya que la impermeabilización del túnel debe realizarse entre las capas de sostenimiento y revestimiento, en un periodo idealmente no mayor de dos años desde colocada la primera capa, la cual se inició durante el mes de febrero de 2024. <!-- AVO.D25.F0011 · vigente · Resolucion N°050 (2026-04-16) · págs. 4–5 -->
 
-> **Resolucion N°050 (2026-04-16), pág. 7:** 18º Que mediante Oficio Ord. N°00037, de fecha 13 de abril de 2026, la Jefa de la División de Construcción (S) de la Dirección General de Concesiones de Obras Públicas, luego de ponderar los antecedentes y presupuestos, dando su visto bueno a ellos, solicitó al Director General de Concesiones de Obras Públicas (S) que, de manera excepcional, disponga la modificación de las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su Oficio Ord. N°8064, de fecha 9 de abril de 2026, dictando al efecto la Resolución correspondiente en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento. Lo anterior, atendidas las razones de interés público y urgencia señaladas por el Inspector Fiscal en su Oficio Ord. N°8071, de fecha 10 de abril de 2026. <!-- AVO.D25.F0022 · vigente · Resolucion N°050 (2026-04-16) · pág. 7 · limpio -->
+> **Resolucion N°050 (2026-04-16), pág. 7:** 16º Que mediante Carta IF – AVO II – CONST – 26 – 4994, de fecha 10 de abril de 2026, la Sociedad Concesionaria manifestó expresamente su acuerdo con la modificación a las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su Oficio Ord. N°8064, de fecha 9 de abril de 2026, en las condiciones y términos informados en el "Modelo de Resolución que se dictará al efecto" que se adjuntó al citado Oficio, y ratificó que no existen perjuicios adicionales directos, distintos de las valorizaciones que expresamente se indican en el referido Modelo de Resolución, que deban ser indemnizados por el MOP, y que, por tanto, en el convenio que al efecto suscribirán las partes, que establezca las modalidades de compensación por concepto de las valorizaciones indicadas en el "Modelo de Resolución que se dictará al efecto" antes señalado, la Sociedad Concesionaria renunciará expresamente a cualquier derecho o acción directa que pudiera haberle correspondido en relación exclusiva con las modificaciones informadas por el Inspector Fiscal en su Oficio Ord. N°8064.
+>
+> 17º Que mediante Oficio Ord. N°8071, de fecha 10 de abril de 2026, el Inspector Fiscal informó al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, su opinión favorable respecto a la modificación informada en su Oficio Ord. N°8064, de fecha 9 de abril de 2026, en los términos, plazos, condiciones y valorizaciones allí señalados, los cuales fueron ratificados por la Sociedad Concesionaria mediante su Carta IF – AVO II – CONST – 26 – 4994, de fecha 10 de abril de 2026, y recomendó, en consecuencia, disponer su implementación en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento, atendidas las razones de interés público y urgencia expuestas en el citado Oficio Ord. N°8071, de fecha 10 de abril de 2026. <!-- AVO.D25.F0020 · vigente · Resolucion N°050 (2026-04-16) · pág. 7 · limpio -->
+
+> **Resolucion N°050 (2026-04-16), págs. 7–8:** 18º Que mediante Oficio Ord. N°00037, de fecha 13 de abril de 2026, la Jefa de la División de Construcción (S) de la Dirección General de Concesiones de Obras Públicas, luego de ponderar los antecedentes y presupuestos, dando su visto bueno a ellos, solicitó al Director General de Concesiones de Obras Públicas (S) que, de manera excepcional, disponga la modificación de las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su Oficio Ord. N°8064, de fecha 9 de abril de 2026, dictando al efecto la Resolución correspondiente en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento. Lo anterior, atendidas las razones de interés público y urgencia señaladas por el Inspector Fiscal en su Oficio Ord. N°8071, de fecha 10 de abril de 2026.
+>
+> 1\. MODIFÍCANSE, por razones de interés público y urgencia, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", en el sentido que Sociedad Concesionaria Américo Vespucio Oriente II S.A. deberá desarrollar el proyecto de ingeniería definitiva denominado "PID Complemento Impermeabilización Túneles AVO II", de acuerdo a los Términos de Referencia adjuntos al Oficio Ord. N°8064, de fecha 9 de abril de 2026, del Inspector Fiscal, los que se entienden forman parte integrante de la presente Resolución.
+>
+> 1.1 El desarrollo del "PID Complemento Impermeabilización Túneles AVO II" materia del presente N°1, deberá cumplir con la normativa, estándares de calidad y requisitos exigidos en la presente Resolución, en los Términos de Referencia adjuntos al Oficio Ord. N°8064 del Inspector Fiscal, en las Bases de Licitación y demás instrumentos que forman parte del contrato de concesión, según corresponda. Asimismo, el "PID Complemento Impermeabilización Túneles AVO II" sólo se entenderá terminado, para todos los efectos legales y contractuales a que hubiere lugar, una vez que el Inspector Fiscal lo apruebe de conformidad a lo señalado en la presente Resolución. <!-- AVO.D25.F0022 · vigente · Resolucion N°050 (2026-04-16) · págs. 7–8 · limpio -->
+
+> **Publicacion diario oficial N°149 (2026-05-05), pág. 6:** 1.1 El desarrollo del "PID Complemento Impermeabilización Túneles AVO II" materia del presente N°1, deberá cumplir con la normativa, estándares de calidad y requisitos exigidos en el presente decreto supremo, en los Términos de Referencia adjuntos al oficio Ord. N°8064 del Inspector Fiscal, en las Bases de Licitación y demás instrumentos que forman parte del contrato de concesión, según corresponda. Asimismo, el "PID Complemento Impermeabilización Túneles AVO II" sólo se entenderá terminado, para todos los efectos legales y contractuales a que hubiere lugar, una vez que el Inspector Fiscal lo apruebe de conformidad a lo señalado en el presente decreto supremo. 1.2 La garantía de construcción vigente, cuyas boletas obran en poder del MOP, servirán para caucionar el fiel cumplimiento de todas y cada una de las obligaciones que asume la Sociedad Concesionaria en relación al desarrollo del "PID Complemento Impermeabilización Túneles AVO II" materia del presente N°1. <!-- AVO.D26.F0028 · vigente · Publicacion diario oficial N°149 (2026-05-05) · pág. 6 · limpio -->
 
 ### Plazos, puestas en servicio, extinción, inicio y término de la concesión
 
-> **Circular aclaratoria N°8 (2017-05-15), págs. 46–65:** 2\. En el caso de se produzcan demoras causadas por la interposición de recursos administrativos y/o judiciales por parte de terceros, ya sea en contra del Proyecto mismo o de alguna de sus autorizaciones, y que no sean imputables a la Sociedad Concesionaria, se solicita, por favor:
+> **Circular aclaratoria N°8 (2017-05-15), págs. 46–62:** 2\. En el caso de se produzcan demoras causadas por la interposición de recursos administrativos y/o judiciales por parte de terceros, ya sea en contra del Proyecto mismo o de alguna de sus autorizaciones, y que no sean imputables a la Sociedad Concesionaria, se solicita, por favor:
 >
 > i. Confirmación de que tales incrementos de plazo serían reconocidos por el MOP, dando lugar al correspondiente aumento de los plazos de construcción (tanto de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras como de los plazos máximos para cumplir con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones.
 >
-> 1\. Se da el caso de que los hallazgos arqueológicos adicionales no sólo suponen incrementos de inversión derivados de las necesarias medidas de mitigación, sino también incrementos en los plazos de ejecución del proyecto. Se solicita que tales incrementos de inversión y de plazo sean reconocidos por el MOP, dando lugar a los correspondientes incrementos en los plazos de ejecución del proyecto (porcentajes mínimos de las Declaraciones de Avance de Obras y plazo máximo para la Puesta en Servicio Provisoria de las obras) y del Plazo Máximo de la Concesión y a la compensación de los costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones. <!-- AVO.D19.F0044 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 46–65 -->
+> 1\. Confirmación de que la fecha de comienzo del plazo máximo de 6 meses se refiere a la fecha de la publicación del Decreto Supremo de Adjudicación. <!-- AVO.D19.F0044 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 46–62 -->
 
 > **Resolucion N°050 (2026-04-16), págs. 5–8:** 8º Que, junto con lo anterior, producto de la ejecución de la obra denominada "Complemento Impermeabilización Túneles AVO II", es necesario ampliar el plazo máximo para la presentación de las declaraciones de avance de las obras del 40%, 60% y 80% y la autorización de la Puesta en Servicio Provisoria de las Obras, lo que se justifica por el desarrollo de los proyectos de ingeniería de detalle y las mayores obras que se realizarán en los túneles de AVO II.
 >
@@ -15269,21 +15342,50 @@ N° de Proceso 990 979 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obr
 >
 > b) el incremento en los plazos de ejecución del proyecto (tanto de los plazos máximos para la presentación de los Proyectos Viales, como de los plazos máximos para cumplir con los porcentajes mínimos de las Declaraciones de Avance de Obras y con la Puesta en Servicio Provisoria), del Plazo Máximo de la Concesión; y c) el resto de costes (financieros, generales, o de otro tipo) directamente asociados a dichas variaciones.
 >
-> i. Ser indemnizado mediante revisión del Contrato de Concesión en la medida que permita compensar adecuadamente al Concesionario; <!-- AVO.D19.F0061 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 53–143 -->
-
-> **Decreto supremo N°107 (2023-06-20), pág. 7:** 16° Que para efectos de formalizar lo señalado en los considerandos precedentes, una vez definidos los aspectos técnicos y económicos respecto a la materia, mediante Oficio Ord. N°4950, de fecha 7 de marzo de 2023, el Inspector Fiscal informó al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, que: (i) el presupuesto que tuvo en consideración la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social al emitir su informe adjunto al Oficio Ord. N°050/111, de fecha 11 de mayo de 2016, que contiene el análisis del proyecto "Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes", se incrementaría en un 3,64% al incorporar las modificaciones descritas en los considerandos 7° a 15° del presente decreto supremo, por lo que se cumple con mantener la rentabilidad social requerida y con lo dispuesto en el N°2 del Oficio Circular N°12, de fecha 5 de julio de 2022, del Ministro de Hacienda; y (ii) la ejecución de las obras descritas en los considerandos 7° a 15° del presente decreto supremo deberá ser realizada en conjunto con las restantes obras del contrato de concesión en forma integrada, lo cual impacta en los plazos de construcción originalmente previstos para las obras contempladas en las Bases de Licitación, conforme se detalla en la minuta adjunta al citado Oficio Ord. N°4950. <!-- AVO.D24.F0021 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 7 · limpio -->
-
-### Expropiaciones, terrenos, faja fiscal
-
-> **Circular aclaratoria N°8 (2017-05-15), pág. 66:** 1\. Se indica que, "para las calzadas expresas, el trazado subterráneo se emplaza principalmente por la faja pública actualmente disponible, en forma independiente a que el ancho dispuesto en el PRMS no esté totalmente consolidado".
+> 3\) En alternativa al punto 2), fijar un importe máximo (en UF) de los costos asociados a la Modificación de Canales (por ejemplo 50.000 UF) y a la Modificación o Constitución de Servidumbres (por ejemplo UF50.000), superados los cuales, los cotos adicionales deberán ser reembolsados por el MOP al Concesionario adentro de los 30 días de la fecha en que el inspector fiscal apruebe la conecta ejecución de la Modificación de Canales o de la Modificación o Constitución de Servidumbres correspondientes.
 >
-> Se solicita confirmar que, en caso de necesidad de expropiación adicional a la contemplada en la información referencial, cualquier sobrecoste derivado de dicha expropiación será reembolsado al Concesionario. <!-- AVO.D19.F0085 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 66 -->
+> i. Ser indemnizado mediante revisión del Contrato de Concesión en la medida que permita compensar adecuadamente al Concesionario; <!-- AVO.D19.F0061 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 53–143 -->
 
 ### Otro contenido sustantivo que no cabe en los temas anteriores
 
 > **Circular aclaratoria N°8 (2017-05-15), pág. 52:** 1\. ¿Se ha de enviar a todos los usuarios o solamente a los usuarios que lo soliciten? <!-- AVO.D19.F0058 · vigente · Circular aclaratoria N°8 (2017-05-15) · pág. 52 -->
 
+> **Compradores bases, pág. 1:** Dirección General de Concesiones Ministerio de Obras Públicas Gobierno de Chile N° EMPRESAS AVO 2 1 Cintra Infraestructure SE 2 Vinci Hyways 3 Concesiones Viarias Chile S.A.
+>
+> 4 Salini - Impregilo SPA Agencia en Chile 5 OHL Concesiones S.A.
+>
+> 6 China Harbour Engineering Company LTD.
+>
+> 7 Sacyr Concesiones Chile SPA 8 Acciona Concesiones Cile Limitada 9 Grupo Costanera S.P.A 10 Astaldi SPA <!-- AVO.D20.F0001 · vigente · Compradores bases · pág. 1 · limpio -->
+
+*Tabla de la pág. 1 — tabla transcrita con visión (Compradores bases, pág. 1)* <!-- TABLA:AVO.D20.p0001.1 · tabla -->
+
+| N° | EMPRESAS / AVO 2 |
+|---|---|
+| 1 | Cintra Infraestructure SE |
+| 2 | Vinci Hyways |
+| 3 | Concesiones Viarias Chile S.A. |
+| 4 | Salini - Impregilo SPA Agencia en Chile |
+| 5 | OHL Concesiones S.A. |
+| 6 | China Harbour Engineering Company LTD. |
+| 7 | Sacyr Concesiones Chile SPA |
+| 8 | Acciona Concesiones Cile Limitada |
+| 9 | Grupo Costanera S.P.A |
+| 10 | Astaldi SPA |
+
 > **Decreto supremo N°107 (2023-06-20), págs. 4–5:** 10° Que en otro orden de consideraciones, en atención a que los cuatro municipios que se ubican en la traza del proyecto (La Reina, Ñuñoa, Peñalolén y Macul) presentaron consultas respecto al desarrollo e inserción del proyecto definitivo en sus comunas, especialmente para el desarrollo de las obras superficiales en el eje Av. Américo Vespucio / Av. Ossa, las partes involucradas realizaron reuniones y mesas técnicas de coordinación, con el objeto de definir los requerimientos que son de interés para los municipios y la comunidad. A partir de dichas reuniones y mesas de trabajo, el Ministerio de Obras Públicas asumió una serie de compromisos para atender los planteamientos de cada uno de los municipios, los cuales quedaron reflejados en Protocolos de Acuerdo suscritos, con fechas 12 y 24 de julio de 2019, por la Dirección General de Concesiones de Obras Públicas y, respectivamente, la I. Municipalidad de Macul, la I. Municipalidad de La Reina, la I. Municipalidad de Ñuñoa y la I. Municipalidad de Peñalolén. Lo anterior, tuvo por objeto definir los requerimientos de obras de carácter territorial en cada una de las comunas antes señaladas y, a su vez, reducir las posibilidades de futuras controversias al momento de revisión por parte de los municipios durante la tramitación ambiental del proyecto. Dentro de los compromisos contemplados en los Protocolos de Acuerdo referidos en el párrafo precedente, y en lo que respecta exclusivamente para efectos del presente acto administrativo, se encuentran los siguientes: <!-- AVO.D24.F0014 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 4–5 -->
+
+> **Resolucion N°050 (2026-04-16), pág. 5:** 11º Que, en el contexto de las modificaciones señaladas en los considerandos precedentes, mediante Oficio Ord. (E) N°008, de fecha 9 de marzo de 2026, el Jefe de la División de Estudios y Análisis Financiero de la Dirección General de Concesiones de Obras Públicas envió al Jefe de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia, para su revisión y pronunciamiento, el Informe de Pre Inversión con los antecedentes necesarios para que dicho organismo evaluara la admisibilidad y pertinencia de las obras denominadas "Complemento Impermeabilización Túneles AVO II".
+>
+> 12º Que, mediante Oficio Ord. SES N°606/2026, de fecha 7 de abril de 2026, el Jefe de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia envió el análisis y pronunciamiento de la evaluación social de las obras detalladas en el Oficio señalado en el considerando precedente. En dicho análisis se concluye que el proyecto cumple con la rentabilidad mínima exigida en el largo plazo por el Sistema Nacional de Inversiones. <!-- AVO.D25.F0015 · vigente · Resolucion N°050 (2026-04-16) · pág. 5 · limpio -->
+
+> **Resolucion N°050 (2026-04-16), págs. 16–17:** 13\. ESTABLÉCESE que el Ministerio de Obras Públicas deberá dictar un Decreto Supremo que contenga las modificaciones a las características de las obras y servicios materia de la presente Resolución, dentro del plazo de 30 días contado desde la fecha de la total tramitación de la presente Resolución. En dicho Decreto Supremo se deberá consignar que el plazo máximo que dispondrán las partes para suscribir un convenio que establezca las modalidades de compensación que correspondan, será de 9 meses contado desde la fecha de la publicación en el Diario Oficial de dicho Decreto Supremo. Las controversias que se susciten entre el Concesionario y el Ministerio de Obras Públicas acerca de las modalidades de dicha compensación se resolverán en conformidad a lo señalado en el artículo 36° y 36º Bis de la Ley de Concesiones de Obras Públicas.
+>
+> 14\. DENTRO DEL PLAZO de 10 días hábiles contados desde la total tramitación de la presente Resolución, tres transcripciones de ésta serán suscritas ante notario por “Sociedad Concesionaria Américo Vespucio Oriente II S.A.” en señal de aceptación de su contenido, debiendo protocolizar ante el mismo uno de los ejemplares. Dentro de los cinco días hábiles siguientes, dos de las transcripciones debidamente suscritas deberán entregarse, una en la Oficina de Partes de la Dirección General de Concesiones de Obras Públicas y otra en la Fiscalía del Ministerio de Obras Públicas, ambas con una copia autorizada de la protocolización efectuada. Para acreditar la personería de quien suscriba las transcripciones en representación de la Sociedad Concesionaria, deberá adjuntar copia autorizada de la escritura pública en que conste dicho poder, con una vigencia no superior a tres meses.
+>
+> 15\. COMUNÍQUESE la presente Resolución a "Sociedad Concesionaria Américo Vespucio Oriente II S.A.", a la División de Construcción de la Dirección General de Concesiones, al Inspector Fiscal y demás servicios que corresponda.
+>
+> ANÓTESE Y COMUNÍQUESE JUAN EDUARDO CHACKIEL TORRES - Director General de Concesiones de Obras Públicas (S) REPUBLICA DE CHILE MINISTRO MINISTERIO DE HACIENDA Vº Bº Ministro de Hacienda Vº Bº Ministro de Obras Públicas Martín Arrau García-Huidobro Ministro de Obras Públicas DIRECCION DE PRESUPUESTOS DIRECTOR MINISTERIO DE HACIENDA MINISTERIO DE HACIENDA REPUBLICA DE CHILE MINISTERIO DE HACIENDA M.O.P. VISADO FISCAL MOP LEGAL VISADO FISCALIA DIRECCION DE PRESUPUESTOS DEPTO DE FINANZAS Y EMP. PUB. MINISTERIO DE HACIENDA DIRECCION DE PRESUPUESTOS SECTOR PASIVOS CONTINGENTES Y CONCESIONES MINISTERIO DE HACIENDA Vº Bº JURIDICO <!-- AVO.D25.F0037 · vigente · Resolucion N°050 (2026-04-16) · págs. 16–17 · limpio -->
 
 ## Formalidades de los actos
 
@@ -15475,7 +15577,9 @@ TOMO RAZON POR ORDEN DEL CONTRALOR GENERAL DE LA REPUBLICA 15 MAYO 2012 JEFE DIV
 
 \- Que, por lo tanto y con el objeto de materializar lo señalado, se requiere convocar un nuevo período para la recepción de solicitudes de inscripción en Registro Especial Internacional “Proyectos de Concesiones de Américo Vespucio Oriente”, dadas además las facultades legales, reglamentarias y administrativas.
 
-\- Que, para efectos de lo anterior, debe aprobarse la Circular Aclaratoria N°6 mediante la cual se introduce la correspondiente rectificación a las Bases de Precalificación del Registro -- RESUELVO: DGOP N°87 TRAMITADA 16 MAY 2012 OFICINA DE PARTES DIREC. GRAL. DE OBRAS PUBLICAS <!-- AVO.D07.F0002 · vigente · Precalificacion N°6 (2012-05-11) · págs. 1–3 · limpio -->
+\- Que, para efectos de lo anterior, debe aprobarse la Circular Aclaratoria N°6 mediante la cual se introduce la correspondiente rectificación a las Bases de Precalificación del Registro Especial Internacional “Proyectos de Concesiones de Américo Vespucio Oriente”.
+
+\-- RESUELVO: DGOP N°87 TRAMITADA 16 MAY 2012 OFICINA DE PARTES DIREC. GRAL. DE OBRAS PUBLICAS <!-- AVO.D07.F0002 · vigente · Precalificacion N°6 (2012-05-11) · págs. 1–3 · limpio -->
 
 </details>
 
@@ -15509,7 +15613,7 @@ CONSIDERANDO:
 
 \- Que, no obstante encontrarse abierto el periodo para la recepción de solicitudes de inscripción en dicho Registro, se ha advertido la necesidad de contar con un mayor número de precalificados a objeto de asegurar una mejor competencia durante la licitación del proyecto, requiriéndose por lo tanto, ampliar el periodo de recepción de solicitudes de inscripción, dadas además las facultades legales, reglamentarias y administrativas.
 
-\- Que, para efectos de lo anterior, debe aprobarse la Circular Aclaratoria N°8 mediante la cual se introduce la correspondiente rectificación a las Bases de Precalificación del Registro Especial <!-- AVO.D09.F0003 · vigente · Precalificacion N°8 (2013-01-30) · pág. 2 · limpio -->
+\- Que, para efectos de lo anterior, debe aprobarse la Circular Aclaratoria N°8 mediante la cual se introduce la correspondiente rectificación a las Bases de Precalificación del Registro Especial Internacional “Proyectos de Concesiones de Américo Vespucio Oriente”. <!-- AVO.D09.F0003 · vigente · Precalificacion N°8 (2013-01-30) · pág. 2 · limpio -->
 
 </details>
 
@@ -15677,13 +15781,7 @@ RESUELVO:
 
 D.G.O.P. N°193 / TRAMITADA 30 DIC 2016 OFICINA DE PARTES DIREC. GRAL. DE OBRAS PUBLICAS I. APRUÉBASE la Circular Aclaratoria N°3 de las Bases de Licitación de la obra pública fiscal denominada “Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”, a ejecutar por el sistema de concesiones, cuyo texto es el siguiente:
 
-A. BASES ADMINISTRATIVAS Tabla N°2 “Antecedentes Referenciales” por la siguiente:
-
-Tabla N°2: Antecedentes Referenciales Nº Descripción Detalle Autor 1 Antecedentes Ingeniería Básica - Topografía - Mecánica de Suelos - Antecedentes de Demanda - Diagnóstico Territorial - Catastros (Servicio y Pavimentos) AMEC Cade Ingenieros Consultores Ltda. 2 Solución de Ingeniería Proyecto “Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”. - Memoria Técnica - Planos del Proyecto - Anexos - Definición Área de Concesión MOP
-
-\|  | - Estudio Diseño Urbano Territorial | Mario Pérez de Arce
-
-II. COMUNÍQUESE a los Licitantes y/o Grupos Licitantes, a la Oficina de Partes de la Dirección General de Obras Públicas y a los demás Servicios que corresponda.
+A. BASES ADMINISTRATIVAS II. COMUNÍQUESE a los Licitantes y/o Grupos Licitantes, a la Oficina de Partes de la Dirección General de Obras Públicas y a los demás Servicios que corresponda.
 
 ANÓTESE, TÓMESE RAZÓN Y COMUNÍQUESE JUAN MANUEL SÁNCHEZ MEDIOLI Director General de Obras Públicas MINISTERIO DE OBRAS PÚBLICAS ANDRÉS PARDO ÁLVAREZ Jefe División General de Obras Públicas Dirección General de Obras Públicas CONTRALORIA GENERAL TOMA DE RAZON NUEVA RECEPCION Con Oficio Nº DEPART. JURIDICO DEP. T. R. Y REGISTRO DEPART. CONTABIL. SUB. DEP. C. CENTRAL SUB. DEP. E. CUENTAS SUB. DEP. C. P. Y BIENES NAC. DEPART. AUDITORIA DEPART. V. O. P., U y T. SUB. DEP. MUNICIP.
 
@@ -15949,11 +16047,7 @@ RESUELVO (EXENTO):
 
 D.G.O.P. N°1795 / TRAMITADA 15 MAY 2017 OFICINA DE PARTES DIREC. GRAL. DE OBRAS PUBLICAS I. APRUÉBASE la Circular Aclaratoria N°8 de las Bases de Licitación de la obra pública fiscal denominada “Concesión Américo Vespucio Oriente, Tramo Av. Príncipe de Gales – Los Presidentes”, a ejecutar por el sistema de concesiones, cuyo texto es el siguiente:
 
-Respuesta:
-
 1\) Se mantiene lo dispuesto en las Bases de Licitación.
-
-1\. La licitación de la obra pública fiscal "Concesión América Vespucio Oriente, Tramo Av. Príncipe de Gales - Los Presidentes" (en adelante indistintamente denominada la "Concesión AVO II") (la "Licitación");
 
 II. COMUNÍQUESE a los Licitantes y/o Grupos Licitantes, a la Oficina de Partes de la Dirección General de Obras Públicas y a los demás Servicios que corresponda.
 
@@ -15966,18 +16060,6 @@ REFRENDACION REF. POR \$ \_\_\_\_\_\_\_\_\_\_ IMPUTAC. \_\_\_\_\_\_\_\_\_\_ ANOT
 \|  |
 
 EDUARDO ABEDRAPO BUSTOS Coordinador de Concesiones de Obras Públicas JAVIER SOTO MUÑOZ Jefe División Jurídica (S) Coordinación de Concesiones de Obras Públicas RODRIGO URZUA ÁLVAREZ Jefe División de Desarrollo y Licitación de Proyectos Coordinación de Concesiones de Obras Públicas N° de Proceso 10906391 <!-- AVO.D19.F0001 · vigente · Circular aclaratoria N°8 (2017-05-15) · págs. 1–182 · limpio -->
-
-</details>
-
-<details><summary>Compradores bases, pág. 1</summary>
-
-Dirección General de Concesiones Ministerio de Obras Públicas Gobierno de Chile N° EMPRESAS AVO 2 1 Cintra Infraestructure SE 2 Vinci Hyways 3 Concesiones Viarias Chile S.A.
-
-4 Salini - Impregilo SPA Agencia en Chile 5 OHL Concesiones S.A.
-
-6 China Harbour Engineering Company LTD.
-
-7 Sacyr Concesiones Chile SPA 8 Acciona Concesiones Cile Limitada 9 Grupo Costanera S.P.A 10 Astaldi SPA <!-- AVO.D20.F0001 · vigente · Compradores bases · pág. 1 · limpio -->
 
 </details>
 
@@ -16049,7 +16131,7 @@ REPÚBLICA DE CHILE MINISTERIO DE OBRAS PÚBLICAS DIRECCIÓN GENERAL DE OBRAS P�
 
 </details>
 
-<details><summary>Decreto supremo N°107 (2023-06-20), págs. 1–9</summary>
+<details><summary>Decreto supremo N°107 (2023-06-20), págs. 1–20</summary>
 
 años Nacional de Chile / BCN Vistos:
 
@@ -16077,15 +16159,11 @@ años Nacional de Chile / BCN Vistos:
 
 Considerando:
 
-1° Que de conformidad con lo establecido en el artículo 2 de la ley N°21.044 de 2017, desde la fecha de inicio de las funciones de la Dirección General de Concesiones de Obras Públicas fijada en el DFL MOP N°7 de 2018, ésta asumió la totalidad de las competencias, funciones y atribuciones que desempeñaba la Dirección General de Obras Públicas, por sí y a través de la Coordinación de Concesiones de Obras Públicas, dispuestas en el DFL MOP N°850 de 1997, Ley Orgánica del Ministerio de Obras Públicas, relacionadas con la Ley de Concesiones de Obras Públicas, y por tanto, está encargada especialmente de continuar la gestión de los contratos de estudios, asesorías y concesión a través de sus etapas de proyecto, construcción y explotación, respecto de todos los contratos que, hasta la fecha de entrada en vigor de esa ley, la Dirección General de Obras Públicas tenía a su cargo.
+18° Que mediante Carta IF - AVO II - CONST - 23 - 2284, de fecha 15 de marzo de 2023, la Sociedad Concesionaria ratificó expresamente su acuerdo con las modificaciones informadas por el Inspector Fiscal en su Oficio Ord. N°4952, en los términos, plazos y condiciones que allí se indican.
 
-18° Que mediante Carta IF - AVO II - CONST - 23 - 2284, de fecha 15 de marzo de 2023, la Sociedad Concesionaria ratificó expresamente su acuerdo con las modificaciones informadas por el Inspector Fiscal en su Oficio Ord. N°4952, en los términos, plazos y condiciones que allí se indican. 19° Que el Inspector Fiscal, a través de su Oficio Ord. N°4962, de fecha 16 de marzo de 2023, informó formalmente al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas su opinión favorable con respecto a las modificaciones detalladas en su Oficio Ord. N°4952, de fecha 8 de marzo de 2023, en los términos, plazos, condiciones y valorizaciones allí indicados. En virtud de lo anterior, el Inspector Fiscal recomendó la dictación del acto administrativo correspondiente en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento, atendidas las razones de interés público expuestas en el citado Oficio Ord. N°4962, de fecha 16 de marzo de 2023. 20° Que mediante Oficio Ord. N°00016, de fecha 17 de marzo de 2023, el Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, luego de ponderar los antecedentes y presupuestos, dando su visto bueno a ellos, solicitó al Director General de Concesiones de Obras Públicas gestionar la dictación del decreto supremo correspondiente para efectos disponer las modificaciones a las características de las obras y servicios del contrato de concesión referidas en el considerando 17° del presente acto administrativo, atendidas las razones de interés público expresadas por el Inspector Fiscal en su Oficio Ord. N°4962, de fecha 16 de marzo de 2023. 21° Que a objeto de dar cumplimiento a lo establecido en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que modifica, por razones de interés público, las características de las obras y servicios del contrato de concesión, en los términos indicados en el considerando 17° del presente acto administrativo.
+20° Que mediante Oficio Ord. N°00016, de fecha 17 de marzo de 2023, el Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, luego de ponderar los antecedentes y presupuestos, dando su visto bueno a ellos, solicitó al Director General de Concesiones de Obras Públicas gestionar la dictación del decreto supremo correspondiente para efectos disponer las modificaciones a las características de las obras y servicios del contrato de concesión referidas en el considerando 17° del presente acto administrativo, atendidas las razones de interés público expresadas por el Inspector Fiscal en su Oficio Ord. N°4962, de fecha 16 de marzo de 2023.
 
-Decreto: <!-- AVO.D24.F0001 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 1–9 · limpio -->
-
-</details>
-
-<details><summary>Decreto supremo N°107 (2023-06-20), pág. 20</summary>
+Decreto:
 
 Anótese, tómese razón y publíquese.- GABRIEL BORIC FONT, Presidente de la República.- Jessica López Saffie, Ministra de Obras Públicas. Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., José Andrés Herrera Chavarría, Subsecretario de Obras Públicas.
 
@@ -16095,7 +16173,7 @@ La Contraloría General ha dado curso al instrumento del rubro, que modifica, po
 
 Saluda atentamente a Ud., Osvaldo Gunther Vargas Zincke, Contralor General (S).
 
-A la señora Ministra de Obras Públicas Presente. <!-- AVO.D24.F0038 · vigente · Decreto supremo N°107 (2023-06-20) · pág. 20 · limpio -->
+A la señora Ministra de Obras Públicas Presente. <!-- AVO.D24.F0001 · vigente · Decreto supremo N°107 (2023-06-20) · págs. 1–20 · limpio -->
 
 </details>
 
@@ -16182,7 +16260,7 @@ Paulina Rojas López Jefe División Construcción (S) Dirección General de Conc
 
 </details>
 
-<details><summary>Publicacion diario oficial N°149 (2026-05-05), págs. 1–4</summary>
+<details><summary>Publicacion diario oficial N°149 (2026-05-05), págs. 1–3</summary>
 
 DIARIO OFICIAL DE LA REPUBLICA DE CHILE Ministerio del Interior SECCIÓN DECRETOS, RESOLUCIONES, SOLICITUDES Y NORMAS DE INTERÉS PARTICULAR Núm. 44.535 Jueves 27 de Agosto de 2026 Página 1 de 13 Normas Particulares CVE 2857399 MINISTERIO DE OBRAS PÚBLICAS MODIFICA, POR RAZONES DE INTERÉS PÚBLICO, LAS CARACTERÍSTICAS DE LAS OBRAS Y SERVICIOS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA “CONCESIÓN AMÉRICO VESPUCIO ORIENTE, TRAMO AV. PRÍNCIPE DE GALES - LOS PRESIDENTES” Núm. 149.- Santiago, 5 de mayo de 2026.
 
@@ -16226,13 +16304,15 @@ CVE 2857399 Director: Giovanni Calderón Bassi Mesa Central: 600 712 0001 Email:
 
 Considerando:
 
-8° Que mediante la resolución exenta DV N°631, de fecha 23 de marzo de 2023, del Director Nacional de Vialidad (S) del Ministerio de Obras Públicas, se aprobó el Manual de Recomendaciones de Estándares Generales Básicos para Proyectos de Túneles Viales, de acuerdo a los nuevos lineamientos generados por la División de Túneles de la misma Dirección Nacional de Vialidad. El citado manual recoge las distintas normas y recomendaciones a nivel internacional y nacional respecto de los estudios, proyectos, construcción y operación de túneles viales y de sus obras complementarias, de manera que sean consideradas por parte de la Dirección Nacional de Vialidad en los nuevos proyectos, y especialmente en los estudios, diseños y construcción de obras de túneles viales, para su aplicación sin perjuicio de otra normativa que establezca mayores exigencias sobre la materia en cuyo caso podrá preferirse esta última. En el citado manual se incluye la regulación contenida en el Capítulo 6 “Impermeabilización y Drenaje”, donde se recomiendan las acciones a seguir para esta especialidad que, para el caso de Afloramientos de Agua, indica: “Durante la operación de un túnel vial no es aceptable la presencia de goteos o caída de agua hacia la calzada, por lo que durante la construcción del túnel se deberá controlar su existencia, sea canalizándola hacia los sistemas de drenaje ubicados bajo las bermas, o impermeabilizando la roca circundante”. 9° Que, atendida la nueva regulación implementada a través del Manual de Recomendaciones de Estándares Generales Básicos para Proyectos de Túneles Viales, y dada la necesidad de reducir los riesgos de infiltración de humedad en las obras viales subterráneas, el MOP estimó de interés público y urgencia disponer, a la brevedad: i) el desarrollo del proyecto de ingeniería definitiva denominado “PID Complemento Impermeabilización Túneles AVO II”; y ii) la ejecución, mantención, conservación, operación y explotación por todo el plazo de la concesión, de las obras que deriven del proyecto de ingeniería denominado “PID Complemento Impermeabilización Túneles AVO II”, las que en adelante se denominarán “Complemento Impermeabilización Túneles AVO II”. Las razones de interés público que fundaron la modificación antes señalada dice relación con la necesidad de mejorar el estándar técnico del proyecto aprobado, incorporando un sistema que asegure la estanqueidad total frente a infiltraciones, lo cual haría prácticamente improbable la presencia de goteras sobre las pistas de los túneles expresos y ramales, aumentando la seguridad de los usuarios al eliminar el escurrimiento y evitar pavimentos húmedos o resbaladizos. Asimismo, la urgencia de incorporar esta modificación radicó en la necesidad de implementarla en el momento constructivo adecuado, evitando afectar la continuidad de las obras, ya que la impermeabilización del túnel debe realizarse entre las capas de sostenimiento y revestimiento, en un periodo idealmente no mayor de dos años desde colocada la primera capa, la cual se inició durante el mes de febrero de 2024.
-
-10° Que, junto con lo anterior, producto de la ejecución de la obra denominada “Complemento Impermeabilización Túneles AVO II”, es necesario ampliar el plazo máximo para la presentación de las declaraciones de avance de las obras del 40%, 60% y 80% y la autorización de la Puesta en Servicio Provisoria de las Obras, lo que se justifica por el desarrollo de los proyectos de ingeniería de detalle y las mayores obras que se realizarán en los túneles de AVO II. <!-- AVO.D26.F0001 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 1–4 · limpio -->
+7° Que de acuerdo al proyecto de ingeniería definitiva aprobado por el Inspector Fiscal mediante el oficio Ord. N°4357 SCAVOII 1581, de fecha 4 de mayo de 2022, específicamente en la “Memoria Técnica Túnel Ramal Salida Tobalaba Conexión Norte”, código AVOII-STd-STN-SO-ME-T8.3-v0, se indica que la impermeabilización de los túneles se realizará aplicando las siguientes soluciones; 1) Membrana impermeabilizante, la que se ubica entre el sostenimiento y el revestimiento, una vez terminado el primero, con la aplicación de una lámina PVC de 1,5 mm con geotextil de 150 g/m2 de espesor. Cabe destacar que esta solución se contempló únicamente para su aplicación entre los Dm 480 y 700 del Ramal Salida Tobalaba, Conexión Norte, y solo eventualmente, en caso de detectarse infiltraciones mayores, también podría implementarse en el Ramal Salida Tobalaba, Conexión Oriente, lo cual se justifica por la presencia del canal San Carlos y los acueductos de Aguas Andinas en el sector, y; 2) Impermeabilizante del tipo hidrofílico cristalino en polvo, que consiste en un aditivo que utiliza una combinación de compuestos activos que reaccionan con la humedad y los subproductos generados durante el proceso de hidratación del cemento en la mezcla de hormigón, cuya interacción forma compuestos insolubles que se depositan en el sistema capilar y en los vacíos de aire de la matriz del hormigón, el cual se incluye en los hormigones proyectados o moldeados en las capas de revestimiento, aplicándose solo en sectores con flujo permanente detectado una vez instalado el sostenimiento. Para ambas soluciones, es necesario que el sostenimiento esté completamente terminado, y su instalación debe realizarse antes o durante la ejecución del revestimiento. 8° Que mediante la resolución exenta DV N°631, de fecha 23 de marzo de 2023, del Director Nacional de Vialidad (S) del Ministerio de Obras Públicas, se aprobó el Manual de Recomendaciones de Estándares Generales Básicos para Proyectos de Túneles Viales, de acuerdo a los nuevos lineamientos generados por la División de Túneles de la misma Dirección Nacional de Vialidad. El citado manual recoge las distintas normas y recomendaciones a nivel internacional y nacional respecto de los estudios, proyectos, construcción y operación de túneles viales y de sus obras complementarias, de manera que sean consideradas por parte de la Dirección Nacional de Vialidad en los nuevos proyectos, y especialmente en los estudios, diseños y construcción de obras de túneles viales, para su aplicación sin perjuicio de otra normativa que establezca mayores exigencias sobre la materia en cuyo caso podrá preferirse esta última. En el citado manual se incluye la regulación contenida en el Capítulo 6 “Impermeabilización y Drenaje”, donde se recomiendan las acciones a seguir para esta especialidad que, para el caso de Afloramientos de Agua, indica: “Durante la operación de un túnel vial no es aceptable la presencia de goteos o caída de agua hacia la calzada, por lo que durante la construcción del túnel se deberá controlar su existencia, sea canalizándola hacia los sistemas de drenaje ubicados bajo las bermas, o impermeabilizando la roca circundante”. <!-- AVO.D26.F0001 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 1–3 · limpio -->
 
 </details>
 
-<details><summary>Publicacion diario oficial N°149 (2026-05-05), págs. 4–6</summary>
+<details><summary>Publicacion diario oficial N°149 (2026-05-05), págs. 3–6</summary>
+
+9° Que, atendida la nueva regulación implementada a través del Manual de Recomendaciones de Estándares Generales Básicos para Proyectos de Túneles Viales, y dada la necesidad de reducir los riesgos de infiltración de humedad en las obras viales subterráneas, el MOP estimó de interés público y urgencia disponer, a la brevedad: i) el desarrollo del proyecto de ingeniería definitiva denominado “PID Complemento Impermeabilización Túneles AVO II”; y ii) la ejecución, mantención, conservación, operación y explotación por todo el plazo de la concesión, de las obras que deriven del proyecto de ingeniería denominado “PID Complemento Impermeabilización Túneles AVO II”, las que en adelante se denominarán “Complemento Impermeabilización Túneles AVO II”. Las razones de interés público que fundaron la modificación antes señalada dice relación con la necesidad de mejorar el estándar técnico del proyecto aprobado, incorporando un sistema que asegure la estanqueidad total frente a infiltraciones, lo cual haría prácticamente improbable la presencia de goteras sobre las pistas de los túneles expresos y ramales, aumentando la seguridad de los usuarios al eliminar el escurrimiento y evitar pavimentos húmedos o resbaladizos. Asimismo, la urgencia de incorporar esta modificación radicó en la necesidad de implementarla en el momento constructivo adecuado, evitando afectar la continuidad de las obras, ya que la impermeabilización del túnel debe realizarse entre las capas de sostenimiento y revestimiento, en un periodo idealmente no mayor de dos años desde colocada la primera capa, la cual se inició durante el mes de febrero de 2024.
+
+10° Que, junto con lo anterior, producto de la ejecución de la obra denominada “Complemento Impermeabilización Túneles AVO II”, es necesario ampliar el plazo máximo para la presentación de las declaraciones de avance de las obras del 40%, 60% y 80% y la autorización de la Puesta en Servicio Provisoria de las Obras, lo que se justifica por el desarrollo de los proyectos de ingeniería de detalle y las mayores obras que se realizarán en los túneles de AVO II.
 
 11° Que, mediante memorándum N°27, de fecha 27 de enero de 2026, el Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas solicitó al Jefe de la División de Participación, Medio Ambiente y Territorio de dicha Dirección, su pronunciamiento respecto de si las obras denominadas “Complemento Impermeabilización Túneles AVO II” tendrían implicancias medioambientales y por ello deban ingresar al Sistema de Evaluación de Impacto Ambiental (SEIA).
 
@@ -16242,13 +16322,15 @@ Considerando:
 
 14° Que, mediante oficio Ord. SES N°606/2026, de fecha 7 de abril de 2026, el Jefe de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia envió el análisis y pronunciamiento de la evaluación social de las obras detalladas en el oficio señalado en el considerando precedente. En dicho análisis se concluye que el proyecto cumple con la rentabilidad mínima exigida en el largo plazo por el Sistema Nacional de Inversiones.
 
-18° Que mediante Carta IF - AVO II - CONST - 26 - 4994, de fecha 10 de abril de 2026, la Sociedad Concesionaria manifestó expresamente su acuerdo con la modificación a las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su oficio Ord. N°8064, de fecha 9 de abril de 2026, en las condiciones y términos informados en el “Modelo de Resolución que se dictará al efecto” que se adjuntó al citado Oficio, y ratificó que no existen perjuicios adicionales directos, distintos de las valorizaciones que expresamente se indican en el referido Modelo de Resolución, que deban ser indemnizados por el MOP, y que, por tanto, en el convenio que al efecto suscribirán las partes, que establezca las modalidades de compensación por concepto de las valorizaciones indicadas en el “Modelo de CVE 2857399 Director: Giovanni Calderón Bassi Mesa Central: 600 712 0001 Email: consultas@diarioficial.cl Resolución que se dictará al efecto" antes señalado, la Sociedad Concesionaria renunciará expresamente a cualquier derecho o acción directa que pudiera haberle correspondido en relación exclusiva con las modificaciones informadas por el Inspector Fiscal en su oficio Ord. N°8064. 19° Que mediante oficio Ord. N°8071, de fecha 10 de abril de 2026, el Inspector Fiscal informó al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, su opinión favorable respecto a la modificación informada en su oficio Ord. N°8064, de fecha 9 de abril de 2026, en los términos, plazos, condiciones y valorizaciones allí señalados, los cuales fueron ratificados por la Sociedad Concesionaria mediante su Carta IF - AVO II - CONST - 26 - 4994, de fecha 10 de abril de 2026, y recomendó, en consecuencia, disponer su implementación en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento, atendidas las razones de interés público y urgencia expuestas en el citado oficio Ord. N°8071, de fecha 10 de abril de 2026. 20° Que mediante oficio Ord. N°37, de fecha 13 de abril de 2026, la Jefa de la División de Construcción de la Dirección General de Concesiones de Obras Públicas (S), luego de ponderar los antecedentes y presupuestos, dando su visto bueno a ellos, solicitó al Director General de Concesiones de Obras Públicas (S) que, de manera excepcional, disponga la modificación de las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su oficio Ord. N°8064, de fecha 9 de abril de 2026, dictando al efecto la Resolución correspondiente en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento. Lo anterior, atendidas las razones de interés público y urgencia señaladas por el Inspector Fiscal en su oficio Ord. N°8071, de fecha 10 de abril de 2026. 21° Que las modificaciones a las características de las obras y servicios del contrato de concesión señaladas en los considerandos 9° y 16° del presente decreto supremo, fueron dispuestas mediante la resolución DGC (exenta) N°50, de fecha 16 de abril de 2026. 22° Que, a objeto de dar cumplimiento a lo indicado en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que modifica, por razones de interés público, las características de las obras y servicios del contrato de concesión, en los términos establecidos en la resolución DGC (exenta) N°50, de fecha 16 de abril de 2026.
-
-Decreto: <!-- AVO.D26.F0014 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 4–6 · limpio -->
+18° Que mediante Carta IF - AVO II - CONST - 26 - 4994, de fecha 10 de abril de 2026, la Sociedad Concesionaria manifestó expresamente su acuerdo con la modificación a las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su oficio Ord. N°8064, de fecha 9 de abril de 2026, en las condiciones y términos informados en el “Modelo de Resolución que se dictará al efecto” que se adjuntó al citado Oficio, y ratificó que no existen perjuicios adicionales directos, distintos de las valorizaciones que expresamente se indican en el referido Modelo de Resolución, que deban ser indemnizados por el MOP, y que, por tanto, en el convenio que al efecto suscribirán las partes, que establezca las modalidades de compensación por concepto de las valorizaciones indicadas en el “Modelo de CVE 2857399 Director: Giovanni Calderón Bassi Mesa Central: 600 712 0001 Email: consultas@diarioficial.cl Resolución que se dictará al efecto" antes señalado, la Sociedad Concesionaria renunciará expresamente a cualquier derecho o acción directa que pudiera haberle correspondido en relación exclusiva con las modificaciones informadas por el Inspector Fiscal en su oficio Ord. N°8064. 19° Que mediante oficio Ord. N°8071, de fecha 10 de abril de 2026, el Inspector Fiscal informó al Jefe de la División de Construcción de la Dirección General de Concesiones de Obras Públicas, su opinión favorable respecto a la modificación informada en su oficio Ord. N°8064, de fecha 9 de abril de 2026, en los términos, plazos, condiciones y valorizaciones allí señalados, los cuales fueron ratificados por la Sociedad Concesionaria mediante su Carta IF - AVO II - CONST - 26 - 4994, de fecha 10 de abril de 2026, y recomendó, en consecuencia, disponer su implementación en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento, atendidas las razones de interés público y urgencia expuestas en el citado oficio Ord. N°8071, de fecha 10 de abril de 2026. 20° Que mediante oficio Ord. N°37, de fecha 13 de abril de 2026, la Jefa de la División de Construcción de la Dirección General de Concesiones de Obras Públicas (S), luego de ponderar los antecedentes y presupuestos, dando su visto bueno a ellos, solicitó al Director General de Concesiones de Obras Públicas (S) que, de manera excepcional, disponga la modificación de las características de las obras y servicios del contrato de concesión informada por el Inspector Fiscal en su oficio Ord. N°8064, de fecha 9 de abril de 2026, dictando al efecto la Resolución correspondiente en los términos previstos en la Ley de Concesiones de Obras Públicas y su Reglamento. Lo anterior, atendidas las razones de interés público y urgencia señaladas por el Inspector Fiscal en su oficio Ord. N°8071, de fecha 10 de abril de 2026. 21° Que las modificaciones a las características de las obras y servicios del contrato de concesión señaladas en los considerandos 9° y 16° del presente decreto supremo, fueron dispuestas mediante la resolución DGC (exenta) N°50, de fecha 16 de abril de 2026. <!-- AVO.D26.F0012 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 3–6 · limpio -->
 
 </details>
 
-<details><summary>Publicacion diario oficial N°149 (2026-05-05), págs. 12–13</summary>
+<details><summary>Publicacion diario oficial N°149 (2026-05-05), págs. 6–13</summary>
+
+22° Que, a objeto de dar cumplimiento a lo indicado en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que modifica, por razones de interés público, las características de las obras y servicios del contrato de concesión, en los términos establecidos en la resolución DGC (exenta) N°50, de fecha 16 de abril de 2026.
+
+Decreto:
 
 10\. Déjase constancia que, para los efectos del presente decreto supremo, se entiende que son días hábiles los días lunes a viernes, a excepción de los días festivos. Con todo, los plazos establecidos en el presente decreto supremo, que vencieren en día inhábil, se prorrogarán hasta el día hábil siguiente.
 
@@ -16260,7 +16342,7 @@ Decreto: <!-- AVO.D26.F0014 · vigente · Publicacion diario oficial N°149 (202
 
 Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Martín Arrau García-Huidobro, Ministro de Obras Públicas.- Ministro de Hacienda. Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Nicolás Balmaceda Jimeno, Subsecretario de Obras Públicas.
 
-CVE 2857399 Director: Giovanni Calderón Bassi Mesa Central: 600 712 0001 Email: consultas@diarioficial.cl <!-- AVO.D26.F0034 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 12–13 · limpio -->
+CVE 2857399 Director: Giovanni Calderón Bassi Mesa Central: 600 712 0001 Email: consultas@diarioficial.cl <!-- AVO.D26.F0025 · vigente · Publicacion diario oficial N°149 (2026-05-05) · págs. 6–13 · limpio -->
 
 </details>
 

@@ -1,5 +1,4 @@
 fragmento;acto;articulo;operacion;motivo
-LOA.D02.F0003;LOA.D02.A1;1.2.2;agrega_parrafo;párrafo inexistente en 1.2.2: ['P79']
 LOA.D02.F0004;LOA.D02.A1;1.5.5;reemplaza_parrafo;reemplaza_parrafo sin párrafos
 LOA.D02.F0020;LOA.D02.A1;1.8.10.3.2;reemplaza_texto;donde_dice «PROGRAMA» no está en el texto vigente de 1.8.10.3.2
 LOA.D02.F0021;LOA.D02.A1;1.8.11;reemplaza_texto;donde_dice «B63 | 1.10.12, 1.12.2.3 y» no está en el texto vigente de 1.8.11
@@ -18,3 +17,4 @@ LOA.D06.F0036;LOA.D06.A1;1.8.11;reemplaza_texto;reemplaza_texto necesita donde_d
 LOA.D07.F0011;LOA.D07.A1;2.2.3.5;reemplaza_texto;donde_dice «ESPECIFICACIONES A LA TECNOLOGÍA DE PEAJE MANUAL P» no está en el texto vigente de 2.2.3.5
 LOA.D08.F0045;LOA.D08.A2;2.2.2.17;agrega_texto;párrafo inexistente en 2.2.2.17: ['[P1]']
 LOA.D08.F0045;LOA.D08.A2;2.2.2.17;agrega_texto;párrafo inexistente en 2.2.2.17: ['[P1]']
+LOA.D08.F0032;;;;sin respuesta del LLM (queda en anexos)
